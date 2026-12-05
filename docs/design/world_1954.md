@@ -148,7 +148,7 @@ without Okinawa (US-administered).
 
 | Tag | Tag status | Country | Leader | Ruling | Sub-ideology | Popularity | Elections | Bloc | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| DDR | verify | German Democratic Republic | Walter Ulbricht (First Secretary) | marxist | stalinism | marxist 80, socdem 8, chrdem 5, liberal 5, natcon 2 | no | Soviet bloc | The June 1953 uprising is recent history |
+| DDR | verify | German Democratic Republic | Walter Ulbricht (General Secretary of the SED) | marxist | stalinism | marxist 80, socdem 8, chrdem 5, liberal 5, natcon 2 | no | Soviet bloc | The June 1953 uprising is recent history |
 | POL | vanilla | Polish People's Republic | Bolesław Bierut (Chairman of the Central Committee and Prime Minister) | marxist | stalinism | marxist 75, chrdem 10, agrarian 8, natcon 5, socdem 2 | no | Soviet bloc | Bierut dies March 1956 (event); October 1956 (Gomułka) |
 | CZE | vanilla | Czechoslovak Republic | Antonín Novotný (First Secretary) | marxist | stalinism | marxist 80, socdem 6, chrdem 5, liberal 5, agrarian 4 | no | Soviet bloc | Prague Spring 1968 (event chain) |
 | HUN | vanilla | Hungarian People's Republic | Mátyás Rákosi (First Secretary) | marxist | stalinism | marxist 70, agrarian 12, chrdem 8, socdem 6, natcon 4 | no | Soviet bloc | Imre Nagy is Prime Minister (New Course since July 1953); the 1956 revolution is an event chain |
@@ -157,8 +157,8 @@ without Okinawa (US-administered).
 
 | Tag | Tag status | Country | Leader | Ruling | Sub-ideology | Popularity | Elections | Bloc | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| ISR | verify | State of Israel | David Ben-Gurion (Prime Minister) | socdem | reformist_socdem | socdem 52, liberal 29, natcon 15, marxist 4 | yes | none | Moshe Sharett takes over 26 January 1954 (event). The religious parties are counted under National Conservatism (not Christian Democracy) |
-| EGY | vanilla | Republic of Egypt | Mohammed Naguib (President) | junta | caretaker_junta | junta 45, federalist 15, liberal 15, natcon 15, marxist 5, royalist 5 | no | none | Nasser removes Naguib 14 November 1954 (event; modernising_junta), then Federalism (Pan-Arabism) from 1956. Administers Gaza |
+| ISR | verify | State of Israel | Moshe Sharett (acting Prime Minister) | socdem | reformist_socdem | socdem 52, liberal 29, natcon 15, marxist 4 | yes | none | Ben-Gurion resigned on 6–7 December 1953; Sharett becomes Prime Minister in full on 26 January 1954 (event). The religious parties are counted under National Conservatism (not Christian Democracy) |
+| EGY | vanilla | Republic of Egypt | Mohamed Naguib (President) | junta | caretaker_junta | junta 45, federalist 15, liberal 15, natcon 15, marxist 5, royalist 5 | no | none | Nasser removes Naguib 14 November 1954 (event; modernising_junta), then Federalism (Pan-Arabism) from 1956. Administers Gaza |
 | PER | vanilla | Imperial State of Iran | Mohammad Reza Pahlavi (Shah) | royalist | partyless_regime | royalist 40, liberal 20, natcon 20, marxist 15, junta 5 | yes | none | Fazlollah Zahedi is Prime Minister after the August 1953 coup. Baghdad Pact 1955 |
 | IRQ | vanilla | Kingdom of Iraq | Faisal II (King) | constitutionalist | conservative_monarchism | constitutionalist 45, federalist 20, marxist 10, liberal 10, natcon 10, junta 5 | yes | none | A young king who came of age in 1953: a quiet mirror of Simeon. Revolution of 14 July 1958 (event) |
 | SYR | verify | Syrian Republic | Adib Shishakli (President) | junta | praetorianism | junta 35, federalist 25, liberal 20, marxist 10, natcon 10 | no | none | Overthrown 25 February 1954 (event: civilian rule restored, Liberal Democracy). United Arab Republic 1958 |
@@ -229,7 +229,7 @@ without Okinawa (US-administered).
 | CHL | vanilla | Republic of Chile | Carlos Ibáñez del Campo (President) | natcon | national_populism | natcon 30, liberal 30, socdem 15, chrdem 10, marxist 10, agrarian 5 | yes | none | |
 | ARG | vanilla | Argentine Republic | Juan Perón (President) | natcon | national_populism | natcon 60, liberal 25, socdem 5, chrdem 5, marxist 5 | yes | none | Overthrown September 1955 (event) |
 | URG | vanilla | Oriental Republic of Uruguay | Andrés Martínez Trueba (President of the National Council of Government) | liberal | social_liberalism | liberal 55, natcon 30, socdem 8, marxist 4, chrdem 3 | yes | none | Collegiate executive |
-| PAR | vanilla | Republic of Paraguay | Federico Chávez (President) | natcon | paternal_conservatism | natcon 60, junta 20, liberal 15, marxist 5 | no | none | Stroessner's coup, 4 May 1954 (event: Military Junta) |
+| PAR | vanilla | Republic of Paraguay | Federico Chaves (President) | natcon | paternal_conservatism | natcon 60, junta 20, liberal 15, marxist 5 | no | none | Stroessner's coup, 4 May 1954 (event: Military Junta) |
 | BRA | vanilla | United States of Brazil | Getúlio Vargas (President) | natcon | national_populism | natcon 35, liberal 35, socdem 20, marxist 5, fascist 5 | yes | none | Vargas dies 24 August 1954 (event: Café Filho, Liberal Democracy) |
 
 ### 4.10 Oceania
@@ -247,19 +247,35 @@ These are historical changes inside the first year. Each is a news or country ev
 
 | Date | Country | Change |
 |---|---|---|
+| 5 January – 10 February | Italy | Pella resigns 5 January; Fanfani from 18 January; Scelba from 10 February (Christian Democracy throughout) |
 | 7 January | Bulgaria | Boris III dies (the game's opening) |
-| 18 January – 10 February | Italy | Pella falls; Fanfani, then Scelba (Christian Democracy throughout) |
-| 26 January | Israel | Moshe Sharett becomes Prime Minister |
+| 16 January | France | René Coty becomes President of the Republic (Laniel stays President of the Council) |
+| 26 January | Israel | Moshe Sharett, acting since 7 December 1953, becomes Prime Minister in full |
+| 15 February – 12 April | Libya | Al-Muntasir resigns; Sakizli Prime Minister from 18 February, Ben Halim from 12 April |
 | 25 February | Syria | Shishakli overthrown; civilian rule (Liberal Democracy) |
+| 18 March | Poland | Józef Cyrankiewicz Prime Minister; Bierut keeps the party |
+| 18 April | Egypt | Nasser Prime Minister; Naguib stays President |
+| 19 April | Romania | Gheorghe Apostol First Secretary; Gheorghiu-Dej stays Prime Minister |
 | 23 April | Belgium | Achille Van Acker (Social Democracy) after the April election |
+| 29 April | Iraq | Arshad al-Umari Prime Minister |
+| 4 May | Jordan | Tawfiq Abu al-Huda Prime Minister |
 | 4 May | Paraguay | Stroessner's coup (Military Junta) |
+| 5 May | Finland | Ralf Törngren Prime Minister (Tuomioja's caretaker government ends) |
 | 2 June | Ireland | John A. Costello (Christian Democracy) |
+| 7 June | Republic of China | O. K. Yui Premier; Chen Cheng Vice President from 20 May |
 | 18 June | France | Pierre Mendès France (Liberal Democracy, social_liberalism) |
 | 27 June | Guatemala | Árbenz resigns; Castillo Armas (Military Junta) |
+| 7 July | Mongolia | Jamsrangiin Sambuu head of state |
+| 20 July | Albania | Mehmet Shehu Prime Minister; Hoxha keeps the party |
 | 21 July | Vietnam, Laos, Cambodia | Geneva Accords; partition at the 17th parallel |
+| 14 August | Cuba | Batista steps aside to stand for election; Andrés Domingo y Morales del Castillo acting President |
+| 16 August | Saudi Arabia | Crown Prince Faisal Prime Minister |
 | 24 August | Brazil | Vargas dies; Café Filho (Liberal Democracy) |
+| 16 September | Lebanon | Sami Solh Prime Minister |
 | 5 October | Italy, Yugoslavia | Trieste London Memorandum |
+| 20–25 October | Laos | Katay Don Sasorith Prime Minister |
 | 14 November | Egypt | Nasser removes Naguib |
+| 16 November | Honduras | Julio Lozano Díaz takes over from Gálvez |
 | 30 November | South Africa | J. G. Strijdom |
 | 10 December | Japan | Ichirō Hatoyama |
 

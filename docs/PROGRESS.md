@@ -23,6 +23,28 @@ Update this file at the end of every session. A new session must be able to cont
 - **Git:** branch `main`, pushed to `origin` = GitHub `Monkevr689/hoi4-mod` (a **public** repository,
   the owner's choice on 2026-12-05). Push after every working session.
 
+## Next pass: a proper 1954 world and professional lore (owner's brief of 2026-12-05)
+
+Order set by the owner: first fix anything in `error.log` and screenshots (none received yet), then
+Step 1 game files, Step 2 world bible (**stop for approval**), Step 3 the map in history files (not
+patched by script at game start), Step 4 leaders, ministers and successions, Step 5 a style guide and
+the rewritten opening (**stop for approval of the voice**). Minigames and new mechanics wait. Never
+commit Paradox files or unlicensed images.
+
+| Step | Status |
+|---|---|
+| 0. error.log and screenshots | None received. Nothing to fix yet |
+| 1. Game files | **Blocked.** Remote Control lists no folders; see the instructions in the report of 2026-12-05 |
+| 2. World bible | **Draft done, awaiting approval**: `docs/WORLD_1954.md` (87 entries, divergence chain D-00–D-17, open questions Q-01–Q-06, unverified list §6, canon tables §9). Spec corrected (Sharett, Ulbricht, Chaves, Mohamed Naguib, 1954 changes in date order) and leaders regenerated |
+| 3. Map | Not started; needs Step 1 and approval of Step 2 |
+| 4. Leaders | Not started; needs approval of Step 2 |
+| 5. Style guide and opening | Not started; needs approval of Step 2 |
+| Checks | `tools/tests/test_world_bible.py` (18 tests): bible structure, spec ↔ bible, fictional people, canon dates and spellings in all docs and English localisation, planted errors. Still to add with Step 3: valid leader per country in history files, one owner per state, no 1936 history loads |
+
+Research limits: Wikipedia and worldstatesmen.org cannot be fetched from this container (the proxy
+refuses them), so facts were checked by web search. Allowing `en.wikipedia.org` in the environment's
+network settings would let the next pass read the pages behind the §6 items.
+
 ## Overhaul pass (owner's brief of 2026-12-05)
 
 The owner asked for an overhaul because the mod "still looks and feels like vanilla": an audit of

@@ -240,16 +240,16 @@ characters = {
 			id = -1
 		}
 	}
-	BUR_ISR_david_ben_gurion = {
-		name = BUR_ISR_david_ben_gurion
+	BUR_ISR_moshe_sharett = {
+		name = BUR_ISR_moshe_sharett
 		country_leader = {
 			ideology = BUR_reformist_socdem
 			expire = "1990.1.1.1"
 			id = -1
 		}
 	}
-	BUR_EGY_mohammed_naguib = {
-		name = BUR_EGY_mohammed_naguib
+	BUR_EGY_mohamed_naguib = {
+		name = BUR_EGY_mohamed_naguib
 		country_leader = {
 			ideology = BUR_caretaker_junta
 			expire = "1990.1.1.1"
@@ -656,8 +656,8 @@ characters = {
 			id = -1
 		}
 	}
-	BUR_PAR_federico_chavez = {
-		name = BUR_PAR_federico_chavez
+	BUR_PAR_federico_chaves = {
+		name = BUR_PAR_federico_chaves
 		country_leader = {
 			ideology = BUR_paternal_conservatism
 			expire = "1990.1.1.1"
