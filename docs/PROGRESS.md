@@ -37,9 +37,9 @@ commit Paradox files or unlicensed images.
 | 1. Game files | **Blocked.** Remote Control lists no folders; see the instructions in the report of 2026-12-05 |
 | 2. World bible | **Approved by the owner on 2026-12-05**, with all seven recommendations (Q-01–Q-07) written into the bible and lore: `docs/WORLD_1954.md` (87 entries, divergence chain D-00–D-18, open questions Q-01–Q-07, unverified list §6, canon tables §9). Spec corrected (Sharett, Ulbricht, Chaves, Mohamed Naguib, 1954 changes in date order) and leaders regenerated |
 | 3. Map | Not started; needs Step 1 and approval of Step 2 |
-| 4. Leaders | **4a done:** `docs/LEADERS_1954_1976.md`, successions 1954–1976 for USA, SOV, ENG, FRA, GER, ITA, PRC, JAP, GRE, TUR, ROM (72 changes of leader), start cabinets and commanders for these plus BUL, YUG, ALB; every date and birth year checked against Wikipedia on 2026-12-05; four new fictional Bulgarian officers added to `docs/lore/characters.md`. **4b next:** `tools/gen_leaders.py` (characters, succession events, advisor traits, placeholder portraits, tests) |
+| 4. Leaders | **4a done:** `docs/LEADERS_1954_1976.md`, successions 1954–1976 for USA, SOV, ENG, FRA, GER, ITA, PRC, JAP, GRE, TUR, ROM (72 changes of leader), start cabinets and commanders for these plus BUL, YUG, ALB; every date and birth year checked against Wikipedia on 2026-12-05; four new fictional Bulgarian officers added to `docs/lore/characters.md`. **4b done:** `tools/gen_leaders.py` writes 130 characters (62 successors, 56 ministers and service chiefs, 12 commanders), 72 succession events and 2 later-commander events (`events/BUR_world_succession.txt`, namespace `BUR_wsuc`), the start setup `BUR_setup_world_cabinets` (called from `BUR_on_startup`) and their localisation; 12 advisor traits (`common/country_leader/BUR_advisor_traits.txt`); Bulgaria's start cabinet and three commanders by hand; every leader described from the bible; 10 shared placeholder busts in large and small, 7 new Bulgarian portraits and 6 small Bulgarian advisor portraits, all marked and registered in `docs/ASSETS.md`. Leaders are set by a startup effect, not history files, until Step 3 can write those. **To check in game:** see *Step 4 items to check in game* below |
 | 5. Style guide and opening | Not started; needs approval of Step 2 |
-| Checks | `tools/tests/test_world_bible.py` (18 tests): bible structure, spec ↔ bible, fictional people, canon dates and spellings in all docs and English localisation, planted errors. Still to add with Step 3: valid leader per country in history files, one owner per state, no 1936 history loads |
+| Checks | `tools/tests/test_world_bible.py` (18 tests): bible structure, spec ↔ bible, fictional people, canon dates and spellings in all docs and English localisation, planted errors. `tools/tests/test_leaders.py` (37 tests): every country's 1954 leader is defined with the spec's ideology and installed; every successor is defined with his ideology; the chain of predecessors, ruling ideologies, flags and scheduled days is unbroken; a player can leave the track and the AI cannot; every advisor and commander has the documented role, trait and skill; traits are defined and named; portraits exist and are registered placeholders; event numbers are never reused; planted errors. Still to add with Step 3: valid leader per country in history files, one owner per state, no 1936 history loads |
 
 **Independent review (2026-12-05).** A fresh reviewer agent read the bible against the lore, design
 and localisation. Fixed: 14 contradictions (Neuilly borders, ten months since Stalin, THORN given its
@@ -90,6 +90,32 @@ sheets, make a contact sheet, list what is still without an icon.
 - Technology icons: our technologies are hidden, so their icons show only in tooltips and
   notifications; the sprite name `GFX_<tech>_medium` is to verify.
 - The transparency of our uncompressed 32-bit DDS files (no dark box around icons).
+
+### Step 4 items to check in game
+
+Only the game can confirm these; the validator and tests cannot.
+
+1. **Character syntax** (written without the vanilla files): `portraits` with `civilian`, `army` and
+   `navy` slots, each with `large` and `small`; the `advisor` block (`slot`, `idea_token`, `ledger`,
+   `allowed`, `traits`, `cost`, `ai_will_do`); `field_marshal`, `corps_commander` and `navy_leader`
+   with their skill fields. Look for errors on `BUR_world_cabinets.txt` and `BUR_BUL_characters.txt`.
+2. **Advisor traits** in `common/country_leader/BUR_advisor_traits.txt` and their modifier names:
+   `opinion_gain_monthly_factor`, `consumer_goods_factor`, `production_speed_buildings_factor`,
+   `political_power_factor`, `stability_factor`, `drift_defence_factor`, `war_support_factor`,
+   `army_org_factor`, `army_defence_factor`, `naval_speed_factor`, `air_accidents_factor`,
+   `research_speed_factor`.
+3. **The start cabinets** appear in the hire lists of their countries (they are recruited, not hired;
+   hiring them at start needs the `activate_advisor` syntax checked first).
+4. **Successions** (observe mode, or `tag` to a country and wait): Malenkov → Khrushchev on
+   8 February 1955, Churchill → Eden on 6 April 1955, Pflimlin → de Gaulle on 1 June 1958 (the ruling
+   ideology changes to `natcon`). Each needs: the scheduled event fires on its day (delays up to about
+   8,400 days), its trigger is checked when it fires, `promote_character` makes the new person leader
+   after `set_politics` has changed the ruling party, `add_popularity` takes a fraction (0.06 = 6
+   points), and the AI always takes the first option while a player sees both.
+5. **Portraits**: the shared placeholder busts show in the leader, advisor and unit-leader slots at
+   156 × 210 and 65 × 67.
+6. **Text**: the en dash and Latin Extended-A letters (İnönü, Ürgüplü, Gürsel, Gošnjak) display in the
+   game font; Romanian ș and ț are folded to s and t on purpose (`gen_world.display`).
 
 ## Rule 3 deviation (alphas 0.1 and 0.2)
 
@@ -307,3 +333,4 @@ The tools encode these assumptions; each must be checked against the installed v
 | 2026-12-05 | 1 | Alpha 0.1 on the owner's request: skeleton, ideologies, generated 1954 world, Bulgaria's opening chapter, Regency tree; release branch; 48 tests |
 | 2026-12-05 | 1 | Alpha 0.2 on the owner's request (D-018): custom UI and superevents, Mountain Caches and Design Bureau minigames, Cold War arms, procedural art, the Bureau's story, lore; 55 tests |
 | 2026-12-05 | 1 | Overhaul pass: vanilla audit (`docs/AUDIT.md`); `state_report.py` for Stage 1 (blocked on game files); owner's icon sheets cut and installed (`import_art.py`): every focus, spirit and technology has an icon; 74 tests |
+| 2026-12-05 | 1 | Next pass Step 4b: `gen_leaders.py` (successions 1954–1976, start cabinets, commanders, advisor traits), Bulgarian start cabinet, shared placeholder portraits, display fix for en dashes; 129 tests |

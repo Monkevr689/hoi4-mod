@@ -4,7 +4,11 @@
 Writes (never by hand; rerun after editing the spec):
   common/characters/BUR_world_leaders.txt               a country-leader character per country
   common/scripted_effects/BUR_world_generated_effects.txt   BUR_setup_world_1954, BUR_setup_blocs_1954
-  localisation/english/BUR_world_l_english.yml          leader names, 1954 country names, bloc names
+  localisation/english/BUR_world_l_english.yml          leader names and descriptions, 1954 country
+                                                        names, bloc names
+
+Leader descriptions are the head-of-state lines of docs/WORLD_1954.md; portraits are the marked
+placeholders of tools/burlib/portraits.py (military busts for juntas).
 
 Bulgaria is skipped: its setup is written by hand (common/scripted_effects/BUR_bulgaria_effects.txt).
 Every country block is guarded by country_exists, so tags that are not on the map yet (new tags such as
@@ -24,7 +28,7 @@ from pathlib import Path
 TOOLS = Path(__file__).resolve().parent
 sys.path.insert(0, str(TOOLS))
 
-from burlib import worldspec  # noqa: E402
+from burlib import bible, portraits, worldspec  # noqa: E402
 
 HAND_WRITTEN = {"BUL"}
 CHARACTERS = "common/characters/BUR_world_leaders.txt"
@@ -60,13 +64,28 @@ def loc_escape(text: str) -> str:
     return text.replace('"', '\\"')
 
 
+# Punctuation outside Latin Extended-A that Windows-1252, and so the game's fonts, also covers.
+CP1252_PUNCTUATION = set("\u2013\u2014\u2018\u2019\u201a\u201c\u201d\u201e\u2020\u2021\u2022\u2026\u2030\u2039\u203a\u20ac\u2122")
+
+
+def _shown(c: str) -> bool:
+    return ord(c) <= 0x17F or c in CP1252_PUNCTUATION
+
+
+def _fold(c: str) -> str:
+    if c in CP1252_PUNCTUATION:
+        return c
+    return unicodedata.normalize("NFKD", c).encode("ascii", "ignore").decode("ascii")
+
+
 def display(text: str) -> str:
-    """The game's fonts cover Latin-1 and Latin Extended-A. A name with any letter beyond that
-    (Vietnamese, for example) is shown without diacritics, consistently for the whole name."""
-    if all(ord(c) <= 0x17F for c in text):
+    """The game's fonts cover Latin-1, Latin Extended-A and the Windows-1252 punctuation. A text with
+    any letter beyond that (Vietnamese, Romanian ș, for example) is shown without diacritics,
+    consistently for every letter of the text; its punctuation is kept."""
+    if all(_shown(c) for c in text):
         return text
     text = text.replace("đ", "d").replace("Đ", "D")
-    return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii")
+    return "".join(_fold(c) for c in text)
 
 
 def build(mod_root: Path) -> dict[str, str]:
@@ -74,6 +93,7 @@ def build(mod_root: Path) -> dict[str, str]:
     if spec is None:
         raise SystemExit(f"{worldspec.SPEC_PATH} not found")
     rows = [r for r in spec.rows if r.tag not in HAND_WRITTEN]
+    heads = bible.read_heads(mod_root)
 
     chars = [HEADER, "characters = {\n"]
     loc = ["l_english:\n"]
@@ -83,10 +103,17 @@ def build(mod_root: Path) -> dict[str, str]:
            "BUR_setup_world_1954 = {\n"]
     for r in rows:
         cid = character_id(r.tag, r.leader)
-        chars += [f"\t{cid} = {{\n", f"\t\tname = {cid}\n", "\t\tcountry_leader = {\n",
-                  f"\t\t\tideology = BUR_{r.sub_ideology}\n", f"\t\t\texpire = \"{LEADER_EXPIRE}\"\n",
+        desc = display(bible.description(heads.get(r.tag, {})))
+        chars += [f"\t{cid} = {{\n", f"\t\tname = {cid}\n"]
+        chars += portraits.block(cid, "civilian", military=r.ruling == "junta")
+        chars += ["\t\tcountry_leader = {\n"]
+        if desc:
+            chars.append(f"\t\t\tdesc = {cid}_desc\n")
+        chars += [f"\t\t\tideology = BUR_{r.sub_ideology}\n", f"\t\t\texpire = \"{LEADER_EXPIRE}\"\n",
                   "\t\t\tid = -1\n", "\t\t}\n", "\t}\n"]
         loc.append(f' {cid}:0 "{loc_escape(display(leader_name(r.leader)))}"\n')
+        if desc:
+            loc.append(f' {cid}_desc:0 "{loc_escape(desc).replace(chr(10), chr(92) + "n")}"\n')
         loc.append(f' {r.tag}_BUR_{r.ruling}:0 "{loc_escape(display(r.country))}"\n')
         loc.append(f' {r.tag}_BUR_{r.ruling}_DEF:0 "{loc_escape(display(definite(r.country)))}"\n')
         pops = " ".join(f"BUR_{k} = {v}" for k, v in sorted(r.popularity.items(), key=lambda kv: -kv[1]))

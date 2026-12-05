@@ -2,7 +2,14 @@
 characters = {
 	BUR_PIR_gustaf_ekstrom = {
 		name = BUR_PIR_gustaf_ekstrom
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_1.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_1_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_PIR_gustaf_ekstrom_desc
 			ideology = BUR_social_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -10,7 +17,14 @@ characters = {
 	}
 	BUR_YUG_josip_broz_tito = {
 		name = BUR_YUG_josip_broz_tito
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_5.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_5_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_YUG_josip_broz_tito_desc
 			ideology = BUR_independent_socialism
 			expire = "1990.1.1.1"
 			id = -1
@@ -18,7 +32,14 @@ characters = {
 	}
 	BUR_GRE_alexandros_papagos = {
 		name = BUR_GRE_alexandros_papagos
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_GRE_alexandros_papagos_desc
 			ideology = BUR_paternal_conservatism
 			expire = "1990.1.1.1"
 			id = -1
@@ -26,7 +47,14 @@ characters = {
 	}
 	BUR_TUR_adnan_menderes = {
 		name = BUR_TUR_adnan_menderes
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_5.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_5_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_TUR_adnan_menderes_desc
 			ideology = BUR_conservative_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -34,7 +62,14 @@ characters = {
 	}
 	BUR_ROM_gheorghe_gheorghiu_dej = {
 		name = BUR_ROM_gheorghe_gheorghiu_dej
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_2.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_2_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_ROM_gheorghe_gheorghiu_dej_desc
 			ideology = BUR_stalinism
 			expire = "1990.1.1.1"
 			id = -1
@@ -42,7 +77,14 @@ characters = {
 	}
 	BUR_ALB_enver_hoxha = {
 		name = BUR_ALB_enver_hoxha
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_1.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_1_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_ALB_enver_hoxha_desc
 			ideology = BUR_stalinism
 			expire = "1990.1.1.1"
 			id = -1
@@ -50,7 +92,14 @@ characters = {
 	}
 	BUR_SOV_georgy_malenkov = {
 		name = BUR_SOV_georgy_malenkov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_SOV_georgy_malenkov_desc
 			ideology = BUR_thaw_leninism
 			expire = "1990.1.1.1"
 			id = -1
@@ -58,7 +107,14 @@ characters = {
 	}
 	BUR_USA_dwight_d_eisenhower = {
 		name = BUR_USA_dwight_d_eisenhower
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_2.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_2_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_USA_dwight_d_eisenhower_desc
 			ideology = BUR_conservative_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -66,7 +122,14 @@ characters = {
 	}
 	BUR_ENG_winston_churchill = {
 		name = BUR_ENG_winston_churchill
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_5.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_5_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_ENG_winston_churchill_desc
 			ideology = BUR_conservative_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -74,7 +137,14 @@ characters = {
 	}
 	BUR_FRA_joseph_laniel = {
 		name = BUR_FRA_joseph_laniel
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_2.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_2_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_FRA_joseph_laniel_desc
 			ideology = BUR_conservative_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -82,7 +152,14 @@ characters = {
 	}
 	BUR_PRC_mao_zedong = {
 		name = BUR_PRC_mao_zedong
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_PRC_mao_zedong_desc
 			ideology = BUR_stalinism
 			expire = "1990.1.1.1"
 			id = -1
@@ -90,7 +167,14 @@ characters = {
 	}
 	BUR_GER_konrad_adenauer = {
 		name = BUR_GER_konrad_adenauer
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_5.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_5_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_GER_konrad_adenauer_desc
 			ideology = BUR_conservative_chrdem
 			expire = "1990.1.1.1"
 			id = -1
@@ -98,7 +182,14 @@ characters = {
 	}
 	BUR_ITA_giuseppe_pella = {
 		name = BUR_ITA_giuseppe_pella
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_ITA_giuseppe_pella_desc
 			ideology = BUR_conservative_chrdem
 			expire = "1990.1.1.1"
 			id = -1
@@ -106,7 +197,14 @@ characters = {
 	}
 	BUR_AUS_julius_raab = {
 		name = BUR_AUS_julius_raab
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_AUS_julius_raab_desc
 			ideology = BUR_conservative_chrdem
 			expire = "1990.1.1.1"
 			id = -1
@@ -114,7 +212,14 @@ characters = {
 	}
 	BUR_SWI_rodolphe_rubattel = {
 		name = BUR_SWI_rodolphe_rubattel
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_6.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_6_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_SWI_rodolphe_rubattel_desc
 			ideology = BUR_classical_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -122,7 +227,14 @@ characters = {
 	}
 	BUR_BEL_jean_van_houtte = {
 		name = BUR_BEL_jean_van_houtte
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_6.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_6_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_BEL_jean_van_houtte_desc
 			ideology = BUR_christian_social
 			expire = "1990.1.1.1"
 			id = -1
@@ -130,7 +242,14 @@ characters = {
 	}
 	BUR_HOL_willem_drees = {
 		name = BUR_HOL_willem_drees
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_HOL_willem_drees_desc
 			ideology = BUR_reformist_socdem
 			expire = "1990.1.1.1"
 			id = -1
@@ -138,7 +257,14 @@ characters = {
 	}
 	BUR_LUX_joseph_bech = {
 		name = BUR_LUX_joseph_bech
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_LUX_joseph_bech_desc
 			ideology = BUR_christian_social
 			expire = "1990.1.1.1"
 			id = -1
@@ -146,7 +272,14 @@ characters = {
 	}
 	BUR_DEN_hans_hedtoft = {
 		name = BUR_DEN_hans_hedtoft
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_DEN_hans_hedtoft_desc
 			ideology = BUR_reformist_socdem
 			expire = "1990.1.1.1"
 			id = -1
@@ -154,7 +287,14 @@ characters = {
 	}
 	BUR_NOR_oscar_torp = {
 		name = BUR_NOR_oscar_torp
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_2.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_2_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_NOR_oscar_torp_desc
 			ideology = BUR_reformist_socdem
 			expire = "1990.1.1.1"
 			id = -1
@@ -162,7 +302,14 @@ characters = {
 	}
 	BUR_SWE_tage_erlander = {
 		name = BUR_SWE_tage_erlander
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_SWE_tage_erlander_desc
 			ideology = BUR_reformist_socdem
 			expire = "1990.1.1.1"
 			id = -1
@@ -170,7 +317,14 @@ characters = {
 	}
 	BUR_FIN_j_k_paasikivi = {
 		name = BUR_FIN_j_k_paasikivi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_FIN_j_k_paasikivi_desc
 			ideology = BUR_conservative_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -178,7 +332,14 @@ characters = {
 	}
 	BUR_ICE_olafur_thors = {
 		name = BUR_ICE_olafur_thors
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_1.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_1_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_ICE_olafur_thors_desc
 			ideology = BUR_conservative_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -186,7 +347,14 @@ characters = {
 	}
 	BUR_IRE_eamon_de_valera = {
 		name = BUR_IRE_eamon_de_valera
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_IRE_eamon_de_valera_desc
 			ideology = BUR_liberal_republicanism
 			expire = "1990.1.1.1"
 			id = -1
@@ -194,7 +362,14 @@ characters = {
 	}
 	BUR_SPR_francisco_franco = {
 		name = BUR_SPR_francisco_franco
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_SPR_francisco_franco_desc
 			ideology = BUR_authoritarian_nationalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -202,7 +377,14 @@ characters = {
 	}
 	BUR_POR_antonio_de_oliveira_salazar = {
 		name = BUR_POR_antonio_de_oliveira_salazar
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_5.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_5_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_POR_antonio_de_oliveira_salazar_desc
 			ideology = BUR_paternal_conservatism
 			expire = "1990.1.1.1"
 			id = -1
@@ -210,7 +392,14 @@ characters = {
 	}
 	BUR_DDR_walter_ulbricht = {
 		name = BUR_DDR_walter_ulbricht
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_6.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_6_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_DDR_walter_ulbricht_desc
 			ideology = BUR_stalinism
 			expire = "1990.1.1.1"
 			id = -1
@@ -218,7 +407,14 @@ characters = {
 	}
 	BUR_POL_bolesaw_bierut = {
 		name = BUR_POL_bolesaw_bierut
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_POL_bolesaw_bierut_desc
 			ideology = BUR_stalinism
 			expire = "1990.1.1.1"
 			id = -1
@@ -226,7 +422,14 @@ characters = {
 	}
 	BUR_CZE_antonin_novotny = {
 		name = BUR_CZE_antonin_novotny
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_5.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_5_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_CZE_antonin_novotny_desc
 			ideology = BUR_stalinism
 			expire = "1990.1.1.1"
 			id = -1
@@ -234,7 +437,14 @@ characters = {
 	}
 	BUR_HUN_matyas_rakosi = {
 		name = BUR_HUN_matyas_rakosi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_HUN_matyas_rakosi_desc
 			ideology = BUR_stalinism
 			expire = "1990.1.1.1"
 			id = -1
@@ -242,7 +452,14 @@ characters = {
 	}
 	BUR_ISR_moshe_sharett = {
 		name = BUR_ISR_moshe_sharett
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_1.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_1_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_ISR_moshe_sharett_desc
 			ideology = BUR_reformist_socdem
 			expire = "1990.1.1.1"
 			id = -1
@@ -250,7 +467,14 @@ characters = {
 	}
 	BUR_EGY_mohamed_naguib = {
 		name = BUR_EGY_mohamed_naguib
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_military_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_military_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_EGY_mohamed_naguib_desc
 			ideology = BUR_caretaker_junta
 			expire = "1990.1.1.1"
 			id = -1
@@ -258,7 +482,14 @@ characters = {
 	}
 	BUR_PER_mohammad_reza_pahlavi = {
 		name = BUR_PER_mohammad_reza_pahlavi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_PER_mohammad_reza_pahlavi_desc
 			ideology = BUR_partyless_regime
 			expire = "1990.1.1.1"
 			id = -1
@@ -266,7 +497,14 @@ characters = {
 	}
 	BUR_IRQ_faisal_ii = {
 		name = BUR_IRQ_faisal_ii
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_1.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_1_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_IRQ_faisal_ii_desc
 			ideology = BUR_conservative_monarchism
 			expire = "1990.1.1.1"
 			id = -1
@@ -274,7 +512,14 @@ characters = {
 	}
 	BUR_SYR_adib_shishakli = {
 		name = BUR_SYR_adib_shishakli
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_military_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_military_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_SYR_adib_shishakli_desc
 			ideology = BUR_praetorianism
 			expire = "1990.1.1.1"
 			id = -1
@@ -282,7 +527,14 @@ characters = {
 	}
 	BUR_LEB_camille_chamoun = {
 		name = BUR_LEB_camille_chamoun
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_6.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_6_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_LEB_camille_chamoun_desc
 			ideology = BUR_conservative_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -290,7 +542,14 @@ characters = {
 	}
 	BUR_JOR_hussein = {
 		name = BUR_JOR_hussein
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_6.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_6_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_JOR_hussein_desc
 			ideology = BUR_paternal_monarchy
 			expire = "1990.1.1.1"
 			id = -1
@@ -298,7 +557,14 @@ characters = {
 	}
 	BUR_SAU_saud = {
 		name = BUR_SAU_saud
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_SAU_saud_desc
 			ideology = BUR_paternal_monarchy
 			expire = "1990.1.1.1"
 			id = -1
@@ -306,7 +572,14 @@ characters = {
 	}
 	BUR_YEM_ahmad_bin_yahya = {
 		name = BUR_YEM_ahmad_bin_yahya
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_1.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_1_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_YEM_ahmad_bin_yahya_desc
 			ideology = BUR_paternal_monarchy
 			expire = "1990.1.1.1"
 			id = -1
@@ -314,7 +587,14 @@ characters = {
 	}
 	BUR_OMA_said_bin_taimur = {
 		name = BUR_OMA_said_bin_taimur
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_1.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_1_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_OMA_said_bin_taimur_desc
 			ideology = BUR_paternal_monarchy
 			expire = "1990.1.1.1"
 			id = -1
@@ -322,7 +602,14 @@ characters = {
 	}
 	BUR_AFG_mohammad_daoud_khan = {
 		name = BUR_AFG_mohammad_daoud_khan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_5.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_5_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_AFG_mohammad_daoud_khan_desc
 			ideology = BUR_partyless_regime
 			expire = "1990.1.1.1"
 			id = -1
@@ -330,7 +617,14 @@ characters = {
 	}
 	BUR_LBA_idris = {
 		name = BUR_LBA_idris
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_1.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_1_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_LBA_idris_desc
 			ideology = BUR_paternal_monarchy
 			expire = "1990.1.1.1"
 			id = -1
@@ -338,7 +632,14 @@ characters = {
 	}
 	BUR_ETH_haile_selassie = {
 		name = BUR_ETH_haile_selassie
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_2.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_2_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_ETH_haile_selassie_desc
 			ideology = BUR_paternal_monarchy
 			expire = "1990.1.1.1"
 			id = -1
@@ -346,7 +647,14 @@ characters = {
 	}
 	BUR_LIB_william_tubman = {
 		name = BUR_LIB_william_tubman
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_LIB_william_tubman_desc
 			ideology = BUR_paternal_conservatism
 			expire = "1990.1.1.1"
 			id = -1
@@ -354,7 +662,14 @@ characters = {
 	}
 	BUR_SAF_d_f_malan = {
 		name = BUR_SAF_d_f_malan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_SAF_d_f_malan_desc
 			ideology = BUR_authoritarian_nationalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -362,7 +677,14 @@ characters = {
 	}
 	BUR_RAJ_jawaharlal_nehru = {
 		name = BUR_RAJ_jawaharlal_nehru
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_2.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_2_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_RAJ_jawaharlal_nehru_desc
 			ideology = BUR_democratic_socialism
 			expire = "1990.1.1.1"
 			id = -1
@@ -370,7 +692,14 @@ characters = {
 	}
 	BUR_PAK_mohammad_ali_bogra = {
 		name = BUR_PAK_mohammad_ali_bogra
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_PAK_mohammad_ali_bogra_desc
 			ideology = BUR_conservative_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -378,7 +707,14 @@ characters = {
 	}
 	BUR_CEY_john_kotelawala = {
 		name = BUR_CEY_john_kotelawala
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_CEY_john_kotelawala_desc
 			ideology = BUR_conservative_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -386,7 +722,14 @@ characters = {
 	}
 	BUR_BRM_u_nu = {
 		name = BUR_BRM_u_nu
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_2.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_2_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_BRM_u_nu_desc
 			ideology = BUR_democratic_socialism
 			expire = "1990.1.1.1"
 			id = -1
@@ -394,7 +737,14 @@ characters = {
 	}
 	BUR_NEP_tribhuvan = {
 		name = BUR_NEP_tribhuvan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_5.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_5_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_NEP_tribhuvan_desc
 			ideology = BUR_conservative_monarchism
 			expire = "1990.1.1.1"
 			id = -1
@@ -402,7 +752,14 @@ characters = {
 	}
 	BUR_BHU_jigme_dorji_wangchuck = {
 		name = BUR_BHU_jigme_dorji_wangchuck
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_BHU_jigme_dorji_wangchuck_desc
 			ideology = BUR_paternal_monarchy
 			expire = "1990.1.1.1"
 			id = -1
@@ -410,7 +767,14 @@ characters = {
 	}
 	BUR_JAP_shigeru_yoshida = {
 		name = BUR_JAP_shigeru_yoshida
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_6.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_6_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_JAP_shigeru_yoshida_desc
 			ideology = BUR_conservative_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -418,7 +782,14 @@ characters = {
 	}
 	BUR_CHI_chiang_kai_shek = {
 		name = BUR_CHI_chiang_kai_shek
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_CHI_chiang_kai_shek_desc
 			ideology = BUR_authoritarian_nationalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -426,7 +797,14 @@ characters = {
 	}
 	BUR_KOR_syngman_rhee = {
 		name = BUR_KOR_syngman_rhee
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_KOR_syngman_rhee_desc
 			ideology = BUR_authoritarian_nationalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -434,7 +812,14 @@ characters = {
 	}
 	BUR_NKR_kim_il_sung = {
 		name = BUR_NKR_kim_il_sung
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_2.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_2_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_NKR_kim_il_sung_desc
 			ideology = BUR_stalinism
 			expire = "1990.1.1.1"
 			id = -1
@@ -442,7 +827,14 @@ characters = {
 	}
 	BUR_MON_yumjaagiin_tsedenbal = {
 		name = BUR_MON_yumjaagiin_tsedenbal
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_5.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_5_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_MON_yumjaagiin_tsedenbal_desc
 			ideology = BUR_stalinism
 			expire = "1990.1.1.1"
 			id = -1
@@ -450,7 +842,14 @@ characters = {
 	}
 	BUR_SIA_plaek_phibunsongkhram = {
 		name = BUR_SIA_plaek_phibunsongkhram
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_military_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_military_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_SIA_plaek_phibunsongkhram_desc
 			ideology = BUR_praetorianism
 			expire = "1990.1.1.1"
 			id = -1
@@ -458,7 +857,14 @@ characters = {
 	}
 	BUR_INS_ali_sastroamidjojo = {
 		name = BUR_INS_ali_sastroamidjojo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_6.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_6_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_INS_ali_sastroamidjojo_desc
 			ideology = BUR_liberal_republicanism
 			expire = "1990.1.1.1"
 			id = -1
@@ -466,7 +872,14 @@ characters = {
 	}
 	BUR_PHI_ramon_magsaysay = {
 		name = BUR_PHI_ramon_magsaysay
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_PHI_ramon_magsaysay_desc
 			ideology = BUR_conservative_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -474,7 +887,14 @@ characters = {
 	}
 	BUR_CAM_norodom_sihanouk = {
 		name = BUR_CAM_norodom_sihanouk
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_6.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_6_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_CAM_norodom_sihanouk_desc
 			ideology = BUR_partyless_regime
 			expire = "1990.1.1.1"
 			id = -1
@@ -482,7 +902,14 @@ characters = {
 	}
 	BUR_LAO_sisavang_vong = {
 		name = BUR_LAO_sisavang_vong
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_6.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_6_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_LAO_sisavang_vong_desc
 			ideology = BUR_conservative_monarchism
 			expire = "1990.1.1.1"
 			id = -1
@@ -490,7 +917,14 @@ characters = {
 	}
 	BUR_VIN_bao_dai = {
 		name = BUR_VIN_bao_dai
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_2.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_2_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_VIN_bao_dai_desc
 			ideology = BUR_partyless_regime
 			expire = "1990.1.1.1"
 			id = -1
@@ -498,7 +932,14 @@ characters = {
 	}
 	BUR_DRV_ho_chi_minh = {
 		name = BUR_DRV_ho_chi_minh
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_DRV_ho_chi_minh_desc
 			ideology = BUR_vanguardism
 			expire = "1990.1.1.1"
 			id = -1
@@ -506,7 +947,14 @@ characters = {
 	}
 	BUR_CAN_louis_st_laurent = {
 		name = BUR_CAN_louis_st_laurent
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_6.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_6_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_CAN_louis_st_laurent_desc
 			ideology = BUR_social_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -514,7 +962,14 @@ characters = {
 	}
 	BUR_MEX_adolfo_ruiz_cortines = {
 		name = BUR_MEX_adolfo_ruiz_cortines
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_1.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_1_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_MEX_adolfo_ruiz_cortines_desc
 			ideology = BUR_liberal_republicanism
 			expire = "1990.1.1.1"
 			id = -1
@@ -522,7 +977,14 @@ characters = {
 	}
 	BUR_GUA_jacobo_arbenz = {
 		name = BUR_GUA_jacobo_arbenz
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_GUA_jacobo_arbenz_desc
 			ideology = BUR_democratic_socialism
 			expire = "1990.1.1.1"
 			id = -1
@@ -530,7 +992,14 @@ characters = {
 	}
 	BUR_HON_juan_manuel_galvez = {
 		name = BUR_HON_juan_manuel_galvez
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_2.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_2_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_HON_juan_manuel_galvez_desc
 			ideology = BUR_paternal_conservatism
 			expire = "1990.1.1.1"
 			id = -1
@@ -538,7 +1007,14 @@ characters = {
 	}
 	BUR_ELS_oscar_osorio = {
 		name = BUR_ELS_oscar_osorio
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_military_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_military_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_ELS_oscar_osorio_desc
 			ideology = BUR_modernising_junta
 			expire = "1990.1.1.1"
 			id = -1
@@ -546,7 +1022,14 @@ characters = {
 	}
 	BUR_NIC_anastasio_somoza_garcia = {
 		name = BUR_NIC_anastasio_somoza_garcia
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_military_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_military_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_NIC_anastasio_somoza_garcia_desc
 			ideology = BUR_praetorianism
 			expire = "1990.1.1.1"
 			id = -1
@@ -554,7 +1037,14 @@ characters = {
 	}
 	BUR_COS_jose_figueres_ferrer = {
 		name = BUR_COS_jose_figueres_ferrer
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_COS_jose_figueres_ferrer_desc
 			ideology = BUR_reformist_socdem
 			expire = "1990.1.1.1"
 			id = -1
@@ -562,7 +1052,14 @@ characters = {
 	}
 	BUR_PAN_jose_antonio_remon_cantera = {
 		name = BUR_PAN_jose_antonio_remon_cantera
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_military_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_military_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_PAN_jose_antonio_remon_cantera_desc
 			ideology = BUR_praetorianism
 			expire = "1990.1.1.1"
 			id = -1
@@ -570,7 +1067,14 @@ characters = {
 	}
 	BUR_CUB_fulgencio_batista = {
 		name = BUR_CUB_fulgencio_batista
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_military_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_military_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_CUB_fulgencio_batista_desc
 			ideology = BUR_praetorianism
 			expire = "1990.1.1.1"
 			id = -1
@@ -578,7 +1082,14 @@ characters = {
 	}
 	BUR_HAI_paul_magloire = {
 		name = BUR_HAI_paul_magloire
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_military_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_military_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_HAI_paul_magloire_desc
 			ideology = BUR_praetorianism
 			expire = "1990.1.1.1"
 			id = -1
@@ -586,7 +1097,14 @@ characters = {
 	}
 	BUR_DOM_rafael_trujillo = {
 		name = BUR_DOM_rafael_trujillo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_military_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_military_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_DOM_rafael_trujillo_desc
 			ideology = BUR_colonels_regime
 			expire = "1990.1.1.1"
 			id = -1
@@ -594,7 +1112,14 @@ characters = {
 	}
 	BUR_COL_gustavo_rojas_pinilla = {
 		name = BUR_COL_gustavo_rojas_pinilla
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_military_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_military_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_COL_gustavo_rojas_pinilla_desc
 			ideology = BUR_caretaker_junta
 			expire = "1990.1.1.1"
 			id = -1
@@ -602,7 +1127,14 @@ characters = {
 	}
 	BUR_VEN_marcos_perez_jimenez = {
 		name = BUR_VEN_marcos_perez_jimenez
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_military_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_military_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_VEN_marcos_perez_jimenez_desc
 			ideology = BUR_colonels_regime
 			expire = "1990.1.1.1"
 			id = -1
@@ -610,7 +1142,14 @@ characters = {
 	}
 	BUR_ECU_jose_maria_velasco_ibarra = {
 		name = BUR_ECU_jose_maria_velasco_ibarra
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_ECU_jose_maria_velasco_ibarra_desc
 			ideology = BUR_national_populism
 			expire = "1990.1.1.1"
 			id = -1
@@ -618,7 +1157,14 @@ characters = {
 	}
 	BUR_PRU_manuel_odria = {
 		name = BUR_PRU_manuel_odria
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_military_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_military_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_PRU_manuel_odria_desc
 			ideology = BUR_praetorianism
 			expire = "1990.1.1.1"
 			id = -1
@@ -626,7 +1172,14 @@ characters = {
 	}
 	BUR_BOL_victor_paz_estenssoro = {
 		name = BUR_BOL_victor_paz_estenssoro
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_BOL_victor_paz_estenssoro_desc
 			ideology = BUR_agrarian_populism
 			expire = "1990.1.1.1"
 			id = -1
@@ -634,7 +1187,14 @@ characters = {
 	}
 	BUR_CHL_carlos_ibanez_del_campo = {
 		name = BUR_CHL_carlos_ibanez_del_campo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_CHL_carlos_ibanez_del_campo_desc
 			ideology = BUR_national_populism
 			expire = "1990.1.1.1"
 			id = -1
@@ -642,7 +1202,14 @@ characters = {
 	}
 	BUR_ARG_juan_peron = {
 		name = BUR_ARG_juan_peron
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_ARG_juan_peron_desc
 			ideology = BUR_national_populism
 			expire = "1990.1.1.1"
 			id = -1
@@ -650,7 +1217,14 @@ characters = {
 	}
 	BUR_URG_andres_martinez_trueba = {
 		name = BUR_URG_andres_martinez_trueba
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_1.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_1_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_URG_andres_martinez_trueba_desc
 			ideology = BUR_social_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -658,7 +1232,14 @@ characters = {
 	}
 	BUR_PAR_federico_chaves = {
 		name = BUR_PAR_federico_chaves
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_6.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_6_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_PAR_federico_chaves_desc
 			ideology = BUR_paternal_conservatism
 			expire = "1990.1.1.1"
 			id = -1
@@ -666,7 +1247,14 @@ characters = {
 	}
 	BUR_BRA_getulio_vargas = {
 		name = BUR_BRA_getulio_vargas
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_1.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_1_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_BRA_getulio_vargas_desc
 			ideology = BUR_national_populism
 			expire = "1990.1.1.1"
 			id = -1
@@ -674,7 +1262,14 @@ characters = {
 	}
 	BUR_AST_robert_menzies = {
 		name = BUR_AST_robert_menzies
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_AST_robert_menzies_desc
 			ideology = BUR_conservative_liberalism
 			expire = "1990.1.1.1"
 			id = -1
@@ -682,7 +1277,14 @@ characters = {
 	}
 	BUR_NZL_sidney_holland = {
 		name = BUR_NZL_sidney_holland
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_3.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_3_small.dds"
+			}
+		}
 		country_leader = {
+			desc = BUR_NZL_sidney_holland_desc
 			ideology = BUR_conservative_liberalism
 			expire = "1990.1.1.1"
 			id = -1

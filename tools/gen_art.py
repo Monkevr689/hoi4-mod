@@ -34,6 +34,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import import_art  # noqa: E402
+from burlib import portraits  # noqa: E402
 
 TOOLS = Path(__file__).resolve().parent
 ROOT = TOOLS.parent
@@ -1047,7 +1048,53 @@ CAST = {  # character id -> portrait spec (anonymous busts; real people are neve
     "ognyan_vulchev": {"tag": "Vulchev", "body": "uniform", "hair": "short", "file": "0701"},
     "kalin_nedev": {"tag": "Nedev", "body": "academic", "hair": "swept", "face": "glasses", "file": "0019"},
     "kosta_pandev": {"tag": "Pandev", "body": "suit", "hair": "short", "face": "moustache beard", "file": "0288"},
+    "boyan_danailov": {"tag": "Danailov", "body": "uniform", "hair": "short", "grey": True, "face": "moustache",
+                       "file": "0005"},
+    "dimitar_gichev": {"tag": "Gichev", "body": "suit", "hair": "receding", "face": "moustache", "file": "0061"},
+    "asparuh_teofilov": {"tag": "Teofilov", "body": "academic", "hair": "receding", "face": "glasses",
+                         "file": "0144"},
+    "rusi_chakalov": {"tag": "Chakalov", "body": "uniform", "hair": "short", "grey": True, "hat": "cap",
+                      "file": "0006"},
+    "nikifor_dryanovski": {"tag": "Dryanovski", "body": "uniform", "hair": "short", "face": "moustache",
+                           "file": "0014"},
+    "lyubomir_pandurski": {"tag": "Pandurski", "body": "uniform", "hair": "swept", "file": "0023"},
+    "yordan_mavrov": {"tag": "Mavrov", "body": "uniform", "hair": "short", "face": "beard", "hat": "cap",
+                      "file": "0031"},
 }
+# Bulgarian advisors also need the small advisor portrait.
+CAST_SMALL = ("dimitar_gichev", "kalin_nedev", "asparuh_teofilov", "boyan_danailov", "lyubomir_pandurski",
+              "yordan_mavrov")
+SMALL_PORTRAIT_SIZE = (65, 67)
+
+# Shared stand-ins for every character outside Bulgaria (tools/burlib/portraits.py picks one per
+# character). Each is tagged PLACEHOLDER and stamped; none is a likeness of anyone.
+WORLD_PORTRAITS = {
+    "BUR_world_civilian_1": {"tag": "PLACEHOLDER", "body": "suit", "hair": "swept", "file": "W-01"},
+    "BUR_world_civilian_2": {"tag": "PLACEHOLDER", "body": "suit", "hair": "receding", "grey": True,
+                             "face": "glasses", "file": "W-02"},
+    "BUR_world_civilian_3": {"tag": "PLACEHOLDER", "body": "suit", "hair": "bald", "grey": True, "file": "W-03"},
+    "BUR_world_civilian_4": {"tag": "PLACEHOLDER", "body": "suit", "hair": "short", "face": "moustache",
+                             "file": "W-04"},
+    "BUR_world_civilian_5": {"tag": "PLACEHOLDER", "body": "academic", "hair": "short", "face": "glasses",
+                             "file": "W-05"},
+    "BUR_world_civilian_6": {"tag": "PLACEHOLDER", "body": "suit", "hair": "receding", "face": "moustache",
+                             "file": "W-06"},
+    "BUR_world_military_1": {"tag": "PLACEHOLDER", "body": "uniform", "hair": "short", "hat": "cap", "file": "W-11"},
+    "BUR_world_military_2": {"tag": "PLACEHOLDER", "body": "uniform", "hair": "receding", "grey": True,
+                             "file": "W-12"},
+    "BUR_world_military_3": {"tag": "PLACEHOLDER", "body": "uniform", "hair": "short", "face": "moustache",
+                             "file": "W-13"},
+    "BUR_world_military_4": {"tag": "PLACEHOLDER", "body": "uniform", "hair": "swept", "grey": True, "hat": "cap",
+                             "file": "W-14"},
+}
+
+
+def make_small_portrait(spec: dict, seed: int) -> Image.Image:
+    """Advisor-size portrait: the head and shoulders of the dossier portrait, with the corner notch."""
+    big = make_portrait(spec, seed)
+    w = big.width
+    h = round(w * SMALL_PORTRAIT_SIZE[1] / SMALL_PORTRAIT_SIZE[0])
+    return notch(big.crop((0, 0, w, h)).resize(SMALL_PORTRAIT_SIZE, Image.LANCZOS), size=9)
 
 IDEOLOGY_GLYPHS = {
     "royalist": "crown", "constitutionalist": "scales", "liberal": "torch", "socdem": "rose", "agrarian": "wheat",
@@ -1113,6 +1160,18 @@ def entries():
         out.append((f"BUR_BUL_{cid}", "Leader portrait", PORTRAIT_SIZE, f"gfx/leaders/BUL/BUR_BUL_{cid}.dds",
                     "placeholder", "Provisional dossier portrait (gen_art.py), anonymous bust, stamped",
                     (lambda sp=spec, s=500 + i: make_portrait(sp, s))))
+        if cid in CAST_SMALL:
+            out.append((f"BUR_BUL_{cid} small", "Advisor portrait", SMALL_PORTRAIT_SIZE,
+                        f"gfx/interface/ideas/BUR/BUR_BUL_{cid}_small.dds", "placeholder",
+                        "Provisional dossier portrait (gen_art.py), anonymous bust, corner notch",
+                        (lambda sp=spec, s=500 + i: make_small_portrait(sp, s))))
+    for i, (name, spec) in enumerate(WORLD_PORTRAITS.items()):
+        out.append((name, "Leader portrait (shared)", PORTRAIT_SIZE, portraits.large_path(name), "placeholder",
+                    "Shared stand-in for characters outside Bulgaria (gen_art.py), anonymous bust, stamped",
+                    (lambda sp=spec, s=700 + i: make_portrait(sp, s))))
+        out.append((f"{name} small", "Advisor portrait (shared)", SMALL_PORTRAIT_SIZE, portraits.small_path(name),
+                    "placeholder", "Shared stand-in (gen_art.py), anonymous bust, corner notch",
+                    (lambda sp=spec, s=700 + i: make_small_portrait(sp, s))))
     out += owner_icons()
     colors = ideology_colors()
     for i, (key, g) in enumerate(IDEOLOGY_GLYPHS.items()):

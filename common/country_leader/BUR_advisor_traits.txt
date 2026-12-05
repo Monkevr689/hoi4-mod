@@ -1,0 +1,65 @@
+# Iron Rose: advisor traits for ministers and service chiefs (docs/LEADERS_1954_1976.md §3).
+# One or two effects each, so that a cabinet helps without dominating a country.
+leader_traits = {
+	# Foreign ministers.
+	BUR_adv_statesman = {
+		random = no
+		opinion_gain_monthly_factor = 0.15
+	}
+	# Finance and treasury ministers.
+	BUR_adv_treasury = {
+		random = no
+		consumer_goods_factor = -0.03
+	}
+	# Planning, industry and economy chiefs.
+	BUR_adv_planner = {
+		random = no
+		production_speed_buildings_factor = 0.08
+	}
+	# Party organisers and deputy premiers.
+	BUR_adv_party_manager = {
+		random = no
+		political_power_factor = 0.1
+	}
+	# Interior ministers and security chiefs.
+	BUR_adv_security_chief = {
+		random = no
+		stability_factor = 0.05
+	}
+	# Intelligence chiefs.
+	BUR_adv_intelligence_chief = {
+		random = no
+		drift_defence_factor = 0.2
+	}
+	# Defence ministers.
+	BUR_adv_defence_minister = {
+		random = no
+		war_support_factor = 0.05
+	}
+	# Heads of the armed forces.
+	BUR_adv_chief_of_staff = {
+		random = no
+		army_org_factor = 0.03
+		army_defence_factor = 0.03
+	}
+	# Chiefs of the army staff.
+	BUR_adv_army_chief = {
+		random = no
+		army_org_factor = 0.05
+	}
+	# Heads of the navy.
+	BUR_adv_navy_chief = {
+		random = no
+		naval_speed_factor = 0.05
+	}
+	# Heads of the air force.
+	BUR_adv_air_chief = {
+		random = no
+		air_accidents_factor = -0.15
+	}
+	# Weapons designers.
+	BUR_adv_designer = {
+		random = no
+		research_speed_factor = 0.03
+	}
+}

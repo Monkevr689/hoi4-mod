@@ -14,6 +14,10 @@ iron_rose/
 ├── common/
 │   ├── bookmarks/                  BUR_1954.txt
 │   ├── characters/                 BUR_BUL_characters.txt, BUR_<TAG>_characters.txt
+│   │                               BUR_world_leaders.txt (gen_world.py: 1954 leaders),
+│   │                               BUR_world_cabinets.txt (gen_leaders.py: successors, cabinets,
+│   │                               commanders 1954–1976)
+│   ├── country_leader/             BUR_advisor_traits.txt (BUR_adv_* traits for ministers and chiefs)
 │   ├── country_tags/               BUR_country_tags.txt (new tags only)
 │   ├── countries/                  new tags' colour/graphical files
 │   ├── decisions/                  BUR_*.txt; categories/BUR_categories.txt
@@ -26,6 +30,8 @@ iron_rose/
 │   ├── opinion_modifiers/          BUR_opinion_modifiers.txt
 │   ├── scripted_effects/           BUR_<topic>_effects.txt; BUR_meter_effects.txt and
 │   │                               BUR_generated_effects.txt are written by tools/gen_gui.py
+│   │                               BUR_world_generated_effects.txt (gen_world.py) and
+│   │                               BUR_world_cabinet_effects.txt (gen_leaders.py) are generated too
 │   ├── scripted_guis/              BUR_ui.txt (generated: top bar, Assembly, Caches, Bureau, superevents)
 │   ├── scripted_localisation/      BUR_scripted_loc.txt (generated)
 │   ├── scripted_triggers/          BUR_minigame_triggers.txt; BUR_generated_triggers.txt (generated)
@@ -33,6 +39,7 @@ iron_rose/
 │   ├── units/equipment/            BUR_coldwar_equipment.txt (0.2: variants of vanilla archetypes)
 │   └── ai_strategy/ ai_strategy_plans/  BUR_*.txt
 ├── events/                         BUR_<topic>.txt (one namespace per file)
+│                                   BUR_world_succession.txt is generated (gen_leaders.py)
 ├── history/
 │   ├── countries/                  one file per tag (vanilla filenames where they override)
 │   ├── states/                     one file per state (vanilla filenames where they override)

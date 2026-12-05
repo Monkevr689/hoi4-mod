@@ -13,6 +13,7 @@ game install.
 | `map_backup.py` | Timestamped backups of `map/` and `history/states/`; run before every map edit |
 | `package.py` | Validates, then builds a clean release copy in `dist/` (folder, zip, launcher `.mod`) |
 | `gen_world.py` | Writes the 1954 world leaders, start-of-game politics and blocs from `docs/design/world_1954.md` |
+| `gen_leaders.py` | Writes the successions 1954–1976, start cabinets and commanders of the major powers and Balkan states from `docs/LEADERS_1954_1976.md` |
 | `state_report.py` | Lists every state with owner, controller, cores and claims on 1 January 1954 (game files plus the mod's) and flags what does not fit the 1954 spec |
 | `gen_art.py` | Writes every texture: the procedural art (portraits, event and superevent pictures, ideology icons, interface textures) and the owner's icons at game size; keeps `docs/ASSETS.md` in step |
 | `import_art.py` | Cuts the owner's icon sheets in `art_raw/` into icons (black background removed), holds the table of which icon each focus, spirit, technology and superevent uses, and makes a contact sheet |
@@ -69,11 +70,12 @@ per check, and the test fails if any is missed or anything unplanted is reported
 
 ```
 tools/
-├── validate.py, gen_placeholders.py, map_backup.py, package.py, gen_world.py
+├── validate.py, gen_placeholders.py, map_backup.py, package.py, gen_world.py, gen_leaders.py
 ├── gen_art.py, import_art.py, gen_gui.py, preview_gui.py, state_report.py
 ├── validate_config.json   prefixes, ignored folders, derived sprite names, map limits, accepted issues
 ├── burlib/                script parser (pdx), localisation reader, project model, index, report,
-│                          image writers, asset register, world spec reader (worldspec)
+│                          image writers, asset register, world spec reader (worldspec),
+│                          world bible and leaders readers (bible, leaders), shared portraits
 ├── checks/                one module per validator check
 ├── mapcheck/              map data readers, BMP reader, map validators
 └── tests/                 unit tests and fixtures
@@ -91,6 +93,32 @@ and writes three files that are never edited by hand:
 and `localisation/english/BUR_world_l_english.yml`. Bulgaria is skipped (written by hand). Every
 country block is guarded by `country_exists`. Rerun after every change to the spec;
 `python3 tools/gen_world.py --check` exits 1 if the generated files are out of date.
+
+## gen_leaders.py
+
+```bash
+python3 tools/gen_leaders.py
+```
+
+Reads `docs/LEADERS_1954_1976.md` (successions, start cabinets, commanders, the trait names of §3) and
+the 1954 leader of each country from `docs/design/world_1954.md`, and writes four files that are
+never edited by hand: `common/characters/BUR_world_cabinets.txt`,
+`common/scripted_effects/BUR_world_cabinet_effects.txt` (`BUR_setup_world_cabinets`, called from
+`BUR_on_startup`), `events/BUR_world_succession.txt` (namespace `BUR_wsuc`: one event per succession,
+`.1001` onwards for commanders who arrive later) and
+`localisation/english/BUR_world_cabinets_l_english.yml`. Bulgaria is written by hand and only
+tested. It refuses to write while the document has problems: dates out of order, unknown ideologies
+or traits, a shift without a change of ruling ideology, one person with two ideologies, a minister
+who later leads (outside Bulgaria). `--check` exits 1 if the files are out of date.
+
+Event numbers live in `tools/gen_leaders_ids.json`, which the generator updates and which is
+committed with everything else: a succession keeps its number when rows around it change, and a
+removed row's number is never given out again (`docs/FILE_STRUCTURE.md`). A corrected date or name
+counts as a new row.
+
+The advisor traits themselves are hand-written in `common/country_leader/BUR_advisor_traits.txt`.
+Portraits come from `burlib/portraits.py`: a stable hash of the character id picks one of the shared,
+marked placeholder busts that `gen_art.py` draws.
 
 ## gen_art.py
 
