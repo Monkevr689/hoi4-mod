@@ -119,6 +119,64 @@ monastery cellars. Bulgarians call them **the Mountain Caches**, and officially 
   Stalin dies. Beria falls and is shot in December, and his files pass to new owners. On 28 December a
   Soviet colonel, **Arkady Lomov**, arrives in Sofia under diplomatic cover.
 
+## The Commission, the Caches and the Arsenal
+
+### The men in the jeep
+The Armistice is enforced by the **Tripartite Commission**, and the Commission's eyes are the
+**Inspectorate**: about forty officers and clerks in the old tobacco monopoly building in Plovdiv. Under
+the Verification Protocol they may inspect any military, industrial or mining site in the Kingdom on
+**three weeks' notice**. An inspection needs two of the three senior inspectors to agree on a target.
+Any two can outvote the third. Any one can let the target slip, and three weeks is a long time in the
+mountains.
+
+Villages know the jeep with the Commission's pennant: a Bulgarian liaison colonel in front, three
+officers in three different coats behind, a clerk with a camera, and a lunch nobody enjoys. Children
+follow it.
+
+- **Colonel Yevgeny Barinov** (Soviet) lost half his battery in front of Shipka in 1944 and does not
+  pretend to like Bulgarians. He seems to know more than he reports, which is worse than reporting it.
+- **Lieutenant-Colonel Gerald Mansel** (British) built bridges in the Rhodopes in 1945 and buried men
+  there. He believes the Armistice is law, and that a law nobody enforces is worse than none.
+- **Major Walter Kessling** (American) chain-smokes, distrusts everyone, and has never quite explained
+  to his colleagues why he so rarely finds anything.
+
+### The Mountain Caches
+Forty-one depots in six networks: old prospecting galleries in Rila, the tunnels behind Shipka dug for
+the Battle of the Passes, monastery cellars on the north slope of the Balkan, sealed galleries beneath
+the Kazanlak Arsenal, flooded coal seams at Pernik, and shepherd caves in the Western Rhodopes next
+door to the demilitarised zone. Rifles, machine guns, mortars, field guns, anti-tank guns, and about
+140 tanks that cannot be driven out without someone noticing.
+
+The men who guard them are listed as foresters, road menders and mine watchmen. Most were soldiers in
+1946. Some were partisans on the other side. They are paid from a fund that does not appear in any
+budget, and they lie to their families for a living.
+
+**In the game** the caches are a window of their own. Every rifle drawn from them arms the army and
+breaks the Armistice. Every network has a suspicion level the Commission is watching. Every few months
+the Inspectorate names a target, and you have three weeks.
+
+### The Arsenal and its Design Bureau
+The **State Military Factory at Kazanlak**, which everyone calls the Arsenal, kept the Redoubt's guns
+firing from tunnels during the siege of 1945–46. It is legal, inspected and proud, and since 1950 it
+has sold refurbished weapons abroad through Swiss and Lebanese middlemen.
+
+Inside it sits a **Design Bureau** officially devoted to hunting rifles, rock drills and tractor parts.
+It keeps two sets of drawings. The **blue** set is shown to the Commission. The **grey** set is the
+real one: a self-loading rifle for the old Mauser round of which millions lie in the caches, a mountain
+howitzer that breaks down into mule loads, an anti-tank gun two men can carry, and one day, perhaps, a
+missile.
+
+Its chief designer, **Engineer Asparuh Teofilov**, trained at the Škoda works in Pilsen, signed the
+1947 surrender inventory knowing it was a third of the truth, and wants to build one weapon that is
+Bulgarian from the first drawing to the last screw. His deputy, the metallurgist **Milka Grueva**, is
+the best barrel-steel engineer in the country, and believes the Bureau is what keeps Bulgaria free.
+Teofilov has known her family for longer than she realises.
+
+**In the game** the Bureau is Bulgaria's own research: one project at a time, faster with money, and
+every forbidden weapon it finishes is one more thing the Commission can find. The great powers get the
+same generations of weapons on their own schedule, their allies a few years later, and the rest of the
+world later still. A small country has to choose which few things to be good at.
+
 ## The National Assembly on 1 January 1954
 
 | Party | Seats | |

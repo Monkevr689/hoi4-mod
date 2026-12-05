@@ -10,9 +10,14 @@ import tempfile
 import unittest
 
 from tests.helpers import TOOLS
-import gen_art
-import gen_gui
-import preview_gui
+
+try:  # the art and GUI tools need Pillow and numpy; the rest of the tools do not
+    import gen_art
+    import gen_gui
+    import preview_gui
+except ImportError:  # pragma: no cover
+    gen_art = gen_gui = preview_gui = None
+NEEDS_PIL = unittest.skipIf(gen_art is None, "Pillow and numpy are not installed")
 
 REPO = TOOLS.parent
 SUFFIXES = ("_click_enabled", "_click", "_visible")
@@ -22,6 +27,7 @@ def read(rel):
     return (REPO / rel).read_text(encoding="utf-8")
 
 
+@NEEDS_PIL
 class GenGuiTests(unittest.TestCase):
     def test_generated_files_are_up_to_date(self):
         self.assertEqual(gen_gui.main(["--check"]), 0)
@@ -61,6 +67,7 @@ class GenGuiTests(unittest.TestCase):
             self.assertIn(f"set_country_flag = BUR_bureau_done_{key}", effects)
 
 
+@NEEDS_PIL
 class PreviewTests(unittest.TestCase):
     def test_windows_have_no_overflow_or_overlap(self):
         out = io.StringIO()
@@ -69,6 +76,7 @@ class PreviewTests(unittest.TestCase):
         self.assertEqual(status, 0, out.getvalue())
 
 
+@NEEDS_PIL
 class GenArtTests(unittest.TestCase):
     def test_every_entry_is_on_disk_and_registered(self):
         register = read("docs/ASSETS.md")

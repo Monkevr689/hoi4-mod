@@ -1,7 +1,10 @@
 # Iron Rose tools
 
-Python 3.10 or newer, standard library only (numpy is used for map bitmaps if installed). Run
-everything from the repository root. None of these tools ever writes to the game install.
+Python 3.10 or newer. The validator, packager and map tools use the standard library only (numpy is
+used for map bitmaps if installed). The art and interface tools (`gen_art.py`, `gen_gui.py`,
+`preview_gui.py`) also need **Pillow** and **numpy** (`pip install pillow numpy`); their tests are
+skipped without them. Run everything from the repository root. None of these tools ever writes to the
+game install.
 
 | Tool | What it does |
 |---|---|
@@ -10,6 +13,9 @@ everything from the repository root. None of these tools ever writes to the game
 | `map_backup.py` | Timestamped backups of `map/` and `history/states/`; run before every map edit |
 | `package.py` | Validates, then builds a clean release copy in `dist/` (folder, zip, launcher `.mod`) |
 | `gen_world.py` | Writes the 1954 world leaders, start-of-game politics and blocs from `docs/design/world_1954.md` |
+| `gen_art.py` | Draws the mod's procedural art (portraits, icons, event and superevent pictures, interface textures) and keeps `docs/ASSETS.md` in step |
+| `gen_gui.py` | Writes the custom interface and the minigame plumbing (windows, sprites, scripted GUIs, scripted localisation, generated effects and triggers) |
+| `preview_gui.py` | Renders the custom windows to PNG with their longest possible texts, and reports text overflow, labels too wide for buttons and overlaps |
 
 ## validate.py
 
@@ -62,6 +68,7 @@ per check, and the test fails if any is missed or anything unplanted is reported
 ```
 tools/
 ├── validate.py, gen_placeholders.py, map_backup.py, package.py, gen_world.py
+├── gen_art.py, gen_gui.py, preview_gui.py
 ├── validate_config.json   prefixes, ignored folders, derived sprite names, map limits, accepted issues
 ├── burlib/                script parser (pdx), localisation reader, project model, index, report,
 │                          image writers, asset register, world spec reader (worldspec)
@@ -82,3 +89,43 @@ and writes three files that are never edited by hand:
 and `localisation/english/BUR_world_l_english.yml`. Bulgaria is skipped (written by hand). Every
 country block is guarded by `country_exists`. Rerun after every change to the spec;
 `python3 tools/gen_world.py --check` exits 1 if the generated files are out of date.
+
+## gen_art.py
+
+```bash
+python3 tools/gen_art.py [--only TEXT] [--sheet contact.png]
+```
+
+Draws every generated image from code (no source images, nothing taken from other mods): duotone
+sepia with grain, vignette and a rust accent. Portraits are anonymous figures, never likenesses.
+Placeholder art is stamped **PROVISIONAL** and registered as `placeholder` in `docs/ASSETS.md`;
+interface textures are registered as `final`. The output is deterministic (fixed seeds), so rerunning
+it changes nothing unless the code changed. `--only` limits the run to names containing the text;
+`--sheet` also writes a contact sheet of everything drawn.
+
+## gen_gui.py
+
+```bash
+python3 tools/gen_gui.py [--check]
+```
+
+Writes, and owns, these files (never edit them by hand): `interface/BUR_ui.gui`,
+`interface/BUR_ui.gfx`, `interface/BUR_ideas.gfx`, `common/scripted_guis/BUR_ui.txt`,
+`common/scripted_localisation/BUR_scripted_loc.txt`, `common/scripted_effects/BUR_meter_effects.txt`,
+`common/scripted_effects/BUR_generated_effects.txt` and
+`common/scripted_triggers/BUR_generated_triggers.txt`. The cache networks, the Bureau's projects, the
+meters and the superevents are tables at the top of the file. Texts live in the hand-written
+`localisation/english/BUR_ui_l_english.yml`, `BUR_caches_l_english.yml` and `BUR_bureau_l_english.yml`.
+`--check` exits 1 if the generated files are out of date.
+
+## preview_gui.py
+
+```bash
+python3 tools/preview_gui.py OUT_DIR [--window NAME]
+```
+
+Draws each window of `interface/BUR_ui.gui` with its textures and English texts. Every text is filled
+with its longest possible value (the longest branch of a scripted localisation, three-digit numbers),
+so the preview is the worst case. It reports `OVERFLOW`, `WIDE` and `OVERLAP` and exits 1 if there are
+any; a test runs it. It is a layout check, not a screenshot: the game's fonts differ slightly.
+

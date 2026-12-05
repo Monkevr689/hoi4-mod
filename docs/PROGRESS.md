@@ -5,9 +5,12 @@ Update this file at the end of every session. A new session must be able to cont
 ## Current state
 
 - **Phase:** 1 — The mod loads. **Status:** in progress. Phase 0 approved by the owner on 2026-12-05.
-- **Release:** **alpha 0.1.0** ("The Tsar's Last Week"), a first playable slice, published on the
-  `release` branch. Download: <https://github.com/Monkevr689/hoi4-mod/archive/refs/heads/release.zip>.
-  **Not yet tested in game.** Player guide and lore primer: `docs/release/README.md`, `docs/release/LORE.md`.
+- **Release:** **alpha 0.2.0** ("The Grey Drawings"): alpha 0.1 plus a custom interface, superevents,
+  the Mountain Caches and Kazanlak Design Bureau minigames, the first Cold War weapons and procedural
+  art. Published on the `release` branch.
+  Download: <https://github.com/Monkevr689/hoi4-mod/archive/refs/heads/release.zip>.
+  **Not yet tested in game** (neither 0.1 nor 0.2). Player guide and lore primer:
+  `docs/release/README.md`, `docs/release/LORE.md`.
 - **Milestones:** 1.2 Tooling **done**. 1.3 Skeleton **done for the alpha** (descriptor, defines,
   bookmark). 1.4 Ideologies **done for the alpha** (14 ideologies, 55 sub-ideologies, loc).
   1.5 The 1954 world: specification done; leaders and politics **generated** (`tools/gen_world.py`);
@@ -19,7 +22,7 @@ Update this file at the end of every session. A new session must be able to cont
 - **Git:** branch `main`, pushed to `origin` = GitHub `Monkevr689/hoi4-mod` (a **public** repository,
   the owner's choice on 2026-12-05). Push after every working session.
 
-## Rule 3 deviation (alpha 0.1)
+## Rule 3 deviation (alphas 0.1 and 0.2)
 
 On 2026-12-05 the owner asked for a downloadable mod with lore ("continue building it and give me the
 finished mod link"). The game folder is not reachable from this container, so alpha 0.1 was written
@@ -28,6 +31,13 @@ finished mod link"). The game folder is not reachable from this container, so al
 and the owner was told. **The owner's first `error.log` is the version check:** milestone 1.1 resolves
 it, and every item under *To verify in 1.1* below must be checked then. No further game script beyond
 fixes should be written before 1.1.
+
+On the same day the owner asked again ("continue building it: custom UI, portraits, special minigames,
+art with superevents, dark and gritty, custom weapons for the time and research, deeper lore"). Alpha
+0.2 was built under the same deviation, with the same care: our own standalone windows instead of
+overrides of vanilla interface files, hidden technologies instead of a changed tech tree, and every new
+engine assumption listed under *Alpha 0.2 items to check* below. The owner was told again that none
+of it has run in the game. **The rule stands: after 0.2, fixes only until 1.1.**
 
 Choices made because of the deviation:
 - **Legacy vanilla ideology groups kept** (`democratic`, `communism`, `fascism`, `neutrality`, with
@@ -93,7 +103,32 @@ its own tag (map.md §1 updated).
 | Events | `events/BUR_prologue.txt`, `BUR_succession.txt`, `BUR_truth.txt` | The Tsar's last week (9), the succession to spring 1954 (13), the investigation (2) |
 | Focus trees | `BUR_regency_focus.txt`, `BUR_generic_focus.txt` | The Regency (32 focuses, seven branches), a generic 1954 tree (10) |
 | Decisions | `BUR_regency_decisions.txt`, `categories/BUR_categories.txt` | The Regency Council category (meters and seats in its text) and 5 decisions |
-| Art | `gfx/`, `thumbnail.png` | All placeholders (registered in `docs/ASSETS.md`) |
+| Art | `gfx/`, `thumbnail.png` | All placeholders (registered in `docs/ASSETS.md`); replaced by procedural art in 0.2 |
+
+## Alpha 0.2 contents (decision D-018)
+
+| Area | Files | Contents |
+|---|---|---|
+| Interface | `tools/gen_gui.py` → `interface/BUR_ui.gui`, `BUR_ui.gfx`, `BUR_ideas.gfx`, `common/scripted_guis/BUR_ui.txt`, `common/scripted_localisation/BUR_scripted_loc.txt`; `BUR_ui_l_english.yml` | Top bar with seven meters and three buttons; National Assembly window; superevent window. Layout checked by `tools/preview_gui.py` (worst-case texts, no overflow or overlap) |
+| Superevents | `BUR_minigame_effects.txt`; events `BUR_succession.1`, `.4`, `BUR_caches.4` | The Iron Rose (start), The Tsar Is Dead, The Funeral of a Tsar, The Mountain Gives Something Back |
+| Mountain Caches | `events/BUR_caches.txt`, generated effects and triggers, `BUR_caches_l_english.yml` | Six networks (41 depots): stock, suspicion, draw / disperse / seal; inspections announced three weeks ahead; guide the inspectors, Barinov, London; three rumour events; a find (superevent) and its three answers |
+| Design Bureau | `events/BUR_bureau.txt`, `BUR_minigame_effects.txt`, generated effects and triggers, `BUR_bureau_l_english.yml`, `common/ideas/BUR_minigame_ideas.txt` | Eleven projects, funding 1–3 (ideas), AI picks, completion reports; the story events the Seventh Gallery (Grueva) and Three Hundred Gyroscopes |
+| Cold War arms | `common/technologies/BUR_coldwar.txt`, `common/units/equipment/BUR_coldwar_equipment.txt`, `BUR_minigame_triggers.txt` | Nine hidden technologies and nine equipment variants; everyone else gets them by date in three tiers (`BUR_coldwar_tech_grants`, monthly) |
+| Exposure | `BUR_meter_effects.txt`, `BUR_commission_scrutiny` idea | Armistice Exposure meter (top bar); scrutiny spirit above 60 |
+| Art | `tools/gen_art.py` → 99 images | 14 anonymous portraits, idea and ideology icons, 19 event pictures, 4 superevent images, interface textures, thumbnail. Placeholders stamped PROVISIONAL |
+| Lore | `docs/lore/arsenal_and_caches.md`, `characters.md`, `docs/release/LORE.md` | The Verification regime and its three inspectors, the six networks, the Arsenal and its Bureau, Teofilov and Grueva, the 1948 Pernik collapse |
+| Tools | `gen_art.py`, `gen_gui.py`, `preview_gui.py`, `tests/test_generators.py` | 55 tests (the 7 generator tests need Pillow and numpy) |
+
+### Known gaps in alpha 0.2 (also in `docs/release/README.md`)
+
+- Everything under *Known gaps in alpha 0.1*, except that the Assembly now has a window (seats only:
+  no votes, laws or elections yet).
+- Cache armour cannot be drawn; the Bureau has no armour, air or naval projects; the Cold War
+  generations cover infantry weapons, anti-tank, air defence and artillery only (the rest is 4.0).
+- New equipment shows vanilla icons. The art is procedural and provisional; painted art is wanted for
+  every `placeholder` row of `docs/ASSETS.md`.
+- The generated textures are uncompressed DDS (about 23 MB). Review Git LFS or DXT compression before
+  Phase 5, as CLAUDE.md §8 says.
 
 ### Known gaps in alpha 0.1 (also told to players in `docs/release/README.md`)
 
@@ -116,6 +151,24 @@ empty `ideas`/`focuses`), the sprite names `GFX_ideology_<ideology>_group`, `GFX
 the decision icons `generic_political_actions` and `generic_army_support`, vanilla `GFX_goal_*` focus
 icons, tech-bonus categories (`land_doctrine`, `industry`, `air_doctrine`, `naval_doctrine`), the
 legacy ideology names, and every vanilla tag used in `BUR_setup_world_fixes`.
+
+### Alpha 0.2 items to check in the first `error.log`
+
+Interface: `scripted_gui` with `context_type = player_context`, `window_name`, `visible`,
+`properties = { <element> = { frame = <variable> } }`, `effects` keys `<element>_click`, `triggers` keys
+`<element>_click_enabled` and `<element>_visible`; that a standalone `containerWindowType` with
+orientation `CENTER_UP` / `CENTER` is placed as intended; fonts `hoi_16mbs`, `hoi_18mbs`,
+`hoi_24header`, `hoi_36header`; `pdx_tooltip` on `iconType`; `shortcut = "ESCAPE"`; `noOfFrames`
+strips with frame 1 first; our uncompressed B8G8R8A8 DDS files; scripted localisation
+(`defined_text`) inside `instantTextBoxType` texts and event titles.
+Script: `set_temp_variable_to_random`, `round_variable`, `clamp_variable`, country flags with `days`
+and `value`, `random_list` inside an option, `every_country = { limit = { is_ai = no } }` for the
+superevent flag, `on_monthly` as a global on-action, `add_equipment_to_stockpile` with vanilla
+equipment names (`infantry_equipment_1`, `artillery_equipment_1`, ...), the modifier
+`consumer_goods_factor`. Technology and equipment: technologies with no `folder` (hidden, granted by
+`set_technology` with `popup = no`), `enable_equipments`, equipment variants with `archetype` and no
+`parent`, and whether they need `picture` or icons of their own; country-specific equipment names
+(`BUL_<equipment>` keys).
 
 ## To verify in 1.1 (needs the installed game)
 
@@ -147,8 +200,9 @@ The tools encode these assumptions; each must be checked against the installed v
 
 ## Next steps
 
-1. **Owner:** install alpha 0.1, start Bulgaria, play to spring 1954, send `error.log`, the game
-   version and screenshots of the bookmark screen, the political screen and the Regency tree.
+1. **Owner:** install alpha 0.2, start Bulgaria, play to spring 1954, send `error.log`, the game
+   version and screenshots of the bookmark screen, the political screen, the Regency tree, the top bar
+   and the Assembly, Caches and Bureau windows, and the first superevent.
 2. Fix everything in that log (this is the version check of 1.1 for the alpha's syntax).
 3. 1.1 proper as soon as the game folder is reachable: validator with `--vanilla`, the lists above.
 4. Then 1.5 history files from the spec (replacing the script corrections), 1.6 Bulgaria's states
@@ -157,7 +211,8 @@ The tools encode these assumptions; each must be checked against the installed v
 ## Known issues
 
 - Alpha 0.1 is untested in game (see *Rule 3 deviation*). The validator has not yet been run against
-  real vanilla files; 71 non-`BUR_` names are unchecked until `--vanilla` is available.
+  real vanilla files; 81 non-`BUR_` names are unchecked until `--vanilla` is available.
+- Alpha 0.2's interface and minigames are untested in game (see *Alpha 0.2 items to check*).
 
 ## Accepted validator warnings
 
@@ -173,3 +228,4 @@ The tools encode these assumptions; each must be checked against the installed v
 | 2026-12-05 | 1 | Remote `Monkevr689/hoi4-mod` configured and pushed (owner's choice) |
 | 2026-12-05 | 1 | 1.5 world specification for 1 January 1954 (87 countries) and its validator check; 45 tests |
 | 2026-12-05 | 1 | Alpha 0.1 on the owner's request: skeleton, ideologies, generated 1954 world, Bulgaria's opening chapter, Regency tree; release branch; 48 tests |
+| 2026-12-05 | 1 | Alpha 0.2 on the owner's request (D-018): custom UI and superevents, Mountain Caches and Design Bureau minigames, Cold War arms, procedural art, the Bureau's story, lore; 55 tests |

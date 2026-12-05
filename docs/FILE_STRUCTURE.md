@@ -24,21 +24,24 @@ iron_rose/
 │   ├── national_focus/             BUR_regency_tree.txt, BUR_<path>_tree.txt, BUR_shared_*.txt
 │   ├── on_actions/                 BUR_on_actions.txt
 │   ├── opinion_modifiers/          BUR_opinion_modifiers.txt
-│   ├── scripted_effects/           BUR_parliament_effects.txt, BUR_meters_effects.txt, …
-│   ├── scripted_guis/              BUR_parliament_gui.txt, BUR_archive_gui.txt, …
-│   ├── scripted_localisation/      BUR_scripted_loc.txt
-│   ├── scripted_triggers/          BUR_*.txt
-│   ├── technologies/               BUR_coldwar_*.txt (P4.0)
-│   ├── units/ and units/equipment/ BUR_*.txt (P4.0)
+│   ├── scripted_effects/           BUR_<topic>_effects.txt; BUR_meter_effects.txt and
+│   │                               BUR_generated_effects.txt are written by tools/gen_gui.py
+│   ├── scripted_guis/              BUR_ui.txt (generated: top bar, Assembly, Caches, Bureau, superevents)
+│   ├── scripted_localisation/      BUR_scripted_loc.txt (generated)
+│   ├── scripted_triggers/          BUR_minigame_triggers.txt; BUR_generated_triggers.txt (generated)
+│   ├── technologies/               BUR_coldwar.txt (0.2: hidden techs, no folder; more in P4.0)
+│   ├── units/equipment/            BUR_coldwar_equipment.txt (0.2: variants of vanilla archetypes)
 │   └── ai_strategy/ ai_strategy_plans/  BUR_*.txt
 ├── events/                         BUR_<topic>.txt (one namespace per file)
 ├── history/
 │   ├── countries/                  one file per tag (vanilla filenames where they override)
 │   ├── states/                     one file per state (vanilla filenames where they override)
 │   └── units/                      BUL_1954.txt, <TAG>_1954.txt
-├── interface/                      BUR_*.gui, BUR_*.gfx
+├── interface/                      BUR_*.gui, BUR_*.gfx (BUR_ui.* and BUR_ideas.gfx are generated)
 ├── gfx/
-│   ├── event_pictures/BUR/         .dds/.png placeholders
+│   ├── event_pictures/BUR/         BUR_evt_<scene>.dds (210×176, gen_art.py)
+│   ├── interface/BUR/              window, card, button, gauge textures (gen_art.py)
+│   ├── interface/superevents/      BUR_super_<key>.dds (900×420, gen_art.py)
 │   ├── interface/goals/BUR/        focus icons
 │   ├── interface/ideas/BUR/        national spirit icons
 │   ├── interface/parliament/       seat icons, hemicycle frame
@@ -62,6 +65,9 @@ iron_rose/
 │   ├── tests/                      unit tests and fixtures
 │   ├── gen_hemicycle.py            (P2) seat positions → interface/BUR_parliament.gui
 │   ├── gen_placeholders.py         marked placeholder art from docs/ASSETS.md
+│   ├── gen_art.py                  procedural art (needs Pillow and numpy)
+│   ├── gen_gui.py                  custom interface and minigame plumbing
+│   ├── preview_gui.py              renders the windows and checks their layout
 │   ├── map_backup.py               timestamped backups of map files
 │   └── package.py                  clean release build
 └── backups/                        map backups (gitignored)
