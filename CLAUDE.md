@@ -34,6 +34,7 @@ The owner's role: approves each phase, runs the game, sends `error.log` and scre
 | `docs/design/map.md` | 1954 borders, state plan, tags, province work and map tooling |
 | `docs/lore/` | The lore bible (canon). Start with `docs/lore/README.md` |
 | `docs/WRITING_GUIDE.md` | Voice, event format, real-person rules, transliteration, glossary |
+| `docs/STYLE_GUIDE.md` | Prose rules for every rewritten text: cause and consequence, specifics, voices, banned filler, names and titles. Checked by `tools/tests/test_style.py` |
 | `docs/FILE_STRUCTURE.md` | Mod layout, naming conventions, vanilla override register |
 | `docs/ASSETS.md` | Every placeholder asset still needed, with exact size and path |
 

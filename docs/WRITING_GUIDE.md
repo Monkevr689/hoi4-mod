@@ -4,6 +4,10 @@ How Iron Rose sounds, and the rules every text follows. Read before writing any 
 
 ## 1. Voice
 
+**`docs/STYLE_GUIDE.md` sets the prose rules** (cause and consequence, specifics, distinct voices, the
+banned filler, names and titles). Where it and this section differ, the style guide wins. This guide
+keeps the formats, the real-person rules, transliteration and the glossary.
+
 - **A political thriller told by adults.** Concrete, dry, precise. Let facts carry the weight.
 - **Specific over general.** Not "the people are angry" but "In Pernik the night shift did not go
   down. The day shift sat on the pithead steps and waited to see who would come."

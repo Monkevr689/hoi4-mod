@@ -66,6 +66,12 @@ python3 -m unittest discover -s tools/tests -t tools
 `tests/fixtures/clean` must stay free of issues; `tests/fixtures/broken` holds one planted error
 per check, and the test fails if any is missed or anything unplanted is reported.
 
+`tests/test_style.py` checks the texts that `docs/STYLE_GUIDE.md` §10 lists as rewritten to the
+guide: no phrase from the banned table in §6 (read from the guide itself), no one-line paragraph in
+an event description, no rhetorical question or exclamation mark in narration, no intensifier,
+-ize spelling or sentence over 40 words, and no "joint session" or "Speaker". When a further text is
+rewritten, add it to §10 and to the test's list.
+
 ## Layout
 
 ```
