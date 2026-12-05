@@ -4,16 +4,40 @@ Update this file at the end of every session. A new session must be able to cont
 
 ## Current state
 
-- **Phase:** 1 — The mod loads. **Status:** started. Phase 0 approved by the owner on 2026-12-05.
-- **Milestones:** 1.2 Tooling **done** (everything that does not need the game install).
-  1.5 The 1954 world: **specification done** (`docs/design/world_1954.md`, checked by the validator);
-  the history files are generated from it after 1.1.
-  1.1 Access and version is **blocked** on access to the game; no game script is written before it.
-- **Game version:** not yet checked (expected 1.20.x). Must be verified before any game code (1.1).
+- **Phase:** 1 — The mod loads. **Status:** in progress. Phase 0 approved by the owner on 2026-12-05.
+- **Release:** **alpha 0.1.0** ("The Tsar's Last Week"), a first playable slice, published on the
+  `release` branch. Download: <https://github.com/Monkevr689/hoi4-mod/archive/refs/heads/release.zip>.
+  **Not yet tested in game.** Player guide and lore primer: `docs/release/README.md`, `docs/release/LORE.md`.
+- **Milestones:** 1.2 Tooling **done**. 1.3 Skeleton **done for the alpha** (descriptor, defines,
+  bookmark). 1.4 Ideologies **done for the alpha** (14 ideologies, 55 sub-ideologies, loc).
+  1.5 The 1954 world: specification done; leaders and politics **generated** (`tools/gen_world.py`);
+  borders only corrected by script (history files still need 1.1). 1.1 Access and version: **still
+  blocked** on access to the game.
+- **Game version:** **not yet checked** (expected 1.20.x). See *Rule 3 deviation* below.
 - **Vanilla access:** none yet. The game is on the owner's computer; this cloud container cannot see it.
   No computer is attached to the session (Remote Control lists no folders).
 - **Git:** branch `main`, pushed to `origin` = GitHub `Monkevr689/hoi4-mod` (a **public** repository,
   the owner's choice on 2026-12-05). Push after every working session.
+
+## Rule 3 deviation (alpha 0.1)
+
+On 2026-12-05 the owner asked for a downloadable mod with lore ("continue building it and give me the
+finished mod link"). The game folder is not reachable from this container, so alpha 0.1 was written
+**without checking the installed version and without vanilla files as syntax reference**
+(CLAUDE.md rule 3). It was written against well-known 1.1x syntax, kept deliberately conservative,
+and the owner was told. **The owner's first `error.log` is the version check:** milestone 1.1 resolves
+it, and every item under *To verify in 1.1* below must be checked then. No further game script beyond
+fixes should be written before 1.1.
+
+Choices made because of the deviation:
+- **Legacy vanilla ideology groups kept** (`democratic`, `communism`, `fascism`, `neutrality`, with
+  their vanilla sub-ideologies) inside `common/ideologies/00_ideologies.txt`, emptied at game start,
+  so that vanilla files that still name them do not break. Remove in 1.4 once vanilla is read.
+- **No `history/` overrides.** The vanilla map at its latest vanilla date is corrected at game start by
+  `BUR_setup_world_fixes` (white peace, factions dissolved, subjects freed, countries released or
+  annexed by tag), every block guarded by `country_exists`.
+- **Engine elections off** everywhere (`elections_allowed = no`) until the Phase 2 election system.
+- **Fallback politics** for any country the spec does not cover (`BUR_setup_world_fallback`).
 
 ## Owner decisions (2026-12-05)
 
@@ -58,6 +82,41 @@ must script. The validator check `world` (codes `SPEC_*`) keeps it consistent wi
 `docs/design/ideologies.md` and the tag register in `docs/design/map.md` §2. Trieste no longer gets
 its own tag (map.md §1 updated).
 
+## Alpha 0.1 contents
+
+| Area | Files | Contents |
+|---|---|---|
+| Skeleton | `descriptor.mod`, `common/defines/BUR_defines.lua`, `common/bookmarks/BUR_1954.txt` | 1954.1.1 – 1977.1.1, one bookmark, Bulgaria first; `replace_path` for bookmarks and focus trees |
+| Ideologies | `common/ideologies/00_ideologies.txt`, `BUR_ideologies_l_english.yml`, `interface/BUR_ideologies.gfx` | 14 ideologies, 55 sub-ideologies, faction names, placeholder icons |
+| World | `tools/gen_world.py` → `BUR_world_leaders.txt`, `BUR_world_generated_effects.txt`, `BUR_world_l_english.yml`; `BUR_world_effects.txt` | 86 leaders, 1954 politics and country names, NATO faction, Soviet guarantees and satellite spirit, map corrections, fallback |
+| Bulgaria | `BUR_BUL_characters.txt`, `BUR_bulgaria_effects.txt`, `BUR_meter_effects.txt`, `BUR_bulgaria_ideas.txt`, `BUR_traits.txt` | 14-person cast, 1954 popularities, 19 spirits, 6 national meters with threshold spirits, 240 seats in variables, investigation ladder |
+| Events | `events/BUR_prologue.txt`, `BUR_succession.txt`, `BUR_truth.txt` | The Tsar's last week (9), the succession to spring 1954 (13), the investigation (2) |
+| Focus trees | `BUR_regency_focus.txt`, `BUR_generic_focus.txt` | The Regency (32 focuses, seven branches), a generic 1954 tree (10) |
+| Decisions | `BUR_regency_decisions.txt`, `categories/BUR_categories.txt` | The Regency Council category (meters and seats in its text) and 5 decisions |
+| Art | `gfx/`, `thumbnail.png` | All placeholders (registered in `docs/ASSETS.md`) |
+
+### Known gaps in alpha 0.1 (also told to players in `docs/release/README.md`)
+
+- The map is vanilla's: no division of Germany, Korea or Vietnam, no Republic of China on Taiwan, no
+  post-war Poland, no Free Territory of Pirin (tag `PIR`), no Varna lease. New tags (`PIR`, `NKR`, `DRV`
+  and others in `world_1954.md` §6) do not exist yet, so their spec rows are skipped by the guards.
+- Armies, navies, air forces and technology are vanilla's.
+- Foreign countries have politics but no content; vanilla events can still fire where their
+  conditions are met (vanilla focus trees are removed by `replace_path`).
+- The parliament has no GUI; seats live in variables and are shown in the decision category text.
+- The story ends in spring 1954 (`BUR_succession.13`); after that the game is a sandbox.
+
+### Alpha items to check in the first `error.log`
+
+Effects and syntax used without a vanilla reference: `promote_character`, `kill_country_leader`,
+`white_peace = PREV`, `dismantle_faction`, `leave_faction`, `OVERLORD = { end_puppet = PREV }`, `release`,
+`annex_country = { target transfer_troops }`, `transfer_state = PREV`, `hours =` in `country_event`,
+`[?BUR_meter_x|0]` in localisation, `on_monthly_BUL`, the bookmark block format (`minor`, `"---"`,
+empty `ideas`/`focuses`), the sprite names `GFX_ideology_<ideology>_group`, `GFX_select_date_1936`,
+the decision icons `generic_political_actions` and `generic_army_support`, vanilla `GFX_goal_*` focus
+icons, tech-bonus categories (`land_doctrine`, `industry`, `air_doctrine`, `naval_doctrine`), the
+legacy ideology names, and every vanilla tag used in `BUR_setup_world_fixes`.
+
 ## To verify in 1.1 (needs the installed game)
 
 The tools encode these assumptions; each must be checked against the installed version:
@@ -88,15 +147,17 @@ The tools encode these assumptions; each must be checked against the installed v
 
 ## Next steps
 
-1. 1.1 as soon as the game is reachable: record the version, run the validator with `--vanilla`,
-   resolve the list above and every *(verify)* item in the docs.
-2. Then 1.3 (skeleton), 1.4 (ideologies), 1.5 (a generator writes `history/countries/` from the spec;
-   state ownership from vanilla states), 1.6 (Bulgaria's states). No game script before 1.1.
+1. **Owner:** install alpha 0.1, start Bulgaria, play to spring 1954, send `error.log`, the game
+   version and screenshots of the bookmark screen, the political screen and the Regency tree.
+2. Fix everything in that log (this is the version check of 1.1 for the alpha's syntax).
+3. 1.1 proper as soon as the game folder is reachable: validator with `--vanilla`, the lists above.
+4. Then 1.5 history files from the spec (replacing the script corrections), 1.6 Bulgaria's states
+   (Pirin, Varna), remove the legacy ideology groups (1.4), and finish Phase 1.
 
 ## Known issues
 
-- None in game code (there is none yet). The validator has not yet been run against real vanilla
-  files; see item 7 above.
+- Alpha 0.1 is untested in game (see *Rule 3 deviation*). The validator has not yet been run against
+  real vanilla files; 71 non-`BUR_` names are unchecked until `--vanilla` is available.
 
 ## Accepted validator warnings
 
@@ -111,3 +172,4 @@ The tools encode these assumptions; each must be checked against the installed v
 | 2026-12-05 | 1 | 1.2 Tooling: validator, map validators, placeholders, packaging, map backups, 34 tests |
 | 2026-12-05 | 1 | Remote `Monkevr689/hoi4-mod` configured and pushed (owner's choice) |
 | 2026-12-05 | 1 | 1.5 world specification for 1 January 1954 (87 countries) and its validator check; 45 tests |
+| 2026-12-05 | 1 | Alpha 0.1 on the owner's request: skeleton, ideologies, generated 1954 world, Bulgaria's opening chapter, Regency tree; release branch; 48 tests |
