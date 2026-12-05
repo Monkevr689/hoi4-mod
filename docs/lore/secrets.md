@@ -4,7 +4,7 @@
 which the player climbs toward it, and the catalogue of State Archive documents.
 
 Design rules:
-- Each mystery has one canonical truth (unless the owner chooses otherwise, Phase 0 question 3).
+- Each mystery has one canonical truth (owner decision D-003/D-015). Nothing is randomised.
 - Truth is reached through **evidence**, not through a single lucky event. Every rung of the ladder can
   be reached by more than one route (investigation, intelligence operation, political pressure, a
   character's arc, chance).
@@ -165,7 +165,8 @@ Dr Lazar Tsonchev on the instructions of Stoyan Kantardzhiev.
   concentrate by 1954. Only Boris and Nedev knew.
 - **Purpose (Boris's):** a bargaining chip for "the day the great powers come back".
 - **Gameplay:** late game. The seed of a Bulgarian nuclear power programme or a nuclear threshold
-  capability (subject to Phase 0 question 5). Its discovery by a great power is a crisis.
+  capability (D-017: threshold on assertive paths; a device only on the most extreme sub-ideologies).
+  Its discovery by a great power is a crisis.
 
 ## 8. The illness of 1943 (deliberately unresolved)
 
@@ -195,9 +196,9 @@ excellent intelligence work. If the player never investigates, the truth surface
 
 ## State Archive catalogue (first edition; grows each phase)
 
-Each document is an in-game unlockable with an ID, category, a source line and full text (fictional
-documents only; any historical figure appears only in formal official wording or in other characters'
-accounts). Categories: **Treaties**, **Minutes**, **Intercepts**, **Reports**, **Letters**, **Press**,
+Each document is an in-game unlockable with an ID, category, a source line and full text. Documents
+are written by fictional characters, or by Boris III (D-014). Other historical figures appear only in
+formal official wording or in other characters' accounts. Categories: **Treaties**, **Minutes**, **Intercepts**, **Reports**, **Letters**, **Press**,
 **Testimony**, **Foreign Files**.
 
 | ID | Title | Category | Unlocked by | Mystery |
@@ -230,6 +231,9 @@ accounts). Categories: **Treaties**, **Minutes**, **Intercepts**, **Reports**, *
 | BUR_doc_kazanlak_forgery | Technical report on the "Kazanlak Plot" documents | Reports | Reopened trial | Kazanlak Plot |
 | BUR_doc_people_courts_ruse | Register of sentences, People's Court of Ruse | Minutes | ML/NatCom paths, liberal inquiry | Background |
 | BUR_doc_winter_gallows | Martial law court registers, winter 1945–46 | Minutes | Truth commission decision | Background |
+| BUR_doc_boris_letter_1954 | Letter of Boris III to Kantardzhiev, 2 January 1954 | Letters | Kantardzhiev's notebooks (it is pasted inside) | Death, Protocol VII |
+| BUR_doc_boris_to_simeon | Letter of Boris III to his son, to be opened at his majority | Letters | Simeon's coming of age (if Rusinova's envelope reached the Queen or the Exarch) | Death |
+| BUR_doc_boris_letters_1947 | Letters of Boris III to Kantardzhiev on the protocols, 1946–47 | Letters | Kantardzhiev's arrest or the Boyana safe | Protocol VII |
 | BUR_doc_medical_1943 | Two medical opinions of September 1943 | Reports | Royal archive | 1943 (unresolved) |
 | BUR_doc_rose_reserve | Gallery 9, Buhovo: sealing report | Reports | Nedev chain (late game) | Rose Reserve |
 

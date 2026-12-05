@@ -39,7 +39,7 @@ but the prologue's choices **seed** the rest of the game:
 | Kantardzhiev's four-hour argument (an event seen from the guard room) | A clue the player can recall later |
 
 Prologue events show Boris through his public acts, his orders and other characters' eyes (subject to
-the real-people rule; see Phase 0 question 2).
+the real-people rule; Boris himself may speak and write, decision D-014).
 
 ### Act I: The Succession (8 January – March 1954)
 
@@ -118,6 +118,10 @@ Either the regime consolidates, or the country breaks.
 | The Legion's Night | A Legion putsch fails partially | Government vs Legion | Both blocs condemn; Yugoslav and Greek troops mass on the border |
 | The Orange Rising | Royal or military takeover; Agrarian rising in the north | Government vs Orange Guard and Pladne | Little; Social Democratic and émigré pressure |
 | The Commune | During another civil war, the state collapses in Plovdiv and the Rhodopes | Third party: the Federation of Free Communes | Volunteers from abroad |
+
+If the royal state is destroyed in a civil war and no successor regime carries the story, the
+campaign ends in a signposted game-over (D-016); in most scenarios the winning side continues as
+Bulgaria on its own path instead.
 
 Three-sided wars are built as chained civil wars (a second faction rising inside one side) because the
 engine's civil war is two-sided.
@@ -209,7 +213,8 @@ documents, 6 superevents, 5 civil war scenarios.
   terrible choice. Options depend on alignment: host them (Marxist-Leninist), protest under the
   Armistice and appeal to the UN, blockade the district by land (extremely dangerous), or broker a
   quiet Jupiter-for-Varna trade with Washington. Outcomes range from prestige and an early end to the
-  lease to a war scare that ends the campaign (subject to Phase 0 question 5).
+  lease to a war scare. If every warning is ignored, the crisis can end in nuclear catastrophe, one of
+  the signposted game-overs (D-016).
 - **The truth surfaces** around 1960–62 if the player never investigated the death.
 
 ## Era III — The Balkan Crisis (1962–1969)
@@ -237,8 +242,8 @@ the Greek junta (1974), the Portuguese revolution (1974), the Helsinki Final Act
 Bulgarian content:
 - **The end of the Varna lease** (14 March 1972): extension, early termination, a new treaty, or a
   standoff with the Soviet fleet.
-- **The nuclear question:** the Rose Reserve, a reactor programme, safeguards or a threshold capability
-  (and, if allowed, a weapon); each step moves both great powers' posture.
+- **The nuclear question:** the Rose Reserve, a reactor programme, safeguards or a threshold capability;
+  a device only on the most extreme sub-ideologies (D-017); each step moves both great powers' posture.
 - **Great power confrontation:** the Brezhnev doctrine against a straying socialist Bulgaria; American
   pressure on a non-aligned or federalist one; NATO's answer to a revisionist war; direct intervention as
   the price of crossing red lines (always telegraphed, never random).

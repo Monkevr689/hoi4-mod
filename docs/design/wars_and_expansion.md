@@ -176,6 +176,8 @@ advance or radicalise, the Rights Union grows or is targeted, the army's garriso
 - **Turkish intervention:** only in response to Bulgaria's treatment of its Turkish minority
   (repression, not mere nationalism) or to an attack on Turkey.
 - Each comes with warnings, an ultimatum, and ways out.
+- A full Soviet occupation is one of the signposted early game-overs (D-016): it follows only after
+  an ultimatum the player refused and a final warning that the campaign can end.
 
 ## 10. Peaceful territorial change
 

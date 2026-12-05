@@ -71,6 +71,14 @@ The owner's role: approves each phase, runs the game, sends `error.log` and scre
   scandals or crimes. Their positions are summarised in narration. Personal drama, quotes, diaries and
   secret crimes belong to fictional characters. Simeon II is a living person: he is never killed on
   screen, never humiliated, and his "development" is expressed through public choices and neutral traits.
+  **One exception (owner decision D-014): Boris III** may be given invented letters, notes, draft texts
+  and direct quotations. Invented private scandals stay forbidden for him too.
+- **The nuclear question (D-017):** threshold capability on assertive paths, a device only on the most
+  extreme sub-ideologies, the engine's nuclear strike never used against populated places, nuclear war
+  only as a scripted catastrophe ending.
+- **Early game-overs (D-016)** exist (Soviet occupation, the royal state destroyed in civil war, nuclear
+  catastrophe) and are always preceded by a warning event and a last-chance choice.
+- **No DLC dependency (D-013):** never use a DLC-gated mechanic in a core system.
 - **No mechanics for ethnic cleansing, deportation, population exchange, forced assimilation or
   atrocities against civilians.** Historical crimes (by any side) are acknowledged honestly in lore and
   events, never offered as a button with a reward. Repression exists only as a political choice with

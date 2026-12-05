@@ -36,7 +36,7 @@ asks what the player is willing to become to keep Bulgaria alive, and what kind 
 | Supporting actors | Yugoslavia, Greece, Turkey, Romania, Albania, the Free Territory of Pirin, USSR, USA, UK; lighter: France, Italy, West Germany, Egypt, India, China |
 | Other countries | Playable on a generic 1954 setup with a shared "Cold War" tree; flagged as unsupported |
 | Game version | 1.20.x expected; **verified at the start of Phase 1**; vanilla of that version is the syntax reference |
-| DLC | Default: **no DLC required** (see open question 1). All core systems are scripted GUIs, events and decisions |
+| DLC | **No DLC required** (D-013). All core systems are scripted GUIs, events and decisions; equipment uses fixed archetypes |
 | Language | English, structured so a Bulgarian translation can be added (see §16) |
 
 ## 4. Core loop
@@ -167,10 +167,21 @@ supply hubs, ports and victory points. Map work follows the brief's order: state
 At 31 December 1976 (or earlier on collapse), an ending is chosen from: ruling ideology and form of
 state, territory held and its integration, alignment, economy, meters and story flags (the mystery,
 the Armistice, the nuclear question). Each ideology has at least two endings; there are also
-cross-path endings (for example, a Soviet occupation, a Balkan Federation, a nuclear crisis) and a few
-early game-overs (subject to open question 5). The ending plays as a sequence of epilogue events
-("What became of them"), a final superevent and the sealing of the Archive. The game may continue as a
-sandbox afterwards. Endings per ideology are listed in `docs/design/ideologies.md`.
+cross-path endings (for example, a Balkan Federation or a nuclear threshold state). The ending plays
+as a sequence of epilogue events ("What became of them"), a final superevent and the sealing of the
+Archive. The game may continue as a sandbox afterwards. Endings per ideology are listed in
+`docs/design/ideologies.md`.
+
+**Early game-overs** (decision D-016) are few and always signposted: **Soviet occupation**, **the
+royal state destroyed in a civil war**, and **nuclear catastrophe**. Each is preceded by at least one
+explicit warning event and a last-chance choice whose tooltip says the campaign can end. A game-over
+plays its own ending sequence; the player may then continue in sandbox.
+
+**The bomb** (decision D-017): Bulgaria can become a **nuclear threshold state** (material, reactor
+and design, but no device) on assertive paths. **Building and testing a device** is possible only on
+the most extreme sub-ideologies. The engine's nuclear strike mechanic is never available to Bulgaria
+(or used by scripted AI) against populated places: nuclear war exists only as a scripted catastrophe
+ending. Details: `docs/design/systems.md` §1.6 and §4.4.
 
 ## 14. AI
 
@@ -209,7 +220,8 @@ AI tuned for mountain fronts. Specification: `docs/design/systems.md` §7.
 ## 17. Content safety and sensitivity
 
 See `CLAUDE.md` §4. In short: real people in public roles only, no invented quotes or private
-scandals for them; no mechanics for ethnic cleansing or atrocities; fascism never glorified; contested
+scandals for them (one exception: invented letters, drafts and quotations of Boris III, decision
+D-014; never private scandals); no mechanics for ethnic cleansing or atrocities; fascism never glorified; contested
 national questions told through characters, not ruled on by the game; historical crimes of every side
 acknowledged, including Bulgaria's in 1941–44 and the royal army's in 1944–47.
 
@@ -219,28 +231,22 @@ acknowledged, including Bulgaria's in 1941–44 and the royal army's in 1944–4
 |---|---|---|
 | D-001 | The repository root is the mod folder; `docs/` and `tools/` are stripped from release builds | Simplest install for testing; clean Workshop uploads |
 | D-002 | The game starts on 1 January 1954 with Boris alive; he dies on 7 January in the prologue | The player meets the Tsar and the mystery's witnesses before the death; the brief's January death is kept |
-| D-003 | Boris's death has one canonical answer (Kantardzhiev and Tsonchev), with fair red herrings | A mystery the Archive can support with consistent evidence (open question 3) |
+| D-003 | Boris's death has one canonical answer (Kantardzhiev and Tsonchev), with fair red herrings. **Confirmed by the owner** | A mystery the Archive can support with one consistent body of evidence |
 | D-004 | Protocol VII concerns uranium from Buhovo, sold twice | Grounded in Bulgaria's real uranium mining and the 1945–49 atomic race; gives the late game a nuclear thread |
-| D-005 | 1954 losses: Southern Dobruja to Romania, Pirin as a Free Territory with a 1957 plebiscite, a Soviet lease at Varna to 1972, a Rhodope demilitarised zone | "Shrunken" with ticking clocks; each loss is a later question (open question 4) |
+| D-005 | 1954 losses: Southern Dobruja to Romania, Pirin as a Free Territory with a 1957 plebiscite, a Soviet lease at Varna to 1972, a Rhodope demilitarised zone. **Confirmed by the owner** | "Shrunken" with ticking clocks; each loss is a later question |
 | D-006 | Form of state is tracked separately from ruling ideology | Lets a constitutional monarchy have a liberal or agrarian government, and a republic have any |
 | D-007 | Ideology keys and sub-ideology keys are fixed in Phase 1 (moved forward from Phase 2) | Country history files reference ideologies; writing them twice would waste a phase |
 | D-008 | The 14th ideology group is displayed as "Federalism" globally; Bulgaria's party and sub-ideologies are "Balkan Federalism" | The ideology is global in HOI4 and must make sense for Nasser's Pan-Arabism too |
 | D-009 | A Cold War tech and equipment foundation is built at the start of Phase 4 (milestone 4.0), not in Phase 5 | Path focuses from 1956 need modern equipment to reward |
-| D-010 | Simeon II is portrayed as himself, through public acts and neutral traits only | He is a living person (open question 2) |
+| D-010 | Simeon II is portrayed as himself, through public acts and neutral traits only; the no-invented-quotes rule applies to him strictly. **Confirmed by the owner** | He is a living person |
 | D-011 | Parties at start: 12 in the Assembly, plus extra-parliamentary movements | Covers every ideology with a plausible vehicle |
 | D-012 | Great power behaviour toward Bulgaria is scripted (posture system), not left to the generic AI | Predictable, readable, story-driven confrontation |
-| D-013 | No hard DLC dependency by default; our own systems for parliament, intelligence and balance | Works for every player (open question 1) |
+| D-013 | **No DLC is required, and no core system uses a DLC mechanic.** Parliament, intelligence, balance meters and the Archive are our own scripted systems. Equipment uses fixed archetypes with named variants, not the tank, ship or plane designers. DLC features may be added later only as optional extras that change neither balance nor access to story content. **Confirmed by the owner** | Works identically for every player; one code path to test |
+| D-014 | Exception to the real-people rule for **Boris III only**: invented letters, notes, draft texts and direct quotations are allowed for him. Invented private scandals remain forbidden for him too. Every other historical figure, living or dead, stays under the strict rule. **Owner decision** | His letters and the draft Address carry the mystery; he died in 1954 in this timeline and in 1943 in ours |
+| D-015 | One canonical culprit (see D-003) and the four 1947 losses (see D-005) are final | Owner decision |
+| D-016 | A few signposted early game-overs exist: Soviet occupation, destruction of the royal state in a civil war, nuclear catastrophe. Each has a warning event and a last-chance choice first, and the player may continue in sandbox afterwards | **Owner decision**: real stakes without surprise losses |
+| D-017 | Nuclear threshold capability on assertive paths; an actual device only on the most extreme sub-ideologies; the engine's nuclear strike never used against populated places; nuclear war only as a scripted catastrophe ending | **Owner decision**, and consistent with the rule against atrocity mechanics |
 
-## 19. Open questions for the owner (Phase 0)
+## 19. Open questions
 
-1. **DLC baseline.** May the mod require DLC (for example tank/ship/plane designers, La Résistance
-   operatives, military-industrial organisations), or must everything work on the base game?
-2. **Real people's voices.** The rule against invented quotations applies to Simeon, Boris, Kiril and
-   the others. Keep it strictly, or relax it for people long dead (notably Boris, whose letters and
-   draft Address would carry the mystery)?
-3. **The mystery.** One canonical culprit (current design), or a culprit randomised per campaign with
-   three consistent sets of evidence?
-4. **How shrunken.** Keep the four losses of D-005, soften them (only Southern Dobruja and the Varna
-   lease), or harden them (Pirin annexed by Yugoslavia outright)?
-5. **The ceiling and the floor.** May the campaign end early in game-overs (Soviet occupation, a lost
-   civil war, a nuclear catastrophe), and may Bulgaria build a nuclear weapon on its most reckless paths?
+None. The five Phase 0 questions were answered by the owner (D-013 to D-017).

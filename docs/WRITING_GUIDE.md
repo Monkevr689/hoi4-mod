@@ -41,9 +41,11 @@ How Iron Rose sounds, and the rules every text follows. Read before writing any 
   confessions and private dialogue belong to fictional characters.
 - Real quotations may be used only if documented and in context; when in doubt, paraphrase.
 - Simeon II is living: public acts only; dignity always; never killed or humiliated.
-- Boris III: his state documents can be quoted in their official form (the draft Address as a formal
-  document); no invented private letters or diary entries unless the owner relaxes the rule (Phase 0
-  question 2).
+- **Boris III is the one exception (decision D-014).** He may speak in quotation marks, write letters
+  and notes, and his draft Address may be given in full. Write him as a tired, intelligent, guarded man
+  who knows he has done something unforgivable for good reasons; never as a saint, never as a villain.
+  Still no invented private scandals (affairs, vices, crimes of private life). His secret dealings with
+  Moscow and London are acts of state and are fair game.
 
 ## 4. Sensitive material
 

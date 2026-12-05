@@ -9,11 +9,11 @@ branches. Placeholder art is allowed if marked and registered in `docs/ASSETS.md
 
 ---
 
-## Phase 0 — Design (current)
+## Phase 0 — Design (approved)
 
 **Deliverables:** `CLAUDE.md`, `docs/DESIGN.md`, `docs/design/*`, `docs/lore/*`, this roadmap,
 `docs/FILE_STRUCTURE.md`, `docs/WRITING_GUIDE.md`, `docs/PROGRESS.md`, `docs/ASSETS.md`.
-**Exit:** the owner approves the design and answers the open questions (DESIGN §19).
+**Exit:** approved by the owner, with all five open questions answered (decisions D-013 to D-017).
 
 ## Phase 1 — The mod loads
 
@@ -22,7 +22,7 @@ world on the map, no crash for a year of game time, and no errors from our files
 
 | Milestone | Content |
 |---|---|
-| 1.1 Access and version | Read the installed game version and vanilla files (owner's machine or a given path). Record the version. Confirm engine details flagged "verify" in the design (namespace casing, scripted GUI properties, superevent support, demilitarised zones, `load_focus_tree`, language slots) |
+| 1.1 Access and version | Read the installed game version and vanilla files (owner's machine or a given path). Record the version. Confirm engine details flagged "verify" in the design (namespace casing, scripted GUI properties, superevent support, demilitarised zones, `load_focus_tree`, language slots, how vanilla equipment behaves with and without DLC, how to keep nuclear bombs out of Bulgarian hands) |
 | 1.2 Tooling | `tools/validate.py` (braces, duplicates, localisation and BOM, GFX, focus prerequisites, references), `tools/package.py`, `tools/map_backup.py`, map validators that apply to state work |
 | 1.3 Skeleton | `descriptor.mod` with justified `replace_path` entries; start and end dates in defines; game rules cleaned of vanilla-only rules |
 | 1.4 Ideology skeleton | The 14 ideology groups and all sub-ideologies with keys, colours, names, rules; placeholder-free localisation (decision D-007) |

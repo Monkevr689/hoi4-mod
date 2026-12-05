@@ -14,11 +14,19 @@ with them). Arcs are options, not destinies; which happen depends on the player.
 ### Boris III *(historical)* — Tsar of the Bulgarians, 1918–1954
 - Dies on the evening of 7 January 1954, aged 59. In this timeline: the Tsar who stayed, who held the
   mountains and sold the same mountain twice.
-- Appears in the prologue week (1–7 January) through the actions of his court, his decisions, his
-  documents of state, and other characters' accounts. His intended Address survives in Rusinova's copy;
-  it is presented as a state document whose content is summarised and quoted only in its formal,
-  official wording (a draft address to the Assembly), never as invented private speech.
-  *See Phase 0 question 2: the owner may relax this rule for Boris, who died long ago.*
+- **Exception to the real-people rule (D-014):** Boris may be quoted, and may write letters and
+  notes. No invented private scandals.
+- Appears in person in the prologue week (1–7 January) and afterwards through his papers: the draft
+  Address (Rusinova's copy, given in full in the Archive), letters to Kantardzhiev from 1946–47 about
+  the protocols, a note to Simeon to be opened at his majority, and his marginal comments on Nedev's
+  survey.
+- **Motive:** keep Bulgaria whole and unoccupied, whatever it costs him. In 1953 he decides that the
+  cost has become the lie itself.
+- **Flaw:** he trusted his own cleverness for ten years and taught his servants that any deception was
+  justified if it saved the country. Kantardzhiev learned the lesson too well.
+- **Voice:** tired, ironic, precise. *"I sold the mountain twice, Stoyan. A wise man sells it once, and
+  an honest man not at all. I find I would rather end as the second than continue as the first."*
+  (Letter to Kantardzhiev, 2 January 1954; Archive.)
 
 ### Simeon II *(historical, living)* — Tsar from 7 January 1954, aged 16
 - Comes of age on 16 June 1955. Until then the Regency Council governs in his name.

@@ -69,6 +69,12 @@ Each path tree (loaded with `load_focus_tree` at the Settlement or at a later re
 Transitions between paths (elections, coups, splits) keep completed shared focuses
 (`keep_completed = yes`) and swap the political branch.
 
+**Nuclear variants (D-017).** Paths with threshold access (Royal Authoritarianism, Military Junta,
+National Conservatism, National Communism, Technocracy, Fascism) get a late-game nuclear sub-branch
+ending at threshold capability. Only the extreme sub-ideologies (Colonels' Regime, Authoritarian
+Nationalism, Patriotic Socialism, every Fascist sub-ideology) can go on to a device, and each of their
+endings has a nuclear variant whose epilogue counts the price.
+
 ---
 
 ## 1. Royal Authoritarianism — `BUR_royalist`
@@ -436,7 +442,8 @@ the experts?).
 Japanese); nuclear diplomacy.
 
 **Endings.** *The Engineered State* (prosperous, depoliticised, fragile); *The Atom Kingdom* (a nuclear
-threshold state; subject to open question 5); *The Experts Fall* (a populist backlash).
+threshold state, never a tested device: Technocracy is not in the extreme set of D-017); *The Experts
+Fall* (a populist backlash).
 
 ## 14. Federalism — `BUR_federalist`
 

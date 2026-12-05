@@ -62,7 +62,7 @@ A path can nationalise, regulate (the Arsenal Export Act), expand or shut down t
 ### 1.6 Uranium (Buhovo)
 Output per month (secret). Uses: deliveries under VII-M (until 1957 unless renewed), sale to the West,
 stockpiling (adds to the Rose Reserve), a domestic research reactor (Era II–III), a power reactor (Era
-III–IV), and the nuclear question (Era IV, subject to Phase 0 question 5). Every use moves great power
+III–IV), and the nuclear question (Era IV; see §4.4). Every use moves great power
 posture once it becomes known.
 
 ## 2. Intelligence
@@ -137,7 +137,9 @@ networks abroad), active operations with progress, agents and budget.
 ### 4.3 Cold War technology (built in milestone 4.0)
 **Approach:** keep vanilla mechanics and equipment archetypes; grant 1945-level vanilla technologies
 at start (country-appropriate); add Cold War tiers from 1950 to 1975 with new equipment and named
-variants. Exact method (designers or fixed archetypes) depends on Phase 0 question 1.
+variants. **No designers** (D-013): every piece of equipment is a fixed archetype, so the game plays
+the same with or without DLC. Phase 1.1 checks how vanilla equipment behaves when the owner's DLC is
+active, so that the 1945 baseline is identical for all players.
 
 | Area | Generations (examples, for flavour and naming) |
 |---|---|
@@ -157,6 +159,19 @@ variants. Exact method (designers or fixed archetypes) depends on Phase 0 questi
 redoubt), Soviet deep operations in the nuclear age, NATO forward defence, Total People's Defence
 (1969, Yugoslav-style territorial defence), counter-insurgency.
 
+### 4.4 The nuclear question (D-017)
+| Stage | Requirements | Paths | World reaction |
+|---|---|---|---|
+| Civilian programme under safeguards | Research reactor; agreement with the international agency (from 1957) | All | Small Western Influence gain; both blocs watchful |
+| Threshold capability | Rose Reserve (or Buhovo output kept back), power reactor, fuel cycle, a weapons design bureau | Royal Authoritarianism, Military Junta, National Conservatism, National Communism, Technocracy, Fascism | Posture of both blocs rises sharply once discovered; sanctions; the Commission powers demand inspection |
+| Device and test | Threshold capability plus a sub-ideology of the extreme set: Colonels' Regime, Authoritarian Nationalism, Patriotic Socialism, any Fascist sub-ideology | Those sub-ideologies only | Both postures jump to Intervening; ultimatum chain; catastrophe or a deterrent standoff |
+
+- The engine's nuclear bombs are never produced for Bulgaria, and scripted AI never uses them against
+  populated places. A Bulgarian device is a political fact (deterrence, crisis, sanctions), not a
+  button.
+- Nuclear war, if it comes (the Varna Crisis gone wrong, a test answered by a strike), is a scripted
+  catastrophe ending (D-016), told through its consequences.
+
 ## 5. Great power posture
 
 For the USSR and for the West, a posture value (0–100) is recomputed monthly:
@@ -174,8 +189,8 @@ For the USSR and for the West, a posture value (0–100) is recomputed monthly:
 
 ### 6.1 Superevents (Phase 3 onward)
 Full-screen with image and music: The Tsar Is Dead; The Oath (or The Oath Denied); The Republic;
-Civil War; The Ides of March 1957; The Varna Crisis; War in the Balkans; The Federation; The Bomb (if
-allowed); Soviet Tanks in Sofia; Helsinki; each path's final ending. Implementation: vanilla superevent
+Civil War; The Ides of March 1957; The Varna Crisis; War in the Balkans; The Federation; The Bomb
+(extreme paths only); Soviet Tanks in Sofia; Helsinki; each path's final ending. Implementation: vanilla superevent
 support if the installed version offers it, otherwise a custom scripted GUI (checked in Phase 1).
 
 ### 6.2 News events
@@ -208,7 +223,10 @@ Optional; listed as assets. No copyrighted music.
 - **Presentation:** epilogue events per major character ("What became of them"), an ending superevent,
   and **the sealing of the Archive** (a summary of what the player uncovered and what stayed hidden).
 - **Sandbox:** the game may continue afterwards with no further scripted content.
-- **Early endings:** subject to Phase 0 question 5.
+- **Early endings (D-016):** Soviet occupation; destruction of the royal state in a civil war (the
+  player's side loses and no successor regime continues the story); nuclear catastrophe. Each is
+  preceded by a warning event and a last-chance choice with a tooltip stating that the campaign can end.
+  A game-over plays its own epilogue, seals the Archive, and offers sandbox continuation.
 
 ## 9. Technical constraints and conventions
 
