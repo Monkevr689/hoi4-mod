@@ -1,0 +1,22 @@
+# Map backups (made by tools/map_backup.py before every map edit)
+backups/
+
+# Release builds (made by tools/package.py)
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Never commit vanilla game files or local paths
+vanilla/
+.env

@@ -1,0 +1,128 @@
+# File Structure and Conventions
+
+The repository root is the mod folder (decision D-001). The game ignores `docs/`, `tools/` and
+`backups/`; `tools/package.py` strips them from release builds.
+
+## 1. Layout (planned; folders appear as phases create them)
+
+```
+iron_rose/
+├── CLAUDE.md                       Instructions for every session
+├── README.md
+├── descriptor.mod                  (P1) name, version, supported_version, replace_path list
+├── thumbnail.png                   (P1, placeholder)
+├── common/
+│   ├── bookmarks/                  BUR_1954_regency.txt
+│   ├── characters/                 BUR_BUL_characters.txt, BUR_<TAG>_characters.txt
+│   ├── country_tags/               BUR_country_tags.txt (new tags only)
+│   ├── countries/                  new tags' colour/graphical files
+│   ├── decisions/                  BUR_*.txt; categories/BUR_categories.txt
+│   ├── defines/                    BUR_defines.lua (start/end date and other single overrides)
+│   ├── dynamic_modifiers/          BUR_meters.txt, BUR_states.txt
+│   ├── ideas/                      BUR_*.txt (national spirits, laws, Armistice obligations)
+│   ├── ideologies/                 00_ideologies.txt (overrides vanilla; the 14 ideologies)
+│   ├── national_focus/             BUR_regency_tree.txt, BUR_<path>_tree.txt, BUR_shared_*.txt
+│   ├── on_actions/                 BUR_on_actions.txt
+│   ├── opinion_modifiers/          BUR_opinion_modifiers.txt
+│   ├── scripted_effects/           BUR_parliament_effects.txt, BUR_meters_effects.txt, …
+│   ├── scripted_guis/              BUR_parliament_gui.txt, BUR_archive_gui.txt, …
+│   ├── scripted_localisation/      BUR_scripted_loc.txt
+│   ├── scripted_triggers/          BUR_*.txt
+│   ├── technologies/               BUR_coldwar_*.txt (P4.0)
+│   ├── units/ and units/equipment/ BUR_*.txt (P4.0)
+│   └── ai_strategy/ ai_strategy_plans/  BUR_*.txt
+├── events/                         BUR_<topic>.txt (one namespace per file)
+├── history/
+│   ├── countries/                  one file per tag (vanilla filenames where they override)
+│   ├── states/                     one file per state (vanilla filenames where they override)
+│   └── units/                      BUL_1954.txt, <TAG>_1954.txt
+├── interface/                      BUR_*.gui, BUR_*.gfx
+├── gfx/
+│   ├── event_pictures/BUR/         .dds/.png placeholders
+│   ├── interface/goals/BUR/        focus icons
+│   ├── interface/ideas/BUR/        national spirit icons
+│   ├── interface/parliament/       seat icons, hemicycle frame
+│   ├── interface/archive/          archive GUI art
+│   ├── leaders/BUL/                portraits
+│   ├── flags/ (+ medium/, small/)  BUL_<ideology>.tga etc.
+│   └── loadingscreens/
+├── localisation/
+│   ├── english/                    BUR_<topic>_l_english.yml (UTF-8 with BOM)
+│   └── replace/english/            only if vanilla keys must be overridden
+├── map/                            (P1 states only; P5 province work)
+├── music/ sound/                   (optional)
+├── docs/                           design and lore (not loaded by the game)
+├── tools/                          Python validators and generators (not loaded)
+│   ├── validate.py                 the master validator
+│   ├── checks/                     one module per check
+│   ├── gen_hemicycle.py            seat positions → interface/BUR_parliament.gui
+│   ├── gen_placeholders.py         marked placeholder art from docs/ASSETS.md
+│   ├── map_backup.py               timestamped backups of map files
+│   ├── map/                        map validators and editing helpers
+│   └── package.py                  clean release build
+└── backups/                        map backups (gitignored)
+```
+
+## 2. Naming conventions
+
+| Thing | Pattern | Example |
+|---|---|---|
+| Any new ID | `BUR_` prefix | `BUR_regency_council` |
+| Ideology | `BUR_<name>` | `BUR_agrarian` |
+| Sub-ideology | `BUR_<name>` | `BUR_left_agrarianism` |
+| Focus | `BUR_<tree>_<name>` | `BUR_reg_summon_the_gna` |
+| Focus tree | `BUR_<name>_tree` | `BUR_regency_tree` |
+| Event namespace | `BUR_<topic>` | `BUR_regency`, `BUR_assembly`, `BUR_archive`, `BUR_news` |
+| Event | `<namespace>.<n>` | `BUR_regency.12` |
+| Idea / national spirit | `BUR_<name>` | `BUR_rila_armistice_ceiling` |
+| Decision / category | `BUR_<name>` / `BUR_cat_<name>` | `BUR_bribe_deputies` / `BUR_cat_assembly` |
+| Scripted effect / trigger | `BUR_<verb>_<object>` / `BUR_is_<state>` | `BUR_rebuild_hemicycle` / `BUR_is_monarchy` |
+| Variable | `BUR_<area>_<name>` | `BUR_meter_army`, `BUR_seats_pladne` |
+| Flag | `BUR_<name>` | `BUR_boris_dead` |
+| Character | `BUR_<TAG>_<given>_<surname>` | `BUR_BUL_boyan_danailov` |
+| Archive document | `BUR_doc_<name>` | `BUR_doc_gate_log` |
+| GFX sprite | `GFX_BUR_<kind>_<name>` | `GFX_BUR_focus_crown_decree`, `GFX_BUR_event_vrana_night` |
+| Localisation file | `BUR_<topic>_l_english.yml` | `BUR_regency_l_english.yml` |
+| Script file we add | `BUR_<topic>.txt` | `BUR_parliament_effects.txt` |
+
+If the engine rejects uppercase in some token type, that type uses `bur_` and is listed here:
+
+| Token type | Exception | Reason |
+|---|---|---|
+| (none yet; checked in Phase 1) | | |
+
+## 3. File rules
+
+- Script files: UTF-8 (BOM handling confirmed against vanilla in Phase 1), tabs, braces on the same
+  line as the key, comments with `#`.
+- Localisation: UTF-8 **with BOM**, header `l_english:`, one space indentation before keys, version
+  number `:0`, one file per topic, no key defined twice anywhere.
+- One event namespace per event file; event IDs never reused, even after deletion.
+- Every file that overrides a vanilla file keeps the vanilla filename and is listed in §5.
+- No vanilla file is copied unless it is being overridden.
+
+## 4. `replace_path` register
+
+Each entry needs a reason. Candidates (confirmed or rejected in Phase 1 after reading vanilla):
+
+| Path | Reason | Status |
+|---|---|---|
+| `history/countries` | Every country gets a 1954 history file; vanilla 1936 files would leak | Candidate |
+| `history/states` | 1954 ownership for every state; new and re-cut states | Candidate |
+| `history/units` | 1954 orders of battle; vanilla 1936 OOBs reference vanilla templates | Candidate |
+| `common/national_focus` | Vanilla trees reference vanilla ideologies and 1936 events | Candidate |
+| `events` | Vanilla events reference vanilla ideologies, characters and 1936 situations | Candidate |
+| `common/decisions` (and categories) | Same reason | Candidate |
+| `common/characters` | Vanilla characters carry vanilla ideologies | Candidate |
+| `common/ai_strategy`, `common/ai_strategy_plans` | 1936 strategies | Candidate |
+| `common/bookmarks` | Only our bookmark should appear | Candidate |
+| `common/on_actions` | Vanilla on-actions fire 1936 events; must check for engine-required entries first | Candidate (careful) |
+| `common/scripted_effects`, `common/scripted_triggers` | Only if vanilla ones break with our ideologies | To evaluate |
+| `common/ideas` | Country-specific vanilla ideas; generic laws may be kept | To evaluate |
+
+## 5. Vanilla override register
+
+| File | Overrides | Reason | Phase |
+|---|---|---|---|
+| `common/ideologies/00_ideologies.txt` | Vanilla ideologies | The 14 ideologies | 1 |
+| (filled in as overrides are added) | | | |
