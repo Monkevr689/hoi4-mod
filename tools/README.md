@@ -9,6 +9,7 @@ everything from the repository root. None of these tools ever writes to the game
 | `gen_placeholders.py` | Creates marked placeholder art for every `needed` row in `docs/ASSETS.md` |
 | `map_backup.py` | Timestamped backups of `map/` and `history/states/`; run before every map edit |
 | `package.py` | Validates, then builds a clean release copy in `dist/` (folder, zip, launcher `.mod`) |
+| `gen_world.py` | Writes the 1954 world leaders, start-of-game politics and blocs from `docs/design/world_1954.md` |
 
 ## validate.py
 
@@ -60,7 +61,7 @@ per check, and the test fails if any is missed or anything unplanted is reported
 
 ```
 tools/
-├── validate.py, gen_placeholders.py, map_backup.py, package.py
+├── validate.py, gen_placeholders.py, map_backup.py, package.py, gen_world.py
 ├── validate_config.json   prefixes, ignored folders, derived sprite names, map limits, accepted issues
 ├── burlib/                script parser (pdx), localisation reader, project model, index, report,
 │                          image writers, asset register, world spec reader (worldspec)
@@ -68,3 +69,16 @@ tools/
 ├── mapcheck/              map data readers, BMP reader, map validators
 └── tests/                 unit tests and fixtures
 ```
+
+## gen_world.py
+
+```bash
+python3 tools/gen_world.py
+```
+
+Reads the country tables in `docs/design/world_1954.md` (after the validator's `world` check passes)
+and writes three files that are never edited by hand:
+`common/characters/BUR_world_leaders.txt`, `common/scripted_effects/BUR_world_generated_effects.txt`
+and `localisation/english/BUR_world_l_english.yml`. Bulgaria is skipped (written by hand). Every
+country block is guarded by `country_exists`. Rerun after every change to the spec;
+`python3 tools/gen_world.py --check` exits 1 if the generated files are out of date.

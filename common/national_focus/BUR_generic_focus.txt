@@ -1,0 +1,146 @@
+# Iron Rose: the default 1954 tree for every country without its own (alpha 0.1).
+# replace_path removes the vanilla 1936 trees (docs/FILE_STRUCTURE.md §4).
+focus_tree = {
+	id = BUR_generic_1954_tree
+	country = {
+		factor = 1
+	}
+	default = yes
+	continuous_focus_position = { x = 50 y = 1100 }
+
+	focus = {
+		id = BUR_gen_postwar_reconstruction
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = BUR_gen_industrial_investment
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 1
+		y = 1
+		cost = 10
+		prerequisite = { focus = BUR_gen_postwar_reconstruction }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { free_building_slots = { building = arms_factory size > 0 include_locked = yes } }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = BUR_gen_consumer_economy
+		icon = GFX_goal_generic_consumer_goods
+		x = 3
+		y = 1
+		cost = 10
+		prerequisite = { focus = BUR_gen_postwar_reconstruction }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = BUR_gen_infrastructure_programme
+		icon = GFX_goal_generic_trade
+		x = 2
+		y = 2
+		cost = 10
+		prerequisite = { focus = BUR_gen_industrial_investment focus = BUR_gen_consumer_economy }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = BUR_gen_research_institutes
+		icon = GFX_goal_generic_scientific_exchange
+		x = 2
+		y = 3
+		cost = 10
+		prerequisite = { focus = BUR_gen_infrastructure_programme }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = BUR_gen_research_institutes bonus = 1.0 uses = 2 category = industry }
+		}
+	}
+	focus = {
+		id = BUR_gen_the_modern_army
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 6
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			army_experience = 20
+			add_tech_bonus = { name = BUR_gen_the_modern_army bonus = 1.0 uses = 1 category = land_doctrine }
+		}
+	}
+	focus = {
+		id = BUR_gen_the_jet_age
+		icon = GFX_goal_generic_air_doctrine
+		x = 5
+		y = 1
+		cost = 10
+		prerequisite = { focus = BUR_gen_the_modern_army }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			air_experience = 20
+			add_tech_bonus = { name = BUR_gen_the_jet_age bonus = 1.0 uses = 1 category = air_doctrine }
+		}
+	}
+	focus = {
+		id = BUR_gen_the_postwar_navy
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		x = 7
+		y = 1
+		cost = 10
+		prerequisite = { focus = BUR_gen_the_modern_army }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 20
+			add_tech_bonus = { name = BUR_gen_the_postwar_navy bonus = 1.0 uses = 1 category = naval_doctrine }
+		}
+	}
+	focus = {
+		id = BUR_gen_political_consolidation
+		icon = GFX_goal_generic_political_pressure
+		x = 10
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = BUR_gen_civil_service_reform
+		icon = GFX_goal_generic_propaganda
+		x = 10
+		y = 1
+		cost = 10
+		prerequisite = { focus = BUR_gen_political_consolidation }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 75
+			add_war_support = 0.03
+		}
+	}
+}

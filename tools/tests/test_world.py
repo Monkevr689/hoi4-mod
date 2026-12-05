@@ -98,3 +98,25 @@ class WorldCheckTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GeneratorTests(unittest.TestCase):
+    def test_repository_files_are_up_to_date(self):
+        import gen_world
+        stale = gen_world.out_of_date(REPO, gen_world.build(REPO))
+        self.assertEqual(stale, [], "run python3 tools/gen_world.py")
+
+    def test_every_country_block_is_guarded_and_bulgaria_is_skipped(self):
+        import gen_world
+        files = gen_world.build(REPO)
+        effects = files[gen_world.EFFECTS]
+        self.assertNotIn("\t\tBUL = {", effects)
+        blocks = effects.count("set_country_flag = BUR_world_1954_set")
+        guards = effects.count("limit = { country_exists = ")
+        self.assertGreater(blocks, 0)
+        self.assertGreaterEqual(guards, blocks)
+
+    def test_names_outside_the_game_fonts_lose_their_diacritics(self):
+        import gen_world
+        self.assertEqual(gen_world.display("Hồ Chí Minh"), "Ho Chi Minh")
+        self.assertEqual(gen_world.display("Józef Cyrankiewicz"), "Józef Cyrankiewicz")

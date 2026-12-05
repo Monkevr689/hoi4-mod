@@ -1,0 +1,127 @@
+# Iron Rose: world setup at game start (alpha 0.1).
+#
+# The 1954 history files and state ownership need the installed game's files (milestone 1.1), so the
+# alpha starts from the vanilla map as it stands at the latest vanilla setup and corrects it here with
+# effects that need no state IDs: wars end, factions are dissolved, subjects are freed, and countries
+# that existed in 1954 are restored from their own cores. Everything is guarded by country_exists.
+# See docs/design/world_1954.md §2–3 for the target; the remaining gaps are listed in docs/PROGRESS.md.
+
+# Runs once, from on_startup (common/on_actions/BUR_on_actions.txt).
+BUR_on_startup = {
+	if = {
+		limit = { NOT = { has_global_flag = BUR_world_setup_done } }
+		set_global_flag = BUR_world_setup_done
+		BUR_setup_world_fixes = yes
+		BUR_setup_world_1954 = yes
+		BUR_setup_blocs_1954 = yes
+		BUR_setup_bulgaria = yes
+		BUR_setup_world_fallback = yes
+	}
+}
+
+BUR_setup_world_fixes = {
+	# 1. The world of 1954 is at peace in the engine (Indochina is scripted; world_1954.md §2).
+	every_country = {
+		limit = { has_war = yes }
+		every_country = {
+			limit = { has_war_with = PREV }
+			white_peace = PREV
+		}
+	}
+	# 2. Old factions are dissolved; NATO is created by BUR_setup_blocs_1954.
+	every_country = {
+		limit = { is_faction_leader = yes }
+		dismantle_faction = yes
+	}
+	every_country = {
+		limit = { is_in_faction = yes }
+		leave_faction = yes
+	}
+	# 3. No subjects at start (decision D-013: autonomy levels are DLC-dependent).
+	every_country = {
+		limit = { is_subject = yes }
+		OVERLORD = { end_puppet = PREV }
+	}
+	# 4. Central Europe: Austria and Czechoslovakia restored, Albania restored, Danzig to Poland.
+	if = {
+		limit = { country_exists = GER NOT = { country_exists = AUS } }
+		GER = { release = AUS }
+	}
+	if = {
+		limit = { country_exists = GER NOT = { country_exists = CZE } }
+		GER = { release = CZE }
+	}
+	if = {
+		limit = { country_exists = CZE country_exists = SLO }
+		CZE = { annex_country = { target = SLO transfer_troops = no } }
+	}
+	if = {
+		limit = { country_exists = CZE country_exists = HUN }
+		HUN = {
+			every_owned_state = {
+				limit = { is_core_of = CZE NOT = { is_core_of = HUN } }
+				CZE = { transfer_state = PREV }
+			}
+		}
+	}
+	if = {
+		limit = { country_exists = ITA NOT = { country_exists = ALB } }
+		ITA = { release = ALB }
+	}
+	if = {
+		limit = { country_exists = POL country_exists = DNZ }
+		POL = { annex_country = { target = DNZ transfer_troops = no } }
+	}
+	# 5. The Soviet Union absorbs the Baltic states and Tuva.
+	if = {
+		limit = { country_exists = SOV }
+		SOV = {
+			if = { limit = { country_exists = EST } annex_country = { target = EST transfer_troops = no } }
+			if = { limit = { country_exists = LAT } annex_country = { target = LAT transfer_troops = no } }
+			if = { limit = { country_exists = LIT } annex_country = { target = LIT transfer_troops = no } }
+			if = { limit = { country_exists = TAN } annex_country = { target = TAN transfer_troops = no } }
+		}
+	}
+	# 6. China: the People's Republic holds the mainland, Manchuria, Inner Mongolia, Xinjiang and Tibet.
+	#    (The Republic of China on Taiwan needs Taiwan's state ID: milestone 1.5.)
+	if = {
+		limit = { country_exists = PRC }
+		PRC = {
+			if = { limit = { country_exists = CHI } annex_country = { target = CHI transfer_troops = no } }
+			if = { limit = { country_exists = SHX } annex_country = { target = SHX transfer_troops = no } }
+			if = { limit = { country_exists = XSM } annex_country = { target = XSM transfer_troops = no } }
+			if = { limit = { country_exists = GXC } annex_country = { target = GXC transfer_troops = no } }
+			if = { limit = { country_exists = YUN } annex_country = { target = YUN transfer_troops = no } }
+			if = { limit = { country_exists = SIK } annex_country = { target = SIK transfer_troops = no } }
+			if = { limit = { country_exists = MAN } annex_country = { target = MAN transfer_troops = no } }
+			if = { limit = { country_exists = MEN } annex_country = { target = MEN transfer_troops = no } }
+			if = { limit = { country_exists = TIB } annex_country = { target = TIB transfer_troops = no } }
+		}
+	}
+	# 7. Asia and the Middle East: countries independent by 1954, released from their former rulers'
+	#    holdings where their cores exist.
+	if = { limit = { country_exists = JAP NOT = { country_exists = KOR } } JAP = { release = KOR } }
+	if = { limit = { country_exists = HOL NOT = { country_exists = INS } } HOL = { release = INS } }
+	if = { limit = { country_exists = ENG NOT = { country_exists = BRM } } ENG = { release = BRM } }
+	if = { limit = { country_exists = ENG NOT = { country_exists = JOR } } ENG = { release = JOR } }
+	if = { limit = { country_exists = ENG NOT = { country_exists = ISR } } ENG = { release = ISR } }
+	if = { limit = { country_exists = RAJ NOT = { country_exists = PAK } } RAJ = { release = PAK } }
+	if = { limit = { country_exists = FRA NOT = { country_exists = SYR } } FRA = { release = SYR } }
+	if = { limit = { country_exists = FRA NOT = { country_exists = LEB } } FRA = { release = LEB } }
+	if = { limit = { country_exists = FRA NOT = { country_exists = CAM } } FRA = { release = CAM } }
+	if = { limit = { country_exists = FRA NOT = { country_exists = LAO } } FRA = { release = LAO } }
+	if = { limit = { country_exists = FRA NOT = { country_exists = VIN } } FRA = { release = VIN } }
+	if = { limit = { country_exists = ITA NOT = { country_exists = ETH } } ITA = { release = ETH } }
+	if = { limit = { country_exists = ITA NOT = { country_exists = LBA } } ITA = { release = LBA } }
+}
+
+# Any country the spec does not cover (it should not exist in 1954, but the vanilla map may still hold
+# it) gets a neutral 1954 government so that no country keeps a legacy ideology.
+BUR_setup_world_fallback = {
+	every_country = {
+		limit = { NOT = { has_country_flag = BUR_world_1954_set } }
+		set_popularities = { BUR_natcon = 45 BUR_liberal = 20 BUR_junta = 15 BUR_marxist = 10 BUR_socdem = 10 }
+		set_politics = { ruling_party = BUR_natcon elections_allowed = no }
+		set_country_flag = BUR_world_1954_set
+	}
+}
