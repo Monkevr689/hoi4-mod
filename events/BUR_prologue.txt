@@ -1,0 +1,208 @@
+# Iron Rose: Prologue, the Tsar's last week (1-7 January 1954). docs/design/eras.md, Prologue.
+# The death cannot be prevented; the choices seed the regency (flags and meters read later).
+# Scheduled from BUR_setup_bulgaria; prologue.7 and prologue.9 are scheduled from the event before.
+add_namespace = BUR_prologue
+
+# 1 January: Vrana, New Year's Day.
+country_event = {
+	id = BUR_prologue.1
+	title = BUR_prologue.1.t
+	desc = BUR_prologue.1.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_prologue.1.a
+		ai_chance = { factor = 50 }
+		BUR_prestige_up_3 = yes
+		set_country_flag = BUR_boris_worked_alone
+	}
+	option = {
+		name = BUR_prologue.1.b
+		ai_chance = { factor = 50 }
+		add_political_power = 25
+		set_country_flag = BUR_nedev_summoned
+	}
+}
+
+# 2 January: the letter to the Chancery.
+country_event = {
+	id = BUR_prologue.2
+	title = BUR_prologue.2.t
+	desc = BUR_prologue.2.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_prologue.2.a
+		ai_chance = { factor = 50 }
+		set_country_flag = BUR_letter_copy_kept
+		custom_effect_tooltip = BUR_prologue.2.a.tt
+	}
+	option = {
+		name = BUR_prologue.2.b
+		ai_chance = { factor = 50 }
+		add_political_power = 15
+	}
+}
+
+# 3 January: four hours, heard from the guard room.
+country_event = {
+	id = BUR_prologue.3
+	title = BUR_prologue.3.t
+	desc = BUR_prologue.3.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_prologue.3.a
+		ai_chance = { factor = 50 }
+		set_country_flag = BUR_belchev_logged_argument
+		custom_effect_tooltip = BUR_prologue.3.a.tt
+	}
+	option = {
+		name = BUR_prologue.3.b
+		ai_chance = { factor = 50 }
+		BUR_army_up_3 = yes
+	}
+}
+
+# 4 January: whom the Tsar receives.
+country_event = {
+	id = BUR_prologue.4
+	title = BUR_prologue.4.t
+	desc = BUR_prologue.4.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_prologue.4.a
+		ai_chance = { factor = 25 }
+		set_country_flag = BUR_received_petkov
+		BUR_unrest_down_5 = yes
+		add_popularity = { ideology = BUR_agrarian popularity = 0.02 }
+	}
+	option = {
+		name = BUR_prologue.4.b
+		ai_chance = { factor = 25 }
+		set_country_flag = BUR_received_peshev
+		BUR_coalition_up_5 = yes
+	}
+	option = {
+		name = BUR_prologue.4.c
+		ai_chance = { factor = 25 }
+		set_country_flag = BUR_received_exarch
+		BUR_prestige_up_5 = yes
+	}
+	option = {
+		name = BUR_prologue.4.e
+		ai_chance = { factor = 25 }
+		set_country_flag = BUR_received_tarrant
+		BUR_west_up_5 = yes
+		custom_effect_tooltip = BUR_prologue.4.e.tt
+	}
+}
+
+# 5 January: Colonel Lomov's deadline.
+country_event = {
+	id = BUR_prologue.5
+	title = BUR_prologue.5.t
+	desc = BUR_prologue.5.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_prologue.5.a
+		ai_chance = { factor = 50 }
+		BUR_east_up_5 = yes
+		set_country_flag = BUR_lomov_promised_answer
+	}
+	option = {
+		name = BUR_prologue.5.b
+		ai_chance = { factor = 50 }
+		BUR_east_down_5 = yes
+		set_country_flag = BUR_lomov_warned
+		custom_effect_tooltip = BUR_prologue.5.b.tt
+	}
+}
+
+# 6 January: the envelope.
+country_event = {
+	id = BUR_prologue.6
+	title = BUR_prologue.6.t
+	desc = BUR_prologue.6.d
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { country_event = { id = BUR_prologue.7 hours = 6 } }
+	}
+	option = {
+		name = BUR_prologue.6.a
+		ai_chance = { factor = 50 }
+		set_country_flag = BUR_envelope_at_home
+		custom_effect_tooltip = BUR_prologue.6.a.tt
+	}
+	option = {
+		name = BUR_prologue.6.b
+		ai_chance = { factor = 50 }
+		set_country_flag = BUR_envelope_in_safe
+		custom_effect_tooltip = BUR_prologue.6.b.tt
+	}
+}
+
+# 6 January, evening: the General's question.
+country_event = {
+	id = BUR_prologue.7
+	title = BUR_prologue.7.t
+	desc = BUR_prologue.7.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_prologue.7.a
+		ai_chance = { factor = 50 }
+		set_country_flag = BUR_danailov_told
+		custom_effect_tooltip = BUR_prologue.7.a.tt
+	}
+	option = {
+		name = BUR_prologue.7.b
+		ai_chance = { factor = 50 }
+		BUR_army_up_5 = yes
+	}
+}
+
+# 7 January: Christmas.
+country_event = {
+	id = BUR_prologue.8
+	title = BUR_prologue.8.t
+	desc = BUR_prologue.8.d
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { country_event = { id = BUR_prologue.9 hours = 8 } }
+	}
+	option = {
+		name = BUR_prologue.8.a
+		ai_chance = { factor = 50 }
+		BUR_army_up_5 = yes
+	}
+	option = {
+		name = BUR_prologue.8.b
+		ai_chance = { factor = 50 }
+		BUR_prestige_up_5 = yes
+	}
+}
+
+# 7 January, 18:40: the evening treatment.
+country_event = {
+	id = BUR_prologue.9
+	title = BUR_prologue.9.t
+	desc = BUR_prologue.9.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_prologue.9.a
+		ai_chance = { factor = 50 }
+		set_country_flag = BUR_maid_talked
+		custom_effect_tooltip = BUR_prologue.9.a.tt
+	}
+	option = {
+		name = BUR_prologue.9.b
+		ai_chance = { factor = 50 }
+		set_country_flag = BUR_maid_silent
+	}
+}

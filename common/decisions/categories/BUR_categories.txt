@@ -1,0 +1,6 @@
+# Iron Rose: decision categories.
+BUR_cat_regency = {
+	icon = generic_political_actions
+	allowed = { original_tag = BUL }
+	priority = 100
+}

@@ -1,0 +1,205 @@
+# Iron Rose: the Bulgarian cast. Real people follow CLAUDE.md §4: public roles only, no invented
+# quotations (Boris III is the exception, decision D-014). Portraits: placeholders, docs/ASSETS.md.
+characters = {
+	BUR_BUL_boris_iii = {
+		name = BUR_BUL_boris_iii
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_boris_iii.dds"
+			}
+		}
+		country_leader = {
+			desc = BUR_BUL_boris_iii_desc
+			ideology = BUR_partyless_regime
+			traits = { BUR_the_tsar_who_stayed }
+			expire = "1990.1.1.1"
+			id = -1
+		}
+	}
+	BUR_BUL_prince_kiril = {
+		name = BUR_BUL_prince_kiril
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_prince_kiril.dds"
+			}
+		}
+		country_leader = {
+			desc = BUR_BUL_prince_kiril_desc
+			ideology = BUR_partyless_regime
+			traits = { BUR_dynastic_regent }
+			expire = "1990.1.1.1"
+			id = -1
+		}
+	}
+	BUR_BUL_mihail_gendov = {
+		name = BUR_BUL_mihail_gendov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_mihail_gendov.dds"
+			}
+		}
+		country_leader = {
+			desc = BUR_BUL_mihail_gendov_desc
+			ideology = BUR_tarnovo_constitutionalism
+			expire = "1990.1.1.1"
+			id = -1
+		}
+	}
+	BUR_BUL_emil_grancharov = {
+		name = BUR_BUL_emil_grancharov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_emil_grancharov.dds"
+			}
+		}
+		country_leader = {
+			desc = BUR_BUL_emil_grancharov_desc
+			ideology = BUR_classical_liberalism
+			expire = "1990.1.1.1"
+			id = -1
+		}
+	}
+	BUR_BUL_kosta_lulchev = {
+		name = BUR_BUL_kosta_lulchev
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_kosta_lulchev.dds"
+			}
+		}
+		country_leader = {
+			desc = BUR_BUL_kosta_lulchev_desc
+			ideology = BUR_reformist_socdem
+			expire = "1990.1.1.1"
+			id = -1
+		}
+	}
+	BUR_BUL_nikola_petkov = {
+		name = BUR_BUL_nikola_petkov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_nikola_petkov.dds"
+			}
+		}
+		country_leader = {
+			desc = BUR_BUL_nikola_petkov_desc
+			ideology = BUR_left_agrarianism
+			expire = "1990.1.1.1"
+			id = -1
+		}
+	}
+	BUR_BUL_pancho_grozdanov = {
+		name = BUR_BUL_pancho_grozdanov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_pancho_grozdanov.dds"
+			}
+		}
+		country_leader = {
+			desc = BUR_BUL_pancho_grozdanov_desc
+			ideology = BUR_vanguardism
+			expire = "1990.1.1.1"
+			id = -1
+		}
+	}
+	BUR_BUL_traicho_kostov = {
+		name = BUR_BUL_traicho_kostov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_traicho_kostov.dds"
+			}
+		}
+		country_leader = {
+			desc = BUR_BUL_traicho_kostov_desc
+			ideology = BUR_independent_socialism
+			traits = { BUR_prisoner_of_sliven }
+			expire = "1990.1.1.1"
+			id = -1
+		}
+	}
+	BUR_BUL_stanka_doseva = {
+		name = BUR_BUL_stanka_doseva
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_stanka_doseva.dds"
+			}
+		}
+		country_leader = {
+			desc = BUR_BUL_stanka_doseva_desc
+			ideology = BUR_anarcho_syndicalism
+			traits = { BUR_banned_movement }
+			expire = "1990.1.1.1"
+			id = -1
+		}
+	}
+	BUR_BUL_teodor_zahariev = {
+		name = BUR_BUL_teodor_zahariev
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_teodor_zahariev.dds"
+			}
+		}
+		country_leader = {
+			desc = BUR_BUL_teodor_zahariev_desc
+			ideology = BUR_orthodox_democracy
+			expire = "1990.1.1.1"
+			id = -1
+		}
+	}
+	BUR_BUL_hristo_vazharov = {
+		name = BUR_BUL_hristo_vazharov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_hristo_vazharov.dds"
+			}
+		}
+		country_leader = {
+			desc = BUR_BUL_hristo_vazharov_desc
+			ideology = BUR_revisionism
+			expire = "1990.1.1.1"
+			id = -1
+		}
+	}
+	BUR_BUL_ognyan_vulchev = {
+		name = BUR_BUL_ognyan_vulchev
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_ognyan_vulchev.dds"
+			}
+		}
+		country_leader = {
+			desc = BUR_BUL_ognyan_vulchev_desc
+			ideology = BUR_legionarism
+			traits = { BUR_banned_movement }
+			expire = "1990.1.1.1"
+			id = -1
+		}
+	}
+	BUR_BUL_kalin_nedev = {
+		name = BUR_BUL_kalin_nedev
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_kalin_nedev.dds"
+			}
+		}
+		country_leader = {
+			desc = BUR_BUL_kalin_nedev_desc
+			ideology = BUR_planning_technocracy
+			expire = "1990.1.1.1"
+			id = -1
+		}
+	}
+	BUR_BUL_kosta_pandev = {
+		name = BUR_BUL_kosta_pandev
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_kosta_pandev.dds"
+			}
+		}
+		country_leader = {
+			desc = BUR_BUL_kosta_pandev_desc
+			ideology = BUR_socialist_federalism
+			expire = "1990.1.1.1"
+			id = -1
+		}
+	}
+}

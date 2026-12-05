@@ -40,4 +40,38 @@ as `W × H`, put the path in backticks, and use only the three status values.
 
 | Asset | Kind | Size | Path | Status | Phase | Notes |
 |---|---|---|---|---|---|---|
-| (none yet) | | | | | | |
+| BUR_rila_armistice | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_rila_armistice.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_iron_rose | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_iron_rose.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_two_fronts_scars | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_two_fronts_scars.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_varna_lease | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_varna_lease.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_the_tsars_last_week | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_the_tsars_last_week.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_regency_council | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_regency_council.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_young_tsar | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_young_tsar.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_national_mourning | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_national_mourning.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_testament_regency | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_testament_regency.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_assembly_regency | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_assembly_regency.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_interim_regency | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_interim_regency.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_press_law | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_press_law.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_defence_of_the_realm | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_defence_of_the_realm.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_spirit_unrest | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_unrest.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_spirit_army_restless | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_army_restless.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_spirit_coalition_fragile | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_coalition_fragile.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_spirit_crown_respected | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_crown_respected.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_spirit_moscows_shadow | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_moscows_shadow.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_spirit_western_lifeline | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_western_lifeline.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_soviet_satellite | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_soviet_satellite.dds` | placeholder | 1 | Alpha 0.1 |
+| Mod thumbnail | Launcher thumbnail | 512 × 512 | `thumbnail.png` | placeholder | 1 | Shown in the launcher |
+| BUR_BUL_boris_iii | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_boris_iii.dds` | placeholder | 2 | Alpha 0.1 placeholder |
+| BUR_BUL_prince_kiril | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_prince_kiril.dds` | placeholder | 2 | Alpha 0.1 placeholder |
+| BUR_BUL_mihail_gendov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_mihail_gendov.dds` | placeholder | 2 | Alpha 0.1 placeholder |
+| BUR_BUL_emil_grancharov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_emil_grancharov.dds` | placeholder | 2 | Alpha 0.1 placeholder |
+| BUR_BUL_kosta_lulchev | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_kosta_lulchev.dds` | placeholder | 2 | Alpha 0.1 placeholder |
+| BUR_BUL_nikola_petkov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_nikola_petkov.dds` | placeholder | 2 | Alpha 0.1 placeholder |
+| BUR_BUL_pancho_grozdanov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_pancho_grozdanov.dds` | placeholder | 2 | Alpha 0.1 placeholder |
+| BUR_BUL_traicho_kostov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_traicho_kostov.dds` | placeholder | 2 | Alpha 0.1 placeholder |
+| BUR_BUL_stanka_doseva | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_stanka_doseva.dds` | placeholder | 2 | Alpha 0.1 placeholder |
+| BUR_BUL_teodor_zahariev | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_teodor_zahariev.dds` | placeholder | 2 | Alpha 0.1 placeholder |
+| BUR_BUL_hristo_vazharov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_hristo_vazharov.dds` | placeholder | 2 | Alpha 0.1 placeholder |
+| BUR_BUL_ognyan_vulchev | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_ognyan_vulchev.dds` | placeholder | 2 | Alpha 0.1 placeholder |
+| BUR_BUL_kalin_nedev | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_kalin_nedev.dds` | placeholder | 2 | Alpha 0.1 placeholder |
+| BUR_BUL_kosta_pandev | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_kosta_pandev.dds` | placeholder | 2 | Alpha 0.1 placeholder |

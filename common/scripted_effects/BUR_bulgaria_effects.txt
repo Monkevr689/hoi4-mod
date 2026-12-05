@@ -1,0 +1,139 @@
+# Iron Rose: Bulgaria on 1 January 1954 (docs/design/parliament.md §3.3 and §10, docs/lore/).
+
+BUR_setup_bulgaria = {
+	BUL = {
+		# The cast: the Tsar, the regent-to-be and the leader of every legal (and two illegal) currents.
+		recruit_character = BUR_BUL_boris_iii
+		recruit_character = BUR_BUL_prince_kiril
+		recruit_character = BUR_BUL_mihail_gendov
+		recruit_character = BUR_BUL_emil_grancharov
+		recruit_character = BUR_BUL_kosta_lulchev
+		recruit_character = BUR_BUL_nikola_petkov
+		recruit_character = BUR_BUL_pancho_grozdanov
+		recruit_character = BUR_BUL_traicho_kostov
+		recruit_character = BUR_BUL_stanka_doseva
+		recruit_character = BUR_BUL_teodor_zahariev
+		recruit_character = BUR_BUL_hristo_vazharov
+		recruit_character = BUR_BUL_ognyan_vulchev
+		recruit_character = BUR_BUL_kalin_nedev
+		recruit_character = BUR_BUL_kosta_pandev
+
+		set_popularities = {
+			BUR_agrarian = 29
+			BUR_royalist = 12
+			BUR_constitutionalist = 11
+			BUR_liberal = 10
+			BUR_socdem = 9
+			BUR_natcon = 8
+			BUR_marxist = 7
+			BUR_chrdem = 4
+			BUR_natcom = 3
+			BUR_technocrat = 2
+			BUR_federalist = 2
+			BUR_libsoc = 1
+			BUR_fascist = 1
+			BUR_junta = 1
+		}
+		# Engine elections stay off: the Assembly is elected by our own system (Phase 2).
+		set_politics = { ruling_party = BUR_royalist elections_allowed = no }
+		promote_character = BUR_BUL_boris_iii
+
+		add_ideas = {
+			BUR_rila_armistice
+			BUR_iron_rose
+			BUR_two_fronts_scars
+			BUR_varna_lease
+			BUR_the_tsars_last_week
+		}
+
+		# The six national meters (0-100).
+		set_variable = { BUR_meter_coalition = 45 }
+		set_variable = { BUR_meter_army = 60 }
+		set_variable = { BUR_meter_prestige = 65 }
+		set_variable = { BUR_meter_east = 35 }
+		set_variable = { BUR_meter_west = 35 }
+		set_variable = { BUR_meter_unrest = 30 }
+		# How much of the truth about the Tsar's death the state knows (docs/lore/secrets.md, the ladder).
+		set_variable = { BUR_investigation_rung = 0 }
+
+		# The National Assembly elected on 12 October 1952 (240 seats; 121 is a majority).
+		set_variable = { BUR_seats_pladne = 44 }
+		set_variable = { BUR_seats_vrabcha = 34 }
+		set_variable = { BUR_seats_crown = 28 }
+		set_variable = { BUR_seats_democrats = 26 }
+		set_variable = { BUR_seats_tarnovo = 24 }
+		set_variable = { BUR_seats_socdem = 22 }
+		set_variable = { BUR_seats_natunion = 20 }
+		set_variable = { BUR_seats_ulf = 18 }
+		set_variable = { BUR_seats_cdu = 10 }
+		set_variable = { BUR_seats_zveno = 6 }
+		set_variable = { BUR_seats_balkan = 4 }
+		set_variable = { BUR_seats_rights = 4 }
+		# The Government of National Concord: Crown Bloc, Vrabcha, Democrats, Tarnovo, CDU.
+		set_variable = { BUR_seats_government = 122 }
+
+		set_country_flag = BUR_world_1954_set
+
+		# The Tsar's last week (events/BUR_prologue.txt), then the succession (events/BUR_succession.txt).
+		country_event = { id = BUR_prologue.1 }
+		country_event = { id = BUR_prologue.2 days = 1 }
+		country_event = { id = BUR_prologue.3 days = 2 }
+		country_event = { id = BUR_prologue.4 days = 3 }
+		country_event = { id = BUR_prologue.5 days = 4 }
+		country_event = { id = BUR_prologue.6 days = 5 }
+		country_event = { id = BUR_prologue.8 days = 6 }
+		country_event = { id = BUR_succession.1 days = 7 }
+	}
+}
+
+# Called every month (common/on_actions/BUR_on_actions.txt): the meters bite when they reach the edges.
+BUR_update_meter_spirits = {
+	if = {
+		limit = { check_variable = { BUR_meter_unrest > 59 } NOT = { has_idea = BUR_spirit_unrest } }
+		add_ideas = BUR_spirit_unrest
+	}
+	else_if = {
+		limit = { check_variable = { BUR_meter_unrest < 50 } has_idea = BUR_spirit_unrest }
+		remove_ideas = BUR_spirit_unrest
+	}
+	if = {
+		limit = { check_variable = { BUR_meter_army < 36 } NOT = { has_idea = BUR_spirit_army_restless } }
+		add_ideas = BUR_spirit_army_restless
+	}
+	else_if = {
+		limit = { check_variable = { BUR_meter_army > 45 } has_idea = BUR_spirit_army_restless }
+		remove_ideas = BUR_spirit_army_restless
+	}
+	if = {
+		limit = { check_variable = { BUR_meter_coalition < 31 } NOT = { has_idea = BUR_spirit_coalition_fragile } }
+		add_ideas = BUR_spirit_coalition_fragile
+	}
+	else_if = {
+		limit = { check_variable = { BUR_meter_coalition > 40 } has_idea = BUR_spirit_coalition_fragile }
+		remove_ideas = BUR_spirit_coalition_fragile
+	}
+	if = {
+		limit = { check_variable = { BUR_meter_prestige > 74 } NOT = { has_idea = BUR_spirit_crown_respected } }
+		add_ideas = BUR_spirit_crown_respected
+	}
+	else_if = {
+		limit = { check_variable = { BUR_meter_prestige < 65 } has_idea = BUR_spirit_crown_respected }
+		remove_ideas = BUR_spirit_crown_respected
+	}
+	if = {
+		limit = { check_variable = { BUR_meter_east > 69 } NOT = { has_idea = BUR_spirit_moscows_shadow } }
+		add_ideas = BUR_spirit_moscows_shadow
+	}
+	else_if = {
+		limit = { check_variable = { BUR_meter_east < 60 } has_idea = BUR_spirit_moscows_shadow }
+		remove_ideas = BUR_spirit_moscows_shadow
+	}
+	if = {
+		limit = { check_variable = { BUR_meter_west > 69 } NOT = { has_idea = BUR_spirit_western_lifeline } }
+		add_ideas = BUR_spirit_western_lifeline
+	}
+	else_if = {
+		limit = { check_variable = { BUR_meter_west < 60 } has_idea = BUR_spirit_western_lifeline }
+		remove_ideas = BUR_spirit_western_lifeline
+	}
+}

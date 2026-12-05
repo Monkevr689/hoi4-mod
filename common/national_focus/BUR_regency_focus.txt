@@ -1,0 +1,478 @@
+# Iron Rose: the Regency focus tree, first slice (alpha 0.1). Seven branches as in
+# docs/design/eras.md (The Regency focus tree); the full tree (110-130 focuses) is Phase 3.
+# Root focuses open when the Tsar is dead; the Truth branch opens with the investigation.
+focus_tree = {
+	id = BUR_regency_tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = BUL
+		}
+	}
+	default = no
+	continuous_focus_position = { x = 50 y = 1100 }
+
+	focus = {
+		id = BUR_reg_regency_council_sits
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 0
+		cost = 5
+		available = { has_country_flag = BUR_boris_dead }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 50
+			BUR_prestige_up_5 = yes
+		}
+	}
+	focus = {
+		id = BUR_reg_tutors_for_the_tsar
+		icon = GFX_goal_generic_scientific_exchange
+		x = 1
+		y = 1
+		cost = 5
+		prerequisite = { focus = BUR_reg_regency_council_sits }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			BUR_prestige_up_3 = yes
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = BUR_reg_lessons_in_law
+		icon = GFX_goal_support_democracy
+		x = 0
+		y = 2
+		cost = 7
+		prerequisite = { focus = BUR_reg_tutors_for_the_tsar }
+		mutually_exclusive = { focus = BUR_reg_a_term_at_the_academy }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_country_flag = BUR_simeon_constitutionalist
+			BUR_prestige_up_3 = yes
+			add_popularity = { ideology = BUR_constitutionalist popularity = 0.03 }
+		}
+	}
+	focus = {
+		id = BUR_reg_a_term_at_the_academy
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 2
+		cost = 7
+		prerequisite = { focus = BUR_reg_tutors_for_the_tsar }
+		mutually_exclusive = { focus = BUR_reg_lessons_in_law }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_country_flag = BUR_simeon_soldiers_tsar
+			BUR_army_up_5 = yes
+			add_war_support = 0.03
+		}
+	}
+	focus = {
+		id = BUR_reg_the_queens_signature
+		icon = GFX_goal_generic_dangerous_deal
+		x = 1
+		y = 3
+		cost = 7
+		prerequisite = { focus = BUR_reg_lessons_in_law focus = BUR_reg_a_term_at_the_academy }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_country_flag = BUR_fund_second_signature
+			add_political_power = 100
+			BUR_coalition_down_3 = yes
+		}
+	}
+	focus = {
+		id = BUR_reg_the_oath_question
+		icon = GFX_goal_generic_propaganda
+		x = 1
+		y = 4
+		cost = 10
+		prerequisite = { focus = BUR_reg_the_queens_signature }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_country_flag = BUR_oath_question_open
+			add_stability = 0.03
+			BUR_prestige_up_5 = yes
+		}
+	}
+	focus = {
+		id = BUR_reg_count_the_votes
+		icon = GFX_goal_generic_political_pressure
+		x = 5
+		y = 0
+		cost = 5
+		available = { has_country_flag = BUR_boris_dead }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 25
+			BUR_coalition_up_5 = yes
+		}
+	}
+	focus = {
+		id = BUR_reg_hold_the_concord
+		icon = GFX_goal_support_democracy
+		x = 4
+		y = 1
+		cost = 7
+		prerequisite = { focus = BUR_reg_count_the_votes }
+		mutually_exclusive = { focus = BUR_reg_bring_pladne_in }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_country_flag = BUR_concord_held
+			BUR_coalition_up_10 = yes
+			add_popularity = { ideology = BUR_royalist popularity = 0.02 }
+		}
+	}
+	focus = {
+		id = BUR_reg_bring_pladne_in
+		icon = GFX_goal_generic_consumer_goods
+		x = 6
+		y = 1
+		cost = 7
+		prerequisite = { focus = BUR_reg_count_the_votes }
+		mutually_exclusive = { focus = BUR_reg_hold_the_concord }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_country_flag = BUR_pladne_talks
+			BUR_unrest_down_5 = yes
+			BUR_prestige_down_3 = yes
+			add_popularity = { ideology = BUR_agrarian popularity = 0.03 }
+		}
+	}
+	focus = {
+		id = BUR_reg_the_budget_of_1954
+		icon = GFX_goal_generic_production
+		x = 5
+		y = 2
+		cost = 7
+		prerequisite = { focus = BUR_reg_hold_the_concord focus = BUR_reg_bring_pladne_in }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.03
+			BUR_coalition_up_5 = yes
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = BUR_reg_the_electoral_law
+		icon = GFX_goal_support_democracy
+		x = 5
+		y = 3
+		cost = 10
+		prerequisite = { focus = BUR_reg_the_budget_of_1954 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_country_flag = BUR_electoral_law_debated
+			BUR_west_up_5 = yes
+			add_popularity = { ideology = BUR_liberal popularity = 0.02 }
+			add_popularity = { ideology = BUR_socdem popularity = 0.02 }
+		}
+	}
+	focus = {
+		id = BUR_reg_within_the_ceiling
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 9
+		y = 0
+		cost = 5
+		available = { has_country_flag = BUR_boris_dead }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			army_experience = 15
+			BUR_army_up_5 = yes
+		}
+	}
+	focus = {
+		id = BUR_reg_mountain_doctrine
+		icon = GFX_goal_generic_defence
+		x = 8
+		y = 1
+		cost = 10
+		prerequisite = { focus = BUR_reg_within_the_ceiling }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = BUR_reg_mountain_doctrine bonus = 1.0 uses = 1 category = land_doctrine }
+			BUR_army_up_3 = yes
+		}
+	}
+	focus = {
+		id = BUR_reg_the_mountain_caches
+		icon = GFX_goal_generic_small_arms
+		x = 10
+		y = 1
+		cost = 7
+		prerequisite = { focus = BUR_reg_within_the_ceiling }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_country_flag = BUR_caches_inspected
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 }
+			BUR_army_down_5 = yes
+		}
+	}
+	focus = {
+		id = BUR_reg_watch_the_league
+		icon = GFX_goal_generic_special_forces
+		x = 9
+		y = 2
+		cost = 7
+		prerequisite = { focus = BUR_reg_mountain_doctrine focus = BUR_reg_the_mountain_caches }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_country_flag = BUR_league_watched
+			add_stability = 0.02
+			BUR_army_down_3 = yes
+		}
+	}
+	focus = {
+		id = BUR_reg_the_directorate
+		icon = GFX_goal_generic_political_pressure
+		x = 13
+		y = 0
+		cost = 5
+		available = { has_country_flag = BUR_boris_dead }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 25
+			set_country_flag = BUR_directorate_reviewed
+		}
+	}
+	focus = {
+		id = BUR_reg_a_measure_of_amnesty
+		icon = GFX_goal_support_democracy
+		x = 12
+		y = 1
+		cost = 7
+		prerequisite = { focus = BUR_reg_the_directorate }
+		mutually_exclusive = { focus = BUR_reg_defence_of_the_realm }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			BUR_unrest_down_5 = yes
+			BUR_west_up_3 = yes
+			add_popularity = { ideology = BUR_natcom popularity = 0.01 }
+			add_popularity = { ideology = BUR_socdem popularity = 0.01 }
+		}
+	}
+	focus = {
+		id = BUR_reg_defence_of_the_realm
+		icon = GFX_goal_generic_fortify_city
+		x = 14
+		y = 1
+		cost = 7
+		prerequisite = { focus = BUR_reg_the_directorate }
+		mutually_exclusive = { focus = BUR_reg_a_measure_of_amnesty }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_ideas = BUR_defence_of_the_realm
+			BUR_unrest_up_5 = yes
+			BUR_west_down_5 = yes
+		}
+	}
+	focus = {
+		id = BUR_reg_the_second_bureau
+		icon = GFX_goal_generic_special_forces
+		x = 13
+		y = 2
+		cost = 7
+		prerequisite = { focus = BUR_reg_a_measure_of_amnesty focus = BUR_reg_defence_of_the_realm }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_country_flag = BUR_second_bureau_tasked
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = BUR_reg_the_treasury_ledger
+		icon = GFX_goal_generic_production
+		x = 17
+		y = 0
+		cost = 5
+		available = { has_country_flag = BUR_boris_dead }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 25
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = BUR_reg_rebuild_pernik
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 16
+		y = 1
+		cost = 10
+		prerequisite = { focus = BUR_reg_the_treasury_ledger }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			BUR_unrest_down_3 = yes
+		}
+	}
+	focus = {
+		id = BUR_reg_the_kazanlak_arsenal
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 18
+		y = 1
+		cost = 10
+		prerequisite = { focus = BUR_reg_the_treasury_ledger }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { free_building_slots = { building = arms_factory size > 0 include_locked = yes } }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			BUR_army_up_3 = yes
+		}
+	}
+	focus = {
+		id = BUR_reg_the_four_roads
+		icon = GFX_goal_generic_trade
+		x = 17
+		y = 2
+		cost = 10
+		prerequisite = { focus = BUR_reg_rebuild_pernik focus = BUR_reg_the_kazanlak_arsenal }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+			BUR_west_up_3 = yes
+			BUR_east_up_3 = yes
+		}
+	}
+	focus = {
+		id = BUR_reg_harvest_policy
+		icon = GFX_goal_generic_consumer_goods
+		x = 17
+		y = 3
+		cost = 7
+		prerequisite = { focus = BUR_reg_the_four_roads }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			BUR_unrest_down_5 = yes
+			add_popularity = { ideology = BUR_agrarian popularity = 0.02 }
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = BUR_reg_the_commissions_good_graces
+		icon = GFX_goal_generic_neutrality_focus
+		x = 21
+		y = 0
+		cost = 5
+		available = { has_country_flag = BUR_boris_dead }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 25
+			BUR_east_up_3 = yes
+			BUR_west_up_3 = yes
+		}
+	}
+	focus = {
+		id = BUR_reg_an_answer_for_moscow
+		icon = GFX_goal_generic_forceful_treaty
+		x = 20
+		y = 1
+		cost = 7
+		prerequisite = { focus = BUR_reg_the_commissions_good_graces }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			BUR_east_up_10 = yes
+			BUR_west_down_5 = yes
+			set_country_flag = BUR_moscow_answered
+		}
+	}
+	focus = {
+		id = BUR_reg_an_answer_for_london
+		icon = GFX_goal_generic_forceful_treaty
+		x = 22
+		y = 1
+		cost = 7
+		prerequisite = { focus = BUR_reg_the_commissions_good_graces }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			BUR_west_up_10 = yes
+			BUR_east_down_5 = yes
+			set_country_flag = BUR_london_answered
+		}
+	}
+	focus = {
+		id = BUR_reg_a_window_to_belgrade
+		icon = GFX_goal_generic_trade
+		x = 20
+		y = 2
+		cost = 7
+		prerequisite = { focus = BUR_reg_an_answer_for_moscow focus = BUR_reg_an_answer_for_london }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { country_exists = YUG }
+				add_opinion_modifier = { target = YUG modifier = BUR_balkan_thaw }
+				YUG = { add_opinion_modifier = { target = BUL modifier = BUR_balkan_thaw } }
+			}
+			add_popularity = { ideology = BUR_federalist popularity = 0.02 }
+		}
+	}
+	focus = {
+		id = BUR_reg_the_consul_in_plovdiv
+		icon = GFX_goal_generic_trade
+		x = 22
+		y = 2
+		cost = 7
+		prerequisite = { focus = BUR_reg_an_answer_for_moscow focus = BUR_reg_an_answer_for_london }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { country_exists = TUR }
+				add_opinion_modifier = { target = TUR modifier = BUR_consular_understanding }
+				TUR = { add_opinion_modifier = { target = BUL modifier = BUR_consular_understanding } }
+			}
+			BUR_unrest_down_3 = yes
+		}
+	}
+	focus = {
+		id = BUR_reg_questions_at_vrana
+		icon = GFX_goal_generic_dangerous_deal
+		x = 25
+		y = 0
+		cost = 5
+		available = { check_variable = { BUR_investigation_rung > 0 } }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			country_event = { id = BUR_truth.1 }
+		}
+	}
+	focus = {
+		id = BUR_reg_the_gate_log
+		icon = GFX_goal_generic_dangerous_deal
+		x = 25
+		y = 1
+		cost = 7
+		prerequisite = { focus = BUR_reg_questions_at_vrana }
+		available = { check_variable = { BUR_investigation_rung > 1 } }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			country_event = { id = BUR_truth.2 }
+		}
+	}
+	focus = {
+		id = BUR_reg_keep_the_file_open
+		icon = GFX_goal_generic_political_pressure
+		x = 25
+		y = 2
+		cost = 7
+		prerequisite = { focus = BUR_reg_the_gate_log }
+		available = { check_variable = { BUR_investigation_rung > 2 } }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_country_flag = BUR_file_open
+			add_political_power = 50
+			custom_effect_tooltip = BUR_reg_truth_continues_tt
+		}
+	}
+}
