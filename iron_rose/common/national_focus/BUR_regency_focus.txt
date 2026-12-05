@@ -15,7 +15,7 @@ focus_tree = {
 
 	focus = {
 		id = BUR_reg_regency_council_sits
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_BUR_focus_reg_regency_council_sits
 		x = 1
 		y = 0
 		cost = 5
@@ -28,7 +28,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_tutors_for_the_tsar
-		icon = GFX_goal_generic_scientific_exchange
+		icon = GFX_BUR_focus_reg_tutors_for_the_tsar
 		x = 1
 		y = 1
 		cost = 5
@@ -41,7 +41,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_lessons_in_law
-		icon = GFX_goal_support_democracy
+		icon = GFX_BUR_focus_reg_lessons_in_law
 		x = 0
 		y = 2
 		cost = 7
@@ -56,7 +56,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_a_term_at_the_academy
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_BUR_focus_reg_a_term_at_the_academy
 		x = 2
 		y = 2
 		cost = 7
@@ -71,7 +71,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_the_queens_signature
-		icon = GFX_goal_generic_dangerous_deal
+		icon = GFX_BUR_focus_reg_the_queens_signature
 		x = 1
 		y = 3
 		cost = 7
@@ -85,7 +85,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_the_oath_question
-		icon = GFX_goal_generic_propaganda
+		icon = GFX_BUR_focus_reg_the_oath_question
 		x = 1
 		y = 4
 		cost = 10
@@ -99,7 +99,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_count_the_votes
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_BUR_focus_reg_count_the_votes
 		x = 5
 		y = 0
 		cost = 5
@@ -112,7 +112,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_hold_the_concord
-		icon = GFX_goal_support_democracy
+		icon = GFX_BUR_focus_reg_hold_the_concord
 		x = 4
 		y = 1
 		cost = 7
@@ -127,7 +127,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_bring_pladne_in
-		icon = GFX_goal_generic_consumer_goods
+		icon = GFX_BUR_focus_reg_bring_pladne_in
 		x = 6
 		y = 1
 		cost = 7
@@ -143,7 +143,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_the_budget_of_1954
-		icon = GFX_goal_generic_production
+		icon = GFX_BUR_focus_reg_the_budget_of_1954
 		x = 5
 		y = 2
 		cost = 7
@@ -157,7 +157,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_the_electoral_law
-		icon = GFX_goal_support_democracy
+		icon = GFX_BUR_focus_reg_the_electoral_law
 		x = 5
 		y = 3
 		cost = 10
@@ -172,7 +172,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_within_the_ceiling
-		icon = GFX_goal_generic_allies_build_infantry
+		icon = GFX_BUR_focus_reg_within_the_ceiling
 		x = 9
 		y = 0
 		cost = 5
@@ -185,7 +185,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_mountain_doctrine
-		icon = GFX_goal_generic_defence
+		icon = GFX_BUR_focus_reg_mountain_doctrine
 		x = 8
 		y = 1
 		cost = 10
@@ -198,7 +198,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_the_mountain_caches
-		icon = GFX_goal_generic_small_arms
+		icon = GFX_BUR_focus_reg_the_mountain_caches
 		x = 10
 		y = 1
 		cost = 7
@@ -212,7 +212,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_watch_the_league
-		icon = GFX_goal_generic_special_forces
+		icon = GFX_BUR_focus_reg_watch_the_league
 		x = 9
 		y = 2
 		cost = 7
@@ -226,7 +226,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_the_directorate
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_BUR_focus_reg_the_directorate
 		x = 13
 		y = 0
 		cost = 5
@@ -239,7 +239,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_a_measure_of_amnesty
-		icon = GFX_goal_support_democracy
+		icon = GFX_BUR_focus_reg_a_measure_of_amnesty
 		x = 12
 		y = 1
 		cost = 7
@@ -255,7 +255,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_defence_of_the_realm
-		icon = GFX_goal_generic_fortify_city
+		icon = GFX_BUR_focus_reg_defence_of_the_realm
 		x = 14
 		y = 1
 		cost = 7
@@ -270,7 +270,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_the_second_bureau
-		icon = GFX_goal_generic_special_forces
+		icon = GFX_BUR_focus_reg_the_second_bureau
 		x = 13
 		y = 2
 		cost = 7
@@ -283,7 +283,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_the_treasury_ledger
-		icon = GFX_goal_generic_production
+		icon = GFX_BUR_focus_reg_the_treasury_ledger
 		x = 17
 		y = 0
 		cost = 5
@@ -296,7 +296,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_rebuild_pernik
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_BUR_focus_reg_rebuild_pernik
 		x = 16
 		y = 1
 		cost = 10
@@ -313,7 +313,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_the_kazanlak_arsenal
-		icon = GFX_goal_generic_construct_mil_factory
+		icon = GFX_BUR_focus_reg_the_kazanlak_arsenal
 		x = 18
 		y = 1
 		cost = 10
@@ -330,7 +330,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_the_four_roads
-		icon = GFX_goal_generic_trade
+		icon = GFX_BUR_focus_reg_the_four_roads
 		x = 17
 		y = 2
 		cost = 10
@@ -349,7 +349,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_harvest_policy
-		icon = GFX_goal_generic_consumer_goods
+		icon = GFX_BUR_focus_reg_harvest_policy
 		x = 17
 		y = 3
 		cost = 7
@@ -363,7 +363,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_the_commissions_good_graces
-		icon = GFX_goal_generic_neutrality_focus
+		icon = GFX_BUR_focus_reg_the_commissions_good_graces
 		x = 21
 		y = 0
 		cost = 5
@@ -377,7 +377,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_an_answer_for_moscow
-		icon = GFX_goal_generic_forceful_treaty
+		icon = GFX_BUR_focus_reg_an_answer_for_moscow
 		x = 20
 		y = 1
 		cost = 7
@@ -391,7 +391,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_an_answer_for_london
-		icon = GFX_goal_generic_forceful_treaty
+		icon = GFX_BUR_focus_reg_an_answer_for_london
 		x = 22
 		y = 1
 		cost = 7
@@ -405,7 +405,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_a_window_to_belgrade
-		icon = GFX_goal_generic_trade
+		icon = GFX_BUR_focus_reg_a_window_to_belgrade
 		x = 20
 		y = 2
 		cost = 7
@@ -421,7 +421,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_the_consul_in_plovdiv
-		icon = GFX_goal_generic_trade
+		icon = GFX_BUR_focus_reg_the_consul_in_plovdiv
 		x = 22
 		y = 2
 		cost = 7
@@ -437,7 +437,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_questions_at_vrana
-		icon = GFX_goal_generic_dangerous_deal
+		icon = GFX_BUR_focus_reg_questions_at_vrana
 		x = 25
 		y = 0
 		cost = 5
@@ -449,7 +449,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_the_gate_log
-		icon = GFX_goal_generic_dangerous_deal
+		icon = GFX_BUR_focus_reg_the_gate_log
 		x = 25
 		y = 1
 		cost = 7
@@ -462,7 +462,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BUR_reg_keep_the_file_open
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_BUR_focus_reg_keep_the_file_open
 		x = 25
 		y = 2
 		cost = 7
