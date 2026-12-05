@@ -41,52 +41,102 @@ as `W × H`, put the path in backticks, and use only the three status values.
 
 | Asset | Kind | Size | Path | Status | Phase | Notes |
 |---|---|---|---|---|---|---|
-| BUR_rila_armistice | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_rila_armistice.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_iron_rose | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_iron_rose.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_two_fronts_scars | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_two_fronts_scars.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_varna_lease | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_varna_lease.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_the_tsars_last_week | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_the_tsars_last_week.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_regency_council | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_regency_council.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_young_tsar | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_young_tsar.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_national_mourning | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_national_mourning.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_testament_regency | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_testament_regency.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_assembly_regency | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_assembly_regency.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_interim_regency | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_interim_regency.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_press_law | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_press_law.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_defence_of_the_realm | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_defence_of_the_realm.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_spirit_unrest | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_unrest.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_spirit_army_restless | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_army_restless.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_spirit_coalition_fragile | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_coalition_fragile.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_spirit_crown_respected | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_crown_respected.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_spirit_moscows_shadow | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_moscows_shadow.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_spirit_western_lifeline | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_western_lifeline.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_soviet_satellite | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_soviet_satellite.dds` | placeholder | 1 | Alpha 0.1 |
-| BUR_royalist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_royalist.dds` | placeholder | 1 | Alpha 0.1; political screen |
-| BUR_constitutionalist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_constitutionalist.dds` | placeholder | 1 | Alpha 0.1; political screen |
-| BUR_liberal icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_liberal.dds` | placeholder | 1 | Alpha 0.1; political screen |
-| BUR_socdem icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_socdem.dds` | placeholder | 1 | Alpha 0.1; political screen |
-| BUR_agrarian icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_agrarian.dds` | placeholder | 1 | Alpha 0.1; political screen |
-| BUR_marxist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_marxist.dds` | placeholder | 1 | Alpha 0.1; political screen |
-| BUR_natcom icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_natcom.dds` | placeholder | 1 | Alpha 0.1; political screen |
-| BUR_libsoc icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_libsoc.dds` | placeholder | 1 | Alpha 0.1; political screen |
-| BUR_chrdem icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_chrdem.dds` | placeholder | 1 | Alpha 0.1; political screen |
-| BUR_junta icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_junta.dds` | placeholder | 1 | Alpha 0.1; political screen |
-| BUR_natcon icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_natcon.dds` | placeholder | 1 | Alpha 0.1; political screen |
-| BUR_fascist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_fascist.dds` | placeholder | 1 | Alpha 0.1; political screen |
-| BUR_technocrat icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_technocrat.dds` | placeholder | 1 | Alpha 0.1; political screen |
-| BUR_federalist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_federalist.dds` | placeholder | 1 | Alpha 0.1; political screen |
-| Mod thumbnail | Launcher thumbnail | 512 × 512 | `thumbnail.png` | placeholder | 1 | Shown in the launcher |
-| BUR_BUL_boris_iii | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_boris_iii.dds` | placeholder | 2 | Alpha 0.1 placeholder |
-| BUR_BUL_prince_kiril | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_prince_kiril.dds` | placeholder | 2 | Alpha 0.1 placeholder |
-| BUR_BUL_mihail_gendov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_mihail_gendov.dds` | placeholder | 2 | Alpha 0.1 placeholder |
-| BUR_BUL_emil_grancharov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_emil_grancharov.dds` | placeholder | 2 | Alpha 0.1 placeholder |
-| BUR_BUL_kosta_lulchev | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_kosta_lulchev.dds` | placeholder | 2 | Alpha 0.1 placeholder |
-| BUR_BUL_nikola_petkov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_nikola_petkov.dds` | placeholder | 2 | Alpha 0.1 placeholder |
-| BUR_BUL_pancho_grozdanov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_pancho_grozdanov.dds` | placeholder | 2 | Alpha 0.1 placeholder |
-| BUR_BUL_traicho_kostov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_traicho_kostov.dds` | placeholder | 2 | Alpha 0.1 placeholder |
-| BUR_BUL_stanka_doseva | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_stanka_doseva.dds` | placeholder | 2 | Alpha 0.1 placeholder |
-| BUR_BUL_teodor_zahariev | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_teodor_zahariev.dds` | placeholder | 2 | Alpha 0.1 placeholder |
-| BUR_BUL_hristo_vazharov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_hristo_vazharov.dds` | placeholder | 2 | Alpha 0.1 placeholder |
-| BUR_BUL_ognyan_vulchev | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_ognyan_vulchev.dds` | placeholder | 2 | Alpha 0.1 placeholder |
-| BUR_BUL_kalin_nedev | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_kalin_nedev.dds` | placeholder | 2 | Alpha 0.1 placeholder |
-| BUR_BUL_kosta_pandev | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_kosta_pandev.dds` | placeholder | 2 | Alpha 0.1 placeholder |
+| BUR_rila_armistice | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_rila_armistice.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_iron_rose | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_iron_rose.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_two_fronts_scars | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_two_fronts_scars.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_varna_lease | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_varna_lease.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_the_tsars_last_week | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_the_tsars_last_week.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_regency_council | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_regency_council.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_young_tsar | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_young_tsar.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_national_mourning | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_national_mourning.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_testament_regency | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_testament_regency.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_assembly_regency | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_assembly_regency.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_interim_regency | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_interim_regency.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_press_law | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_press_law.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_defence_of_the_realm | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_defence_of_the_realm.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_spirit_unrest | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_unrest.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_spirit_army_restless | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_army_restless.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_spirit_coalition_fragile | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_coalition_fragile.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_spirit_crown_respected | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_crown_respected.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_spirit_moscows_shadow | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_moscows_shadow.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_spirit_western_lifeline | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_western_lifeline.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_soviet_satellite | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_soviet_satellite.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_royalist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_royalist.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_constitutionalist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_constitutionalist.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_liberal icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_liberal.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_socdem icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_socdem.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_agrarian icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_agrarian.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_marxist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_marxist.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_natcom icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_natcom.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_libsoc icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_libsoc.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_chrdem icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_chrdem.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_junta icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_junta.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_natcon icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_natcon.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_fascist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_fascist.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_technocrat icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_technocrat.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_federalist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_federalist.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| Mod thumbnail | Launcher thumbnail | 512 × 512 | `thumbnail.png` | placeholder | 1 | Provisional (gen_art.py), stamped |
+| BUR_BUL_boris_iii | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_boris_iii.dds` | placeholder | 1 | Provisional dossier portrait (gen_art.py), anonymous bust, stamped |
+| BUR_BUL_prince_kiril | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_prince_kiril.dds` | placeholder | 1 | Provisional dossier portrait (gen_art.py), anonymous bust, stamped |
+| BUR_BUL_mihail_gendov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_mihail_gendov.dds` | placeholder | 1 | Provisional dossier portrait (gen_art.py), anonymous bust, stamped |
+| BUR_BUL_emil_grancharov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_emil_grancharov.dds` | placeholder | 1 | Provisional dossier portrait (gen_art.py), anonymous bust, stamped |
+| BUR_BUL_kosta_lulchev | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_kosta_lulchev.dds` | placeholder | 1 | Provisional dossier portrait (gen_art.py), anonymous bust, stamped |
+| BUR_BUL_nikola_petkov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_nikola_petkov.dds` | placeholder | 1 | Provisional dossier portrait (gen_art.py), anonymous bust, stamped |
+| BUR_BUL_pancho_grozdanov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_pancho_grozdanov.dds` | placeholder | 1 | Provisional dossier portrait (gen_art.py), anonymous bust, stamped |
+| BUR_BUL_traicho_kostov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_traicho_kostov.dds` | placeholder | 1 | Provisional dossier portrait (gen_art.py), anonymous bust, stamped |
+| BUR_BUL_stanka_doseva | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_stanka_doseva.dds` | placeholder | 1 | Provisional dossier portrait (gen_art.py), anonymous bust, stamped |
+| BUR_BUL_teodor_zahariev | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_teodor_zahariev.dds` | placeholder | 1 | Provisional dossier portrait (gen_art.py), anonymous bust, stamped |
+| BUR_BUL_hristo_vazharov | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_hristo_vazharov.dds` | placeholder | 1 | Provisional dossier portrait (gen_art.py), anonymous bust, stamped |
+| BUR_BUL_ognyan_vulchev | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_ognyan_vulchev.dds` | placeholder | 1 | Provisional dossier portrait (gen_art.py), anonymous bust, stamped |
+| BUR_BUL_kalin_nedev | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_kalin_nedev.dds` | placeholder | 1 | Provisional dossier portrait (gen_art.py), anonymous bust, stamped |
+| BUR_BUL_kosta_pandev | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_kosta_pandev.dds` | placeholder | 1 | Provisional dossier portrait (gen_art.py), anonymous bust, stamped |
+| BUR_topbar_bg | Interface panel | 1020 × 44 | `gfx/interface/BUR/BUR_topbar_bg.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_window_assembly | Interface panel | 780 × 620 | `gfx/interface/BUR/BUR_window_assembly.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_window_caches | Interface panel | 940 × 640 | `gfx/interface/BUR/BUR_window_caches.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_window_bureau | Interface panel | 940 × 660 | `gfx/interface/BUR/BUR_window_bureau.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_window_superevent | Interface panel | 1000 × 740 | `gfx/interface/BUR/BUR_window_superevent.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_card_cache | Interface panel | 290 × 236 | `gfx/interface/BUR/BUR_card_cache.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_card_row | Interface panel | 500 × 34 | `gfx/interface/BUR/BUR_card_row.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_button | Interface button | 150 × 30 | `gfx/interface/BUR/BUR_button.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_button_small | Interface button | 92 × 24 | `gfx/interface/BUR/BUR_button_small.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_button_topbar | Interface button | 92 × 30 | `gfx/interface/BUR/BUR_button_topbar.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_close | Interface button | 26 × 26 | `gfx/interface/BUR/BUR_close.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_gauge | Interface gauge (21 frames) | 2100 × 10 | `gfx/interface/BUR/BUR_gauge.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_gauge_cold | Interface gauge (21 frames) | 2100 × 10 | `gfx/interface/BUR/BUR_gauge_cold.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_seatbar | Interface gauge (26 frames) | 4680 × 12 | `gfx/interface/BUR/BUR_seatbar.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_majoritybar | Interface gauge (25 frames) | 10000 × 16 | `gfx/interface/BUR/BUR_majoritybar.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_progressbar | Interface gauge (21 frames) | 7560 × 16 | `gfx/interface/BUR/BUR_progressbar.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_party_swatch | Interface icon (12 frames) | 192 × 16 | `gfx/interface/BUR/BUR_party_swatch.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_meter_icons | Interface icon (7 frames) | 168 × 24 | `gfx/interface/BUR/BUR_meter_icons.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_cache_icons | Interface icon (6 frames) | 264 × 44 | `gfx/interface/BUR/BUR_cache_icons.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_gov_marker | Interface icon | 16 × 16 | `gfx/interface/BUR/BUR_gov_marker.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_evt_vrana_night | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_vrana_night.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_chancery_papers | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_chancery_papers.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_raised_voices | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_raised_voices.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_audience_hall | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_audience_hall.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_soviet_colonel | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_soviet_colonel.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_general_staff | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_general_staff.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_liturgy | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_liturgy.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_doctor_visit | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_doctor_visit.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_assembly_hall | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_assembly_hall.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_funeral | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_funeral.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_mountain_pass | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_mountain_pass.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_press | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_press.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_prison_gate | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_prison_gate.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_mine_strike | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_mine_strike.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_gate_log | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_gate_log.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_spring | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_spring.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_mine_tunnel | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_mine_tunnel.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_inspectors | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_inspectors.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_evt_arms_test | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_arms_test.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_iron_rose | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_iron_rose.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_tsar_is_dead | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_tsar_is_dead.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_funeral | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_funeral.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_first_cache | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_first_cache.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_bureau_funding_2 | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_bureau_funding_2.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_bureau_funding_3 | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_bureau_funding_3.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_haemus_doctrine | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_haemus_doctrine.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_commission_scrutiny | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_commission_scrutiny.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_card_project | Interface panel | 520 × 44 | `gfx/interface/BUR/BUR_card_project.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_gauge_small | Interface gauge (21 frames) | 1344 × 8 | `gfx/interface/BUR/BUR_gauge_small.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_mountain_signals | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_mountain_signals.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |

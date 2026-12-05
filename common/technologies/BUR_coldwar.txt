@@ -1,0 +1,59 @@
+# Iron Rose: Cold War weapons technologies (decision D-018).
+# These technologies have no folder: they never appear in the vanilla research screen. Bulgaria gains
+# them from the Kazanlak Design Bureau; other countries by date (BUR_coldwar_tech_grants).
+technologies = {
+	BUR_tech_small_arms_1 = {
+		enable_equipments = { BUR_infantry_equipment_4 }
+		research_cost = 2
+		start_year = 1952
+		ai_will_do = { factor = 0 }
+	}
+	BUR_tech_small_arms_2 = {
+		enable_equipments = { BUR_infantry_equipment_5 }
+		research_cost = 2
+		start_year = 1956
+		ai_will_do = { factor = 0 }
+	}
+	BUR_tech_small_arms_3 = {
+		enable_equipments = { BUR_infantry_equipment_6 }
+		research_cost = 2
+		start_year = 1964
+		ai_will_do = { factor = 0 }
+	}
+	BUR_tech_antitank_1 = {
+		enable_equipments = { BUR_anti_tank_equipment_4 }
+		research_cost = 2
+		start_year = 1953
+		ai_will_do = { factor = 0 }
+	}
+	BUR_tech_antitank_2 = {
+		enable_equipments = { BUR_anti_tank_equipment_5 }
+		research_cost = 2
+		start_year = 1961
+		ai_will_do = { factor = 0 }
+	}
+	BUR_tech_antiair_1 = {
+		enable_equipments = { BUR_anti_air_equipment_4 }
+		research_cost = 2
+		start_year = 1954
+		ai_will_do = { factor = 0 }
+	}
+	BUR_tech_antiair_2 = {
+		enable_equipments = { BUR_anti_air_equipment_5 }
+		research_cost = 2
+		start_year = 1966
+		ai_will_do = { factor = 0 }
+	}
+	BUR_tech_artillery_1 = {
+		enable_equipments = { BUR_artillery_equipment_4 }
+		research_cost = 2
+		start_year = 1953
+		ai_will_do = { factor = 0 }
+	}
+	BUR_tech_rocket_artillery_1 = {
+		enable_equipments = { BUR_rocket_artillery_equipment_4 }
+		research_cost = 2
+		start_year = 1960
+		ai_will_do = { factor = 0 }
+	}
+}

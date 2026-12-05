@@ -1,0 +1,39 @@
+# Iron Rose: the Kazanlak Design Bureau (docs/lore/arsenal_and_caches.md; docs/design/systems.md §4.3).
+add_namespace = BUR_bureau
+
+# A project is finished: the Bureau's report (text chosen by BUR_bureau_last).
+country_event = {
+	id = BUR_bureau.1
+	title = BUR_bureau.1.t
+	picture = GFX_BUR_evt_arms_test
+	desc = BUR_bureau.1.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_bureau.1.a
+	}
+}
+
+# Engineer Teofilov's two sets of drawings (introduces the Bureau).
+country_event = {
+	id = BUR_bureau.2
+	title = BUR_bureau.2.t
+	picture = GFX_BUR_evt_chancery_papers
+	desc = BUR_bureau.2.d
+	is_triggered_only = yes
+
+	# Keep the Bureau as it is: two sets of drawings.
+	option = {
+		name = BUR_bureau.2.a
+		ai_chance = { factor = 60 }
+		custom_effect_tooltip = BUR_bureau.2.a.tt
+	}
+	# Give it money, and the risks that come with money.
+	option = {
+		name = BUR_bureau.2.b
+		ai_chance = { factor = 40 }
+		set_variable = { BUR_bureau_funding = 2 }
+		BUR_bureau_apply_funding = yes
+		BUR_exposure_up_3 = yes
+	}
+}

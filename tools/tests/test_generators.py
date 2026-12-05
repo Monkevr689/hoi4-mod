@@ -1,0 +1,90 @@
+"""Tests for the generated UI (gen_gui.py) and the art register (gen_art.py).
+
+They check the generated files against the repository, not a fixture: the point is that what the
+generators produce and what the mod ships never drift apart."""
+
+import contextlib
+import io
+import re
+import tempfile
+import unittest
+
+from tests.helpers import TOOLS
+import gen_art
+import gen_gui
+import preview_gui
+
+REPO = TOOLS.parent
+SUFFIXES = ("_click_enabled", "_click", "_visible")
+
+
+def read(rel):
+    return (REPO / rel).read_text(encoding="utf-8")
+
+
+class GenGuiTests(unittest.TestCase):
+    def test_generated_files_are_up_to_date(self):
+        self.assertEqual(gen_gui.main(["--check"]), 0)
+
+    def test_scripted_gui_elements_exist_in_the_gui_file(self):
+        gui = read("interface/BUR_ui.gui")
+        names = set(re.findall(r'name\s*=\s*"([^"]+)"', gui))
+        scripted = read("common/scripted_guis/BUR_ui.txt")
+        windows = re.findall(r'window_name\s*=\s*"([^"]+)"', scripted)
+        self.assertTrue(windows)
+        for w in windows:
+            self.assertIn(w, names, f"window {w} is not in BUR_ui.gui")
+        # element names inside properties/effects/triggers blocks: BUR_... = {
+        for el in re.findall(r'^\t\t\t(BUR_\w+)\s*=\s*\{', scripted, re.M):
+            base = el
+            for suf in SUFFIXES:
+                if base.endswith(suf):
+                    base = base[: -len(suf)]
+                    break
+            self.assertIn(base, names, f"scripted GUI element {el} has no element {base} in BUR_ui.gui")
+
+    def test_every_sprite_used_by_the_gui_is_defined(self):
+        gui = read("interface/BUR_ui.gui")
+        gfx = read("interface/BUR_ui.gfx") + read("interface/BUR_ideas.gfx")
+        defined = set(re.findall(r'name\s*=\s*"(GFX_[^"]+)"', gfx))
+        for sprite in set(re.findall(r'(?:spriteType|quadTextureSprite)\s*=\s*"?(GFX_BUR_\w+)"?', gui)):
+            self.assertIn(sprite, defined, f"{sprite} is used in BUR_ui.gui but not defined")
+        for tex in re.findall(r'texturefile\s*=\s*"([^"]+)"', read("interface/BUR_ui.gfx")):
+            self.assertTrue((REPO / tex).is_file(), f"texture {tex} is missing")
+
+    def test_every_project_has_a_button_and_a_completion(self):
+        gui = read("interface/BUR_ui.gui")
+        effects = read("common/scripted_effects/BUR_generated_effects.txt")
+        for pid, key, *_rest in gen_gui.PROJECTS:
+            self.assertIn(f'"BUR_proj_{key}_start_button"', gui)
+            self.assertIn(f"BUR_bureau_start_{key} = {{", effects)
+            self.assertIn(f"set_country_flag = BUR_bureau_done_{key}", effects)
+
+
+class PreviewTests(unittest.TestCase):
+    def test_windows_have_no_overflow_or_overlap(self):
+        out = io.StringIO()
+        with tempfile.TemporaryDirectory() as tmp, contextlib.redirect_stdout(out):
+            status = preview_gui.main([tmp])
+        self.assertEqual(status, 0, out.getvalue())
+
+
+class GenArtTests(unittest.TestCase):
+    def test_every_entry_is_on_disk_and_registered(self):
+        register = read("docs/ASSETS.md")
+        rows = gen_art.entries()
+        self.assertTrue(rows)
+        for name, kind, size, rel, status, notes, build in rows:
+            self.assertTrue((REPO / rel).is_file(), f"{rel} has not been generated")
+            self.assertIn(f"`{rel}`", register, f"{rel} is not in docs/ASSETS.md")
+
+    def test_every_event_picture_used_has_art(self):
+        gfx = "".join(read(p.relative_to(REPO).as_posix()) for p in (REPO / "interface").glob("*.gfx"))
+        defined = set(re.findall(r'name\s*=\s*"(GFX_BUR_[^"]+)"', gfx))
+        for ev in (REPO / "events").glob("BUR_*.txt"):
+            for pic in re.findall(r'picture\s*=\s*(GFX_BUR_\w+)', ev.read_text(encoding="utf-8")):
+                self.assertIn(pic, defined, f"{ev.name} uses {pic}, which no .gfx file defines")
+
+
+if __name__ == "__main__":
+    unittest.main()

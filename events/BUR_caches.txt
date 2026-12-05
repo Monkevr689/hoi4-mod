@@ -1,0 +1,221 @@
+# Iron Rose: the Mountain Caches and the Tripartite Commission's Inspectorate.
+# docs/lore/arsenal_and_caches.md; docs/lore/secrets.md §4; docs/design/systems.md §4.1.
+# The cycle: .1 (hidden) chooses a target and announces it (.2); three weeks later .3 (hidden) rolls the
+# discovery and fires .4 (found) or .5 (nothing found). Rumours (.6-.8) raise suspicion in between.
+add_namespace = BUR_caches
+
+# The Commission's inspection cycle (hidden; reschedules itself every 80-110 days).
+country_event = {
+	id = BUR_caches.1
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { check_variable = { BUR_inspection_target = 0 } }
+			BUR_cache_pick_target = yes
+			country_event = { id = BUR_caches.2 }
+			country_event = { id = BUR_caches.3 days = 21 }
+		}
+		random_list = {
+			40 = { }
+			20 = { country_event = { id = BUR_caches.6 days = 35 random_days = 20 } }
+			20 = { country_event = { id = BUR_caches.7 days = 35 random_days = 20 } }
+			20 = { country_event = { id = BUR_caches.8 days = 35 random_days = 20 } }
+		}
+		country_event = { id = BUR_caches.1 days = 80 random_days = 30 }
+	}
+}
+
+# An inspection is announced.
+country_event = {
+	id = BUR_caches.2
+	title = BUR_caches.2.t
+	picture = GFX_BUR_evt_inspectors
+	desc = BUR_caches.2.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_caches.2.a
+		custom_effect_tooltip = BUR_caches.2.a.tt
+	}
+}
+
+# Three weeks later: the inspection itself (hidden).
+country_event = {
+	id = BUR_caches.3
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { BUR_inspection_pending = yes }
+			BUR_cache_resolve_inspection = yes
+		}
+	}
+}
+
+# The Commission finds a cache.
+country_event = {
+	id = BUR_caches.4
+	title = BUR_caches.4.t
+	picture = GFX_BUR_evt_mine_tunnel
+	desc = BUR_caches.4.d
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { BUR_superevent_first_cache = yes }
+		custom_effect_tooltip = BUR_caches.4.tt
+	}
+
+	# Deny everything.
+	option = {
+		name = BUR_caches.4.a
+		ai_chance = { factor = 40 }
+		BUR_exposure_up_15 = yes
+		BUR_prestige_down_3 = yes
+		BUR_army_up_3 = yes
+	}
+	# Blame a few officers and let them be tried.
+	option = {
+		name = BUR_caches.4.b
+		ai_chance = { factor = 35 }
+		BUR_exposure_up_10 = yes
+		BUR_army_down_10 = yes
+		BUR_coalition_up_3 = yes
+	}
+	# Admit it, and let the Commission destroy what it found.
+	option = {
+		name = BUR_caches.4.c
+		ai_chance = { factor = 25 }
+		BUR_exposure_up_5 = yes
+		BUR_prestige_down_5 = yes
+		BUR_army_down_5 = yes
+		BUR_west_up_3 = yes
+		BUR_east_up_3 = yes
+	}
+}
+
+# The inspectors leave empty-handed.
+country_event = {
+	id = BUR_caches.5
+	title = BUR_caches.5.t
+	picture = GFX_BUR_evt_inspectors
+	desc = BUR_caches.5.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_caches.5.a
+		custom_effect_tooltip = BUR_caches.5.a.tt
+		BUR_exposure_down_3 = yes
+		BUR_army_up_3 = yes
+	}
+}
+
+# Rumour: a shepherd above Tsarska Bistritsa (Rila).
+country_event = {
+	id = BUR_caches.6
+	title = BUR_caches.6.t
+	picture = GFX_BUR_evt_mountain_pass
+	desc = BUR_caches.6.d
+	is_triggered_only = yes
+
+	# Buy the flock, and the silence with it.
+	option = {
+		name = BUR_caches.6.a
+		ai_chance = { factor = 60 }
+		add_political_power = -15
+		custom_effect_tooltip = BUR_caches.6.a.tt
+		hidden_effect = {
+			add_to_variable = { BUR_cache_rila_suspicion = 5 }
+			clamp_variable = { var = BUR_cache_rila_suspicion min = 0 max = 100 }
+			BUR_update_ui_frames = yes
+		}
+	}
+	# Do nothing. Shepherds talk about wolves too.
+	option = {
+		name = BUR_caches.6.b
+		ai_chance = { factor = 40 }
+		custom_effect_tooltip = BUR_caches.6.b.tt
+		hidden_effect = {
+			add_to_variable = { BUR_cache_rila_suspicion = 20 }
+			clamp_variable = { var = BUR_cache_rila_suspicion min = 0 max = 100 }
+			BUR_update_ui_frames = yes
+		}
+	}
+}
+
+# Rumour: rifles in a smugglers' mule train (Pirin; the Rhodope network).
+country_event = {
+	id = BUR_caches.7
+	title = BUR_caches.7.t
+	picture = GFX_BUR_evt_mountain_pass
+	desc = BUR_caches.7.d
+	is_triggered_only = yes
+
+	# Say they were stolen in 1947.
+	option = {
+		name = BUR_caches.7.a
+		ai_chance = { factor = 50 }
+		BUR_exposure_up_3 = yes
+		custom_effect_tooltip = BUR_caches.7.a.tt
+		hidden_effect = {
+			add_to_variable = { BUR_cache_rhodope_suspicion = 10 }
+			clamp_variable = { var = BUR_cache_rhodope_suspicion min = 0 max = 100 }
+			BUR_update_ui_frames = yes
+		}
+	}
+	# Pay the gendarmerie to lose the file.
+	option = {
+		name = BUR_caches.7.b
+		ai_chance = { factor = 50 }
+		add_political_power = -25
+		custom_effect_tooltip = BUR_caches.7.b.tt
+	}
+}
+
+# Rumour: water in the Pernik galleries.
+country_event = {
+	id = BUR_caches.8
+	title = BUR_caches.8.t
+	picture = GFX_BUR_evt_mine_tunnel
+	desc = BUR_caches.8.d
+	is_triggered_only = yes
+
+	# Pump it out, and be seen doing it.
+	option = {
+		name = BUR_caches.8.a
+		ai_chance = { factor = 50 }
+		add_political_power = -20
+		custom_effect_tooltip = BUR_caches.8.a.tt
+		hidden_effect = {
+			add_to_variable = { BUR_cache_pernik_suspicion = 15 }
+			clamp_variable = { var = BUR_cache_pernik_suspicion min = 0 max = 100 }
+			BUR_update_ui_frames = yes
+		}
+	}
+	# Let the water have it.
+	option = {
+		name = BUR_caches.8.b
+		ai_chance = { factor = 50 }
+		custom_effect_tooltip = BUR_caches.8.b.tt
+		hidden_effect = {
+			subtract_from_variable = { BUR_cache_pernik_stock = 30 }
+			clamp_variable = { var = BUR_cache_pernik_stock min = 0 max = 100 }
+		}
+	}
+}
+
+# General Danailov brings the register to the Regency (introduces the minigame).
+country_event = {
+	id = BUR_caches.9
+	title = BUR_caches.9.t
+	picture = GFX_BUR_evt_general_staff
+	desc = BUR_caches.9.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_caches.9.a
+		custom_effect_tooltip = BUR_caches.9.a.tt
+	}
+}

@@ -1,10 +1,11 @@
 # Iron Rose: Act I, the Succession (8 January - April 1954). docs/design/eras.md, Act I.
 add_namespace = BUR_succession
 
-# 8 January, 14:00: the Tsar is dead. (Superevent frame in Phase 3.)
+# 8 January, 14:00: the Tsar is dead. Superevent: The Tsar Is Dead.
 country_event = {
 	id = BUR_succession.1
 	title = BUR_succession.1.t
+	picture = GFX_BUR_evt_vrana_night
 	desc = BUR_succession.1.d
 	is_triggered_only = yes
 
@@ -12,6 +13,7 @@ country_event = {
 		hidden_effect = {
 			set_country_flag = BUR_boris_dead
 			set_global_flag = BUR_boris_dead
+			BUR_superevent_tsar_is_dead = yes
 			country_event = { id = BUR_succession.2 days = 1 }
 			country_event = { id = BUR_succession.4 days = 7 }
 			country_event = { id = BUR_succession.5 days = 12 }
@@ -39,6 +41,7 @@ country_event = {
 country_event = {
 	id = BUR_succession.2
 	title = BUR_succession.2.t
+	picture = GFX_BUR_evt_chancery_papers
 	desc = BUR_succession.2.d
 	is_triggered_only = yes
 
@@ -80,6 +83,7 @@ country_event = {
 country_event = {
 	id = BUR_succession.3
 	title = BUR_succession.3.t
+	picture = GFX_BUR_evt_assembly_hall
 	desc = BUR_succession.3.d
 	is_triggered_only = yes
 
@@ -107,8 +111,13 @@ country_event = {
 country_event = {
 	id = BUR_succession.4
 	title = BUR_succession.4.t
+	picture = GFX_BUR_evt_funeral
 	desc = BUR_succession.4.d
 	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { BUR_superevent_funeral = yes }
+	}
 
 	option = {
 		name = BUR_succession.4.a
@@ -133,6 +142,7 @@ country_event = {
 country_event = {
 	id = BUR_succession.5
 	title = BUR_succession.5.t
+	picture = GFX_BUR_evt_doctor_visit
 	desc = BUR_succession.5.d
 	is_triggered_only = yes
 
@@ -164,6 +174,7 @@ country_event = {
 country_event = {
 	id = BUR_succession.6
 	title = BUR_succession.6.t
+	picture = GFX_BUR_evt_soviet_colonel
 	desc = BUR_succession.6.d
 	is_triggered_only = yes
 
@@ -204,6 +215,7 @@ country_event = {
 country_event = {
 	id = BUR_succession.7
 	title = BUR_succession.7.t
+	picture = GFX_BUR_evt_press
 	desc = BUR_succession.7.d
 	is_triggered_only = yes
 
@@ -240,6 +252,7 @@ country_event = {
 country_event = {
 	id = BUR_succession.8
 	title = BUR_succession.8.t
+	picture = GFX_BUR_evt_assembly_hall
 	desc = BUR_succession.8.d
 	is_triggered_only = yes
 
@@ -271,6 +284,7 @@ country_event = {
 country_event = {
 	id = BUR_succession.9
 	title = BUR_succession.9.t
+	picture = GFX_BUR_evt_mine_strike
 	desc = BUR_succession.9.d
 	is_triggered_only = yes
 
@@ -304,6 +318,7 @@ country_event = {
 country_event = {
 	id = BUR_succession.10
 	title = BUR_succession.10.t
+	picture = GFX_BUR_evt_prison_gate
 	desc = BUR_succession.10.d
 	is_triggered_only = yes
 
@@ -338,6 +353,7 @@ country_event = {
 country_event = {
 	id = BUR_succession.11
 	title = BUR_succession.11.t
+	picture = GFX_BUR_evt_doctor_visit
 	desc = BUR_succession.11.d
 	is_triggered_only = yes
 
@@ -358,6 +374,7 @@ country_event = {
 country_event = {
 	id = BUR_succession.12
 	title = BUR_succession.12.t
+	picture = GFX_BUR_evt_assembly_hall
 	desc = BUR_succession.12.d
 	is_triggered_only = yes
 
@@ -385,6 +402,7 @@ country_event = {
 country_event = {
 	id = BUR_succession.13
 	title = BUR_succession.13.t
+	picture = GFX_BUR_evt_spring
 	desc = BUR_succession.13.d
 	is_triggered_only = yes
 
