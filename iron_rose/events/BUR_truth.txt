@@ -1,0 +1,65 @@
+# Iron Rose: the Truth branch of the Regency tree (investigation rungs 2 and 3; docs/lore/secrets.md).
+add_namespace = BUR_truth
+
+# The secretary (from the focus BUR_reg_questions_at_vrana).
+country_event = {
+	id = BUR_truth.1
+	title = BUR_truth.1.t
+	desc = BUR_truth.1.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_truth.1.a
+		trigger = { has_country_flag = BUR_envelope_at_home }
+		ai_chance = { factor = 50 }
+		BUR_investigation_to_2 = yes
+		set_country_flag = BUR_rusinova_protected
+	}
+	option = {
+		name = BUR_truth.1.b
+		trigger = { NOT = { has_country_flag = BUR_envelope_at_home } }
+		ai_chance = { factor = 50 }
+		BUR_investigation_to_2 = yes
+		add_political_power = -50
+		set_country_flag = BUR_rusinova_protected
+		custom_effect_tooltip = BUR_truth.1.b.tt
+	}
+	option = {
+		name = BUR_truth.1.c
+		ai_chance = { factor = 50 }
+		set_country_flag = BUR_rusinova_left_alone
+		custom_effect_tooltip = BUR_truth.1.c.tt
+	}
+}
+
+# The gate log (from the focus BUR_reg_the_gate_log).
+country_event = {
+	id = BUR_truth.2
+	title = BUR_truth.2.t
+	desc = BUR_truth.2.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_truth.2.a
+		ai_chance = { factor = 50 }
+		BUR_investigation_to_3 = yes
+		set_country_flag = BUR_gate_log_secured
+		BUR_army_down_3 = yes
+		custom_effect_tooltip = BUR_truth.2.a.tt
+	}
+	option = {
+		name = BUR_truth.2.b
+		trigger = { has_country_flag = BUR_belchev_logged_argument }
+		ai_chance = { factor = 50 }
+		BUR_investigation_to_3 = yes
+		set_country_flag = BUR_gate_log_secured
+		set_country_flag = BUR_belchev_in_vidin
+	}
+	option = {
+		name = BUR_truth.2.c
+		ai_chance = { factor = 50 }
+		set_country_flag = BUR_belchev_in_vidin
+		set_country_flag = BUR_gate_log_lost
+		BUR_army_up_3 = yes
+	}
+}

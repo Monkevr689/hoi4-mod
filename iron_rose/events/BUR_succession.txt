@@ -1,0 +1,395 @@
+# Iron Rose: Act I, the Succession (8 January - April 1954). docs/design/eras.md, Act I.
+add_namespace = BUR_succession
+
+# 8 January, 14:00: the Tsar is dead. (Superevent frame in Phase 3.)
+country_event = {
+	id = BUR_succession.1
+	title = BUR_succession.1.t
+	desc = BUR_succession.1.d
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = BUR_boris_dead
+			set_global_flag = BUR_boris_dead
+			country_event = { id = BUR_succession.2 days = 1 }
+			country_event = { id = BUR_succession.4 days = 7 }
+			country_event = { id = BUR_succession.5 days = 12 }
+			country_event = { id = BUR_succession.6 days = 17 }
+			country_event = { id = BUR_succession.7 days = 25 }
+			country_event = { id = BUR_succession.8 days = 33 }
+			country_event = { id = BUR_succession.9 days = 38 }
+			country_event = { id = BUR_succession.10 days = 43 }
+			country_event = { id = BUR_succession.11 days = 50 }
+			country_event = { id = BUR_succession.13 days = 97 }
+		}
+	}
+	option = {
+		name = BUR_succession.1.a
+		kill_country_leader = yes
+		promote_character = BUR_BUL_prince_kiril
+		remove_ideas = BUR_the_tsars_last_week
+		add_ideas = { BUR_regency_council BUR_young_tsar BUR_national_mourning }
+		BUR_prestige_up_5 = yes
+		BUR_unrest_up_5 = yes
+	}
+}
+
+# 9 January: the testament and the route to a lawful regency.
+country_event = {
+	id = BUR_succession.2
+	title = BUR_succession.2.t
+	desc = BUR_succession.2.d
+	is_triggered_only = yes
+
+	# Testament Regency: fast, legally dubious, Kantardzhiev strong.
+	option = {
+		name = BUR_succession.2.a
+		ai_chance = { factor = 40 }
+		set_country_flag = BUR_route_testament
+		add_ideas = BUR_testament_regency
+		BUR_prestige_down_5 = yes
+		BUR_coalition_down_10 = yes
+		add_popularity = { ideology = BUR_royalist popularity = 0.03 }
+		add_popularity = { ideology = BUR_constitutionalist popularity = -0.02 }
+	}
+	# Assembly Regency: the 1943 precedent; the parties bargain over names.
+	option = {
+		name = BUR_succession.2.b
+		ai_chance = { factor = 40 }
+		set_country_flag = BUR_route_assembly
+		BUR_coalition_up_5 = yes
+		hidden_effect = { country_event = { id = BUR_succession.3 days = 10 } }
+		custom_effect_tooltip = BUR_succession.2.b.tt
+	}
+	# Grand National Assembly: the constitutional route, and the most dangerous.
+	option = {
+		name = BUR_succession.2.c
+		ai_chance = { factor = 20 }
+		set_country_flag = BUR_route_gna
+		add_ideas = BUR_interim_regency
+		BUR_prestige_up_5 = yes
+		BUR_unrest_up_5 = yes
+		add_popularity = { ideology = BUR_constitutionalist popularity = 0.03 }
+		hidden_effect = { country_event = { id = BUR_succession.12 days = 90 } }
+		custom_effect_tooltip = BUR_succession.2.c.tt
+	}
+}
+
+# About 19 January (Assembly route only): the Regency Act.
+country_event = {
+	id = BUR_succession.3
+	title = BUR_succession.3.t
+	desc = BUR_succession.3.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_succession.3.a
+		ai_chance = { factor = 50 }
+		set_country_flag = BUR_peshev_regent
+		set_country_flag = BUR_kantardzhiev_not_regent
+		add_ideas = BUR_assembly_regency
+		BUR_coalition_up_10 = yes
+		BUR_prestige_down_3 = yes
+		add_popularity = { ideology = BUR_royalist popularity = -0.02 }
+	}
+	option = {
+		name = BUR_succession.3.b
+		ai_chance = { factor = 50 }
+		add_ideas = BUR_assembly_regency
+		BUR_coalition_down_5 = yes
+		BUR_army_up_5 = yes
+		add_popularity = { ideology = BUR_agrarian popularity = -0.02 }
+	}
+}
+
+# 15 January: the funeral.
+country_event = {
+	id = BUR_succession.4
+	title = BUR_succession.4.t
+	desc = BUR_succession.4.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_succession.4.a
+		ai_chance = { factor = 34 }
+		BUR_prestige_up_5 = yes
+	}
+	option = {
+		name = BUR_succession.4.b
+		ai_chance = { factor = 33 }
+		BUR_army_up_5 = yes
+		BUR_coalition_down_3 = yes
+	}
+	option = {
+		name = BUR_succession.4.c
+		ai_chance = { factor = 33 }
+		BUR_coalition_up_5 = yes
+		BUR_prestige_down_3 = yes
+	}
+}
+
+# 20 January: the autopsy question.
+country_event = {
+	id = BUR_succession.5
+	title = BUR_succession.5.t
+	desc = BUR_succession.5.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_succession.5.a
+		ai_chance = { factor = 30 }
+		set_country_flag = BUR_autopsy_swiss
+		BUR_west_up_5 = yes
+		BUR_unrest_down_5 = yes
+		add_political_power = -35
+		custom_effect_tooltip = BUR_succession.5.a.tt
+	}
+	option = {
+		name = BUR_succession.5.b
+		ai_chance = { factor = 50 }
+		set_country_flag = BUR_autopsy_chancery
+		BUR_coalition_down_3 = yes
+	}
+	option = {
+		name = BUR_succession.5.c
+		ai_chance = { factor = 20 }
+		set_country_flag = BUR_autopsy_denied
+		BUR_unrest_up_5 = yes
+		BUR_prestige_down_5 = yes
+	}
+}
+
+# 25 January: the Soviet demand falls on the regency.
+country_event = {
+	id = BUR_succession.6
+	title = BUR_succession.6.t
+	desc = BUR_succession.6.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_succession.6.a
+		ai_chance = { factor = 30 }
+		set_country_flag = BUR_vii_m_renewed
+		BUR_east_up_10 = yes
+		BUR_west_down_5 = yes
+		add_political_power = 50
+		custom_effect_tooltip = BUR_succession.6.a.tt
+	}
+	option = {
+		name = BUR_succession.6.b
+		ai_chance = { factor = 40 }
+		set_country_flag = BUR_vii_m_stalled
+		BUR_east_down_5 = yes
+	}
+	option = {
+		name = BUR_succession.6.c
+		ai_chance = { factor = 10 }
+		set_country_flag = BUR_vii_m_refused
+		BUR_east_down_15 = yes
+		BUR_west_up_5 = yes
+		BUR_army_up_3 = yes
+		custom_effect_tooltip = BUR_succession.6.c.tt
+	}
+	option = {
+		name = BUR_succession.6.e
+		ai_chance = { factor = 20 }
+		set_country_flag = BUR_vii_m_counter_offer
+		add_political_power = -40
+		BUR_east_up_3 = yes
+	}
+}
+
+# 2 February: Nineteen Hours.
+country_event = {
+	id = BUR_succession.7
+	title = BUR_succession.7.t
+	desc = BUR_succession.7.d
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { remove_ideas = BUR_national_mourning }
+	}
+	option = {
+		name = BUR_succession.7.a
+		ai_chance = { factor = 30 }
+		BUR_investigation_to_1 = yes
+		add_ideas = BUR_press_law
+		BUR_unrest_up_5 = yes
+		BUR_west_down_5 = yes
+	}
+	option = {
+		name = BUR_succession.7.b
+		ai_chance = { factor = 40 }
+		BUR_investigation_to_1 = yes
+		BUR_coalition_down_5 = yes
+		BUR_prestige_down_5 = yes
+		BUR_west_up_3 = yes
+	}
+	option = {
+		name = BUR_succession.7.c
+		ai_chance = { factor = 30 }
+		BUR_investigation_to_1 = yes
+		BUR_prestige_down_3 = yes
+		add_political_power = -25
+		set_country_flag = BUR_official_statement
+	}
+}
+
+# 10 February: the first confidence test of Hadzhiev's government.
+country_event = {
+	id = BUR_succession.8
+	title = BUR_succession.8.t
+	desc = BUR_succession.8.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_succession.8.a
+		trigger = { check_variable = { BUR_meter_coalition > 39 } }
+		ai_chance = { factor = 50 }
+		BUR_coalition_up_3 = yes
+	}
+	option = {
+		name = BUR_succession.8.b
+		ai_chance = { factor = 30 }
+		set_country_flag = BUR_natunion_debt
+		BUR_coalition_up_5 = yes
+		add_popularity = { ideology = BUR_natcon popularity = 0.02 }
+		custom_effect_tooltip = BUR_succession.8.b.tt
+	}
+	option = {
+		name = BUR_succession.8.c
+		trigger = { check_variable = { BUR_meter_coalition < 40 } }
+		ai_chance = { factor = 50 }
+		set_country_flag = BUR_hadzhiev_caretaker
+		add_stability = -0.05
+		BUR_coalition_down_5 = yes
+	}
+}
+
+# 15 February: Pernik.
+country_event = {
+	id = BUR_succession.9
+	title = BUR_succession.9.t
+	desc = BUR_succession.9.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_succession.9.a
+		ai_chance = { factor = 40 }
+		add_political_power = -50
+		BUR_unrest_down_10 = yes
+		add_popularity = { ideology = BUR_socdem popularity = 0.01 }
+	}
+	option = {
+		name = BUR_succession.9.b
+		ai_chance = { factor = 30 }
+		set_country_flag = BUR_pernik_police
+		BUR_unrest_up_10 = yes
+		BUR_army_down_3 = yes
+		add_stability = 0.02
+		add_popularity = { ideology = BUR_marxist popularity = 0.02 }
+	}
+	option = {
+		name = BUR_succession.9.c
+		ai_chance = { factor = 30 }
+		set_country_flag = BUR_ulf_favour
+		BUR_unrest_down_5 = yes
+		BUR_east_up_5 = yes
+		custom_effect_tooltip = BUR_succession.9.c.tt
+	}
+}
+
+# 20 February: the prisoner of Sliven.
+country_event = {
+	id = BUR_succession.10
+	title = BUR_succession.10.t
+	desc = BUR_succession.10.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_succession.10.a
+		ai_chance = { factor = 30 }
+		set_country_flag = BUR_kostov_amnesty_bill
+		BUR_coalition_down_5 = yes
+		BUR_east_down_3 = yes
+		add_popularity = { ideology = BUR_natcom popularity = 0.02 }
+		custom_effect_tooltip = BUR_succession.10.a.tt
+	}
+	option = {
+		name = BUR_succession.10.b
+		ai_chance = { factor = 20 }
+		set_country_flag = BUR_kostov_released
+		BUR_prestige_down_3 = yes
+		BUR_east_down_5 = yes
+		BUR_unrest_down_5 = yes
+		add_popularity = { ideology = BUR_natcom popularity = 0.04 }
+	}
+	option = {
+		name = BUR_succession.10.c
+		ai_chance = { factor = 50 }
+		set_country_flag = BUR_kostov_kept
+		BUR_army_up_3 = yes
+		BUR_unrest_up_3 = yes
+	}
+}
+
+# 27 February: the doctor's leave.
+country_event = {
+	id = BUR_succession.11
+	title = BUR_succession.11.t
+	desc = BUR_succession.11.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_succession.11.a
+		ai_chance = { factor = 60 }
+	}
+	option = {
+		name = BUR_succession.11.b
+		ai_chance = { factor = 40 }
+		set_country_flag = BUR_tsonchev_watched
+		add_political_power = -25
+		custom_effect_tooltip = BUR_succession.11.b.tt
+	}
+}
+
+# About 8 April (GNA route only): the Grand National Assembly elects the regents.
+country_event = {
+	id = BUR_succession.12
+	title = BUR_succession.12.t
+	desc = BUR_succession.12.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_succession.12.a
+		ai_chance = { factor = 60 }
+		set_country_flag = BUR_peshev_regent
+		set_country_flag = BUR_kantardzhiev_not_regent
+		remove_ideas = BUR_interim_regency
+		add_ideas = BUR_assembly_regency
+		BUR_coalition_up_10 = yes
+		BUR_prestige_up_5 = yes
+	}
+	option = {
+		name = BUR_succession.12.b
+		ai_chance = { factor = 40 }
+		remove_ideas = BUR_interim_regency
+		add_ideas = BUR_assembly_regency
+		BUR_army_up_5 = yes
+		BUR_coalition_down_3 = yes
+	}
+}
+
+# 15 April: spring, and the end of the first chapter.
+country_event = {
+	id = BUR_succession.13
+	title = BUR_succession.13.t
+	desc = BUR_succession.13.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_succession.13.a
+		add_political_power = 50
+	}
+}

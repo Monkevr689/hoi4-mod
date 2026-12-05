@@ -1,0 +1,14 @@
+# Iron Rose on-actions. Vanilla on-actions are kept; these are added to them.
+on_actions = {
+	on_startup = {
+		effect = {
+			BUR_on_startup = yes
+		}
+	}
+	# Bulgaria's national meters turn into national spirits when they reach the danger zones.
+	on_monthly_BUL = {
+		effect = {
+			BUR_update_meter_spirits = yes
+		}
+	}
+}

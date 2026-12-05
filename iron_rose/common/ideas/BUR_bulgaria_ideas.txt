@@ -1,0 +1,189 @@
+# Iron Rose: Bulgaria's national spirits. Texts: localisation/english/BUR_bulgaria_l_english.yml.
+ideas = {
+	country = {
+		# --- At game start ------------------------------------------------------------------------
+		BUR_rila_armistice = {
+			picture = BUR_rila_armistice
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.50
+				justify_war_goal_time = 1.00
+				drift_defence_factor = 0.15
+			}
+		}
+		BUR_iron_rose = {
+			picture = BUR_iron_rose
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.10
+				war_support_factor = 0.05
+			}
+		}
+		BUR_two_fronts_scars = {
+			picture = BUR_two_fronts_scars
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = -0.10
+				monthly_population = -0.10
+			}
+		}
+		BUR_varna_lease = {
+			picture = BUR_varna_lease
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.03
+				political_power_gain = -0.05
+			}
+		}
+		BUR_the_tsars_last_week = {
+			picture = BUR_the_tsars_last_week
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.25
+			}
+		}
+		# --- The succession ---------------------------------------------------------------------
+		BUR_regency_council = {
+			picture = BUR_regency_council
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.15
+				stability_factor = -0.05
+			}
+		}
+		BUR_young_tsar = {
+			picture = BUR_young_tsar
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.03
+			}
+		}
+		BUR_national_mourning = {
+			picture = BUR_national_mourning
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = -0.10
+			}
+		}
+		BUR_testament_regency = {
+			picture = BUR_testament_regency
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = -0.05
+			}
+		}
+		BUR_assembly_regency = {
+			picture = BUR_assembly_regency
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = -0.05
+			}
+		}
+		BUR_interim_regency = {
+			picture = BUR_interim_regency
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.10
+				drift_defence_factor = -0.10
+			}
+		}
+		BUR_press_law = {
+			picture = BUR_press_law
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.10
+				political_power_gain = -0.05
+			}
+		}
+		BUR_defence_of_the_realm = {
+			picture = BUR_defence_of_the_realm
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				drift_defence_factor = 0.15
+				war_support_factor = -0.03
+			}
+		}
+		# --- The meters at their edges (BUR_update_meter_spirits) -------------------------------
+		BUR_spirit_unrest = {
+			picture = BUR_spirit_unrest
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.10
+				production_speed_buildings_factor = -0.05
+			}
+		}
+		BUR_spirit_army_restless = {
+			picture = BUR_spirit_army_restless
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.05
+				political_power_gain = -0.10
+			}
+		}
+		BUR_spirit_coalition_fragile = {
+			picture = BUR_spirit_coalition_fragile
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = -0.15
+			}
+		}
+		BUR_spirit_crown_respected = {
+			picture = BUR_spirit_crown_respected
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				BUR_royalist_drift = 0.02
+			}
+		}
+		BUR_spirit_moscows_shadow = {
+			picture = BUR_spirit_moscows_shadow
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				BUR_marxist_drift = 0.02
+				political_power_gain = -0.05
+			}
+		}
+		BUR_spirit_western_lifeline = {
+			picture = BUR_spirit_western_lifeline
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+				BUR_liberal_drift = 0.02
+			}
+		}
+	}
+}

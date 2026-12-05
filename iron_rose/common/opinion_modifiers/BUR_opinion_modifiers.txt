@@ -1,0 +1,9 @@
+# Iron Rose: opinion modifiers.
+opinion_modifiers = {
+	BUR_balkan_thaw = {
+		value = 15
+	}
+	BUR_consular_understanding = {
+		value = 15
+	}
+}

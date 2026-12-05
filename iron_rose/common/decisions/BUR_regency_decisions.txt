@@ -1,0 +1,64 @@
+# Iron Rose: the Regency's standing decisions. The category description shows the six national meters
+# and the Assembly (localisation/english/BUR_bulgaria_l_english.yml).
+BUR_cat_regency = {
+	BUR_dec_convene_regency_council = {
+		icon = generic_political_discourse
+		allowed = { original_tag = BUL }
+		visible = { has_country_flag = BUR_boris_dead }
+		cost = 50
+		days_re_enable = 60
+		complete_effect = {
+			BUR_coalition_up_5 = yes
+			BUR_prestige_up_3 = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+	BUR_dec_visit_the_garrisons = {
+		icon = generic_army_support
+		allowed = { original_tag = BUL }
+		visible = { has_country_flag = BUR_boris_dead }
+		cost = 50
+		days_re_enable = 90
+		complete_effect = {
+			BUR_army_up_5 = yes
+			BUR_coalition_down_3 = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+	BUR_dec_receive_the_editors = {
+		icon = generic_political_discourse
+		allowed = { original_tag = BUL }
+		visible = { has_country_flag = BUR_boris_dead }
+		cost = 35
+		days_re_enable = 60
+		complete_effect = {
+			BUR_unrest_down_5 = yes
+			BUR_west_up_3 = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+	BUR_dec_quiet_word_moscow = {
+		icon = generic_political_discourse
+		allowed = { original_tag = BUL }
+		visible = { has_country_flag = BUR_boris_dead }
+		cost = 25
+		days_re_enable = 90
+		complete_effect = {
+			BUR_east_up_5 = yes
+			BUR_west_down_3 = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+	BUR_dec_quiet_word_london = {
+		icon = generic_political_discourse
+		allowed = { original_tag = BUL }
+		visible = { has_country_flag = BUR_boris_dead }
+		cost = 25
+		days_re_enable = 90
+		complete_effect = {
+			BUR_west_up_5 = yes
+			BUR_east_down_3 = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

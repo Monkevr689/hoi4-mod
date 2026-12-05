@@ -1,0 +1,83 @@
+# Iron Rose: national spirit icons (placeholders until final art; docs/ASSETS.md).
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_BUR_rila_armistice"
+		texturefile = "gfx/interface/ideas/BUR/BUR_rila_armistice.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_iron_rose"
+		texturefile = "gfx/interface/ideas/BUR/BUR_iron_rose.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_two_fronts_scars"
+		texturefile = "gfx/interface/ideas/BUR/BUR_two_fronts_scars.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_varna_lease"
+		texturefile = "gfx/interface/ideas/BUR/BUR_varna_lease.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_the_tsars_last_week"
+		texturefile = "gfx/interface/ideas/BUR/BUR_the_tsars_last_week.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_regency_council"
+		texturefile = "gfx/interface/ideas/BUR/BUR_regency_council.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_young_tsar"
+		texturefile = "gfx/interface/ideas/BUR/BUR_young_tsar.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_national_mourning"
+		texturefile = "gfx/interface/ideas/BUR/BUR_national_mourning.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_testament_regency"
+		texturefile = "gfx/interface/ideas/BUR/BUR_testament_regency.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_assembly_regency"
+		texturefile = "gfx/interface/ideas/BUR/BUR_assembly_regency.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_interim_regency"
+		texturefile = "gfx/interface/ideas/BUR/BUR_interim_regency.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_press_law"
+		texturefile = "gfx/interface/ideas/BUR/BUR_press_law.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_defence_of_the_realm"
+		texturefile = "gfx/interface/ideas/BUR/BUR_defence_of_the_realm.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_spirit_unrest"
+		texturefile = "gfx/interface/ideas/BUR/BUR_spirit_unrest.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_spirit_army_restless"
+		texturefile = "gfx/interface/ideas/BUR/BUR_spirit_army_restless.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_spirit_coalition_fragile"
+		texturefile = "gfx/interface/ideas/BUR/BUR_spirit_coalition_fragile.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_spirit_crown_respected"
+		texturefile = "gfx/interface/ideas/BUR/BUR_spirit_crown_respected.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_spirit_moscows_shadow"
+		texturefile = "gfx/interface/ideas/BUR/BUR_spirit_moscows_shadow.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_spirit_western_lifeline"
+		texturefile = "gfx/interface/ideas/BUR/BUR_spirit_western_lifeline.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_soviet_satellite"
+		texturefile = "gfx/interface/ideas/BUR/BUR_soviet_satellite.dds"
+	}
+}

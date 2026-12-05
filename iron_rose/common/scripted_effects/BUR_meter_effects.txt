@@ -1,0 +1,359 @@
+# Iron Rose: changes to Bulgaria's six national meters (docs/design/parliament.md §10).
+# Each effect shows a readable tooltip and keeps the meter between 0 and 100.
+# Use as:  BUR_army_up_5 = yes
+
+BUR_coalition_up_3 = {
+	custom_effect_tooltip = BUR_coalition_up_3_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_coalition = 3 }
+		clamp_variable = { var = BUR_meter_coalition min = 0 max = 100 }
+	}
+}
+BUR_coalition_down_3 = {
+	custom_effect_tooltip = BUR_coalition_down_3_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_coalition = 3 }
+		clamp_variable = { var = BUR_meter_coalition min = 0 max = 100 }
+	}
+}
+BUR_coalition_up_5 = {
+	custom_effect_tooltip = BUR_coalition_up_5_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_coalition = 5 }
+		clamp_variable = { var = BUR_meter_coalition min = 0 max = 100 }
+	}
+}
+BUR_coalition_down_5 = {
+	custom_effect_tooltip = BUR_coalition_down_5_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_coalition = 5 }
+		clamp_variable = { var = BUR_meter_coalition min = 0 max = 100 }
+	}
+}
+BUR_coalition_up_10 = {
+	custom_effect_tooltip = BUR_coalition_up_10_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_coalition = 10 }
+		clamp_variable = { var = BUR_meter_coalition min = 0 max = 100 }
+	}
+}
+BUR_coalition_down_10 = {
+	custom_effect_tooltip = BUR_coalition_down_10_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_coalition = 10 }
+		clamp_variable = { var = BUR_meter_coalition min = 0 max = 100 }
+	}
+}
+BUR_coalition_up_15 = {
+	custom_effect_tooltip = BUR_coalition_up_15_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_coalition = 15 }
+		clamp_variable = { var = BUR_meter_coalition min = 0 max = 100 }
+	}
+}
+BUR_coalition_down_15 = {
+	custom_effect_tooltip = BUR_coalition_down_15_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_coalition = 15 }
+		clamp_variable = { var = BUR_meter_coalition min = 0 max = 100 }
+	}
+}
+BUR_army_up_3 = {
+	custom_effect_tooltip = BUR_army_up_3_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_army = 3 }
+		clamp_variable = { var = BUR_meter_army min = 0 max = 100 }
+	}
+}
+BUR_army_down_3 = {
+	custom_effect_tooltip = BUR_army_down_3_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_army = 3 }
+		clamp_variable = { var = BUR_meter_army min = 0 max = 100 }
+	}
+}
+BUR_army_up_5 = {
+	custom_effect_tooltip = BUR_army_up_5_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_army = 5 }
+		clamp_variable = { var = BUR_meter_army min = 0 max = 100 }
+	}
+}
+BUR_army_down_5 = {
+	custom_effect_tooltip = BUR_army_down_5_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_army = 5 }
+		clamp_variable = { var = BUR_meter_army min = 0 max = 100 }
+	}
+}
+BUR_army_up_10 = {
+	custom_effect_tooltip = BUR_army_up_10_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_army = 10 }
+		clamp_variable = { var = BUR_meter_army min = 0 max = 100 }
+	}
+}
+BUR_army_down_10 = {
+	custom_effect_tooltip = BUR_army_down_10_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_army = 10 }
+		clamp_variable = { var = BUR_meter_army min = 0 max = 100 }
+	}
+}
+BUR_army_up_15 = {
+	custom_effect_tooltip = BUR_army_up_15_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_army = 15 }
+		clamp_variable = { var = BUR_meter_army min = 0 max = 100 }
+	}
+}
+BUR_army_down_15 = {
+	custom_effect_tooltip = BUR_army_down_15_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_army = 15 }
+		clamp_variable = { var = BUR_meter_army min = 0 max = 100 }
+	}
+}
+BUR_prestige_up_3 = {
+	custom_effect_tooltip = BUR_prestige_up_3_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_prestige = 3 }
+		clamp_variable = { var = BUR_meter_prestige min = 0 max = 100 }
+	}
+}
+BUR_prestige_down_3 = {
+	custom_effect_tooltip = BUR_prestige_down_3_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_prestige = 3 }
+		clamp_variable = { var = BUR_meter_prestige min = 0 max = 100 }
+	}
+}
+BUR_prestige_up_5 = {
+	custom_effect_tooltip = BUR_prestige_up_5_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_prestige = 5 }
+		clamp_variable = { var = BUR_meter_prestige min = 0 max = 100 }
+	}
+}
+BUR_prestige_down_5 = {
+	custom_effect_tooltip = BUR_prestige_down_5_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_prestige = 5 }
+		clamp_variable = { var = BUR_meter_prestige min = 0 max = 100 }
+	}
+}
+BUR_prestige_up_10 = {
+	custom_effect_tooltip = BUR_prestige_up_10_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_prestige = 10 }
+		clamp_variable = { var = BUR_meter_prestige min = 0 max = 100 }
+	}
+}
+BUR_prestige_down_10 = {
+	custom_effect_tooltip = BUR_prestige_down_10_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_prestige = 10 }
+		clamp_variable = { var = BUR_meter_prestige min = 0 max = 100 }
+	}
+}
+BUR_prestige_up_15 = {
+	custom_effect_tooltip = BUR_prestige_up_15_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_prestige = 15 }
+		clamp_variable = { var = BUR_meter_prestige min = 0 max = 100 }
+	}
+}
+BUR_prestige_down_15 = {
+	custom_effect_tooltip = BUR_prestige_down_15_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_prestige = 15 }
+		clamp_variable = { var = BUR_meter_prestige min = 0 max = 100 }
+	}
+}
+BUR_east_up_3 = {
+	custom_effect_tooltip = BUR_east_up_3_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_east = 3 }
+		clamp_variable = { var = BUR_meter_east min = 0 max = 100 }
+	}
+}
+BUR_east_down_3 = {
+	custom_effect_tooltip = BUR_east_down_3_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_east = 3 }
+		clamp_variable = { var = BUR_meter_east min = 0 max = 100 }
+	}
+}
+BUR_east_up_5 = {
+	custom_effect_tooltip = BUR_east_up_5_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_east = 5 }
+		clamp_variable = { var = BUR_meter_east min = 0 max = 100 }
+	}
+}
+BUR_east_down_5 = {
+	custom_effect_tooltip = BUR_east_down_5_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_east = 5 }
+		clamp_variable = { var = BUR_meter_east min = 0 max = 100 }
+	}
+}
+BUR_east_up_10 = {
+	custom_effect_tooltip = BUR_east_up_10_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_east = 10 }
+		clamp_variable = { var = BUR_meter_east min = 0 max = 100 }
+	}
+}
+BUR_east_down_10 = {
+	custom_effect_tooltip = BUR_east_down_10_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_east = 10 }
+		clamp_variable = { var = BUR_meter_east min = 0 max = 100 }
+	}
+}
+BUR_east_up_15 = {
+	custom_effect_tooltip = BUR_east_up_15_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_east = 15 }
+		clamp_variable = { var = BUR_meter_east min = 0 max = 100 }
+	}
+}
+BUR_east_down_15 = {
+	custom_effect_tooltip = BUR_east_down_15_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_east = 15 }
+		clamp_variable = { var = BUR_meter_east min = 0 max = 100 }
+	}
+}
+BUR_west_up_3 = {
+	custom_effect_tooltip = BUR_west_up_3_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_west = 3 }
+		clamp_variable = { var = BUR_meter_west min = 0 max = 100 }
+	}
+}
+BUR_west_down_3 = {
+	custom_effect_tooltip = BUR_west_down_3_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_west = 3 }
+		clamp_variable = { var = BUR_meter_west min = 0 max = 100 }
+	}
+}
+BUR_west_up_5 = {
+	custom_effect_tooltip = BUR_west_up_5_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_west = 5 }
+		clamp_variable = { var = BUR_meter_west min = 0 max = 100 }
+	}
+}
+BUR_west_down_5 = {
+	custom_effect_tooltip = BUR_west_down_5_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_west = 5 }
+		clamp_variable = { var = BUR_meter_west min = 0 max = 100 }
+	}
+}
+BUR_west_up_10 = {
+	custom_effect_tooltip = BUR_west_up_10_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_west = 10 }
+		clamp_variable = { var = BUR_meter_west min = 0 max = 100 }
+	}
+}
+BUR_west_down_10 = {
+	custom_effect_tooltip = BUR_west_down_10_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_west = 10 }
+		clamp_variable = { var = BUR_meter_west min = 0 max = 100 }
+	}
+}
+BUR_west_up_15 = {
+	custom_effect_tooltip = BUR_west_up_15_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_west = 15 }
+		clamp_variable = { var = BUR_meter_west min = 0 max = 100 }
+	}
+}
+BUR_west_down_15 = {
+	custom_effect_tooltip = BUR_west_down_15_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_west = 15 }
+		clamp_variable = { var = BUR_meter_west min = 0 max = 100 }
+	}
+}
+BUR_unrest_up_3 = {
+	custom_effect_tooltip = BUR_unrest_up_3_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_unrest = 3 }
+		clamp_variable = { var = BUR_meter_unrest min = 0 max = 100 }
+	}
+}
+BUR_unrest_down_3 = {
+	custom_effect_tooltip = BUR_unrest_down_3_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_unrest = 3 }
+		clamp_variable = { var = BUR_meter_unrest min = 0 max = 100 }
+	}
+}
+BUR_unrest_up_5 = {
+	custom_effect_tooltip = BUR_unrest_up_5_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_unrest = 5 }
+		clamp_variable = { var = BUR_meter_unrest min = 0 max = 100 }
+	}
+}
+BUR_unrest_down_5 = {
+	custom_effect_tooltip = BUR_unrest_down_5_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_unrest = 5 }
+		clamp_variable = { var = BUR_meter_unrest min = 0 max = 100 }
+	}
+}
+BUR_unrest_up_10 = {
+	custom_effect_tooltip = BUR_unrest_up_10_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_unrest = 10 }
+		clamp_variable = { var = BUR_meter_unrest min = 0 max = 100 }
+	}
+}
+BUR_unrest_down_10 = {
+	custom_effect_tooltip = BUR_unrest_down_10_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_unrest = 10 }
+		clamp_variable = { var = BUR_meter_unrest min = 0 max = 100 }
+	}
+}
+BUR_unrest_up_15 = {
+	custom_effect_tooltip = BUR_unrest_up_15_tt
+	hidden_effect = {
+		add_to_variable = { BUR_meter_unrest = 15 }
+		clamp_variable = { var = BUR_meter_unrest min = 0 max = 100 }
+	}
+}
+BUR_unrest_down_15 = {
+	custom_effect_tooltip = BUR_unrest_down_15_tt
+	hidden_effect = {
+		subtract_from_variable = { BUR_meter_unrest = 15 }
+		clamp_variable = { var = BUR_meter_unrest min = 0 max = 100 }
+	}
+}
+
+BUR_investigation_to_1 = {
+	custom_effect_tooltip = BUR_investigation_to_1_tt
+	hidden_effect = {
+		if = { limit = { check_variable = { BUR_investigation_rung < 1 } } set_variable = { BUR_investigation_rung = 1 } }
+	}
+}
+BUR_investigation_to_2 = {
+	custom_effect_tooltip = BUR_investigation_to_2_tt
+	hidden_effect = {
+		if = { limit = { check_variable = { BUR_investigation_rung < 2 } } set_variable = { BUR_investigation_rung = 2 } }
+	}
+}
+BUR_investigation_to_3 = {
+	custom_effect_tooltip = BUR_investigation_to_3_tt
+	hidden_effect = {
+		if = { limit = { check_variable = { BUR_investigation_rung < 3 } } set_variable = { BUR_investigation_rung = 3 } }
+	}
+}

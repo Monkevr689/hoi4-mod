@@ -1,0 +1,21 @@
+# Iron Rose: country leader traits.
+leader_traits = {
+	BUR_the_tsar_who_stayed = {
+		random = no
+		stability_factor = 0.05
+		war_support_factor = 0.05
+	}
+	BUR_dynastic_regent = {
+		random = no
+		stability_factor = 0.03
+		political_power_factor = -0.05
+	}
+	BUR_prisoner_of_sliven = {
+		random = no
+		BUR_natcom_drift = 0.01
+	}
+	BUR_banned_movement = {
+		random = no
+		stability_factor = -0.05
+	}
+}
