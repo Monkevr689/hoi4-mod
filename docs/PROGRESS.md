@@ -5,7 +5,8 @@ Update this file at the end of every session. A new session must be able to cont
 ## Current state
 
 - **Phase:** 1 — The mod loads. **Status:** started. Phase 0 approved by the owner on 2026-12-05.
-- **Milestone in progress:** 1.2 Tooling (the parts that do not need the game install).
+- **Milestones:** 1.2 Tooling **done** (everything that does not need the game install).
+  1.1 Access and version is **blocked** on access to the game; nothing after 1.2 can start before it.
 - **Game version:** not yet checked (expected 1.20.x). Must be verified before any game code (1.1).
 - **Vanilla access:** none yet. The game is on the owner's computer; this cloud container cannot see it.
   No computer is attached to the session (Remote Control lists no folders).
@@ -33,6 +34,37 @@ world, factions, characters, secrets, geography); `docs/ROADMAP.md`, `docs/FILE_
 
 **Phase 1:** owner decisions folded into every affected document.
 
+**1.2 Tooling** (usage in `tools/README.md`):
+- `tools/validate.py`: syntax and braces, encoding, registers (`descriptor.mod`, `replace_path`,
+  overrides, file names), duplicate IDs, the `BUR_` prefix (IDs, flags, variables, event targets),
+  localisation (BOM, header, format, duplicates, missing keys for every definition, literal text,
+  placeholder words, nested keys, scripted localisation, language parity), sprites and textures,
+  focus trees (prerequisites, mutual exclusion, out-of-tree links, cycles, positions, empty focuses),
+  events, references (events, focuses, trees, ideas, characters, ideologies, decisions, scripted
+  effects and triggers, modifiers, GUI windows, tags, OOBs), the asset register, and the map
+  (definition, bitmap, states, strategic regions, adjacencies, railways, supply nodes).
+- `tools/gen_placeholders.py`, `tools/package.py`, `tools/map_backup.py`.
+- 34 unit tests (`python3 -m unittest discover -s tools/tests -t tools`), with a clean fixture that
+  must stay clean and a broken fixture with one planted error per check. All pass.
+
+## To verify in 1.1 (needs the installed game)
+
+The tools encode these assumptions; each must be checked against the installed version:
+
+1. Sprite names the engine derives: idea `picture` → `GFX_idea_`, decision `icon` → `GFX_decision_`,
+   decision category `icon` → `GFX_decision_category_` (`tools/validate_config.json`).
+2. Localisation keys each definition needs: ideology `_noun` and `_desc`, sub-ideology `_desc`,
+   focus `_desc`, decision and category `_desc` (`tools/checks/localisation.py`).
+3. Whether `replace_path` also clears subfolders (`replace_path_includes_subfolders`).
+4. Trigger and effect names in the reference tables (`tools/checks/references.py`), extended from
+   the game's own script documentation.
+5. Launcher `.mod` path style (`package.py` writes `path="mod/iron_rose"`).
+6. Event namespace casing, scripted GUI properties, superevents, demilitarised zones,
+   `load_focus_tree`, language slots, equipment with and without DLC, keeping nuclear bombs out of
+   Bulgarian hands (from the roadmap), and the asset sizes marked *(verify)* in `docs/ASSETS.md`.
+7. Validator run time and memory against the full vanilla install (parser speed is about 2.5 MB/s;
+   add a parse cache if a full run is too slow).
+
 ## Waiting on the owner
 
 1. **Access to the installed game** (blocks 1.1 and everything after 1.2). Either share the Hearts of
@@ -42,14 +74,18 @@ world, factions, characters, secrets, geography); `docs/ROADMAP.md`, `docs/FILE_
 
 ## Next steps
 
-1. Finish 1.2: `tools/validate.py` with tests, `tools/package.py`, `tools/map_backup.py`,
-   `tools/gen_placeholders.py`.
-2. 1.1 as soon as the game is reachable: record the version, resolve every *(verify)* item.
-3. 1.3 onward: no game script is written before 1.1 is done.
+1. 1.1 as soon as the game is reachable: record the version, run the validator with `--vanilla`,
+   resolve the list above and every *(verify)* item in the docs.
+2. 1.3 onward: no game script is written before 1.1 is done.
 
 ## Known issues
 
-- None (no game code yet).
+- None in game code (there is none yet). The validator has not yet been run against real vanilla
+  files; see item 7 above.
+
+## Accepted validator warnings
+
+- None.
 
 ## Change log
 
@@ -57,3 +93,4 @@ world, factions, characters, secrets, geography); `docs/ROADMAP.md`, `docs/FILE_
 |---|---|---|
 | 2026-12-05 | 1 | Phase 0 design package written |
 | 2026-12-05 | 1 | Phase 0 approved; decisions D-013 to D-017 folded in; Phase 1 started |
+| 2026-12-05 | 1 | 1.2 Tooling: validator, map validators, placeholders, packaging, map backups, 34 tests |
