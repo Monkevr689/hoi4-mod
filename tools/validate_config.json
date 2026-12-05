@@ -1,7 +1,7 @@
 {
  "language": "english",
  "id_prefixes": ["BUR_", "bur_"],
- "ignore_dirs": ["docs", "tools", "backups", "build", "dist", ".git", ".github", ".venv", "vanilla", "__pycache__"],
+ "ignore_dirs": ["docs", "tools", "art_raw", "backups", "build", "dist", ".git", ".github", ".venv", "vanilla", "__pycache__"],
  "replace_path_includes_subfolders": false,
  "gfx_derived": {
   "idea": {"field": "picture", "prefix": "GFX_idea_"},

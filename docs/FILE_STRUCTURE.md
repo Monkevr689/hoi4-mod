@@ -37,13 +37,15 @@ iron_rose/
 │   ├── countries/                  one file per tag (vanilla filenames where they override)
 │   ├── states/                     one file per state (vanilla filenames where they override)
 │   └── units/                      BUL_1954.txt, <TAG>_1954.txt
-├── interface/                      BUR_*.gui, BUR_*.gfx (BUR_ui.* and BUR_ideas.gfx are generated)
+├── interface/                      BUR_*.gui, BUR_*.gfx (BUR_ui.*, BUR_ideas.gfx, BUR_goals.gfx,
+│                                   BUR_goals_shine.gfx and BUR_tech_icons.gfx are generated)
 ├── gfx/
 │   ├── event_pictures/BUR/         BUR_evt_<scene>.dds (210×176, gen_art.py)
 │   ├── interface/BUR/              window, card, button, gauge textures (gen_art.py)
 │   ├── interface/superevents/      BUR_super_<key>.dds (900×420, gen_art.py)
-│   ├── interface/goals/BUR/        focus icons
-│   ├── interface/ideas/BUR/        national spirit icons
+│   ├── interface/goals/BUR/        BUR_goal_<icon>.dds focus icons (95×85, owner's art)
+│   ├── interface/ideas/BUR/        BUR_icon_<sheet>_<icon>.dds national spirit icons (64×64, owner's art)
+│   ├── interface/technologies/BUR/ BUR_tech_icon_<icon>.dds technology icons (64×64, owner's art)
 │   ├── interface/parliament/       seat icons, hemicycle frame
 │   ├── interface/archive/          archive GUI art
 │   ├── leaders/BUL/                portraits
@@ -54,6 +56,7 @@ iron_rose/
 │   └── replace/english/            only if vanilla keys must be overridden
 ├── map/                            (P1 states only; P5 province work)
 ├── music/ sound/                   (optional)
+├── art_raw/                        the owner's source art sheets (not loaded, not shipped; README.md)
 ├── docs/                           design and lore (not loaded by the game)
 ├── tools/                          Python validators and generators (not loaded; see tools/README.md)
 │   ├── validate.py                 the master validator
@@ -65,7 +68,8 @@ iron_rose/
 │   ├── tests/                      unit tests and fixtures
 │   ├── gen_hemicycle.py            (P2) seat positions → interface/BUR_parliament.gui
 │   ├── gen_placeholders.py         marked placeholder art from docs/ASSETS.md
-│   ├── gen_art.py                  procedural art (needs Pillow and numpy)
+│   ├── gen_art.py                  writes every texture (needs Pillow and numpy)
+│   ├── import_art.py               cuts the owner's sheets in art_raw/; which icon goes where
 │   ├── gen_gui.py                  custom interface and minigame plumbing
 │   ├── preview_gui.py              renders the windows and checks their layout
 │   ├── map_backup.py               timestamped backups of map files
@@ -93,6 +97,8 @@ iron_rose/
 | Archive document | `BUR_doc_<name>` | `BUR_doc_gate_log` |
 | GFX sprite | `GFX_BUR_<kind>_<name>` | `GFX_BUR_focus_crown_decree`, `GFX_BUR_event_vrana_night` |
 | GFX sprite the engine derives from a short name | `GFX_idea_BUR_<name>`, `GFX_decision_BUR_<name>` | idea `picture = BUR_regency_council` → `GFX_idea_BUR_regency_council` |
+| Focus icon sprite | `GFX_BUR_focus_<focus id without BUR_>` (+ `_shine`) | `GFX_BUR_focus_reg_the_gate_log` |
+| Technology icon sprite (engine-derived, verify) | `GFX_<technology id>_medium` | `GFX_BUR_tech_small_arms_1_medium` |
 | Localisation file | `BUR_<topic>_l_english.yml` | `BUR_regency_l_english.yml` |
 | Script file we add | `BUR_<topic>.txt` | `BUR_parliament_effects.txt` |
 

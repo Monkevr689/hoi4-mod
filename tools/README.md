@@ -1,8 +1,8 @@
 # Iron Rose tools
 
 Python 3.10 or newer. The validator, packager and map tools use the standard library only (numpy is
-used for map bitmaps if installed). The art and interface tools (`gen_art.py`, `gen_gui.py`,
-`preview_gui.py`) also need **Pillow** and **numpy** (`pip install pillow numpy`); their tests are
+used for map bitmaps if installed). The art and interface tools (`gen_art.py`, `import_art.py`,
+`gen_gui.py`, `preview_gui.py`) also need **Pillow** and **numpy** (`pip install pillow numpy`); their tests are
 skipped without them. Run everything from the repository root. None of these tools ever writes to the
 game install.
 
@@ -14,7 +14,8 @@ game install.
 | `package.py` | Validates, then builds a clean release copy in `dist/` (folder, zip, launcher `.mod`) |
 | `gen_world.py` | Writes the 1954 world leaders, start-of-game politics and blocs from `docs/design/world_1954.md` |
 | `state_report.py` | Lists every state with owner, controller, cores and claims on 1 January 1954 (game files plus the mod's) and flags what does not fit the 1954 spec |
-| `gen_art.py` | Draws the mod's procedural art (portraits, icons, event and superevent pictures, interface textures) and keeps `docs/ASSETS.md` in step |
+| `gen_art.py` | Writes every texture: the procedural art (portraits, event and superevent pictures, ideology icons, interface textures) and the owner's icons at game size; keeps `docs/ASSETS.md` in step |
+| `import_art.py` | Cuts the owner's icon sheets in `art_raw/` into icons (black background removed), holds the table of which icon each focus, spirit, technology and superevent uses, and makes a contact sheet |
 | `gen_gui.py` | Writes the custom interface and the minigame plumbing (windows, sprites, scripted GUIs, scripted localisation, generated effects and triggers) |
 | `preview_gui.py` | Renders the custom windows to PNG with their longest possible texts, and reports text overflow, labels too wide for buttons and overlaps |
 
@@ -69,7 +70,7 @@ per check, and the test fails if any is missed or anything unplanted is reported
 ```
 tools/
 ├── validate.py, gen_placeholders.py, map_backup.py, package.py, gen_world.py
-├── gen_art.py, gen_gui.py, preview_gui.py, state_report.py
+├── gen_art.py, import_art.py, gen_gui.py, preview_gui.py, state_report.py
 ├── validate_config.json   prefixes, ignored folders, derived sprite names, map limits, accepted issues
 ├── burlib/                script parser (pdx), localisation reader, project model, index, report,
 │                          image writers, asset register, world spec reader (worldspec)
@@ -102,7 +103,35 @@ sepia with grain, vignette and a rust accent. Portraits are anonymous figures, n
 Placeholder art is stamped **PROVISIONAL** and registered as `placeholder` in `docs/ASSETS.md`;
 interface textures are registered as `final`. The output is deterministic (fixed seeds), so rerunning
 it changes nothing unless the code changed. `--only` limits the run to names containing the text;
-`--sheet` also writes a contact sheet of everything drawn.
+`--sheet` also writes a contact sheet of everything drawn. The owner's icons are written here too, from
+`import_art.py`. A file the tool no longer makes is deleted, and its register row removed.
+
+## import_art.py
+
+```bash
+python3 tools/import_art.py --sheet contact.png --missing
+```
+
+The owner's art lives in `art_raw/` (source sheets, never shipped; see `art_raw/README.md`). This tool:
+
+1. finds the panels of each sheet (grey separator lines) and the 3 × 3 icons in each panel, cutting at
+   the emptiest line near each third;
+2. removes the black background with a flood fill from the edge of each icon: only dark pixels
+   *connected to the edge* become transparent, so dark parts inside an icon (shadows, a black eagle,
+   a dark doorway) stay; dim smoke and glow fade out softly instead of being cut;
+3. un-mixes the black from soft edges (the sheet is the icon composited over black, so dividing by the
+   alpha gives the true colour; a test checks that the result over black matches the sheet), fades
+   icons that touch the edge of their cell, and trims;
+4. fits each icon to its game size on a transparent canvas: focus 95 × 85, spirit 64 × 64,
+   technology 64 × 64; superevent collages are cropped to 900 × 420.
+
+The tables at the bottom (`FOCUSES`, `SPIRITS`, `TECHNOLOGIES`, `SUPEREVENT_ART`) are the only place
+that says which icon goes where; after changing one, run `gen_art.py` then `gen_gui.py`. Every icon of
+every sheet is written and gets a sprite, used or not (`GFX_BUR_goal_<icon>`,
+`GFX_idea_BUR_icon_<sheet>_<icon>`, `GFX_BUR_tech_icon_<icon>`), so new content can pick one by name.
+`--sheet` draws every icon at game size on a dark and a light panel (holes in an icon show on the
+light one) with where it is used; `--missing` lists focuses, spirits and technologies without an icon.
+A new sheet with the same grid needs only a file name and a list of names in reading order.
 
 ## gen_gui.py
 
@@ -111,7 +140,8 @@ python3 tools/gen_gui.py [--check]
 ```
 
 Writes, and owns, these files (never edit them by hand): `interface/BUR_ui.gui`,
-`interface/BUR_ui.gfx`, `interface/BUR_ideas.gfx`, `common/scripted_guis/BUR_ui.txt`,
+`interface/BUR_ui.gfx`, `interface/BUR_ideas.gfx`, `interface/BUR_goals.gfx`,
+`interface/BUR_goals_shine.gfx`, `interface/BUR_tech_icons.gfx`, `common/scripted_guis/BUR_ui.txt`,
 `common/scripted_localisation/BUR_scripted_loc.txt`, `common/scripted_effects/BUR_meter_effects.txt`,
 `common/scripted_effects/BUR_generated_effects.txt` and
 `common/scripted_triggers/BUR_generated_triggers.txt`. The cache networks, the Bureau's projects, the

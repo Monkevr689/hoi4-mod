@@ -36,7 +36,7 @@ class Descriptor:
 
 def load_config(path: Optional[Path] = None) -> dict:
     cfg = {
-        "ignore_dirs": ["docs", "tools", "backups", "build", "dist", ".git", ".github", ".venv",
+        "ignore_dirs": ["docs", "tools", "art_raw", "backups", "build", "dist", ".git", ".github", ".venv",
                         "vanilla", "__pycache__"],
         "id_prefixes": ["BUR_", "bur_"],
         "replace_path_includes_subfolders": False,

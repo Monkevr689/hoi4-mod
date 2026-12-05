@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Procedural art for Iron Rose: interface chrome, portraits, event pictures, superevent images, idea and
+"""Art for Iron Rose. Drawn here: interface chrome, portraits, event pictures, superevent images and
 ideology icons. Everything is drawn from code here (original work; no copied art) in one look: dark
 duotone, film grain, vignette, scratches, rust-red accents.
 
@@ -7,7 +7,12 @@ Stand-in art (portraits, event pictures, superevent images, icons) is visibly ma
 require: a red "PROVISIONAL" stamp where the size allows, a rust corner notch on small icons. Interface
 chrome (frames, buttons, gauges) is the mod's own finished interface art.
 
-Writes the files and keeps their rows in docs/ASSETS.md in step (one row per file).
+The owner's art (focus, spirit and technology icons, superevent collages) comes from the sheets in
+art_raw/ through tools/import_art.py, which cuts it out; this file writes it at game size with the rest,
+so there is one writer for every texture.
+
+Writes the files and keeps their rows in docs/ASSETS.md in step (one row per file; rows of files this
+tool no longer makes are removed).
 
 Usage:  python3 tools/gen_art.py [--only KIND] [--sheet PATH]
         --sheet writes a contact sheet PNG of everything generated (for review; never into the mod).
@@ -26,6 +31,9 @@ from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import import_art  # noqa: E402
 
 TOOLS = Path(__file__).resolve().parent
 ROOT = TOOLS.parent
@@ -902,21 +910,6 @@ def glyph(d: ImageDraw.ImageDraw, name: str, c: int, w: int, col) -> None:
         d.ellipse([c - r * 0.5, c - r * 0.5, c + r * 0.5, c + r * 0.5], fill=col)
 
 
-def make_idea_icon(glyph_name: str, seed: int, tint=None) -> Image.Image:
-    W = 64
-    k = 4
-    img = Image.new("RGB", (W * k, W * k), CHARCOAL)
-    d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, W * k - 1, W * k - 1], outline=ASH, width=k * 3)
-    d.rectangle([k * 4, k * 4, W * k - k * 4 - 1, W * k - k * 4 - 1], outline=(40, 37, 33), width=k)
-    if tint:
-        d.ellipse([W * k * 0.14, W * k * 0.14, W * k * 0.86, W * k * 0.86], fill=tuple(int(v * 0.45) for v in tint))
-    glyph(d, glyph_name, W * k // 2, W * k, BONE)
-    img = img.resize((W, W), Image.LANCZOS)
-    img = grain(vignette(img, 0.4), 5, seed)
-    return notch(img)
-
-
 def make_ideology_icon(glyph_name: str, color, seed: int) -> Image.Image:
     W, k = 32, 6
     img = Image.new("RGBA", (W * k, W * k), (0, 0, 0, 0))
@@ -1056,22 +1049,6 @@ CAST = {  # character id -> portrait spec (anonymous busts; real people are neve
     "kosta_pandev": {"tag": "Pandev", "body": "suit", "hair": "short", "face": "moustache beard", "file": "0288"},
 }
 
-IDEA_GLYPHS = {
-    "rila_armistice": "mountain", "iron_rose": "rose", "two_fronts_scars": "shield_cracked", "varna_lease": "anchor",
-    "the_tsars_last_week": "hourglass", "regency_council": "crown", "young_tsar": "laurel",
-    "national_mourning": "candle", "testament_regency": "seal", "assembly_regency": "columns",
-    "interim_regency": "scales", "press_law": "newspaper", "defence_of_the_realm": "lock",
-    "spirit_unrest": "flame", "spirit_army_restless": "helmet", "spirit_coalition_fragile": "broken_chain",
-    "spirit_crown_respected": "crown", "spirit_moscows_shadow": "star", "spirit_western_lifeline": "lifebuoy",
-    "soviet_satellite": "star", "bureau_funding_2": "gear", "bureau_funding_3": "gear",
-    "haemus_doctrine": "mountain", "commission_scrutiny": "eye", "mountain_signals": "rings",
-}
-IDEA_TINTS = {"spirit_unrest": RUST, "spirit_moscows_shadow": BLOOD, "soviet_satellite": BLOOD,
-              "spirit_western_lifeline": (40, 70, 110), "spirit_crown_respected": (90, 25, 110),
-              "the_tsars_last_week": (90, 25, 110), "national_mourning": (20, 20, 20),
-              "haemus_doctrine": (60, 70, 50), "commission_scrutiny": (40, 70, 110),
-              "mountain_signals": (60, 70, 50)}
-
 IDEOLOGY_GLYPHS = {
     "royalist": "crown", "constitutionalist": "scales", "liberal": "torch", "socdem": "rose", "agrarian": "wheat",
     "marxist": "star", "natcom": "star", "libsoc": "broken_chain", "chrdem": "cross", "junta": "helmet",
@@ -1122,18 +1099,21 @@ def entries():
                     "placeholder", "Provisional procedural art (gen_art.py), stamped",
                     (lambda k=key, s=100 + i: make_event_picture(k, s))))
     for i, key in enumerate(SUPEREVENTS):
-        out.append((f"BUR_super_{key}", "Superevent image", SUPER_SIZE,
-                    f"gfx/interface/superevents/BUR_super_{key}.dds", "placeholder",
-                    "Provisional procedural art (gen_art.py), stamped",
-                    (lambda k=key, s=300 + i: make_superevent(k, s))))
+        rel = f"gfx/interface/superevents/BUR_super_{key}.dds"
+        if key in import_art.SUPEREVENT_ART:
+            collage = import_art.SUPEREVENT_ART[key]
+            out.append((f"BUR_super_{key}", "Superevent image", SUPER_SIZE, rel, "final",
+                        f"Owner's art: art_raw/{import_art.BANNER_FILE}, collage '{collage}'",
+                        (lambda c=collage: import_art.banner(c, SUPER_SIZE))))
+        else:
+            out.append((f"BUR_super_{key}", "Superevent image", SUPER_SIZE, rel, "placeholder",
+                        "Provisional procedural art (gen_art.py), stamped",
+                        (lambda k=key, s=300 + i: make_superevent(k, s))))
     for i, (cid, spec) in enumerate(CAST.items()):
         out.append((f"BUR_BUL_{cid}", "Leader portrait", PORTRAIT_SIZE, f"gfx/leaders/BUL/BUR_BUL_{cid}.dds",
                     "placeholder", "Provisional dossier portrait (gen_art.py), anonymous bust, stamped",
                     (lambda sp=spec, s=500 + i: make_portrait(sp, s))))
-    for i, (idea, g) in enumerate(IDEA_GLYPHS.items()):
-        out.append((f"BUR_{idea}", "National spirit icon", (64, 64), f"gfx/interface/ideas/BUR/BUR_{idea}.dds",
-                    "placeholder", "Provisional emblem (gen_art.py), corner notch",
-                    (lambda g=g, s=700 + i, t=IDEA_TINTS.get(idea): make_idea_icon(g, s, t))))
+    out += owner_icons()
     colors = ideology_colors()
     for i, (key, g) in enumerate(IDEOLOGY_GLYPHS.items()):
         out.append((f"BUR_{key} icon", "Ideology icon", (32, 32), f"gfx/interface/ideologies/BUR_{key}.dds",
@@ -1142,6 +1122,39 @@ def entries():
     out.append(("Mod thumbnail", "Launcher thumbnail", (512, 512), "thumbnail.png", "placeholder",
                 "Provisional (gen_art.py), stamped", lambda: make_thumbnail(42)))
     return out
+
+
+def owner_icons():
+    """The owner's icon sheets at game size: every icon of every sheet (used or not, so that new content
+    can pick from them by sprite name), plus spirit-sized copies of the technology icons that spirits use."""
+    ia = import_art
+    out = []
+    for name in ia.FOCUS:
+        out.append((f"BUR_goal_{name}", "Focus icon", ia.FOCUS_SIZE, focus_texture(name), "final",
+                    f"Owner's art: art_raw/{ia.SHEETS['focus'].file}",
+                    (lambda k=f"focus:{name}": ia.render(k, ia.FOCUS_SIZE))))
+    for key in ia.spirit_icon_keys():
+        kind, name = key.split(":")
+        out.append((f"BUR_icon_{ia.slug(key)}", "National spirit icon", ia.SPIRIT_SIZE, spirit_texture(key),
+                    "final", f"Owner's art: art_raw/{ia.SHEETS[kind].file}",
+                    (lambda k=key: ia.render(k, ia.SPIRIT_SIZE))))
+    for name in ia.TECH:
+        out.append((f"BUR_tech_icon_{name}", "Technology icon", ia.TECH_SIZE, tech_texture(name), "final",
+                    f"Owner's art: art_raw/{ia.SHEETS['tech'].file}",
+                    (lambda k=f"tech:{name}": ia.render(k, ia.TECH_SIZE))))
+    return out
+
+
+def focus_texture(name: str) -> str:
+    return f"gfx/interface/goals/BUR/BUR_goal_{name}.dds"
+
+
+def spirit_texture(key: str) -> str:
+    return f"gfx/interface/ideas/BUR/BUR_icon_{import_art.slug(key)}.dds"
+
+
+def tech_texture(name: str) -> str:
+    return f"gfx/interface/technologies/BUR/BUR_tech_icon_{name}.dds"
 
 
 def ideology_colors() -> dict[str, tuple[int, int, int]]:
@@ -1153,32 +1166,55 @@ def ideology_colors() -> dict[str, tuple[int, int, int]]:
 
 
 # --- docs/ASSETS.md sync ------------------------------------------------------------------------------------
+_ROW_PATH = re.compile(r"^\|.*?\|.*?\|.*?\|\s*`([^`]+)`\s*\|")
+
+
+def _ours(row: str) -> bool:
+    """A register row written by this tool (its notes name gen_art.py or the owner's sheets)."""
+    return "(gen_art.py)" in row or "Owner's art:" in row
+
+
 def sync_register(rows) -> int:
+    """Update, add and remove register rows so they match `rows`; return how many changed."""
     path = ROOT / "docs/ASSETS.md"
     lines = path.read_text(encoding="utf-8").split("\n")
-    by_path = {}
-    last = None
-    for i, line in enumerate(lines):
-        m = re.match(r"^\|.*?\|.*?\|.*?\|\s*`([^`]+)`\s*\|", line)
-        if m:
-            by_path[m.group(1)] = i
-            last = i
+    made = {r[3] for r in rows}
     changed = 0
+    kept, by_path, last = [], {}, None
+    for line in lines:
+        m = _ROW_PATH.match(line)
+        if m and m.group(1) not in made and _ours(line):
+            changed += 1          # a file this tool no longer makes (main() deletes it)
+            continue
+        if m:
+            by_path[m.group(1)] = len(kept)
+            last = len(kept)
+        kept.append(line)
     new_lines = []
     for name, kind, (w, h), rel, status, notes, _ in rows:
-        phase = "1"
-        row = f"| {name} | {kind} | {w} × {h} | `{rel}` | {status} | {phase} | {notes} |"
+        row = f"| {name} | {kind} | {w} × {h} | `{rel}` | {status} | 1 | {notes} |"
         if rel in by_path:
-            if lines[by_path[rel]] != row:
-                lines[by_path[rel]] = row
+            if kept[by_path[rel]] != row:
+                kept[by_path[rel]] = row
                 changed += 1
         else:
             new_lines.append(row)
     if new_lines:
-        lines[last + 1:last + 1] = new_lines
+        kept[last + 1:last + 1] = new_lines
         changed += len(new_lines)
-    path.write_text("\n".join(lines), encoding="utf-8")
+    path.write_text("\n".join(kept), encoding="utf-8")
     return changed
+
+
+def stale_files(rows) -> list[Path]:
+    """Files listed in docs/ASSETS.md as made by this tool that it no longer makes."""
+    made = {r[3] for r in rows}
+    out = []
+    for line in (ROOT / "docs/ASSETS.md").read_text(encoding="utf-8").split("\n"):
+        m = _ROW_PATH.match(line)
+        if m and m.group(1) not in made and _ours(line) and (ROOT / m.group(1)).is_file():
+            out.append(ROOT / m.group(1))
+    return out
 
 
 def contact_sheet(images, out: Path) -> None:
@@ -1221,7 +1257,14 @@ def main(argv=None) -> int:
             raise SystemExit(f"{name}: built {img.size}, expected {size}")
         save(img, rel)
         made.append((name, img))
+    removed = []
+    if not args.only:
+        for f in stale_files(rows):
+            f.unlink()
+            removed.append(f.relative_to(ROOT).as_posix())
     changed = sync_register(entries() if not args.only else rows)
+    for rel in removed:
+        print(f"removed (no longer made): {rel}")
     print(f"gen_art: {len(made)} image(s) written; {changed} register row(s) added or updated")
     if args.sheet:
         contact_sheet(made, Path(args.sheet))

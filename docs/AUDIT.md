@@ -70,15 +70,19 @@ to it, but the vanilla original is still loaded; **vanilla** = untouched.
 
 ## 4. Art coverage
 
+Updated after the owner's icon sheets were installed (`art_raw/`, `tools/import_art.py`).
+
 | Kind | Count | Status |
 |---|---|---|
-| Focus icons | 42 focuses | **All vanilla `GFX_goal_*` icons** |
-| National spirit icons | 25 | Provisional procedural art (0.2) |
+| Focus icons | 42 focuses | **Ours**: the owner's icons (54 available) |
+| National spirit icons | 25 | **Ours**: the owner's icons (27 spirit icons, plus 5 technology icons) |
+| Technology icons | 9 technologies | **Ours**: the owner's icons (54 available); hidden technologies, so seen only in tooltips |
+| Equipment icons | 9 variants | Vanilla icons of the archetypes (no equipment art yet) |
 | Decision icons | 6 decisions and categories | Vanilla icons |
+| Ideology icons | 14 | Provisional procedural emblems |
 | Event pictures | 19 scenes | Provisional procedural art |
-| Superevent images | 4 | Provisional procedural art |
+| Superevent images | 4 | The Iron Rose: the owner's crown collage. Three provisional; five more collages are waiting for Stage 3 |
 | Leader portraits | 14 Bulgarians | Provisional anonymous busts; 86 world leaders have none |
-| Technology and equipment icons | 9 techs, 9 variants | None (hidden techs; vanilla equipment icons) |
 | Loading screens, menu background | 0 | None |
 
 ## 5. What blocks what

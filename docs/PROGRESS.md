@@ -5,9 +5,10 @@ Update this file at the end of every session. A new session must be able to cont
 ## Current state
 
 - **Phase:** 1 — The mod loads. **Status:** in progress. Phase 0 approved by the owner on 2026-12-05.
-- **Release:** **alpha 0.2.0** ("The Grey Drawings"): alpha 0.1 plus a custom interface, superevents,
+- **Release:** **alpha 0.2.1** ("The Grey Drawings"): alpha 0.1 plus a custom interface, superevents,
   the Mountain Caches and Kazanlak Design Bureau minigames, the first Cold War weapons and procedural
-  art. Published on the `release` branch.
+  art; 0.2.1 adds the owner's icons for every focus, spirit and technology. Published on the `release`
+  branch.
   Download: <https://github.com/Monkevr689/hoi4-mod/archive/refs/heads/release.zip>.
   **Not yet tested in game** (neither 0.1 nor 0.2). Player guide and lore primer:
   `docs/release/README.md`, `docs/release/LORE.md`.
@@ -21,6 +22,36 @@ Update this file at the end of every session. A new session must be able to cont
   No computer is attached to the session (Remote Control lists no folders).
 - **Git:** branch `main`, pushed to `origin` = GitHub `Monkevr689/hoi4-mod` (a **public** repository,
   the owner's choice on 2026-12-05). Push after every working session.
+
+## Overhaul pass (owner's brief of 2026-12-05)
+
+The owner asked for an overhaul because the mod "still looks and feels like vanilla": an audit of
+what is still vanilla, then four stages in order, a commit after each, and a stop for test results
+after each: **Stage 1** a real 1954 world map (history files for every state and country),
+**Stage 2** a dark interface in an original style (politics screen first, for approval; checked at
+1920 × 1080 and 2560 × 1440), **Stage 3** a proper superevent system (15 or more, a sound cue, data
+driven, a debug decision), **Stage 4** a new 1954–1976 research tree. Also: install the owner's icon
+sheets, make a contact sheet, list what is still without an icon.
+
+| Step | Status |
+|---|---|
+| Audit | **Done**: `docs/AUDIT.md` |
+| Owner's icons | **Done**: 54 focus, 27 spirit and 54 technology icons cut from `art_raw/` (`tools/import_art.py`); all 42 focuses, 25 spirits and 9 technologies use them; the Iron Rose superevent uses the owner's crown collage. Nothing in the mod is without an icon (`python3 tools/import_art.py --missing`) |
+| Stage 1 | **Blocked on the game files** (state history needs the installed province lists). `tools/state_report.py` is ready and tested; it runs the moment the game folder is reachable |
+| Stage 2 | Not started. Our own windows can be restyled now; reskinning vanilla screens (politics, focus tree, research, main menu) needs the installed `.gui` files |
+| Stage 3 | Not started. Can be built on our own superevent window without the game files |
+| Stage 4 | Not started. Needs the game files (removing the vanilla tree safely) |
+
+### Owner's icons: items to check in game
+
+- Focus icons at **95 × 85** sit well in the focus frame (size marked *verify*); their `_shine`
+  sprites (`interface/BUR_goals_shine.gfx`) follow the layout of the game's `goals_shine.gfx` as
+  remembered, not as read: check `error.log` for `goals_shine`, and that a focus shines when it
+  becomes available. The sweep texture is the game's own `gfx/interface/goals/shine_overlay.dds`.
+- Spirit icons at **64 × 64** in the politics screen and in tooltips.
+- Technology icons: our technologies are hidden, so their icons show only in tooltips and
+  notifications; the sprite name `GFX_<tech>_medium` is to verify.
+- The transparency of our uncompressed 32-bit DDS files (no dark box around icons).
 
 ## Rule 3 deviation (alphas 0.1 and 0.2)
 
@@ -192,6 +223,10 @@ The tools encode these assumptions; each must be checked against the installed v
 
 ## Waiting on the owner
 
+0. **Sources of four photographs** sent with the icon sheets (MiG-21, National Assembly, Shipka
+   memorial, Alexander Nevsky Cathedral). Held back from the public repository until their licence is
+   known (`art_raw/README.md`).
+
 1. **Access to the installed game** (blocks 1.1 and all game script). Either share the Hearts of
    Iron IV folder through Remote Control in the Claude desktop app (Settings → Claude Code → Remote
    Control) so this session can read it, or give a path that the tools can read with `--vanilla`.
@@ -200,12 +235,16 @@ The tools encode these assumptions; each must be checked against the installed v
 
 ## Next steps
 
-1. **Owner:** install alpha 0.2, start Bulgaria, play to spring 1954, send `error.log`, the game
-   version and screenshots of the bookmark screen, the political screen, the Regency tree, the top bar
-   and the Assembly, Caches and Bureau windows, and the first superevent.
-2. Fix everything in that log (this is the version check of 1.1 for the alpha's syntax).
-3. 1.1 proper as soon as the game folder is reachable: validator with `--vanilla`, the lists above.
-4. Then 1.5 history files from the spec (replacing the script corrections), 1.6 Bulgaria's states
+1. **Owner:** install the current release, start Bulgaria, play to spring 1954, send `error.log`, the
+   game version and screenshots of the bookmark screen, the political screen (national spirits), the
+   Regency tree (focus icons), the top bar and the Assembly, Caches and Bureau windows, and the first
+   superevent (The Iron Rose, now with the owner's collage).
+2. **Owner:** share the game folder (see *Waiting on the owner*); it unblocks Stage 1, the vanilla
+   screen reskins of Stage 2 and Stage 4. Name the sources of the four held photographs.
+3. Fix everything in that log (this is the version check of 1.1 for the alpha's syntax).
+4. Then the overhaul stages in order (Stage 1 first), each committed and stopped for testing.
+5. 1.1 proper as soon as the game folder is reachable: validator with `--vanilla`, the lists above.
+6. Then 1.5 history files from the spec (replacing the script corrections), 1.6 Bulgaria's states
    (Pirin, Varna), remove the legacy ideology groups (1.4), and finish Phase 1.
 
 ## Known issues
@@ -229,3 +268,4 @@ The tools encode these assumptions; each must be checked against the installed v
 | 2026-12-05 | 1 | 1.5 world specification for 1 January 1954 (87 countries) and its validator check; 45 tests |
 | 2026-12-05 | 1 | Alpha 0.1 on the owner's request: skeleton, ideologies, generated 1954 world, Bulgaria's opening chapter, Regency tree; release branch; 48 tests |
 | 2026-12-05 | 1 | Alpha 0.2 on the owner's request (D-018): custom UI and superevents, Mountain Caches and Design Bureau minigames, Cold War arms, procedural art, the Bureau's story, lore; 55 tests |
+| 2026-12-05 | 1 | Overhaul pass: vanilla audit (`docs/AUDIT.md`); `state_report.py` for Stage 1 (blocked on game files); owner's icon sheets cut and installed (`import_art.py`): every focus, spirit and technology has an icon; 74 tests |

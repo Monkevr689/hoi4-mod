@@ -20,12 +20,13 @@ until then this table is a working assumption and is marked *(verify)*.
 | Flag, small | 10 × 7 *(verify)* | TGA 32-bit | `gfx/flags/small/<TAG>_<ideology>.tga` |
 | Leader portrait | 156 × 210 *(verify)* | DDS or PNG | `gfx/leaders/<TAG>/BUR_<name>.dds` |
 | Advisor / minister icon | 65 × 67 *(verify)* | DDS or PNG | `gfx/interface/ideas/BUR/BUR_<name>.dds` |
-| Focus icon | about 95 × 85 *(verify)* | DDS or PNG | `gfx/interface/goals/BUR/BUR_<name>.dds` |
-| National spirit icon | 64 × 64 frame *(verify)* | DDS or PNG | `gfx/interface/ideas/BUR/BUR_<name>.dds` |
+| Focus icon | 95 × 85 *(verify)*, transparent background | DDS 32-bit | `gfx/interface/goals/BUR/BUR_goal_<icon>.dds` (sprite `GFX_BUR_goal_<icon>`; each focus has `GFX_BUR_focus_<id>` and a `_shine` sprite) |
+| National spirit icon | 64 × 64 *(verify)*, transparent background | DDS 32-bit | `gfx/interface/ideas/BUR/BUR_icon_<sheet>_<icon>.dds` (each spirit: sprite `GFX_idea_BUR_<idea>`) |
+| Technology icon | 64 × 64 *(verify)*, transparent background | DDS 32-bit | `gfx/interface/technologies/BUR/BUR_tech_icon_<icon>.dds` (each technology: sprite `GFX_<tech>_medium`, name to verify) |
 | Ideology icon | 32 × 32 *(verify)* | DDS | `gfx/interface/ideologies/BUR_<ideology>.dds` (sprite `GFX_ideology_BUR_<ideology>_group`, name to verify) |
 | Event picture | 210 × 176 *(verify)* | DDS or PNG | `gfx/event_pictures/BUR/BUR_<name>.dds` |
 | News event picture | 397 × 153 *(verify)* | DDS or PNG | `gfx/event_pictures/BUR/BUR_news_<name>.dds` |
-| Superevent image | defined by our superevent frame (Phase 3) | DDS or PNG | `gfx/interface/superevents/BUR_<name>.dds` |
+| Superevent image | 900 × 420 (our superevent window) | DDS 32-bit | `gfx/interface/superevents/BUR_super_<key>.dds` |
 | Loading screen | 1920 × 1080 *(verify)* | DDS | `gfx/loadingscreens/BUR_<name>.dds` |
 | Parliament seat icon | 12 × 12, one frame per party (Phase 2) | DDS or PNG | `gfx/interface/parliament/BUR_seat.dds` |
 
@@ -36,31 +37,15 @@ entries (Phase 1): Bulgarian flags for all 14 ideologies plus the regency varian
 flags for any new tags, Bulgarian leader portraits for the starting cast, the bookmark and loading
 screen images, and the mod thumbnail.
 
+Rows whose notes say "Owner's art" are made from the owner's sheets in `art_raw/` by
+`tools/import_art.py` and `tools/gen_art.py`; rows that name `gen_art.py` are drawn by it. Both are
+rewritten by `gen_art.py`; do not edit them by hand.
+
 `tools/gen_placeholders.py` and the validator read this table: keep the seven columns, write the size
 as `W × H`, put the path in backticks, and use only the three status values.
 
 | Asset | Kind | Size | Path | Status | Phase | Notes |
 |---|---|---|---|---|---|---|
-| BUR_rila_armistice | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_rila_armistice.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_iron_rose | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_iron_rose.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_two_fronts_scars | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_two_fronts_scars.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_varna_lease | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_varna_lease.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_the_tsars_last_week | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_the_tsars_last_week.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_regency_council | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_regency_council.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_young_tsar | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_young_tsar.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_national_mourning | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_national_mourning.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_testament_regency | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_testament_regency.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_assembly_regency | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_assembly_regency.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_interim_regency | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_interim_regency.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_press_law | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_press_law.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_defence_of_the_realm | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_defence_of_the_realm.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_spirit_unrest | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_unrest.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_spirit_army_restless | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_army_restless.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_spirit_coalition_fragile | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_coalition_fragile.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_spirit_crown_respected | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_crown_respected.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_spirit_moscows_shadow | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_moscows_shadow.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_spirit_western_lifeline | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_western_lifeline.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_soviet_satellite | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_soviet_satellite.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
 | BUR_royalist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_royalist.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
 | BUR_constitutionalist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_constitutionalist.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
 | BUR_liberal icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_liberal.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
@@ -129,14 +114,149 @@ as `W × H`, put the path in backticks, and use only the three status values.
 | BUR_evt_mine_tunnel | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_mine_tunnel.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
 | BUR_evt_inspectors | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_inspectors.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
 | BUR_evt_arms_test | Event picture | 210 × 176 | `gfx/event_pictures/BUR/BUR_evt_arms_test.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
-| BUR_super_iron_rose | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_iron_rose.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_iron_rose | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_iron_rose.dds` | final | 1 | Owner's art: art_raw/banners.webp, collage 'crown' |
 | BUR_super_tsar_is_dead | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_tsar_is_dead.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
 | BUR_super_funeral | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_funeral.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
 | BUR_super_first_cache | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_first_cache.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
-| BUR_bureau_funding_2 | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_bureau_funding_2.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_bureau_funding_3 | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_bureau_funding_3.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_haemus_doctrine | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_haemus_doctrine.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
-| BUR_commission_scrutiny | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_commission_scrutiny.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
 | BUR_card_project | Interface panel | 520 × 44 | `gfx/interface/BUR/BUR_card_project.dds` | final | 1 | Interface art (gen_art.py) |
 | BUR_gauge_small | Interface gauge (21 frames) | 1344 × 8 | `gfx/interface/BUR/BUR_gauge_small.dds` | final | 1 | Interface art (gen_art.py) |
-| BUR_mountain_signals | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_mountain_signals.dds` | placeholder | 1 | Provisional emblem (gen_art.py), corner notch |
+| BUR_goal_crown_veiled | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_crown_veiled.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_throne | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_throne.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_palace | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_palace.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_ballot_box | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_ballot_box.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_officer_cap | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_officer_cap.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_sealed_letter | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_sealed_letter.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_torch_crowd | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_torch_crowd.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_monastery | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_monastery.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_broken_seal | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_broken_seal.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_crown_cross | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_crown_cross.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_scales | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_scales.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_scripture | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_scripture.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_handshake | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_handshake.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_printing_press | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_printing_press.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_raised_hands | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_raised_hands.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_cathedral | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_cathedral.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_factory_rose | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_factory_rose.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_chamber | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_chamber.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_red_star | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_red_star.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_raised_fist | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_raised_fist.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_hammer_wheat | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_hammer_wheat.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_tractor | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_tractor.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_red_flag | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_red_flag.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_barn | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_barn.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_broken_chains | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_broken_chains.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_hidden_rifle | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_hidden_rifle.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_village | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_village.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_tank_columns | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_tank_columns.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_marching_boots | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_marching_boots.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_watchtower | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_watchtower.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_eagle | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_eagle.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_gagged_speaker | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_gagged_speaker.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_iron_gate | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_iron_gate.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_dossier | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_dossier.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_armoured_fist | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_armoured_fist.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_castle | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_castle.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_dam | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_dam.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_foundry | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_foundry.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_viaduct | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_viaduct.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_port_cranes | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_port_cranes.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_oil_derrick | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_oil_derrick.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_power_lines | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_power_lines.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_fairground | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_fairground.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_coins | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_coins.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_apartment_block | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_apartment_block.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_shipka | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_shipka.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_crossed_rifles | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_crossed_rifles.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_map_arrows | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_map_arrows.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_river_valley | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_river_valley.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_wheat_fields | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_wheat_fields.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_warship | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_warship.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_jet_fighter | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_jet_fighter.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_treaty | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_treaty.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_goal_balkan_rings | Focus icon | 95 × 85 | `gfx/interface/goals/BUR/BUR_goal_balkan_rings.dds` | final | 1 | Owner's art: art_raw/icons_focus.webp |
+| BUR_icon_spirit_ruins | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_ruins.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_broken_bowl | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_broken_bowl.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_cracked_crown | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_cracked_crown.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_torn_flag | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_torn_flag.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_chained_anchor | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_chained_anchor.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_cracked_assembly | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_cracked_assembly.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_dagger | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_dagger.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_helmet_crutch | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_helmet_crutch.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_burning_field | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_burning_field.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_mountain_fortress | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_mountain_fortress.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_raised_rifles | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_raised_rifles.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_trowel_bricks | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_trowel_bricks.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_wheat_sheaf | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_wheat_sheaf.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_saluting_officer | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_saluting_officer.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_gears | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_gears.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_open_book | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_open_book.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_shield | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_shield.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_sunrise_mountains | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_sunrise_mountains.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_red_star | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_red_star.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_globe_briefcase | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_globe_briefcase.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_eye_in_shadow | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_eye_in_shadow.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_hidden_crates | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_hidden_crates.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_protest_sign | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_protest_sign.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_lion_helmet | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_lion_helmet.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_bell | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_bell.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_medals | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_medals.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_spirit_olive_branch | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_spirit_olive_branch.dds` | final | 1 | Owner's art: art_raw/icons_spirits.webp |
+| BUR_icon_tech_film_reel | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_tech_film_reel.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_icon_tech_machine_tools | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_tech_machine_tools.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_icon_tech_pack_mule | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_tech_pack_mule.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_icon_tech_field_radio | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_tech_field_radio.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_icon_tech_spy_camera | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_icon_tech_spy_camera.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_semi_auto_rifle | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_semi_auto_rifle.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_assault_rifle | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_assault_rifle.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_machine_gun | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_machine_gun.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_rocket_launcher | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_rocket_launcher.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_body_armour | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_body_armour.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_field_radio | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_field_radio.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_skis | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_skis.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_pack_mule | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_pack_mule.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_mortar | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_mortar.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_tank_early | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_tank_early.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_tank_heavy | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_tank_heavy.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_tank_light | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_tank_light.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_wheeled_apc | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_wheeled_apc.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_tracked_apc | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_tracked_apc.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_towed_howitzer | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_towed_howitzer.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_self_propelled_gun | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_self_propelled_gun.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_rocket_truck | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_rocket_truck.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_recoilless_rifle | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_recoilless_rifle.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_piston_fighter | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_piston_fighter.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_jet_fighter | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_jet_fighter.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_delta_jet | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_delta_jet.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_jet_bomber | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_jet_bomber.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_transport_plane | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_transport_plane.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_transport_helicopter | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_transport_helicopter.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_attack_helicopter | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_attack_helicopter.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_sam_launcher | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_sam_launcher.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_ballistic_missile | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_ballistic_missile.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_patrol_boat | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_patrol_boat.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_torpedo_boat | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_torpedo_boat.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_submarine | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_submarine.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_destroyer | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_destroyer.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_sea_mine | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_sea_mine.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_coastal_battery | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_coastal_battery.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_aa_gun | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_aa_gun.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_sam_vehicle | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_sam_vehicle.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_radar | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_radar.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_vacuum_tube | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_vacuum_tube.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_transistor | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_transistor.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_mainframe | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_mainframe.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_circuit_board | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_circuit_board.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_satellite | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_satellite.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_machine_tools | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_machine_tools.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_car_factory | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_car_factory.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_refinery | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_refinery.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_chemistry | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_chemistry.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_uranium_ore | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_uranium_ore.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_nuclear_plant | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_nuclear_plant.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_centrifuges | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_centrifuges.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_atom | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_atom.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_gas_mask | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_gas_mask.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_spy_camera | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_spy_camera.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_cipher_machine | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_cipher_machine.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_film_reel | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_film_reel.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
+| BUR_tech_icon_tape_recorder | Technology icon | 64 × 64 | `gfx/interface/technologies/BUR/BUR_tech_icon_tape_recorder.dds` | final | 1 | Owner's art: art_raw/icons_tech.webp |
