@@ -1,0 +1,69 @@
+# A small tree that uses every link type
+focus_tree = {
+	id = BUR_test_tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = BUL
+		}
+	}
+	default = no
+	shared_focus = BUR_shared_root
+
+	focus = {
+		id = BUR_test_first
+		icon = GFX_BUR_focus_test
+		x = 5
+		y = 0
+		cost = 10
+		completion_reward = {
+			add_political_power = 50
+			set_country_flag = BUR_first_done
+		}
+	}
+	focus = {
+		id = BUR_test_left
+		icon = GFX_BUR_focus_test
+		prerequisite = { focus = BUR_test_first }
+		mutually_exclusive = { focus = BUR_test_right }
+		relative_position_id = BUR_test_first
+		x = -1
+		y = 1
+		cost = 10
+		completion_reward = {
+			BUR_do_test = yes
+		}
+	}
+	focus = {
+		id = BUR_test_right
+		icon = GFX_BUR_focus_test
+		prerequisite = { focus = BUR_test_first }
+		mutually_exclusive = { focus = BUR_test_left }
+		relative_position_id = BUR_test_first
+		x = 1
+		y = 1
+		cost = 10
+		available = {
+			BUR_is_test = yes
+			has_government = BUR_royalist
+		}
+		completion_reward = {
+			country_event = { id = BUR_test.1 days = 1 }
+		}
+	}
+	focus = {
+		id = BUR_test_join
+		icon = GFX_BUR_focus_test
+		prerequisite = { focus = BUR_test_left focus = BUR_test_right }
+		prerequisite = { focus = BUR_shared_root }
+		relative_position_id = BUR_test_first
+		x = 0
+		y = 2
+		cost = 10
+		completion_reward = {
+			add_ideas = BUR_test_spirit
+			load_focus_tree = { tree = BUR_test_tree keep_completed = yes }
+		}
+	}
+}

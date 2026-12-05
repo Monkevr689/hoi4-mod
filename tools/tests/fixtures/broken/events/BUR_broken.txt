@@ -1,0 +1,20 @@
+add_namespace = BUR_broken
+
+country_event = {
+	id = BUR_broken.1
+	title = BUR_broken.1.t
+	desc = BUR_broken.1.d
+	is_triggered_only = yes
+}
+
+country_event = {
+	id = BUR_undeclared.1
+	title = BUR_broken.1.t
+	desc = BUR_broken.1.d
+	option = {
+		name = "Literal option text"
+		country_event = BUR_broken.99
+		BUR_no_such_effect = yes
+		set_country_flag = unprefixed_flag
+	}
+}

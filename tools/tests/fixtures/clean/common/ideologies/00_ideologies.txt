@@ -1,0 +1,25 @@
+ideologies = {
+	BUR_royalist = {
+		types = {
+			BUR_tsarist_autocracy = {
+			}
+			BUR_paternal_monarchy = {
+			}
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_ROYALIST_1"
+		}
+		color = { 90 25 110 }
+		rules = {
+			can_force_government = yes
+		}
+		can_host_government_in_exile = yes
+	}
+	BUR_agrarian = {
+		types = {
+			BUR_left_agrarianism = {
+			}
+		}
+		color = rgb { 240 140 25 }
+	}
+}

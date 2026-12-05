@@ -1,0 +1,45 @@
+add_namespace = BUR_test
+
+# A normal event with two options
+country_event = {
+	id = BUR_test.1
+	title = BUR_test.1.t
+	desc = {
+		text = BUR_test.1.d
+		trigger = { has_country_flag = BUR_first_done }
+	}
+	desc = {
+		text = BUR_test.1.d_alt
+		trigger = { NOT = { has_country_flag = BUR_first_done } }
+	}
+	picture = GFX_BUR_event_test
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_test.1.a
+		add_political_power = 25
+		set_variable = { var = BUR_test_counter value = 1 }
+	}
+	option = {
+		name = BUR_test.1.b
+		custom_effect_tooltip = BUR_test_tooltip
+		activate_decision = BUR_test_decision
+	}
+}
+
+# A hidden event needs no title or options
+country_event = {
+	id = BUR_test.2
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		country_event = BUR_test.1
+		for_each_loop = {
+			array = BUR_test_array
+			value = v
+			index = i
+			add_to_temp_variable = { v = 1 }
+		}
+		add_to_array = { array = BUR_test_array value = 1 }
+	}
+}

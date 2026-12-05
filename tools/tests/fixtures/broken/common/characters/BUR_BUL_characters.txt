@@ -1,0 +1,13 @@
+characters = {
+	BUR_BUL_broken_person = {
+		name = BUR_BUL_broken_person
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_missing_portrait.dds"
+			}
+		}
+		country_leader = {
+			ideology = BUR_no_such_ideology
+		}
+	}
+}

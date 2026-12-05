@@ -1,0 +1,19 @@
+characters = {
+	BUR_BUL_test_person = {
+		name = BUR_BUL_test_person
+		portraits = {
+			civilian = {
+				large = GFX_BUR_portrait_test
+			}
+		}
+		country_leader = {
+			ideology = BUR_tsarist_autocracy
+			expire = "1980.1.1.1"
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = BUR_BUL_test_person_advisor
+			cost = 150
+		}
+	}
+}

@@ -1,0 +1,22 @@
+shared_focus = {
+	id = BUR_shared_root
+	icon = GFX_BUR_focus_test
+	x = 9
+	y = 0
+	cost = 5
+	completion_reward = {
+		add_stability = 0.05
+	}
+}
+shared_focus = {
+	id = BUR_shared_child
+	icon = GFX_BUR_focus_test
+	prerequisite = { focus = BUR_shared_root }
+	relative_position_id = BUR_shared_root
+	x = 0
+	y = 1
+	cost = 5
+	completion_reward = {
+		recruit_character = BUR_BUL_test_person
+	}
+}

@@ -1,0 +1,6 @@
+BUR_cat_test = {
+	icon = BUR_cat_test
+	allowed = {
+		original_tag = BUL
+	}
+}

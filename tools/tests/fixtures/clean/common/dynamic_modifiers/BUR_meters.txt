@@ -1,0 +1,4 @@
+BUR_meter_modifier = {
+	enable = { always = yes }
+	stability_factor = BUR_test_counter
+}

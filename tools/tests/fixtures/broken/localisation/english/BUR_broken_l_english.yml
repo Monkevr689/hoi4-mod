@@ -1,0 +1,7 @@
+l_english:
+ BUR_a_one:0 "One"
+ BUR_a_one:0 "One again"
+ BUR_a_two:0 "Two"
+ BUR_a_two_desc:0 "TODO write this"
+ BUR_broken.1.t:0 "Broken"
+ BUR_broken.1.d:0 "Calls [BUR_NoSuchScriptedLoc] and $BUR_no_nested$."

@@ -1,0 +1,16 @@
+guiTypes = {
+	containerWindowType = {
+		name = "BUR_test_window"
+		position = { x = 0 y = 0 }
+		size = { width = 200 height = 100 }
+		iconType = {
+			name = "focus_icon"
+			spriteType = "GFX_BUR_focus_test"
+		}
+		instantTextBoxType = {
+			name = "title"
+			text = "BUR_test_gui_title"
+			font = "hoi_20bs"
+		}
+	}
+}

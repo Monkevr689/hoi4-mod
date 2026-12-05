@@ -1,0 +1,7 @@
+BUR_unbalanced_effect = {
+	if = {
+		limit = { always = yes }
+		add_stability = 0.1
+
+	add_political_power = 5
+}

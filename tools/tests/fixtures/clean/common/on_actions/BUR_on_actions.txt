@@ -1,0 +1,13 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			country_event = { id = BUR_test.2 }
+		}
+	}
+	on_monthly_BUL = {
+		random_events = {
+			100 = BUR_test.1
+			100 = 0
+		}
+	}
+}

@@ -1,0 +1,18 @@
+focus_tree = {
+	id = BUR_tree_b
+	country = { factor = 0 }
+	focus = {
+		id = BUR_b_one
+		icon = GFX_BUR_focus_missing_sprite
+		x = 0
+		y = 0
+		completion_reward = { add_political_power = 10 }
+	}
+	focus = {
+		id = BUR_a_one
+		icon = GFX_BUR_focus_missing_sprite
+		x = 1
+		y = 0
+		completion_reward = { add_political_power = 10 }
+	}
+}

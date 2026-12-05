@@ -1,0 +1,13 @@
+BUR_cat_test = {
+	BUR_test_decision = {
+		icon = BUR_test_decision
+		available = {
+			BUR_is_test = yes
+		}
+		cost = 25
+		complete_effect = {
+			BUR_do_test = yes
+			add_dynamic_modifier = { modifier = BUR_meter_modifier }
+		}
+	}
+}

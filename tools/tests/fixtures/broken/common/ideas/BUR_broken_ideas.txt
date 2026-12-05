@@ -1,0 +1,7 @@
+ideas = {
+	country = {
+		unprefixed_spirit = {
+			picture = BUR_missing_picture
+		}
+	}
+}

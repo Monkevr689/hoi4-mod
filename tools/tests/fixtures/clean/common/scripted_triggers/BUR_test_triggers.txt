@@ -1,0 +1,3 @@
+BUR_is_test = {
+	has_country_flag = BUR_first_done
+}

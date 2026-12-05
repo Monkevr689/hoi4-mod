@@ -1,0 +1,10 @@
+defined_text = {
+	name = BUR_GetTestText
+	text = {
+		trigger = { has_country_flag = BUR_first_done }
+		localization_key = BUR_test_text_done
+	}
+	text = {
+		localization_key = BUR_test_text_waiting
+	}
+}

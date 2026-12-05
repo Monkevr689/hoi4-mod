@@ -1,0 +1,7 @@
+# Sets the test counter
+BUR_do_test = {
+	set_variable = { BUR_test_counter = 1 }
+	set_temp_variable = { tmp = 2 }
+	add_to_variable = { BUR_test_counter = tmp }
+	clamp_variable = { var = BUR_test_counter min = 0 max = 10 }
+}

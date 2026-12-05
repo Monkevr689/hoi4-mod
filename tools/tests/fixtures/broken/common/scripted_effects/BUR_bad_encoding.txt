@@ -1,0 +1,4 @@
+BUR_bad_encoding_effect = {
+	# Café in cp1252
+	add_stability = 0.1
+}

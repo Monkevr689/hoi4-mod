@@ -1,0 +1,16 @@
+{
+ "language": "english",
+ "id_prefixes": ["BUR_", "bur_"],
+ "ignore_dirs": ["docs", "tools", "backups", "build", "dist", ".git", ".github", ".venv", "vanilla", "__pycache__"],
+ "replace_path_includes_subfolders": false,
+ "gfx_derived": {
+  "idea": {"field": "picture", "prefix": "GFX_idea_"},
+  "decision": {"field": "icon", "prefix": "GFX_decision_"},
+  "decision_category": {"field": "icon", "prefix": "GFX_decision_category_"}
+ },
+ "map": {
+  "min_province_pixels": 8,
+  "max_province_pixels_warn": 60000
+ },
+ "accepted": []
+}

@@ -1,0 +1,45 @@
+focus_tree = {
+	id = BUR_tree_a
+	country = { factor = 0 }
+	focus = {
+		id = BUR_a_one
+		icon = GFX_BUR_focus_missing_sprite
+		x = 0
+		y = 0
+		completion_reward = { add_political_power = 10 }
+	}
+	focus = {
+		id = BUR_a_two
+		icon = GFX_BUR_focus_missing_sprite
+		prerequisite = { focus = BUR_a_one }
+		prerequisite = { focus = BUR_does_not_exist }
+		mutually_exclusive = { focus = BUR_a_three }
+		x = 0
+		y = 1
+		completion_reward = { add_political_power = 10 }
+	}
+	focus = {
+		id = BUR_a_three
+		icon = GFX_BUR_focus_missing_sprite
+		prerequisite = { focus = BUR_b_one }
+		x = 1
+		y = 1
+		completion_reward = { }
+	}
+	focus = {
+		id = BUR_a_four
+		icon = GFX_BUR_focus_missing_sprite
+		prerequisite = { focus = BUR_a_five }
+		x = 2
+		y = 2
+		completion_reward = { add_political_power = 10 }
+	}
+	focus = {
+		id = BUR_a_five
+		icon = GFX_BUR_focus_missing_sprite
+		prerequisite = { focus = BUR_a_four }
+		x = 3
+		y = 3
+		completion_reward = { add_political_power = 10 }
+	}
+}

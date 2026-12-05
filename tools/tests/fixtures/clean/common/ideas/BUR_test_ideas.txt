@@ -1,0 +1,10 @@
+ideas = {
+	country = {
+		BUR_test_spirit = {
+			picture = BUR_test_spirit
+			modifier = {
+				stability_factor = 0.05
+			}
+		}
+	}
+}

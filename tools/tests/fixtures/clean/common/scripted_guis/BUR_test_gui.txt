@@ -1,0 +1,7 @@
+scripted_gui = {
+	BUR_test_gui = {
+		context_type = player_context
+		window_name = "BUR_test_window"
+		visible = { original_tag = BUL }
+	}
+}

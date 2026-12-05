@@ -1,0 +1,26 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_BUR_focus_test"
+		texturefile = "gfx/interface/goals/BUR/BUR_test.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_test_spirit"
+		texturefile = "gfx/interface/ideas/BUR/BUR_test_spirit.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_BUR_test_decision"
+		texturefile = "gfx/interface/decisions/BUR/BUR_test_decision.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_BUR_cat_test"
+		texturefile = "gfx/interface/decisions/BUR/BUR_cat_test.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_portrait_test"
+		texturefile = "gfx/leaders/BUL/BUR_test_person.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_event_test"
+		texturefile = "gfx/event_pictures/BUR/BUR_test.dds"
+	}
+}
