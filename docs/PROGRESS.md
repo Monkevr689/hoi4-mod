@@ -37,7 +37,7 @@ commit Paradox files or unlicensed images.
 | 1. Game files | **Blocked.** Remote Control lists no folders; see the instructions in the report of 2026-12-05 |
 | 2. World bible | **Approved by the owner on 2026-12-05**, with all seven recommendations (Q-01–Q-07) written into the bible and lore: `docs/WORLD_1954.md` (87 entries, divergence chain D-00–D-18, open questions Q-01–Q-07, unverified list §6, canon tables §9). Spec corrected (Sharett, Ulbricht, Chaves, Mohamed Naguib, 1954 changes in date order) and leaders regenerated |
 | 3. Map | Not started; needs Step 1 and approval of Step 2 |
-| 4. Leaders | Not started; needs approval of Step 2 |
+| 4. Leaders | **4a done:** `docs/LEADERS_1954_1976.md`, successions 1954–1976 for USA, SOV, ENG, FRA, GER, ITA, PRC, JAP, GRE, TUR, ROM (72 changes of leader), start cabinets and commanders for these plus BUL, YUG, ALB; every date and birth year checked against Wikipedia on 2026-12-05; four new fictional Bulgarian officers added to `docs/lore/characters.md`. **4b next:** `tools/gen_leaders.py` (characters, succession events, advisor traits, placeholder portraits, tests) |
 | 5. Style guide and opening | Not started; needs approval of Step 2 |
 | Checks | `tools/tests/test_world_bible.py` (18 tests): bible structure, spec ↔ bible, fictional people, canon dates and spellings in all docs and English localisation, planted errors. Still to add with Step 3: valid leader per country in history files, one owner per state, no 1936 history loads |
 

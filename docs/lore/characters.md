@@ -109,6 +109,42 @@ with them). Arcs are options, not destinies; which happen depends on the player.
 - **Voice:** *"We held the passes for three winters. We will not be told by lawyers when we may defend
   them."*
 
+### Lieutenant General Rusi Chakalov *(fictional)* — Inspector of the Mountain Troops, 54
+- Held the Troyan Pass in the Battle of the Passes while Danailov held Shipka. Now inspects the Rila,
+  Pirin, Balkan and Rhodope divisions, the army's best units.
+- **Wants:** the four mountain divisions kept at full strength inside the 65,000 ceiling, which means
+  cutting the two infantry divisions. **Fears:** a war in the Danube plain, where the mountains cannot
+  help.
+- **Position:** Yankulov has approached him twice for the Military League. He refused and did not
+  report it, so the League still counts him as a possible ally and Danailov does not know.
+- **Voice:** counts in metres of altitude and days of supply.
+
+### Major General Nikifor Dryanovski *(fictional)* — commander of the Sofia garrison and the Armoured Brigade, 51
+- As a captain on the night of 9 September 1944 he led the garrison companies that retook the War
+  Ministry. Boris promoted him four times in ten years.
+- His brigade (Panzer IVs, StuG IIIs, captured T-34-85s) is the only force that can settle a coup in
+  Sofia in one night, so every conspiracy has to win him over or begin by disarming him.
+- **Wants:** the brigade kept in Sofia, under his command. **Fears:** being ordered to choose before
+  he knows who will win.
+- **Voice:** asks who signed an order before he asks what it says.
+
+### Colonel Lyubomir Pandurski *(fictional)* — commander of the Air Force, 45
+- Flew Bf 109Gs against the American raids on Sofia in the winter of 1943–44 and against Soviet
+  aircraft over the passes in 1944. His fighters are the same type, kept flying with parts bought
+  through Switzerland.
+- **Wants:** jet fighters, which no government has yet agreed to sell to Bulgaria. **Fears:** the next
+  accident, because each one costs an aircraft he cannot replace.
+- **Voice:** dry and technical; reports losses before successes.
+
+### Captain First Rank Yordan Mavrov *(fictional)* — commander of the Coastal Flotilla, Burgas, 47
+- Commands the patrol and torpedo boats at Burgas, about ninety kilometres down the coast from the
+  Soviet squadron in the leased Varna Naval District.
+- His boats log every Soviet ship that leaves Varna. The logs go to the General Staff, which has no
+  other way to watch the lease.
+- **Wants:** Varna back when the lease ends in 1972. **Fears:** an extension of the lease signed over
+  his head.
+- **Voice:** a sailor's shorthand; gives positions, not opinions.
+
 ## Government and parties
 
 ### Ivan Hadzhiev *(fictional)* — Prime Minister, 63

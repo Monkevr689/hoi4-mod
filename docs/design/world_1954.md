@@ -247,7 +247,7 @@ These are historical changes inside the first year. Each is a news or country ev
 
 | Date | Country | Change |
 |---|---|---|
-| 5 January – 10 February | Italy | Pella resigns 5 January; Fanfani from 18 January; Scelba from 10 February (Christian Democracy throughout) |
+| 5 January – 10 February | Italy | Pella resigns 5 January; Fanfani from 19 January (sworn in); Scelba from 10 February (Christian Democracy throughout) |
 | 7 January | Bulgaria | Boris III dies (the game's opening) |
 | 16 January | France | René Coty becomes President of the Republic (Laniel stays President of the Council) |
 | 26 January | Israel | Moshe Sharett, acting since 7 December 1953, becomes Prime Minister in full |

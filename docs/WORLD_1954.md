@@ -422,7 +422,7 @@ microstates and territories without a game tag.
 - **Ideology:** `chrdem` / `conservative_chrdem`.
 - **Alliances:** NATO.
 - **Conflicts:** the Trieste dispute with Yugoslavia.
-- **Later in 1954:** Amintore Fanfani's first government (sworn in 18 or 19 January, defeated
+- **Later in 1954:** Amintore Fanfani's first government (sworn in 19 January, defeated
   30 January); Mario Scelba's government of Christian Democrats, Social Democrats and Liberals from
   10 February. London Memorandum on Trieste, 5 October.
 - **On Bulgaria:** Queen Giovanna is a princess of the House of Savoy. Italian Christian Democrats fund
@@ -1501,7 +1501,7 @@ Made in the same commit as this file, because they are errors of fact rather tha
 | PAR leader | Federico Chávez | Federico Chaves | Spelling in every source checked |
 | EGY leader | Mohammed Naguib | Mohamed Naguib | The spelling of the sources linked in the EGY entry |
 | DDR leader title | First Secretary | First Secretary of the SED (unchanged after a check) | A search summary placed the renaming at the IV Congress of 1954; English Wikipedia (two articles) dates it to 1953; see §6 |
-| §5, Italy | Pella falls 18 January | Pella resigns 5 January; Fanfani 18 January; Scelba 10 February | FRUS and the Pella government sources |
+| §5, Italy | Pella falls 18 January | Pella resigns 5 January; Fanfani 19 January (sworn in); Scelba 10 February | FRUS and the Pella government sources |
 | §5, additions | — | France 16 January (Coty), Poland 18 March, Egypt 18 April, Romania 19 April, Albania 20 July, Republic of China 7 June, Mongolia 7 July, Cuba 14 August, Honduras 16 November, and the prime-ministerial changes in Lebanon, Jordan, Iraq, Libya and Finland | Office changes the history files must allow for |
 
 ---
@@ -1541,13 +1541,13 @@ that puts Boris's death "in the early hours" of 8 January) are written so that t
 | Shishakli overthrown | `Shishakli` | 25 February 1954 \| 23 February 1954 \| 26 February 1954 |
 | Dien Bien Phu falls | `Dien Bien Phu` | 7 May 1954 |
 | Stroessner's coup | `Stroessner('s)? (coup\|seizes\|takes power)\|Chaves (is )?(overthrown\|deposed)\|overthrows Chaves` | 4 May 1954 \| 5 May 1954 |
-| Mendès France | `Mendès France` | 18 June 1954 \| 19 June 1954 |
+| Mendès France invested | `Mendès France('s appointment\| (becomes\|became\|is invested\|was invested\|takes office\|took office))\|invested Mendès France` | 18 June 1954 \| 19 June 1954 |
 | Geneva Accords | `Geneva Accords\|Geneva event` | 21 July 1954 |
 | Bled military alliance | `Bled` | 9 August 1954 |
 | Vargas's death | `Vargas (dies\|died\|shoots\|kills\|takes his)\|death of Vargas\|Vargas's (death\|suicide)\|suicide of Vargas` | 24 August 1954 |
 | SEATO | `SEATO` | 8 September 1954 |
 | London Memorandum on Trieste | `London Memorandum` | 5 October 1954 |
-| Algerian War begins | `Algeria` | 1 November 1954 |
+| Algerian War begins | `Algerian [Ww]ar (begins\|began\|starts\|started)\|Algerian [Ww]ar \(from\|Algeria from` | 1 November 1954 |
 | Nasser removes Naguib | `removes Naguib\|Naguib removed` | 14 November 1954 |
 | Strijdom | `Strijdom` | 30 November 1954 \| 3 December 1954 |
 | Hatoyama | `Hatoyama` | 10 December 1954 |
