@@ -22,6 +22,7 @@ until then this table is a working assumption and is marked *(verify)*.
 | Advisor / minister icon | 65 × 67 *(verify)* | DDS or PNG | `gfx/interface/ideas/BUR/BUR_<name>.dds` |
 | Focus icon | about 95 × 85 *(verify)* | DDS or PNG | `gfx/interface/goals/BUR/BUR_<name>.dds` |
 | National spirit icon | 64 × 64 frame *(verify)* | DDS or PNG | `gfx/interface/ideas/BUR/BUR_<name>.dds` |
+| Ideology icon | 32 × 32 *(verify)* | DDS | `gfx/interface/ideologies/BUR_<ideology>.dds` (sprite `GFX_ideology_BUR_<ideology>_group`, name to verify) |
 | Event picture | 210 × 176 *(verify)* | DDS or PNG | `gfx/event_pictures/BUR/BUR_<name>.dds` |
 | News event picture | 397 × 153 *(verify)* | DDS or PNG | `gfx/event_pictures/BUR/BUR_news_<name>.dds` |
 | Superevent image | defined by our superevent frame (Phase 3) | DDS or PNG | `gfx/interface/superevents/BUR_<name>.dds` |
@@ -60,6 +61,20 @@ as `W × H`, put the path in backticks, and use only the three status values.
 | BUR_spirit_moscows_shadow | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_moscows_shadow.dds` | placeholder | 1 | Alpha 0.1 |
 | BUR_spirit_western_lifeline | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_spirit_western_lifeline.dds` | placeholder | 1 | Alpha 0.1 |
 | BUR_soviet_satellite | National spirit icon | 64 × 64 | `gfx/interface/ideas/BUR/BUR_soviet_satellite.dds` | placeholder | 1 | Alpha 0.1 |
+| BUR_royalist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_royalist.dds` | placeholder | 1 | Alpha 0.1; political screen |
+| BUR_constitutionalist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_constitutionalist.dds` | placeholder | 1 | Alpha 0.1; political screen |
+| BUR_liberal icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_liberal.dds` | placeholder | 1 | Alpha 0.1; political screen |
+| BUR_socdem icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_socdem.dds` | placeholder | 1 | Alpha 0.1; political screen |
+| BUR_agrarian icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_agrarian.dds` | placeholder | 1 | Alpha 0.1; political screen |
+| BUR_marxist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_marxist.dds` | placeholder | 1 | Alpha 0.1; political screen |
+| BUR_natcom icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_natcom.dds` | placeholder | 1 | Alpha 0.1; political screen |
+| BUR_libsoc icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_libsoc.dds` | placeholder | 1 | Alpha 0.1; political screen |
+| BUR_chrdem icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_chrdem.dds` | placeholder | 1 | Alpha 0.1; political screen |
+| BUR_junta icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_junta.dds` | placeholder | 1 | Alpha 0.1; political screen |
+| BUR_natcon icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_natcon.dds` | placeholder | 1 | Alpha 0.1; political screen |
+| BUR_fascist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_fascist.dds` | placeholder | 1 | Alpha 0.1; political screen |
+| BUR_technocrat icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_technocrat.dds` | placeholder | 1 | Alpha 0.1; political screen |
+| BUR_federalist icon | Ideology icon | 32 × 32 | `gfx/interface/ideologies/BUR_federalist.dds` | placeholder | 1 | Alpha 0.1; political screen |
 | Mod thumbnail | Launcher thumbnail | 512 × 512 | `thumbnail.png` | placeholder | 1 | Shown in the launcher |
 | BUR_BUL_boris_iii | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_boris_iii.dds` | placeholder | 2 | Alpha 0.1 placeholder |
 | BUR_BUL_prince_kiril | Leader portrait | 156 × 210 | `gfx/leaders/BUL/BUR_BUL_prince_kiril.dds` | placeholder | 2 | Alpha 0.1 placeholder |

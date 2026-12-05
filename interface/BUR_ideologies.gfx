@@ -1,0 +1,60 @@
+# Iron Rose: ideology icons in the political screen (placeholders; docs/ASSETS.md).
+# Sprite name pattern GFX_ideology_<ideology>_group is to be verified against vanilla (PROGRESS.md).
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ideology_BUR_royalist_group"
+		texturefile = "gfx/interface/ideologies/BUR_royalist.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_BUR_constitutionalist_group"
+		texturefile = "gfx/interface/ideologies/BUR_constitutionalist.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_BUR_liberal_group"
+		texturefile = "gfx/interface/ideologies/BUR_liberal.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_BUR_socdem_group"
+		texturefile = "gfx/interface/ideologies/BUR_socdem.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_BUR_agrarian_group"
+		texturefile = "gfx/interface/ideologies/BUR_agrarian.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_BUR_marxist_group"
+		texturefile = "gfx/interface/ideologies/BUR_marxist.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_BUR_natcom_group"
+		texturefile = "gfx/interface/ideologies/BUR_natcom.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_BUR_libsoc_group"
+		texturefile = "gfx/interface/ideologies/BUR_libsoc.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_BUR_chrdem_group"
+		texturefile = "gfx/interface/ideologies/BUR_chrdem.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_BUR_junta_group"
+		texturefile = "gfx/interface/ideologies/BUR_junta.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_BUR_natcon_group"
+		texturefile = "gfx/interface/ideologies/BUR_natcon.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_BUR_fascist_group"
+		texturefile = "gfx/interface/ideologies/BUR_fascist.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_BUR_technocrat_group"
+		texturefile = "gfx/interface/ideologies/BUR_technocrat.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_BUR_federalist_group"
+		texturefile = "gfx/interface/ideologies/BUR_federalist.dds"
+	}
+}
