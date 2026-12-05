@@ -1,0 +1,433 @@
+# Iron Rose: the fourteen ideologies (decision D-008). Overrides the vanilla file of the same name;
+# registered in docs/FILE_STRUCTURE.md §5. Keys, colours and sub-ideologies: docs/design/ideologies.md.
+# Sub-ideologies with Bulgarian names are never given to randomly generated foreign leaders.
+ideologies = {
+	BUR_royalist = {
+		types = {
+			BUR_partyless_regime = { }
+			BUR_tsarist_autocracy = {
+				can_be_randomly_selected = no
+			}
+			BUR_paternal_monarchy = { }
+			BUR_corporate_monarchy = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_ROYALIST_1"
+			"BUR_FACTION_NAME_ROYALIST_2"
+			"BUR_FACTION_NAME_ROYALIST_3"
+		}
+		color = { 90 25 110 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+		}
+		war_impact_on_world_tension = 0.5
+		faction_impact_on_world_tension = 0.2
+		can_be_boosted = no
+		ai_neutral = yes
+	}
+	BUR_constitutionalist = {
+		types = {
+			BUR_tarnovo_constitutionalism = {
+				can_be_randomly_selected = no
+			}
+			BUR_parliamentary_monarchism = { }
+			BUR_conservative_monarchism = { }
+			BUR_dynastic_legitimism = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_CONSTITUTIONALIST_1"
+			"BUR_FACTION_NAME_CONSTITUTIONALIST_2"
+			"BUR_FACTION_NAME_CONSTITUTIONALIST_3"
+		}
+		color = { 205 165 45 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = yes
+			can_guarantee_other_ideologies = yes
+		}
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		ai_democratic = yes
+	}
+	BUR_liberal = {
+		types = {
+			BUR_classical_liberalism = { }
+			BUR_conservative_liberalism = { }
+			BUR_social_liberalism = { }
+			BUR_liberal_republicanism = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_LIBERAL_1"
+			"BUR_FACTION_NAME_LIBERAL_2"
+			"BUR_FACTION_NAME_LIBERAL_3"
+		}
+		color = { 75 145 225 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = yes
+			can_guarantee_other_ideologies = yes
+		}
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		ai_democratic = yes
+	}
+	BUR_socdem = {
+		types = {
+			BUR_reformist_socdem = { }
+			BUR_democratic_socialism = { }
+			BUR_trade_unionism = { }
+			BUR_neutralist_socialism = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_SOCDEM_1"
+			"BUR_FACTION_NAME_SOCDEM_2"
+			"BUR_FACTION_NAME_SOCDEM_3"
+		}
+		color = { 225 70 100 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = yes
+			can_guarantee_other_ideologies = yes
+		}
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		ai_democratic = yes
+	}
+	BUR_agrarian = {
+		types = {
+			BUR_left_agrarianism = { }
+			BUR_right_agrarianism = { }
+			BUR_cooperative_agrarianism = { }
+			BUR_agrarian_populism = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_AGRARIAN_1"
+			"BUR_FACTION_NAME_AGRARIAN_2"
+			"BUR_FACTION_NAME_AGRARIAN_3"
+		}
+		color = { 240 140 25 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = yes
+			can_guarantee_other_ideologies = yes
+		}
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		ai_democratic = yes
+	}
+	BUR_marxist = {
+		types = {
+			BUR_stalinism = { }
+			BUR_thaw_leninism = { }
+			BUR_vanguardism = { }
+			BUR_anti_revisionism = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_MARXIST_1"
+			"BUR_FACTION_NAME_MARXIST_2"
+			"BUR_FACTION_NAME_MARXIST_3"
+		}
+		color = { 195 10 10 }
+		rules = {
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = yes
+		}
+		war_impact_on_world_tension = 0.75
+		faction_impact_on_world_tension = 0.3
+		ai_communist = yes
+	}
+	BUR_natcom = {
+		types = {
+			BUR_independent_socialism = { }
+			BUR_patriotic_socialism = { }
+			BUR_partisan_socialism = { }
+			BUR_market_socialism = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_NATCOM_1"
+			"BUR_FACTION_NAME_NATCOM_2"
+			"BUR_FACTION_NAME_NATCOM_3"
+		}
+		color = { 115 15 35 }
+		rules = {
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = yes
+		}
+		war_impact_on_world_tension = 0.75
+		faction_impact_on_world_tension = 0.3
+		ai_communist = yes
+	}
+	BUR_libsoc = {
+		types = {
+			BUR_anarcho_communism = { }
+			BUR_anarcho_syndicalism = { }
+			BUR_cooperative_socialism = { }
+			BUR_council_communism = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_LIBSOC_1"
+			"BUR_FACTION_NAME_LIBSOC_2"
+			"BUR_FACTION_NAME_LIBSOC_3"
+		}
+		color = { 45 45 45 }
+		rules = {
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = yes
+		}
+		war_impact_on_world_tension = 0.6
+		faction_impact_on_world_tension = 0.2
+		ai_communist = yes
+	}
+	BUR_chrdem = {
+		types = {
+			BUR_orthodox_democracy = {
+				can_be_randomly_selected = no
+			}
+			BUR_christian_social = { }
+			BUR_conservative_chrdem = { }
+			BUR_ecumenical_democracy = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_CHRDEM_1"
+			"BUR_FACTION_NAME_CHRDEM_2"
+			"BUR_FACTION_NAME_CHRDEM_3"
+		}
+		color = { 0 135 135 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = yes
+			can_guarantee_other_ideologies = yes
+		}
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		ai_democratic = yes
+	}
+	BUR_junta = {
+		types = {
+			BUR_caretaker_junta = { }
+			BUR_praetorianism = { }
+			BUR_modernising_junta = { }
+			BUR_colonels_regime = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_JUNTA_1"
+			"BUR_FACTION_NAME_JUNTA_2"
+			"BUR_FACTION_NAME_JUNTA_3"
+		}
+		color = { 105 115 50 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+		}
+		war_impact_on_world_tension = 0.5
+		faction_impact_on_world_tension = 0.2
+		ai_neutral = yes
+	}
+	BUR_natcon = {
+		types = {
+			BUR_revisionism = { }
+			BUR_paternal_conservatism = { }
+			BUR_authoritarian_nationalism = { }
+			BUR_national_populism = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_NATCON_1"
+			"BUR_FACTION_NAME_NATCON_2"
+			"BUR_FACTION_NAME_NATCON_3"
+		}
+		color = { 25 45 115 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+		}
+		war_impact_on_world_tension = 0.5
+		faction_impact_on_world_tension = 0.2
+		ai_neutral = yes
+	}
+	BUR_fascist = {
+		types = {
+			BUR_legionarism = {
+				can_be_randomly_selected = no
+			}
+			BUR_ratnik_ultranationalism = {
+				can_be_randomly_selected = no
+			}
+			BUR_corporatist_fascism = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_FASCIST_1"
+			"BUR_FACTION_NAME_FASCIST_2"
+			"BUR_FACTION_NAME_FASCIST_3"
+		}
+		color = { 85 55 25 }
+		rules = {
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = yes
+		}
+		war_impact_on_world_tension = 1.0
+		faction_impact_on_world_tension = 0.4
+		ai_fascist = yes
+	}
+	BUR_technocrat = {
+		types = {
+			BUR_planning_technocracy = { }
+			BUR_developmentalism = { }
+			BUR_cybernetic_governance = { }
+			BUR_managerialism = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_TECHNOCRAT_1"
+			"BUR_FACTION_NAME_TECHNOCRAT_2"
+			"BUR_FACTION_NAME_TECHNOCRAT_3"
+		}
+		color = { 155 155 165 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+		}
+		war_impact_on_world_tension = 0.5
+		faction_impact_on_world_tension = 0.2
+		ai_neutral = yes
+	}
+	BUR_federalist = {
+		types = {
+			BUR_socialist_federalism = { }
+			BUR_peasant_federalism = { }
+			BUR_liberal_confederalism = { }
+			BUR_autonomism = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_FEDERALIST_1"
+			"BUR_FACTION_NAME_FEDERALIST_2"
+			"BUR_FACTION_NAME_FEDERALIST_3"
+		}
+		color = { 40 150 75 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = yes
+			can_guarantee_other_ideologies = yes
+		}
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		ai_democratic = yes
+	}
+
+	# ---------------------------------------------------------------------------------------------------
+	# Legacy vanilla groups (alpha 0.1 only). Vanilla history files, characters and content still name
+	# these four ideologies, because the 1954 history files cannot be written until the installed game is
+	# read (milestone 1.1). Keeping the definitions avoids load errors; at game start every country is
+	# set to Iron Rose ideologies and these groups have no support. Removed in milestone 1.5.
+	# ---------------------------------------------------------------------------------------------------
+	democratic = {
+		types = {
+			conservatism = { }
+			liberalism = { }
+			socialism = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_LEGACY_1"
+		}
+		color = { 120 120 140 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+		}
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		can_be_boosted = no
+		ai_democratic = yes
+	}
+	communism = {
+		types = {
+			marxism = { }
+			leninism = { }
+			stalinism = { }
+			anti_revisionism = { }
+			anarchist_communism = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_LEGACY_1"
+		}
+		color = { 120 100 100 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+		}
+		war_impact_on_world_tension = 0.5
+		faction_impact_on_world_tension = 0.2
+		can_be_boosted = no
+		ai_communist = yes
+	}
+	fascism = {
+		types = {
+			nazism = { }
+			fascism_ideology = { }
+			falangism = { }
+			rexism = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_LEGACY_1"
+		}
+		color = { 100 90 80 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+		}
+		war_impact_on_world_tension = 0.5
+		faction_impact_on_world_tension = 0.2
+		can_be_boosted = no
+		ai_fascist = yes
+	}
+	neutrality = {
+		types = {
+			despotism = { }
+			oligarchism = { }
+			anarchism = { }
+			moderatism = { }
+			centrism = { }
+		}
+		dynamic_faction_names = {
+			"BUR_FACTION_NAME_LEGACY_1"
+		}
+		color = { 110 110 110 }
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+		}
+		war_impact_on_world_tension = 0.5
+		faction_impact_on_world_tension = 0.2
+		can_be_boosted = no
+		ai_neutral = yes
+	}
+}

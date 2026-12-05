@@ -12,7 +12,7 @@ iron_rose/
 ├── descriptor.mod                  (P1) name, version, supported_version, replace_path list
 ├── thumbnail.png                   (P1, placeholder)
 ├── common/
-│   ├── bookmarks/                  BUR_1954_regency.txt
+│   ├── bookmarks/                  BUR_1954.txt
 │   ├── characters/                 BUR_BUL_characters.txt, BUR_<TAG>_characters.txt
 │   ├── country_tags/               BUR_country_tags.txt (new tags only)
 │   ├── countries/                  new tags' colour/graphical files
@@ -117,12 +117,12 @@ Each entry needs a reason. Candidates (confirmed or rejected in Phase 1 after re
 | `history/countries` | Every country gets a 1954 history file; vanilla 1936 files would leak | Candidate |
 | `history/states` | 1954 ownership for every state; new and re-cut states | Candidate |
 | `history/units` | 1954 orders of battle; vanilla 1936 OOBs reference vanilla templates | Candidate |
-| `common/national_focus` | Vanilla trees reference vanilla ideologies and 1936 events | Candidate |
+| `common/national_focus` | Vanilla trees reference vanilla ideologies and 1936 events | **Used** since alpha 0.1 (unverified against vanilla: rule 3 deviation, see PROGRESS.md) |
 | `events` | Vanilla events reference vanilla ideologies, characters and 1936 situations | Candidate |
 | `common/decisions` (and categories) | Same reason | Candidate |
 | `common/characters` | Vanilla characters carry vanilla ideologies | Candidate |
 | `common/ai_strategy`, `common/ai_strategy_plans` | 1936 strategies | Candidate |
-| `common/bookmarks` | Only our bookmark should appear | Candidate |
+| `common/bookmarks` | Only our bookmark should appear | **Used** since alpha 0.1 |
 | `common/on_actions` | Vanilla on-actions fire 1936 events; must check for engine-required entries first | Candidate (careful) |
 | `common/scripted_effects`, `common/scripted_triggers` | Only if vanilla ones break with our ideologies | To evaluate |
 | `common/ideas` | Country-specific vanilla ideas; generic laws may be kept | To evaluate |

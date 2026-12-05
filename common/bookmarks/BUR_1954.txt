@@ -1,0 +1,83 @@
+# Iron Rose: the only start date. replace_path removes the vanilla bookmarks (docs/FILE_STRUCTURE.md §4).
+bookmarks = {
+	bookmark = {
+		name = "BUR_BOOKMARK_1954_NAME"
+		desc = "BUR_BOOKMARK_1954_DESC"
+		date = 1954.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "BUL"
+		default = yes
+
+		"BUL" = {
+			history = "BUR_BOOKMARK_BUL_DESC"
+			ideology = BUR_royalist
+			ideas = {
+				BUR_rila_armistice
+				BUR_varna_lease
+			}
+			focuses = {
+				BUR_reg_regency_council_sits
+				BUR_reg_count_the_votes
+				BUR_reg_questions_at_vrana
+			}
+		}
+		"SOV" = {
+			history = "BUR_BOOKMARK_SOV_DESC"
+			ideology = BUR_marxist
+			ideas = { }
+			focuses = { }
+		}
+		"USA" = {
+			history = "BUR_BOOKMARK_USA_DESC"
+			ideology = BUR_liberal
+			ideas = { }
+			focuses = { }
+		}
+		"ENG" = {
+			history = "BUR_BOOKMARK_ENG_DESC"
+			ideology = BUR_liberal
+			ideas = { }
+			focuses = { }
+		}
+		"FRA" = {
+			history = "BUR_BOOKMARK_FRA_DESC"
+			ideology = BUR_liberal
+			ideas = { }
+			focuses = { }
+		}
+		"---" = {
+			history = "BUR_BOOKMARK_OTHERS_DESC"
+		}
+		"YUG" = {
+			minor = yes
+			history = "BUR_BOOKMARK_YUG_DESC"
+			ideology = BUR_natcom
+			ideas = { }
+			focuses = { }
+		}
+		"GRE" = {
+			minor = yes
+			history = "BUR_BOOKMARK_GRE_DESC"
+			ideology = BUR_natcon
+			ideas = { }
+			focuses = { }
+		}
+		"TUR" = {
+			minor = yes
+			history = "BUR_BOOKMARK_TUR_DESC"
+			ideology = BUR_liberal
+			ideas = { }
+			focuses = { }
+		}
+		"ROM" = {
+			minor = yes
+			history = "BUR_BOOKMARK_ROM_DESC"
+			ideology = BUR_marxist
+			ideas = { }
+			focuses = { }
+		}
+		effect = {
+			randomize_weather = 22345
+		}
+	}
+}
