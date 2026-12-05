@@ -187,6 +187,7 @@ country_event = {
 		name = BUR_caches.8.a
 		ai_chance = { factor = 50 }
 		add_political_power = -20
+		set_country_flag = BUR_pernik_pumped
 		custom_effect_tooltip = BUR_caches.8.a.tt
 		hidden_effect = {
 			add_to_variable = { BUR_cache_pernik_suspicion = 15 }

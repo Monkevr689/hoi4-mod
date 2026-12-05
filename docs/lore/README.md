@@ -14,6 +14,7 @@ contains every secret the player can uncover. Player-facing text reveals them sl
 | `characters.md` | Major characters: motives, flaws, rivalries, secrets, possible arcs |
 | `secrets.md` | The mysteries, the canonical truths, the reveal ladder and the State Archive catalogue |
 | `geography.md` | The 1954 map of Bulgaria in story terms: regions, passes, cities, names |
+| `arsenal_and_caches.md` | The Verification regime and its inspectors, the six cache networks, the Kazanlak Arsenal and its Design Bureau, the Bureau's story |
 
 ## Canon in one page
 

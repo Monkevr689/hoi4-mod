@@ -123,6 +123,12 @@ networks abroad), active operations with progress, agents and budget.
   Can be converted into combat units at an Armistice Exposure cost.
 - **The Mountain Caches:** an equipment stockpile (about 140 armoured vehicles, 600 guns and mortars,
   small arms for 200,000) unlocked by decision or by whoever controls the register.
+  **Built in 0.2 (D-018)** as a minigame window: six networks, each with stock and Commission suspicion;
+  *draw* (equipment now, Exposure and suspicion up), *disperse* (political power, suspicion down),
+  *seal* (cheaper, but nothing can be drawn for six months). Every few months the Inspectorate picks the
+  most suspicious network and announces it three weeks ahead; the player can guide the inspectors,
+  lean on Barinov or ask London, at a price. A find seizes depots and raises Exposure. Canon:
+  `docs/lore/arsenal_and_caches.md`. Armour stays in the caches until a later milestone.
 - **Equipment mix:** German (Mauser rifles, MG 42, Pak 40, 105 mm howitzers), captured Soviet
   (PPSh, T-34-85, 76 mm guns), captured British (Bren guns, some armour), Czech and Italian leftovers;
   post-war purchases from Sweden and Switzerland (Bofors anti-aircraft guns, trucks).
@@ -135,6 +141,13 @@ networks abroad), active operations with progress, agents and budget.
 - **The Free Territory of Pirin:** a Commission gendarmerie of a few battalions.
 
 ### 4.3 Cold War technology (built in milestone 4.0)
+**Started in 0.2 (D-018):** small arms (three generations), anti-tank (recoilless rifles, wire-guided
+missiles), air defence (radar-directed guns, man-portable missiles), post-war howitzers and rocket
+launchers. Bulgaria gets them through the **Kazanlak Design Bureau** window (one project at a time,
+10/14/18 points a month by funding, the Haemus Doctrine and the mountain signals net as non-equipment
+projects). Everyone else gets them by date (`BUR_coldwar_tech_grants`). The other rows of the table
+below are still milestone 4.0.
+
 **Approach:** keep vanilla mechanics and equipment archetypes; grant 1945-level vanilla technologies
 at start (country-appropriate); add Cold War tiers from 1950 to 1975 with new equipment and named
 variants. **No designers** (D-013): every piece of equipment is a fixed archetype, so the game plays

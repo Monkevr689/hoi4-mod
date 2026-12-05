@@ -65,6 +65,29 @@ BUR_bureau_monthly = {
 		limit = { is_ai = yes check_variable = { BUR_bureau_project = 0 } }
 		BUR_bureau_ai_pick = yes
 	}
+	# Story events. The seventh gallery: after a finished project, once the Pernik pumps have run or by mid-1957.
+	if = {
+		limit = {
+			NOT = { has_country_flag = BUR_grueva_arc }
+			check_variable = { BUR_bureau_last > 0 }
+			OR = {
+				has_country_flag = BUR_pernik_pumped
+				date > 1957.6.1
+			}
+		}
+		set_country_flag = BUR_grueva_arc
+		country_event = { id = BUR_bureau.3 days = 10 }
+	}
+	# Three hundred gyroscopes: the missile project (5) past forty points.
+	if = {
+		limit = {
+			NOT = { has_country_flag = BUR_gyroscope_affair }
+			check_variable = { BUR_bureau_project = 5 }
+			check_variable = { BUR_bureau_progress > 39 }
+		}
+		set_country_flag = BUR_gyroscope_affair
+		country_event = { id = BUR_bureau.6 days = 3 }
+	}
 	if = {
 		limit = { check_variable = { BUR_bureau_project > 0 } }
 		# 10, 14 or 18 points a month by funding; Professor Nedev's advice is worth two more.
@@ -74,6 +97,15 @@ BUR_bureau_monthly = {
 		if = {
 			limit = { has_country_flag = BUR_nedev_summoned }
 			add_to_variable = { BUR_bureau_rate = 2 }
+		}
+		# Milka Grueva (BUR_bureau.3-.5): losing her costs two points, estranging her one.
+		if = {
+			limit = { has_country_flag = BUR_grueva_gone }
+			subtract_from_variable = { BUR_bureau_rate = 2 }
+		}
+		else_if = {
+			limit = { has_country_flag = BUR_grueva_estranged }
+			subtract_from_variable = { BUR_bureau_rate = 1 }
 		}
 		add_to_variable = { BUR_bureau_progress = BUR_bureau_rate }
 		if = {

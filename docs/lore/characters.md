@@ -173,6 +173,20 @@ with them). Arcs are options, not destinies; which happen depends on the player.
 - Orthodox lay theologian and lawyer. Sincere, moderate, depends on the Exarch's protection and Italian
   money. His dilemma after 1957 is whether the Church still needs him.
 
+### Engineer Asparuh Teofilov *(fictional)* — chief designer, Kazanlak Arsenal Design Bureau, 49
+- Škoda-trained; signed the 1947 surrender inventory knowing it was a third of the truth; designed
+  the ventilation of the caches.
+- **Wants:** one weapon Bulgarian from the first drawing to the last screw. **Fears:** a courtroom.
+- **Secret:** countersigned the false report on the 1948 Pernik collapse that killed his deputy's
+  brother, and hired her in 1950 because of it.
+- **Arcs:** the Bureau's projects; the Seventh Gallery (`arsenal_and_caches.md` §3).
+
+### Milka Grueva *(fictional)* — metallurgist, deputy chief designer, 36
+- From a Pernik steelworks family; trained in Prague; the best barrel-steel engineer in the country.
+- **Wants:** a free Bulgaria that can defend itself. **Does not know:** how her brother Krum died.
+- **Arcs:** stays, estranged or reconciled; resigns; leaves for Czechoslovakia; is kept in the
+  country against her will. Each is a choice of the Regency, with its cost.
+
 ### Prof. Kalin Nedev *(fictional)* — Director of the Buhovo Mining Directorate, 46
 - Engineer-economist, the unofficial patron of the Zveno Circle.
 - **Secret:** falsified the Buhovo reports for Boris; diverted ore concentrate into a sealed gallery,
@@ -255,6 +269,9 @@ with them). Arcs are options, not destinies; which happen depends on the player.
 | Col. Dušan Mitrović *(fictional)* | UDBA, Pirin operations | Funds the Macedonian People's Front of Pirin |
 | Col. Nikos Vardakis *(fictional)* | Greek intelligence, Rhodope observers | Remembers 1941 Drama personally |
 | Selim Aksoy *(fictional)* | Turkish consul in Plovdiv | Protector, patron and spy, in that order |
+| Col. Yevgeny Barinov *(fictional)* | Soviet senior inspector, Tripartite Commission | Knows two caches and uses them as leverage, never evidence; reports to Lomov too |
+| Lt-Col. Gerald Mansel *(fictional)* | British senior inspector | Royal Engineer, honest, wants one clean find; his reports reach HEATHER |
+| Maj. Walter Kessling *(fictional)* | American senior inspector | Ordnance officer and cynic; thinks the caches are the West's insurance |
 
 Historical foreign leaders (Tito, Ranković, Papagos, Karamanlis, Menderes, Gheorghiu-Dej, Khrushchev,
 Malenkov, Molotov, Eisenhower, Dulles, Churchill, Eden, Hoxha, Nasser) appear in their historical posts

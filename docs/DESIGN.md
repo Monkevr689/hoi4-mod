@@ -246,7 +246,9 @@ acknowledged, including Bulgaria's in 1941–44 and the royal army's in 1944–4
 | D-015 | One canonical culprit (see D-003) and the four 1947 losses (see D-005) are final | Owner decision |
 | D-016 | A few signposted early game-overs exist: Soviet occupation, destruction of the royal state in a civil war, nuclear catastrophe. Each has a warning event and a last-chance choice first, and the player may continue in sandbox afterwards | **Owner decision**: real stakes without surprise losses |
 | D-017 | Nuclear threshold capability on assertive paths; an actual device only on the most extreme sub-ideologies; the engine's nuclear strike never used against populated places; nuclear war only as a scripted catastrophe ending | **Owner decision**, and consistent with the rule against atrocity mechanics |
+| D-018 | Two minigames and the first Cold War generations are built in release 0.2, ahead of milestone 4.0 (D-009). **The Mountain Caches**: six depot networks to draw on, disperse or seal against the Commission's inspections. **The Kazanlak Design Bureau**: Bulgaria's own research, eleven projects that grant hidden (folderless) technologies and fixed equipment variants; forbidden weapons raise Armistice Exposure. Other countries receive the same generations by date in three tiers (great powers at the year, their allies and the industrial neutrals three years later, everyone else six). The vanilla research screen and tech tree are not changed | **Owner request** (5 December 2026) for minigames, custom UI and period weapons. Folderless technologies and fixed variants need no `replace_path` and no DLC (D-013) |
 
 ## 19. Open questions
 
-None. The five Phase 0 questions were answered by the owner (D-013 to D-017).
+None. The five Phase 0 questions were answered by the owner (D-013 to D-017). D-018 records an owner
+request made after the alpha.
