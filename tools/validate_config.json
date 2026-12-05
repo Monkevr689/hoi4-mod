@@ -12,5 +12,10 @@
   "min_province_pixels": 8,
   "max_province_pixels_warn": 60000
  },
+ "world_spec": {
+  "home_tags": ["BUL"],
+  "home_only_subideologies": ["tsarist_autocracy", "tarnovo_constitutionalism", "orthodox_democracy",
+                              "legionarism", "ratnik_ultranationalism"]
+ },
  "accepted": []
 }

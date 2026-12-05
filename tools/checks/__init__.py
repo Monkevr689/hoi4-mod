@@ -4,7 +4,7 @@ Order matters only for readability of the output: structural checks first, refer
 """
 
 from checks import (assets, duplicates, events, focus, gfx, localisation, prefixes,
-                    references, registers)
+                    references, registers, world)
 
 ALL = (
     ("registers", registers.check),
@@ -16,4 +16,5 @@ ALL = (
     ("events", events.check),
     ("references", references.check),
     ("assets", assets.check),
+    ("world", world.check),
 )

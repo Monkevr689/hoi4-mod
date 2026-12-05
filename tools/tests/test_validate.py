@@ -48,6 +48,11 @@ EXPECTED_BROKEN = {
     ("GUI_WINDOW_MISSING", "common/scripted_guis/BUR_broken_gui.txt"),
     ("REPLACE_PATH_UNREGISTERED", "descriptor.mod"),
     ("REPLACE_PATH_EMPTY", "descriptor.mod"),
+    ("SPEC_TAG", "docs/design/world_1954.md"),
+    ("SPEC_IDEOLOGY", "docs/design/world_1954.md"),
+    ("SPEC_POPULARITY", "docs/design/world_1954.md"),
+    ("SPEC_FIELD", "docs/design/world_1954.md"),
+    ("SPEC_TABLE", "docs/design/world_1954.md"),
 }
 
 

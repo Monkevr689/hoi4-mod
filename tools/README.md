@@ -42,6 +42,7 @@ Exit code: 0 clean, 1 errors (or warnings with `--strict`), 2 bad usage.
 | References | `REF_UNDEFINED` (ideas, characters, ideologies, decisions, scripted effects/triggers, modifiers, tags), `GUI_WINDOW_MISSING`, `OOB_MISSING`, `TAG_FILE_MISSING` |
 | Assets | `ASSET_REGISTER`, `ASSET_MISSING`, `ASSET_SIZE`, `ASSET_UNREGISTERED` |
 | Map | `MAP_DEFINITION`, `MAP_BMP`, `MAP_STATE`, `MAP_REGION`, `MAP_ADJACENCY`, `MAP_RAILWAY`, `MAP_SUPPLY` |
+| World spec | `SPEC_TABLE`, `SPEC_TAG` (format, duplicates, `new` tags registered in `docs/design/map.md` §2), `SPEC_IDEOLOGY` (keys from `docs/design/ideologies.md`, sub-ideology belongs to the ruling ideology, Bulgarian sub-ideologies only on `BUL`), `SPEC_POPULARITY` (adds up to 100, ruling ideology present), `SPEC_FIELD` (elections, blocs, one leader per bloc), `SPEC_SOURCE` |
 
 Accepted warnings go in `validate_config.json` under `"accepted"` as
 `{"code": "...", "path": "glob", "contains": "text"}` and are listed in `docs/PROGRESS.md`.
@@ -62,7 +63,7 @@ tools/
 ├── validate.py, gen_placeholders.py, map_backup.py, package.py
 ├── validate_config.json   prefixes, ignored folders, derived sprite names, map limits, accepted issues
 ├── burlib/                script parser (pdx), localisation reader, project model, index, report,
-│                          image writers, asset register
+│                          image writers, asset register, world spec reader (worldspec)
 ├── checks/                one module per validator check
 ├── mapcheck/              map data readers, BMP reader, map validators
 └── tests/                 unit tests and fixtures

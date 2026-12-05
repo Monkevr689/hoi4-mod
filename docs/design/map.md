@@ -18,7 +18,8 @@ The world is set to its historical January 1954 shape except where the divergenc
 
 **Historical 1954 features to represent** (tags checked against vanilla; new ones created only where
 vanilla lacks them): West and East Germany; Austria (four-power occupation until 1955, as a modifier);
-the Free Territory of Trieste (until 5 October 1954, then partitioned by event); Israel; India and
+Trieste (Zone A Italian, Zone B Yugoslav, settled by event on 5 October 1954; no separate tag, see
+`docs/design/world_1954.md` §2); Israel; India and
 Pakistan; the two Koreas; Indochina at war (Viet Minh), with Geneva partition by event in July 1954;
 the People's Republic of China and the Republic of China on Taiwan; Indonesia; Libya; colonial Africa
 under the colonial powers (independence by event across the campaign); Egypt as a republic; Sudan under
@@ -31,10 +32,13 @@ the condominium until 1956; Morocco and Tunisia as protectorates until 1956.
 | `BUL` | Bulgaria | Vanilla |
 | `YUG`, `GRE`, `TUR`, `ROM`, `ALB`, `SOV`, `USA`, `ENG`, `FRA`, `ITA` | Neighbours and powers | Vanilla |
 | `PIR` (provisional) | Free Territory of Pirin | **New**; collision check in Phase 1 |
-| Germany (West/East), Trieste, Koreas, Vietnams, others | 1954 states | Use vanilla tags where present; new tags registered here after the Phase 1 check |
+| `DDR`, `SPR`, `ICE`, `ISR`, `SYR`, `LEB`, `JOR`, `LBA`, `RAJ`, `PAK`, `CEY`, `BRM`, `KOR`, `INS`, `CAM`, `LAO`, `VIN` | 1954 states believed to exist in vanilla | **Verify** in 1.1 |
+| `NKR` (provisional) | Democratic People's Republic of Korea | **New** unless 1.1 finds a vanilla tag |
+| `DRV` (provisional) | Democratic Republic of Vietnam | **New** unless 1.1 finds a vanilla tag |
 
 Every new tag gets: country file, colour, history file, ideology-aware names, flags (placeholders),
-and a line in this table.
+and a line in this table. Who governs each country on 1 January 1954 is in `docs/design/world_1954.md`;
+the validator checks that every `new` tag there is registered here.
 
 ## 3. Special territories
 

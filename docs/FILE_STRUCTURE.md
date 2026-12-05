@@ -55,7 +55,8 @@ iron_rose/
 ├── tools/                          Python validators and generators (not loaded; see tools/README.md)
 │   ├── validate.py                 the master validator
 │   ├── validate_config.json        prefixes, ignored folders, derived sprite names, accepted issues
-│   ├── burlib/                     parser, localisation reader, project model, index, images
+│   ├── burlib/                     parser, localisation reader, project model, index, images,
+│   │                               asset register, world spec reader
 │   ├── checks/                     one module per check
 │   ├── mapcheck/                   map data readers and map validators
 │   ├── tests/                      unit tests and fixtures
