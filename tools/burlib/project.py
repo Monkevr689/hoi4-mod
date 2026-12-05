@@ -146,12 +146,19 @@ class Project:
                     yield rel, pool[rel], src
 
     def parse(self, rel: str, source: str):
-        """Parse a file once. Returns (ParseResult, encoding problem or None)."""
+        """Parse a file. Returns (ParseResult, encoding problem or None).
+
+        Mod files are cached (several checks walk them). Vanilla files are not: they are read once
+        for the names they define, and keeping every vanilla tree would cost gigabytes.
+        """
         key = (source, rel)
-        if key not in self._parse_cache:
-            pool = self.mod_files if source == "mod" else self.vanilla_files
-            self._parse_cache[key] = pdx.parse_file(pool[rel])
-        return self._parse_cache[key]
+        if key in self._parse_cache:
+            return self._parse_cache[key]
+        pool = self.mod_files if source == "mod" else self.vanilla_files
+        result = pdx.parse_file(pool[rel])
+        if source == "mod":
+            self._parse_cache[key] = result
+        return result
 
     def find_file(self, rel: str) -> tuple[Optional[str], Optional[str]]:
         """Look a game path up in the mod, then in effective vanilla.

@@ -52,13 +52,16 @@ iron_rose/
 ├── map/                            (P1 states only; P5 province work)
 ├── music/ sound/                   (optional)
 ├── docs/                           design and lore (not loaded by the game)
-├── tools/                          Python validators and generators (not loaded)
+├── tools/                          Python validators and generators (not loaded; see tools/README.md)
 │   ├── validate.py                 the master validator
+│   ├── validate_config.json        prefixes, ignored folders, derived sprite names, accepted issues
+│   ├── burlib/                     parser, localisation reader, project model, index, images
 │   ├── checks/                     one module per check
-│   ├── gen_hemicycle.py            seat positions → interface/BUR_parliament.gui
+│   ├── mapcheck/                   map data readers and map validators
+│   ├── tests/                      unit tests and fixtures
+│   ├── gen_hemicycle.py            (P2) seat positions → interface/BUR_parliament.gui
 │   ├── gen_placeholders.py         marked placeholder art from docs/ASSETS.md
 │   ├── map_backup.py               timestamped backups of map files
-│   ├── map/                        map validators and editing helpers
 │   └── package.py                  clean release build
 └── backups/                        map backups (gitignored)
 ```
@@ -82,6 +85,7 @@ iron_rose/
 | Character | `BUR_<TAG>_<given>_<surname>` | `BUR_BUL_boyan_danailov` |
 | Archive document | `BUR_doc_<name>` | `BUR_doc_gate_log` |
 | GFX sprite | `GFX_BUR_<kind>_<name>` | `GFX_BUR_focus_crown_decree`, `GFX_BUR_event_vrana_night` |
+| GFX sprite the engine derives from a short name | `GFX_idea_BUR_<name>`, `GFX_decision_BUR_<name>` | idea `picture = BUR_regency_council` → `GFX_idea_BUR_regency_council` |
 | Localisation file | `BUR_<topic>_l_english.yml` | `BUR_regency_l_english.yml` |
 | Script file we add | `BUR_<topic>.txt` | `BUR_parliament_effects.txt` |
 
@@ -100,6 +104,8 @@ If the engine rejects uppercase in some token type, that type uses `bur_` and is
 - One event namespace per event file; event IDs never reused, even after deletion.
 - Every file that overrides a vanilla file keeps the vanilla filename and is listed in §5.
 - No vanilla file is copied unless it is being overridden.
+
+The validator reads §4 and §5 below: keep each path in backticks in the first column.
 
 ## 4. `replace_path` register
 

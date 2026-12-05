@@ -35,6 +35,9 @@ entries (Phase 1): Bulgarian flags for all 14 ideologies plus the regency varian
 flags for any new tags, Bulgarian leader portraits for the starting cast, the bookmark and loading
 screen images, and the mod thumbnail.
 
+`tools/gen_placeholders.py` and the validator read this table: keep the seven columns, write the size
+as `W × H`, put the path in backticks, and use only the three status values.
+
 | Asset | Kind | Size | Path | Status | Phase | Notes |
 |---|---|---|---|---|---|---|
 | (none yet) | | | | | | |

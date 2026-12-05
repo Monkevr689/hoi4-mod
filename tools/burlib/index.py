@@ -54,6 +54,8 @@ class Index:
     # -- registry ---------------------------------------------------------------
     def add(self, kind: str, name: str, path: str, line: int, source: str,
             node: Optional[pdx.Block] = None, **extra) -> Def:
+        if source == "vanilla" and kind != "focus":
+            node = None  # vanilla trees are not kept (memory); shared focuses need theirs
         d = Def(kind, name, path, line, source, node, extra)
         self.defs.setdefault(kind, {}).setdefault(name, []).append(d)
         return d

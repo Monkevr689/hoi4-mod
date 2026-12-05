@@ -146,6 +146,8 @@ Map validators (from Phase 5, some in Phase 1): unique province colours, `defini
 `provinces.bmp` consistency, every province in exactly one state and one strategic region, adjacency
 endpoints valid, minimum province size, supply nodes and railways on valid provinces.
 `tools/map_backup.py` makes a timestamped backup before every map edit.
+Tool tests: `python3 -m unittest discover -s tools/tests -t tools` (run after changing any tool;
+every new check gets a planted error in `tools/tests/fixtures/broken`). Usage: `tools/README.md`.
 
 ## 8. Git
 

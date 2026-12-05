@@ -1,3 +1,5 @@
+import contextlib
+import io
 import shutil
 import tempfile
 import unittest
@@ -79,9 +81,11 @@ class FixtureTests(unittest.TestCase):
         self.assertTrue(any(i.accepted and i.code == "LOC_PLACEHOLDER" for i in report.issues))
 
     def test_cli_exit_codes(self):
-        self.assertEqual(validate.main(["--mod", str(FIXTURES / "clean")]), 0)
-        self.assertEqual(validate.main(["--mod", str(FIXTURES / "broken")]), 1)
-        self.assertEqual(validate.main(["--mod", str(FIXTURES / "clean"), "--vanilla", "/no/such/dir"]), 2)
+        with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(validate.main(["--mod", str(FIXTURES / "clean")]), 0)
+            self.assertEqual(validate.main(["--mod", str(FIXTURES / "broken")]), 1)
+            self.assertEqual(validate.main(["--mod", str(FIXTURES / "broken"), "--json"]), 1)
+            self.assertEqual(validate.main(["--mod", str(FIXTURES / "clean"), "--vanilla", "/no/such/dir"]), 2)
 
 
 class VanillaTests(unittest.TestCase):

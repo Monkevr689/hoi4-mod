@@ -1,0 +1,69 @@
+# Iron Rose tools
+
+Python 3.10 or newer, standard library only (numpy is used for map bitmaps if installed). Run
+everything from the repository root. None of these tools ever writes to the game install.
+
+| Tool | What it does |
+|---|---|
+| `validate.py` | The master validator. Run after every change; never commit with errors |
+| `gen_placeholders.py` | Creates marked placeholder art for every `needed` row in `docs/ASSETS.md` |
+| `map_backup.py` | Timestamped backups of `map/` and `history/states/`; run before every map edit |
+| `package.py` | Validates, then builds a clean release copy in `dist/` (folder, zip, launcher `.mod`) |
+
+## validate.py
+
+```bash
+python3 tools/validate.py
+```
+
+```bash
+python3 tools/validate.py --vanilla "C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV"
+```
+
+The vanilla path can also be set once in the `HOI4_VANILLA` environment variable. Without it, only
+our own names (`BUR_` prefix) can be checked; other names are counted, and `--verbose` lists them.
+Other options: `--strict` (warnings fail too), `--json`, `--only <check>` (repeatable), and
+`--map auto|full|off` (`full` always reads `provinces.bmp`).
+
+Exit code: 0 clean, 1 errors (or warnings with `--strict`), 2 bad usage.
+
+### What it checks
+
+| Check | Codes |
+|---|---|
+| Syntax | `UNBALANCED_BRACE` (with a hint where the `}` is probably missing), `PARSE_ERROR`, `ENCODING` |
+| Registers | `DESCRIPTOR`, `REPLACE_PATH_UNREGISTERED`, `REPLACE_PATH_EMPTY`, `OVERRIDE_UNREGISTERED`, `FILE_NAME_PREFIX` |
+| Duplicates | `DUPLICATE_ID` for focuses, trees, events, ideas, decisions, categories, characters, advisor tokens, ideologies, scripted effects/triggers/GUIs/localisation, modifiers, sprites, GUI windows, tags |
+| Prefix | `PREFIX`: every ID, flag, variable and event target we create starts with `BUR_` |
+| Localisation | `LOC_NO_BOM`, `LOC_BAD_HEADER`, `LOC_BAD_LINE`, `LOC_FILENAME`, `LOC_DUPLICATE`, `LOC_MISSING`, `LOC_MISSING_DESC`, `LOC_LITERAL`, `LOC_PLACEHOLDER`, `LOC_SCRIPTED_MISSING`, `LOC_LANG_PARITY`, `LOC_TAB`, `LOC_INDENT` |
+| Graphics | `GFX_MISSING`, `GFX_TEXTURE_MISSING`, `GFX_TEXTURE_CASE` |
+| Focus trees | `FOCUS_MISSING_REF`, `FOCUS_OUT_OF_TREE`, `FOCUS_CYCLE`, `FOCUS_MUTEX_ASYMMETRIC`, `FOCUS_SAME_POSITION`, `FOCUS_EMPTY`, `FOCUS_NO_ICON`, `FOCUS_NO_ID`, `FOCUS_EMPTY_BLOCK`, `TREE_NO_ID`, `TREE_NO_COUNTRY`, `TREE_MISSING` |
+| Events | `EVENT_ID_FORMAT`, `EVENT_NAMESPACE`, `EVENT_MULTI_NAMESPACE`, `EVENT_NO_TITLE`, `EVENT_NO_DESC`, `EVENT_NO_OPTION`, `EVENT_OPTION_NO_NAME`, `EVENT_MISSING` |
+| References | `REF_UNDEFINED` (ideas, characters, ideologies, decisions, scripted effects/triggers, modifiers, tags), `GUI_WINDOW_MISSING`, `OOB_MISSING`, `TAG_FILE_MISSING` |
+| Assets | `ASSET_REGISTER`, `ASSET_MISSING`, `ASSET_SIZE`, `ASSET_UNREGISTERED` |
+| Map | `MAP_DEFINITION`, `MAP_BMP`, `MAP_STATE`, `MAP_REGION`, `MAP_ADJACENCY`, `MAP_RAILWAY`, `MAP_SUPPLY` |
+
+Accepted warnings go in `validate_config.json` under `"accepted"` as
+`{"code": "...", "path": "glob", "contains": "text"}` and are listed in `docs/PROGRESS.md`.
+
+## Tests
+
+```bash
+python3 -m unittest discover -s tools/tests -t tools
+```
+
+`tests/fixtures/clean` must stay free of issues; `tests/fixtures/broken` holds one planted error
+per check, and the test fails if any is missed or anything unplanted is reported.
+
+## Layout
+
+```
+tools/
+├── validate.py, gen_placeholders.py, map_backup.py, package.py
+├── validate_config.json   prefixes, ignored folders, derived sprite names, map limits, accepted issues
+├── burlib/                script parser (pdx), localisation reader, project model, index, report,
+│                          image writers, asset register
+├── checks/                one module per validator check
+├── mapcheck/              map data readers, BMP reader, map validators
+└── tests/                 unit tests and fixtures
+```

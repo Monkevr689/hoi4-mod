@@ -128,9 +128,7 @@ def _line_indents(text: str) -> list[int]:
 
 
 _TOKEN = re.compile(r"""
-     (?P<nl>\n)
-    |(?P<ws>[ \t\r\ufeff]+)
-    |(?P<comment>\#[^\n]*)
+     (?P<skip>(?:[ \t\r\n\ufeff]+|\#[^\n]*)+)
     |(?P<brace>[{}])
     |(?P<str>"(?:\\.|[^"\\])*")
     |(?P<ustr>"(?:\\.|[^"\\])*\Z)
@@ -150,12 +148,10 @@ def tokenize(text: str, errors: list[ParseError]) -> list[Token]:
     last_line_with_token = 0
     for m in _TOKEN.finditer(text):
         kind = m.lastgroup
-        if kind == "nl":
-            line += 1
-            continue
-        if kind in ("ws", "comment"):
-            continue
         tok = m.group()
+        if kind == "skip":  # whitespace, newlines and comments in one match
+            line += tok.count("\n")
+            continue
         start_line = line
         if kind == "brace":
             kind = tok

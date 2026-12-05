@@ -3,8 +3,8 @@
 Order matters only for readability of the output: structural checks first, references last.
 """
 
-from checks import (duplicates, events, focus, gfx, localisation, prefixes, references,
-                    registers)
+from checks import (assets, duplicates, events, focus, gfx, localisation, prefixes,
+                    references, registers)
 
 ALL = (
     ("registers", registers.check),
@@ -15,4 +15,5 @@ ALL = (
     ("focus", focus.check),
     ("events", events.check),
     ("references", references.check),
+    ("assets", assets.check),
 )
