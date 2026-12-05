@@ -46,6 +46,10 @@ How Iron Rose sounds, and the rules every text follows. Read before writing any 
   who knows he has done something unforgivable for good reasons; never as a saint, never as a villain.
   Still no invented private scandals (affairs, vices, crimes of private life). His secret dealings with
   Moscow and London are acts of state and are fair game.
+- **Queen Giovanna and the Rila Fund (owner decision Q-07).** She is the second signatory of the Fund
+  until Simeon's majority and does not know what the account is. She never knowingly authorises a
+  payment, and no event blames her for one. If she is told, her only public act is to refuse further
+  signatures.
 
 ## 4. Sensitive material
 

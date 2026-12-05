@@ -48,8 +48,8 @@ Balkans are rearranged around a neutral, armed, resentful Bulgaria.
   NATO member, Korean War veteran.
 - **What changed:** with the Red Army at Burgas in 1944–47, Turkey's fear of the USSR was sharper than in
   our history. Ankara let Western relief and Bulgarian trade pass through Edirne because a neutral
-  Bulgaria was a better neighbour than a Soviet one. Bulgaria's Turkish minority (about 650,000) is the
-  other half of the relationship.
+  Bulgaria was a better neighbour than a Soviet one. Bulgaria's Turkish minority (about 560,000, or 8.5 per cent of
+  the population) is the other half of the relationship.
 - **Wants:** a neutral, non-communist Bulgaria; fair treatment of Bulgarian Turks; Soviet ships kept far
   from the Straits.
 - **Fears:** a Soviet Bulgaria; a Bulgarian–Greek alignment against Turkish interests; refugees.

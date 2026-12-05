@@ -122,6 +122,9 @@ Dr Lazar Tsonchev on the instructions of Stoyan Kantardzhiev.
 - **The two signatures:** since Boris's death, withdrawals need the signature of the Chief of the
   Chancery **and** of the head of the royal house or its guardian. Until Simeon's majority that is
   Queen Giovanna, who does not know what the account is.
+- **Rule for scripts (owner decision Q-07):** Giovanna signs without knowing what the account is. She
+  never knowingly authorises a payment, and no event blames her for one. If she is told what the
+  account is, her only public act is to refuse further signatures.
 - **Paths:** recover it for the treasury; let Kantardzhiev drain it; expose it; use it for bribes; find
   that Mutafov's ledger proves who was paid.
 

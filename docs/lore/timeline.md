@@ -125,6 +125,10 @@ Fictional people are in *italics* on first mention.
 
 ## 1947 — The Rila Armistice
 
+- 10 Feb [H*] The Paris peace treaties are signed with Italy, Romania, Hungary and Finland. [A]
+  Bulgaria, still at war with both blocs, signs none. Romania's treaty leaves the Romanian–Bulgarian
+  frontier to be fixed in the settlement with Bulgaria; Article 3 of the Rila Armistice fixes it five
+  weeks later.
 - 21 Feb [H] Britain tells Washington it can no longer support Greece and Turkey.
 - 12 Mar [H] The Truman Doctrine. [A] Truman also names a neutral settlement in the Balkans as an
   American aim.
@@ -153,6 +157,9 @@ Fictional people are in *italics* on first mention.
 - Sep [A] Traicho Kostov, imprisoned by royal courts since 1942, is freed under the amnesty. He refused
   to serve the Ruse Government from prison and is untainted by its courts. Nikola Petkov, the Agrarian
   leader, returns to open politics.
+- 22–27 Sep [H] Nine communist parties found the Cominform at Szklarska Poręba in Poland. [A] The
+  Bulgarian Communist Party, legal again under Article 9, is one of them. After the ban of February
+  1951 it keeps its seat in exile, represented by Valko Chervenkov.
 - Nov [A] The Free Territory of Pirin begins life under the Swedish diplomat *Gustaf Ekström*. Tito,
   still Stalin's favourite, demands Pirin for a united Macedonia within Yugoslavia.
 - Throughout [A] The army hides what the Armistice forbids. Tanks, guns and small arms go into tunnels,
@@ -173,6 +180,8 @@ Fictional people are in *italics* on first mention.
   goes into opposition).
 - Autumn [A] Bulgarian arms from the Mountain Caches reach the Greek Democratic Army through Pirin
   smugglers. Nobody in Sofia admits to knowing. Athens never forgives it.
+- 1948–1949 [H] More than 35,000 of Bulgaria's roughly 50,000 Jews emigrate to Israel after 14 May
+  1948. [A] The royal government lets them go, as the communist government did in our history.
 
 ## 1949 — Neutral and alone
 
@@ -258,6 +267,7 @@ From this point the game takes over. See `docs/design/eras.md`.
 | Romanian | ~7,000 | Fought alongside the Red Army in Dobruja and the north |
 | Yugoslav | ~5,000 | Partisan operations against the Long Retreat |
 
-Population of Bulgaria (without Southern Dobruja and Pirin), January 1954: about 7.0 million.
+Population of Bulgaria (without Southern Dobruja and Pirin), January 1954: about 6.6 million, of whom
+about 560,000 are Turks (8.5 per cent). The derivation is in `docs/WORLD_1954.md` §7, Q-05.
 War damage: Sofia, Kazanlak, Pernik and Plovdiv heavily damaged; the northern plain lightly damaged but
 stripped by the Soviet occupation; Thracian villages along the 1945 front devastated.

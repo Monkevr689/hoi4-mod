@@ -85,7 +85,7 @@ changes is how capitals think about Bulgaria.
 | North Atlantic Treaty Organization | USA, United Kingdom, France, Canada, Italy, Belgium, Netherlands, Luxembourg, Denmark, Norway, Iceland, Portugal, Greece, Turkey (14) | Founded 4 April 1949; Greece and Turkey acceded 18 February 1952. West Germany joins 9 May 1955 | REAL | [NATO](https://www.nato.int/cps/en/natohq/news_84445.htm) |
 | Balkan Pact (Treaty of Friendship and Cooperation, Ankara) | Greece, Turkey, Yugoslavia | Signed 28 February 1953, no military clauses. The military alliance follows at Bled on 9 August 1954 (in force 21 May 1955) | REAL. In Sofia it reads as an encirclement treaty (D-05, D-15) | [FRUS 1952–54 VIII](https://history.state.gov/historicaldocuments/frus1952-54v08/ch3sub1), [Wikipedia](https://en.wikipedia.org/wiki/Balkan_Pact_(1953)) |
 | Council for Mutual Economic Assistance (Comecon) | USSR, Poland, Czechoslovakia, Hungary, Romania, Albania, German Democratic Republic | Founded in Moscow 5–8 January 1949 (announced 25 January); Albania February 1949; GDR September 1950 | **DIVERGED**: Bulgaria, a founding member in our history, is absent (D-11) | [Britannica](https://www.britannica.com/topic/Comecon), [Wikipedia](https://en.wikipedia.org/wiki/Comecon) |
-| Communist Information Bureau (Cominform) | Communist parties of the USSR, Poland, Czechoslovakia, Hungary, Romania, France, Italy; **the Bulgarian Communist Party: open question Q-03** | Founded at Szklarska Poręba, 22–27 September 1947; Yugoslavia expelled 28 June 1948 | Depends on Q-03 | [Wikipedia](https://en.wikipedia.org/wiki/Cominform) |
+| Communist Information Bureau (Cominform) | Communist parties of the USSR, Poland, Czechoslovakia, Hungary, Romania, France, Italy; the Bulgarian Communist Party, a founder, in exile since its ban of February 1951 and represented by Valko Chervenkov (Q-03) | Founded at Szklarska Poręba, 22–27 September 1947; Yugoslavia expelled 28 June 1948 | **DIVERGED** (D-13: the Bulgarian member party is in exile) | [Wikipedia](https://en.wikipedia.org/wiki/Cominform) |
 | Armistice of Rila Monastery and the Tripartite Commission | Signatories: Bulgaria, USSR, United Kingdom, USA. Accession protocols: Yugoslavia, Greece, Romania, Turkey | 14 March 1947; Pirin plebiscite due by 14 March 1957; Varna lease to 14 March 1972 | **DIVERGED** (D-05 to D-09) | `docs/lore/timeline.md` |
 | Edirne Protocol (Bulgaria–Turkey) | Bulgaria, Turkey | 1950: trade, transit, minority rights | **DIVERGED** (D-12) | `docs/lore/timeline.md` |
 | Sino-Soviet Treaty of Friendship, Alliance and Mutual Assistance | USSR, People's Republic of China | Concluded 14 February 1950 | REAL | [Wilson Center](https://wilsoncenter.org/blog-post/sino-soviet-alliance-70-years-later) |
@@ -127,7 +127,7 @@ microstates and territories without a game tag.
   on the 1913–1940 line (D-06). The Western Outlands (Tsaribrod,
   Bosilegrad) remain Yugoslav, as since 1919. The Varna Naval District is Bulgarian land leased to the
   USSR until 14 March 1972 (D-07). A demilitarised strip runs along the Rhodope frontier with Greece
-  (D-09). Population about 7.0 million.
+  (D-09). Population about 6.6 million, of whom about 560,000 are Turks (Q-05).
 - **Head of state:** Tsar Boris III. Heir: Simeon, Prince of Tarnovo, aged 16 (born 16 June 1937).
 - **Head of government:** *Ivan Hadzhiev (fictional)*, a partyless career diplomat, Prime Minister of
   the Government of National Concord since November 1952. Deputy Prime Minister: Dimitar Gichev
@@ -220,8 +220,9 @@ microstates and territories without a game tag.
 - **Ideology:** `natcon` / `paternal_conservatism`.
 - **Alliances:** NATO (since 18 February 1952). Balkan Pact. Accession protocol to the Rila
   Armistice (D-05).
-- **Conflicts:** none; the civil war ended in 1949. No diplomatic relations with Bulgaria (open
-  question Q-04).
+- **Conflicts:** none; the civil war ended in 1949. No diplomatic relations with Bulgaria; contact runs
+  through the Tripartite Commission. In our history relations were restored by a joint declaration on
+  22 May 1954; here that is left to play (Q-04).
 - **Cause:** D-03 (Greek and British troops fought Bulgaria in Thrace, the Struma valley and the
   Rhodopes in 1945; about 6,500 Greek soldiers died, and civilians on both sides were killed in
   reprisals); D-05 and D-09 (Greece acceded to the Armistice and got the demilitarised zone, not the
@@ -1472,19 +1473,20 @@ the Kenyan emergency (20 October 1952); Libya in the Arab League (1953); Porkkal
 Panama, South Korea and Cuba; and the deaths of Prince Kiril (1 February 1945), Nikola Petkov (23
 September 1947) and Traicho Kostov (16 December 1949) in our history.
 
-## 7. Open questions for the owner
+## 7. Questions decided by the owner
 
-Each question is a place where our history and this timeline touch and the lore does not yet say what
-happened. The rule "where there is no cause, keep real history" gives a recommendation for each.
+Each question was a place where our history and this timeline touch and the lore did not say what
+happened. The owner approved all seven recommendations on 5 December 2026; each is now canon and
+written into the files named.
 
-| ID | Question | What really happened | Recommendation |
+| ID | Question | What really happened | Decision |
 |---|---|---|---|
 | Q-01 | How does Romania hold Southern Dobruja when its Paris treaty of 10 February 1947 fixed its frontiers "as they existed on 1 January 1941", which leaves Southern Dobruja Bulgarian? | The Treaty of Craiova (7 September 1940) gave Southern Dobruja to Bulgaria, and the 1947 treaties confirmed it | In this timeline Bulgaria is still at war with both blocs in February 1947 (D-03), so the Romanian treaty leaves the Romanian–Bulgarian frontier "to be fixed in the settlement with Bulgaria". Article 3 of the Rila Armistice fixes it five weeks later. Add one line to `docs/lore/timeline.md` |
 | Q-02 | Did Bulgaria's Jews emigrate to Israel in 1948–1949? | More than 35,000 had left for Palestine and Israel by 1948 (USHMM); other sources say 40,000–45,000 of about 50,000 within two years | Keep real history: the royal government let them go. There is no cause to change it. Add one line to the timeline; the 1943 record (`CLAUDE.md` §4) is unchanged |
 | Q-03 | Is the Bulgarian Communist Party in the Cominform? | The Bulgarian party was one of the nine founders in September 1947 | Yes. In September 1947 the party was legal in Bulgaria under Article 9 and its leaders took direction from Moscow, so it joins as a founder. After the ban of February 1951 it keeps its seat in exile, represented by Chervenkov (D-09, D-13) |
 | Q-04 | Do Greece and Bulgaria have diplomatic relations on 1 January 1954? | No relations until a joint declaration on 22 May 1954 | No. The reasons of our history (the war of 1945 and reparations) apply even more strongly here (D-03, D-11). Contact runs through the Commission; restoring relations becomes an event or decision |
-| Q-05 | How large is Bulgaria's Turkish minority? `docs/lore/world.md` says about 650,000 | About 154,000 Turks were expelled in 1950–51, which does not happen here (D-14); but Southern Dobruja, which had a Turkish population, is Romanian (D-06) | Check the 1946 census and the Southern Dobruja figures before Step 5, then correct the lore number |
-| Q-06 | Who is the Dominican Republic's country leader in the game? | Héctor Trujillo was President; his brother Rafael held power as Generalissimo | Keep Rafael Trujillo as the in-game leader (he made the decisions), and name Héctor as President in his description |
+| Q-05 | How large is Bulgaria's Turkish minority? `docs/lore/world.md` says about 650,000 | About 154,000 Turks were expelled in 1950–51, which does not happen here (D-14); but Southern Dobruja, which had a Turkish population, is Romanian (D-06) | **About 560,000 Turks in a population of about 6.6 million (8.5 per cent).** Derivation: the 1934 census counted 591,193 Turks inside the 1934 borders, which are this timeline's borders plus Pirin, where few Turks lived. The 1946 census counted 675,500 Turks in 7,029,349 people, Southern Dobruja included; the Romanian census of 1930 had found 129,025 Turks there. That leaves about 550,000 inside the 1954 borders in 1946, and about 595,000 by 1954 at the natural increase of the time (about 1 per cent a year). The war in the Eastern Rhodopes and the north-east and the emigration through Edirne in 1946 cost about 35,000. Total population: 7,029,349 less Southern Dobruja (about 360,000) and Pirin (about 290,000), grown to 1954, less 250,000 war dead (D-03) and a wartime birth deficit. Written into `timeline.md` and `world.md`. Sources: [Turks in Bulgaria](https://en.wikipedia.org/wiki/Turks_in_Bulgaria), [Southern Dobruja](https://en.wikipedia.org/wiki/Southern_Dobruja), [Demographics of Bulgaria](https://en.wikipedia.org/wiki/Demographics_of_Bulgaria) |
+| Q-06 | Who is the Dominican Republic's country leader in the game? | Héctor Trujillo was President; his brother Rafael held power as Generalissimo | Rafael Trujillo is the in-game leader (he made the decisions); his description names Héctor as President. Implemented with the Step 4 leader descriptions |
 | Q-07 | Queen Giovanna is the second signatory of the Rila Fund until Simeon's majority (`docs/lore/secrets.md` §3), and the Fund has paid politicians. Does this break the real-person rule? | — (this timeline only) | Keep it, with a firm rule for scripts: she signs without knowing what the account is (as the lore already says), never knowingly authorises a payment, and no event blames her for one. If you prefer no risk at all, move the second signature to a fictional court official, the Marshal of the Court |
 
 ---

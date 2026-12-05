@@ -35,7 +35,7 @@ commit Paradox files or unlicensed images.
 |---|---|
 | 0. error.log and screenshots | None received. Nothing to fix yet |
 | 1. Game files | **Blocked.** Remote Control lists no folders; see the instructions in the report of 2026-12-05 |
-| 2. World bible | **Draft done, awaiting approval**: `docs/WORLD_1954.md` (87 entries, divergence chain D-00–D-18, open questions Q-01–Q-07, unverified list §6, canon tables §9). Spec corrected (Sharett, Ulbricht, Chaves, Mohamed Naguib, 1954 changes in date order) and leaders regenerated |
+| 2. World bible | **Approved by the owner on 2026-12-05**, with all seven recommendations (Q-01–Q-07) written into the bible and lore: `docs/WORLD_1954.md` (87 entries, divergence chain D-00–D-18, open questions Q-01–Q-07, unverified list §6, canon tables §9). Spec corrected (Sharett, Ulbricht, Chaves, Mohamed Naguib, 1954 changes in date order) and leaders regenerated |
 | 3. Map | Not started; needs Step 1 and approval of Step 2 |
 | 4. Leaders | Not started; needs approval of Step 2 |
 | 5. Style guide and opening | Not started; needs approval of Step 2 |
