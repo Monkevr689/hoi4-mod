@@ -5,10 +5,17 @@ on_actions = {
 			BUR_on_startup = yes
 		}
 	}
+	# Every country: Cold War weapons arrive by date; Bulgaria builds its own.
+	on_monthly = {
+		effect = {
+			BUR_coldwar_tech_grants = yes
+		}
+	}
 	# Bulgaria's national meters turn into national spirits when they reach the danger zones.
 	on_monthly_BUL = {
 		effect = {
 			BUR_update_meter_spirits = yes
+			BUR_monthly_minigames = yes
 		}
 	}
 }

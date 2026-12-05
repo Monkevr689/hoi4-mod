@@ -16,6 +16,8 @@ BUR_on_startup = {
 		BUR_setup_blocs_1954 = yes
 		BUR_setup_bulgaria = yes
 		BUR_setup_world_fallback = yes
+		# Cold War weapons already in service by 1954 (BUR_minigame_effects.txt).
+		every_country = { BUR_coldwar_tech_grants = yes }
 	}
 }
 

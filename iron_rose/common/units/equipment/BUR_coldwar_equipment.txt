@@ -1,0 +1,115 @@
+# Iron Rose: Cold War generations of the vanilla equipment archetypes (no designers; decision D-013).
+# Divisions use them automatically: they fill the same archetype slots as vanilla equipment.
+# Statistics are a first pass, to be balanced against the installed version's vanilla values (1.1).
+equipments = {
+	# Small arms: self-loading rifles (1950s), automatic rifles (late 1950s), rifle families (1960s).
+	BUR_infantry_equipment_4 = {
+		year = 1952
+		archetype = infantry_equipment
+		priority = 10
+		defense = 33
+		breakthrough = 5
+		soft_attack = 15
+		hard_attack = 2.5
+		ap_attack = 7
+		build_cost_ic = 0.75
+		resources = { steel = 2 }
+	}
+	BUR_infantry_equipment_5 = {
+		year = 1956
+		archetype = infantry_equipment
+		priority = 10
+		defense = 37
+		breakthrough = 6
+		soft_attack = 18
+		hard_attack = 3
+		ap_attack = 8
+		build_cost_ic = 0.85
+		resources = { steel = 2 }
+	}
+	BUR_infantry_equipment_6 = {
+		year = 1964
+		archetype = infantry_equipment
+		priority = 10
+		defense = 41
+		breakthrough = 7
+		soft_attack = 21
+		hard_attack = 3.5
+		ap_attack = 10
+		build_cost_ic = 0.95
+		resources = { steel = 2 }
+	}
+	# Anti-tank: recoilless rifles, then wire-guided missiles.
+	BUR_anti_tank_equipment_4 = {
+		year = 1953
+		archetype = anti_tank_equipment
+		priority = 10
+		soft_attack = 4
+		hard_attack = 32
+		ap_attack = 140
+		defense = 6
+		build_cost_ic = 5
+		resources = { steel = 2 }
+	}
+	BUR_anti_tank_equipment_5 = {
+		year = 1961
+		archetype = anti_tank_equipment
+		priority = 10
+		soft_attack = 4
+		hard_attack = 42
+		ap_attack = 200
+		defense = 6
+		build_cost_ic = 7
+		resources = { steel = 1 chromium = 1 }
+	}
+	# Air defence: radar-directed guns, then shoulder-fired missiles.
+	BUR_anti_air_equipment_4 = {
+		year = 1954
+		archetype = anti_air_equipment
+		priority = 10
+		air_attack = 32
+		soft_attack = 3
+		hard_attack = 4
+		ap_attack = 25
+		defense = 4
+		build_cost_ic = 5
+		resources = { steel = 2 }
+	}
+	BUR_anti_air_equipment_5 = {
+		year = 1966
+		archetype = anti_air_equipment
+		priority = 10
+		air_attack = 44
+		soft_attack = 2
+		hard_attack = 3
+		ap_attack = 20
+		defense = 4
+		build_cost_ic = 7
+		resources = { steel = 1 chromium = 1 }
+	}
+	# Artillery: a post-war 122 mm mountain howitzer, then a multiple rocket launcher.
+	BUR_artillery_equipment_4 = {
+		year = 1953
+		archetype = artillery_equipment
+		priority = 10
+		soft_attack = 40
+		hard_attack = 3
+		ap_attack = 10
+		defense = 12
+		breakthrough = 8
+		build_cost_ic = 4.5
+		resources = { steel = 2 }
+	}
+	BUR_rocket_artillery_equipment_4 = {
+		year = 1960
+		archetype = rocket_artillery_equipment
+		priority = 10
+		soft_attack = 55
+		hard_attack = 4
+		ap_attack = 12
+		defense = 6
+		breakthrough = 14
+		build_cost_ic = 5.5
+		resources = { steel = 2 }
+	}
+}

@@ -5,6 +5,7 @@ add_namespace = BUR_truth
 country_event = {
 	id = BUR_truth.1
 	title = BUR_truth.1.t
+	picture = GFX_BUR_evt_chancery_papers
 	desc = BUR_truth.1.d
 	is_triggered_only = yes
 
@@ -36,6 +37,7 @@ country_event = {
 country_event = {
 	id = BUR_truth.2
 	title = BUR_truth.2.t
+	picture = GFX_BUR_evt_gate_log
 	desc = BUR_truth.2.d
 	is_triggered_only = yes
 

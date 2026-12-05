@@ -72,6 +72,9 @@ BUR_setup_bulgaria = {
 		# The Government of National Concord: Crown Bloc, Vrabcha, Democrats, Tarnovo, CDU.
 		set_variable = { BUR_seats_government = 122 }
 
+		# The minigames, the interface and the opening superevent (BUR_minigame_effects.txt).
+		BUR_setup_minigames = yes
+
 		set_country_flag = BUR_world_1954_set
 
 		# The Tsar's last week (events/BUR_prologue.txt), then the succession (events/BUR_succession.txt).

@@ -1,0 +1,43 @@
+# Iron Rose: national spirits of the minigames (the Design Bureau and the Commission).
+ideas = {
+	country = {
+		# The Bureau's budget (set in the Design Bureau window).
+		BUR_bureau_funding_2 = {
+			picture = BUR_bureau_funding_2
+			modifier = {
+				consumer_goods_factor = 0.02
+			}
+		}
+		BUR_bureau_funding_3 = {
+			picture = BUR_bureau_funding_3
+			modifier = {
+				consumer_goods_factor = 0.05
+				political_power_gain = -0.1
+			}
+		}
+		# Project rewards.
+		BUR_haemus_doctrine = {
+			picture = BUR_haemus_doctrine
+			modifier = {
+				army_defence_factor = 0.05
+				max_dig_in = 2
+				dig_in_speed_factor = 0.25
+			}
+		}
+		BUR_mountain_signals = {
+			picture = BUR_mountain_signals
+			modifier = {
+				army_org_factor = 0.05
+				land_reinforce_rate = 0.02
+			}
+		}
+		# Armistice Exposure above 60.
+		BUR_commission_scrutiny = {
+			picture = BUR_commission_scrutiny
+			modifier = {
+				stability_factor = -0.05
+				political_power_factor = -0.05
+			}
+		}
+	}
+}

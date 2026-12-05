@@ -1,0 +1,196 @@
+# Iron Rose: the Kazanlak Design Bureau (docs/lore/arsenal_and_caches.md; docs/design/systems.md §4.3).
+add_namespace = BUR_bureau
+
+# A project is finished: the Bureau's report (text chosen by BUR_bureau_last).
+country_event = {
+	id = BUR_bureau.1
+	title = BUR_bureau.1.t
+	picture = GFX_BUR_evt_arms_test
+	desc = BUR_bureau.1.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_bureau.1.a
+	}
+}
+
+# Engineer Teofilov's two sets of drawings (introduces the Bureau).
+country_event = {
+	id = BUR_bureau.2
+	title = BUR_bureau.2.t
+	picture = GFX_BUR_evt_chancery_papers
+	desc = BUR_bureau.2.d
+	is_triggered_only = yes
+
+	# Keep the Bureau as it is: two sets of drawings.
+	option = {
+		name = BUR_bureau.2.a
+		ai_chance = { factor = 60 }
+		custom_effect_tooltip = BUR_bureau.2.a.tt
+	}
+	# Give it money, and the risks that come with money.
+	option = {
+		name = BUR_bureau.2.b
+		ai_chance = { factor = 40 }
+		set_variable = { BUR_bureau_funding = 2 }
+		BUR_bureau_apply_funding = yes
+		BUR_exposure_up_3 = yes
+	}
+}
+
+# --- The seventh gallery (Milka Grueva's brother; docs/lore/arsenal_and_caches.md §2) ---------------------
+# Fired by BUR_bureau_monthly once the Bureau has finished a project and either the Pernik pumps have run
+# (BUR_caches.8) or it is mid-1957.
+country_event = {
+	id = BUR_bureau.3
+	title = BUR_bureau.3.t
+	picture = GFX_BUR_evt_mine_tunnel
+	desc = BUR_bureau.3.d
+	is_triggered_only = yes
+
+	# The truth, from Teofilov.
+	option = {
+		name = BUR_bureau.3.a
+		ai_chance = { factor = 40 }
+		set_country_flag = BUR_grueva_told
+		custom_effect_tooltip = BUR_bureau.3.a.tt
+		country_event = { id = BUR_bureau.4 days = 8 }
+	}
+	# What the report says.
+	option = {
+		name = BUR_bureau.3.b
+		ai_chance = { factor = 40 }
+		set_country_flag = BUR_grueva_lied_to
+		custom_effect_tooltip = BUR_bureau.3.b.tt
+		country_event = { id = BUR_bureau.5 days = 400 random_days = 120 }
+	}
+	# A promotion, somewhere else.
+	option = {
+		name = BUR_bureau.3.c
+		ai_chance = { factor = 20 }
+		set_country_flag = BUR_grueva_gone
+		custom_effect_tooltip = BUR_grueva_gone_tt
+	}
+}
+
+# Told the truth, she asks for two things.
+country_event = {
+	id = BUR_bureau.4
+	title = BUR_bureau.4.t
+	picture = GFX_BUR_evt_liturgy
+	desc = BUR_bureau.4.d
+	is_triggered_only = yes
+
+	# Both: soldiers' pensions, and the gallery sealed as a grave.
+	option = {
+		name = BUR_bureau.4.a
+		ai_chance = { factor = 40 }
+		add_political_power = -30
+		custom_effect_tooltip = BUR_bureau.4.a.tt
+		hidden_effect = {
+			set_country_flag = { flag = BUR_cache_pernik_sealed days = 1825 value = 1 }
+			BUR_update_ui_frames = yes
+		}
+	}
+	# The pensions, not the gallery.
+	option = {
+		name = BUR_bureau.4.b
+		ai_chance = { factor = 40 }
+		add_political_power = -15
+		set_country_flag = BUR_grueva_estranged
+		custom_effect_tooltip = BUR_grueva_estranged_tt
+	}
+	# Neither.
+	option = {
+		name = BUR_bureau.4.c
+		ai_chance = { factor = 20 }
+		set_country_flag = BUR_grueva_gone
+		custom_effect_tooltip = BUR_grueva_gone_tt
+		BUR_exposure_up_3 = yes
+	}
+}
+
+# Lied to, she finds out anyway.
+country_event = {
+	id = BUR_bureau.5
+	title = BUR_bureau.5.t
+	picture = GFX_BUR_evt_chancery_papers
+	desc = BUR_bureau.5.d
+	is_triggered_only = yes
+
+	# Let her go where she wants.
+	option = {
+		name = BUR_bureau.5.a
+		ai_chance = { factor = 30 }
+		set_country_flag = BUR_grueva_gone
+		custom_effect_tooltip = BUR_grueva_gone_tt
+		custom_effect_tooltip = BUR_bureau.5.a.tt
+		BUR_exposure_up_10 = yes
+	}
+	# Keep her in the country. The cost is visible, to her and to everyone in Pernik.
+	option = {
+		name = BUR_bureau.5.b
+		ai_chance = { factor = 30 }
+		set_country_flag = BUR_grueva_gone
+		custom_effect_tooltip = BUR_grueva_gone_tt
+		custom_effect_tooltip = BUR_bureau.5.b.tt
+		BUR_unrest_up_3 = yes
+		BUR_coalition_down_3 = yes
+	}
+	# Send Teofilov to her, and accept whatever she decides.
+	option = {
+		name = BUR_bureau.5.c
+		ai_chance = { factor = 40 }
+		custom_effect_tooltip = BUR_bureau.5.c.tt
+		random_list = {
+			40 = {
+				set_country_flag = BUR_grueva_estranged
+				custom_effect_tooltip = BUR_grueva_estranged_tt
+			}
+			60 = {
+				set_country_flag = BUR_grueva_gone
+				custom_effect_tooltip = BUR_grueva_gone_tt
+			}
+		}
+	}
+}
+
+# --- Three hundred gyroscopes (the M64 "Sokol" project) ----------------------------------------------------
+# Fired by BUR_bureau_monthly when the missile project is past forty points.
+country_event = {
+	id = BUR_bureau.6
+	title = BUR_bureau.6.t
+	picture = GFX_BUR_evt_inspectors
+	desc = BUR_bureau.6.d
+	is_triggered_only = yes
+
+	# A Swiss export order, with a contract written tonight.
+	option = {
+		name = BUR_bureau.6.a
+		ai_chance = { factor = 40 }
+		add_political_power = -25
+		custom_effect_tooltip = BUR_bureau.6.a.tt
+		BUR_exposure_up_3 = yes
+	}
+	# The truth, off the record.
+	option = {
+		name = BUR_bureau.6.b
+		ai_chance = { factor = 30 }
+		set_country_flag = BUR_kessling_confidant
+		custom_effect_tooltip = BUR_bureau.6.b.tt
+		BUR_west_up_5 = yes
+		BUR_east_down_5 = yes
+	}
+	# Stop buying; make them in Kazanlak. Only Grueva can.
+	option = {
+		name = BUR_bureau.6.c
+		trigger = { NOT = { has_country_flag = BUR_grueva_gone } }
+		ai_chance = { factor = 30 }
+		custom_effect_tooltip = BUR_bureau.6.c.tt
+		hidden_effect = {
+			subtract_from_variable = { BUR_bureau_progress = 30 }
+			clamp_variable = { var = BUR_bureau_progress min = 0 max = 100 }
+			BUR_update_ui_frames = yes
+		}
+	}
+}

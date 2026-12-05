@@ -7,6 +7,7 @@ add_namespace = BUR_prologue
 country_event = {
 	id = BUR_prologue.1
 	title = BUR_prologue.1.t
+	picture = GFX_BUR_evt_vrana_night
 	desc = BUR_prologue.1.d
 	is_triggered_only = yes
 
@@ -28,6 +29,7 @@ country_event = {
 country_event = {
 	id = BUR_prologue.2
 	title = BUR_prologue.2.t
+	picture = GFX_BUR_evt_chancery_papers
 	desc = BUR_prologue.2.d
 	is_triggered_only = yes
 
@@ -48,6 +50,7 @@ country_event = {
 country_event = {
 	id = BUR_prologue.3
 	title = BUR_prologue.3.t
+	picture = GFX_BUR_evt_raised_voices
 	desc = BUR_prologue.3.d
 	is_triggered_only = yes
 
@@ -68,6 +71,7 @@ country_event = {
 country_event = {
 	id = BUR_prologue.4
 	title = BUR_prologue.4.t
+	picture = GFX_BUR_evt_audience_hall
 	desc = BUR_prologue.4.d
 	is_triggered_only = yes
 
@@ -103,6 +107,7 @@ country_event = {
 country_event = {
 	id = BUR_prologue.5
 	title = BUR_prologue.5.t
+	picture = GFX_BUR_evt_soviet_colonel
 	desc = BUR_prologue.5.d
 	is_triggered_only = yes
 
@@ -125,6 +130,7 @@ country_event = {
 country_event = {
 	id = BUR_prologue.6
 	title = BUR_prologue.6.t
+	picture = GFX_BUR_evt_chancery_papers
 	desc = BUR_prologue.6.d
 	is_triggered_only = yes
 
@@ -149,6 +155,7 @@ country_event = {
 country_event = {
 	id = BUR_prologue.7
 	title = BUR_prologue.7.t
+	picture = GFX_BUR_evt_general_staff
 	desc = BUR_prologue.7.d
 	is_triggered_only = yes
 
@@ -169,6 +176,7 @@ country_event = {
 country_event = {
 	id = BUR_prologue.8
 	title = BUR_prologue.8.t
+	picture = GFX_BUR_evt_liturgy
 	desc = BUR_prologue.8.d
 	is_triggered_only = yes
 
@@ -191,6 +199,7 @@ country_event = {
 country_event = {
 	id = BUR_prologue.9
 	title = BUR_prologue.9.t
+	picture = GFX_BUR_evt_doctor_visit
 	desc = BUR_prologue.9.d
 	is_triggered_only = yes
 
