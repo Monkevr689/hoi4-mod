@@ -112,8 +112,8 @@ with them). Arcs are options, not destinies; which happen depends on the player.
 ## Government and parties
 
 ### Ivan Hadzhiev *(fictional)* — Prime Minister, 63
-- Partyless career diplomat, Boris's choice in 1952. Decent, tired, careful. Holds a coalition of one
-  seat. Can survive as a caretaker, fall in a confidence vote, or surprise everyone by refusing an order.
+- Partyless career diplomat, Boris's choice in 1952. Decent, tired, careful. Holds a majority with one
+  vote to spare. Can survive as a caretaker, fall in a confidence vote, or surprise everyone by refusing an order.
 
 ### Dimitar Peshev *(historical)* — Chairman of the National Assembly, 59
 - In this timeline chairs the Assembly for the Tarnovo Union. The moral authority of 1943 gives him a

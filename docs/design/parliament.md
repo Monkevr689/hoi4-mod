@@ -21,8 +21,8 @@ Phase 2. The Regency Crisis (Phase 3) is built on top of it.
   confidence. Last election 12 October 1952; next due by October 1956.
 - **Grand National Assembly (GNA):** twice the size (480), elected for a single purpose. Required for:
   constitutional amendments (two-thirds, 320), electing a regency for a minor Tsar, changes of territory,
-  changing the form of state. In this timeline the 1943 precedent (an ordinary assembly electing
-  regents) is remembered as a constitutional wound.
+  changing the form of state. In this timeline the unused regency plan of August 1943 (an ordinary
+  Assembly electing the regents) is remembered as a constitutional wound.
 - **Head of state powers** (Tsar, regency, or president): appoint the prime minister, dissolve the
   Assembly, sanction laws (veto), summon the GNA, declare a state of emergency (with Assembly
   confirmation within 30 days, unless the Assembly is suspended).
@@ -78,7 +78,8 @@ Democrats, Zveno, Vrabcha, CDU, Tarnovo, Crown Bloc, National Union, renewal, le
 | Balkan Union | 4 | 55 | No | National Union |
 | Union for Rights and Equality | 4 | 80 | No | National Union |
 
-Government 122, opposition 118. One defection ends the majority.
+Government 122, opposition 118; a majority needs 121. One defection leaves the government at 121, two
+end its majority.
 
 ## 4. Bills (laws)
 

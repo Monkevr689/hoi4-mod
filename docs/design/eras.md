@@ -49,7 +49,7 @@ the real-people rule; Boris himself may speak and write, decision D-014).
    - **Testament Regency:** the Council of Ministers confirms the testament. Fast. Legally dubious.
      Crown Bloc pleased; Tarnovo, Pladne and Social Democrats outraged; Royal Prestige −; Kantardzhiev
      strong.
-   - **Assembly Regency:** the ordinary Assembly elects the regents (the 1943 precedent). A Regency Act
+   - **Assembly Regency:** the ordinary Assembly elects the regents (the plan of August 1943, never used). A Regency Act
      vote in which the parties bargain over names (Pladne demands Peshev instead of Kantardzhiev; the
      army demands Danailov stays; the Crown Bloc demands Kantardzhiev stays).
    - **Grand National Assembly:** the constitutional route. Kiril governs alone as interim regent while
@@ -162,7 +162,7 @@ approximately; good intelligence reveals leaders and dates.
 |---|---|---|---|
 | Military League | Yankulov | Army Loyalty low, humiliations, cuts | Arrest, co-opt (a ministry), infiltrate, join |
 | The Legion | Vulchev | Unrest high, National Union frustrated | Arrest, ban fronts, protect targets, (cannot join without the fascist route conditions) |
-| Communist Battle Groups | Zhivkov and the Muscovites | Unrest and Eastern Influence high, repression | Arrest, legalise the party (defuses), infiltrate (Grozdanov), join a Popular Front |
+| Communist Battle Groups | the party's military commission (Zhivkov runs the political underground, not the guns) | Unrest and Eastern Influence high, repression | Arrest, legalise the party (defuses), infiltrate (Grozdanov), join a Popular Front |
 | The Palace | Kantardzhiev | Royal Prestige high but the regency contested | Expose (needs evidence), outmanoeuvre, ally |
 | The Orange Guard | Kirova | Land reform blocked, army interference | Pass reform, co-opt Pladne, suppress |
 | Foreign | Soviet- or THORN-sponsored | That bloc's influence above 80 | Counter-intelligence, expel diplomats, appeal to the other bloc |

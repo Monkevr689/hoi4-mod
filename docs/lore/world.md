@@ -18,7 +18,8 @@ Balkans are rearranged around a neutral, armed, resentful Bulgaria.
   aid and the Balkan Pact. Leaders: Tito, Kardelj, Ranković (head of the UDBA security service).
 - **What changed:** Yugoslav partisans fought the Bulgarian Fifth Army during the Long Retreat of 1944
   and Tito spent 1945–47 demanding Pirin for a united Macedonian republic inside Yugoslavia. Stalin
-  backed the claim until 1948 and dropped it with Tito. The 1947 Bled federation plan of our history
+  backed the claim in public until 1948, although he had promised the opposite in private in March
+  1947 (Supplement VII-M), and dropped it with Tito. The 1947 Bled federation plan of our history
   never happened: there was no communist Bulgaria to federate with.
 - **Wants:** Pirin in the 1957 plebiscite; recognition of a Macedonian nation; a quiet eastern border.
 - **Fears:** Bulgarian irredentism in Vardar Macedonia; a Soviet return to Varna; IMRO.

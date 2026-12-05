@@ -65,7 +65,7 @@ Fictional people are in *italics* on first mention.
 - 8 Sep [H] The Red Army crosses the Danube. Ruse, Varna and Burgas are occupied without battle.
 - 9 Sep [H*] The Fatherland Front launches its coup in Sofia. **[A] It fails.** The Palace Guard, the
   Sofia garrison and officers loyal to the Tsar retake the War Ministry after a night of fighting. A
-  communist inside the plot, *Pancho Grozdanov*, had warned the palace hours earlier; nobody knows this.
+  communist inside the plot, *Pancho Grozdanov*, had warned the palace hours earlier; only Kantardzhiev and the duty officer who took the call know this.
   Zveno's leaders Kimon Georgiev and Damyan Velchev escape north to the Soviet lines. Partisan bands come
   down from the mountains and are scattered at Lozen and Chelopech.
 - Sep–Oct [A] **The Long Retreat.** The Fifth Army, occupying Vardar Macedonia, fights its way home
@@ -126,7 +126,8 @@ Fictional people are in *italics* on first mention.
 ## 1947 — The Rila Armistice
 
 - 21 Feb [H] Britain tells Washington it can no longer support Greece and Turkey.
-- 12 Mar [H] The Truman Doctrine. [A] It explicitly includes "the neutral settlement of the Balkans".
+- 12 Mar [H] The Truman Doctrine. [A] Truman also names a neutral settlement in the Balkans as an
+  American aim.
 - **14 Mar [A] The Armistice of Rila Monastery.** Signed in the monastery refectory by Bulgaria, the
   USSR, the United Kingdom and the United States. Yugoslavia, Greece, Romania and Turkey sign accession
   protocols. Public terms:
@@ -180,6 +181,8 @@ Fictional people are in *italics* on first mention.
 - 2 Jul [H] Georgi Dimitrov dies near Moscow.
 - 29 Aug [H] The first Soviet atomic test. [A] A Swiss newspaper speculates that Bulgarian ore was in
   it. The Bulgarian government calls the claim "a fantasy"; Buhovo is officially an uneconomic mine.
+- [A] The CIA opens **Project THORN**, its Bulgarian programme: newspapers, émigré radio, promising
+  politicians.
 - Oct [H] The Greek Civil War ends.
 - 11 Nov [A] **The Plovdiv shootings.** Troops fire on striking tobacco workers in Plovdiv; fourteen
   die. *Stanka Doseva* is among the wounded. The Communist and Agrarian left take years of grievance
@@ -195,7 +198,9 @@ Fictional people are in *italics* on first mention.
 - Feb 1951 [A] **The Kazanlak Plot.** Police announce they have foiled a communist plan to assassinate
   the Tsar during a visit to the Arsenal. Grozdanov, by now a respected figure in the party, provides
   the decisive evidence. The Assembly passes the Defence of the Realm Act. The Communist Party is
-  banned, 400 people are arrested, Kostov is sentenced to twelve years in Sliven prison. Whether the
+  banned, 400 people are arrested, Kostov is sentenced to twelve years in Sliven prison. The Act bans
+  the party as an armed conspiracy, not as a party; the Soviet member of the Tripartite Commission calls
+  it a breach of Article 9, and the British and American members block a ruling. Whether the
   plot was real, provoked, or invented is one of the game's secondary mysteries.
 
 ## 1952 — Encirclement

@@ -49,8 +49,8 @@ Government of National Concord: 122 seats. Opposition: 118. Prime minister: *Iva
 - **Wants:** property, order, cheap credit, state purchase prices for grain and tobacco; a share of
   power with the Crown.
 - **Fears:** collectivisation, the Orange Guard, losing the countryside to Pladne.
-- **Sin:** Vrabcha ministers took Rila Fund money to keep the 1948 coalition alive. Gichev knows; most of
-  the party does not.
+- **Sin:** two Vrabcha ministers of the 1948 coalition took Rila Fund money to keep it alive. Their
+  names are in Mutafov's ledger. Gichev does not know, and the party would split if it learned.
 - **Rises if:** order and prosperity are the question. **Falls if:** the Rila Fund is exposed.
 
 ### The Crown Bloc — the Tsar's deputies

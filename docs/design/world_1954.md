@@ -148,7 +148,7 @@ without Okinawa (US-administered).
 
 | Tag | Tag status | Country | Leader | Ruling | Sub-ideology | Popularity | Elections | Bloc | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| DDR | verify | German Democratic Republic | Walter Ulbricht (General Secretary of the SED) | marxist | stalinism | marxist 80, socdem 8, chrdem 5, liberal 5, natcon 2 | no | Soviet bloc | The June 1953 uprising is recent history |
+| DDR | verify | German Democratic Republic | Walter Ulbricht (First Secretary of the SED) | marxist | stalinism | marxist 80, socdem 8, chrdem 5, liberal 5, natcon 2 | no | Soviet bloc | The June 1953 uprising is recent history |
 | POL | vanilla | Polish People's Republic | Bolesław Bierut (Chairman of the Central Committee and Prime Minister) | marxist | stalinism | marxist 75, chrdem 10, agrarian 8, natcon 5, socdem 2 | no | Soviet bloc | Bierut dies March 1956 (event); October 1956 (Gomułka) |
 | CZE | vanilla | Czechoslovak Republic | Antonín Novotný (First Secretary) | marxist | stalinism | marxist 80, socdem 6, chrdem 5, liberal 5, agrarian 4 | no | Soviet bloc | Prague Spring 1968 (event chain) |
 | HUN | vanilla | Hungarian People's Republic | Mátyás Rákosi (First Secretary) | marxist | stalinism | marxist 70, agrarian 12, chrdem 8, socdem 6, natcon 4 | no | Soviet bloc | Imre Nagy is Prime Minister (New Course since July 1953); the 1956 revolution is an event chain |

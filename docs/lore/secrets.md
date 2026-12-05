@@ -26,7 +26,7 @@ Special Committee:
 - For ten years (to 14 March 1957), all uranium ore and concentrate from Buhovo and any future Bulgarian
   deposit are sold exclusively to the USSR at a fixed price, shipped through the Varna naval district.
 - Soviet "reparations inspectors" (in fact uranium specialists) are stationed at Buhovo.
-- Payment in gold and in grain (the grain fed the Redoubt through the famine of 1947).
+- Payment in gold and in grain (the grain fed the mountain districts in the hungry spring of 1947, after the Winter of the Gallows).
 - Unwritten understanding: Moscow will not support Yugoslavia's claim to Pirin. (After 1948 this cost
   Stalin nothing.)
 

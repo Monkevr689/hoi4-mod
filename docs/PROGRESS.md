@@ -35,15 +35,31 @@ commit Paradox files or unlicensed images.
 |---|---|
 | 0. error.log and screenshots | None received. Nothing to fix yet |
 | 1. Game files | **Blocked.** Remote Control lists no folders; see the instructions in the report of 2026-12-05 |
-| 2. World bible | **Draft done, awaiting approval**: `docs/WORLD_1954.md` (87 entries, divergence chain D-00–D-17, open questions Q-01–Q-06, unverified list §6, canon tables §9). Spec corrected (Sharett, Ulbricht, Chaves, Mohamed Naguib, 1954 changes in date order) and leaders regenerated |
+| 2. World bible | **Draft done, awaiting approval**: `docs/WORLD_1954.md` (87 entries, divergence chain D-00–D-18, open questions Q-01–Q-07, unverified list §6, canon tables §9). Spec corrected (Sharett, Ulbricht, Chaves, Mohamed Naguib, 1954 changes in date order) and leaders regenerated |
 | 3. Map | Not started; needs Step 1 and approval of Step 2 |
 | 4. Leaders | Not started; needs approval of Step 2 |
 | 5. Style guide and opening | Not started; needs approval of Step 2 |
 | Checks | `tools/tests/test_world_bible.py` (18 tests): bible structure, spec ↔ bible, fictional people, canon dates and spellings in all docs and English localisation, planted errors. Still to add with Step 3: valid leader per country in history files, one owner per state, no 1936 history loads |
 
-Research limits: Wikipedia and worldstatesmen.org cannot be fetched from this container (the proxy
-refuses them), so facts were checked by web search. Allowing `en.wikipedia.org` in the environment's
-network settings would let the next pass read the pages behind the §6 items.
+**Independent review (2026-12-05).** A fresh reviewer agent read the bible against the lore, design
+and localisation. Fixed: 14 contradictions (Neuilly borders, ten months since Stalin, THORN given its
+own cause D-18, the Rila Fund dated from 1948, Geneva → Zürich, the private Soviet promise on Pirin,
+the Defence of the Realm Act against Article 9, the "1943 precedent", the majority arithmetic, and
+smaller ones); four historical errors (Greek Rally 247 seats, Gheorghiu-Dej's title, Juliana 4
+September 1948, Baudouin 17 July 1951); two label errors (Sweden is REAL; the German note names
+D-11); three real-person rule breaks (Gichev no longer knows of the Fund payments; Truman is
+paraphrased, not quoted; Zhivkov does not command the Battle Groups). Open: Q-07 (Queen Giovanna's
+signature). **Deferred to Step 5 (the voice rewrite):** the generic writing the reviewer found in
+`docs/lore/` — the one-line endings in `timeline.md` (lines 18, 85, 174, 220), vague quantities
+("Hard currency flows; so do questions", "Smuggling … becomes an industry", "has not agreed on
+anything important since 1950"), strings of three adjectives in `characters.md` and `world.md`,
+paragraph endings that explain the mood in `factions.md`, `README.md` and `characters.md`, and the
+mechanism missing from "lose its Western lifeline and its neutrality in a single week" (`secrets.md`).
+
+Research access: the session now runs in the owner's `hoi4-mod` cloud environment, which allows
+`en.wikipedia.org` and `www.worldstatesmen.org` (approved 2026-12-05). Wikipedia pages were read as raw
+text; worldstatesmen.org answers some pages with a bot check, which was not bypassed. Most §6 items were
+resolved this way; the rest are listed in the bible's §6.
 
 ## Overhaul pass (owner's brief of 2026-12-05)
 

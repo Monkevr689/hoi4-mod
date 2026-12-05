@@ -54,17 +54,18 @@ Every divergence in this file traces back through this table. Dates and terms ar
 | D-10 | 14 March 1947 (secret) | Secret supplements **VII-M** (Bulgarian uranium from Buhovo to the USSR, expiring 14 March 1957) and **VII-L** (a British stay-behind network, later called HEATHER, endorsed by the United States). Known to about twelve people (`docs/lore/secrets.md`) | D-05; the atomic bomb makes Buhovo ore valuable (August 1945) |
 | D-11 | 1948–1952 | Bulgaria stays outside **Comecon** (founded January 1949) and **NATO** (April 1949). Bulgarian arms from the Mountain Caches reach the Greek Democratic Army through Pirin in 1948. The Plovdiv shootings (11 November 1949) | D-09 (neutrality, hidden weapons) |
 | D-12 | 1946 and 1950 | The **Edirne lifeline** (American and Swiss relief through Turkey, winter 1946) and the **Edirne Protocol** (1950) on trade, transit and minority rights | D-03: Turkey prefers a neutral Bulgaria to a Soviet one |
-| D-13 | February 1951 | After the **Kazanlak Plot** the Bulgarian Communist Party is banned; about 400 arrests; Traicho Kostov sentenced to twelve years in Sliven prison. The party's leadership abroad, under Valko Chervenkov, lives in Moscow | D-02, D-09 |
+| D-13 | February 1951 | After the **Kazanlak Plot** the Assembly passes the Defence of the Realm Act, which bans the Bulgarian Communist Party as an armed conspiracy rather than as a party, so that the government can claim Article 9 still holds; about 400 arrests; Traicho Kostov sentenced to twelve years in Sliven prison. The party's leadership abroad, under Valko Chervenkov, lives in Moscow. The Soviet member of the Tripartite Commission calls the ban a breach of Article 9; the British and American members block a ruling | D-02, D-09 |
 | D-14 | 1950–1951 (absence) | **No expulsion of Bulgarian Turks.** In our history the communist government drove about 154,000 Turks into Turkey in two waves from 10 August 1950. Here there is no communist government to do it, so the Turkish minority remains in Bulgaria | D-02 |
-| D-15 | 1948 | Tito loses Soviet backing for his claim to Pirin when the Cominform expels Yugoslavia (28 June 1948) but keeps making it. The 1947 Bulgarian–Yugoslav federation talks of our history never happen. The Yugoslav rail corridor through Tsaribrod reopens to Bulgarian trade | D-02, D-08 |
-| D-16 | 1950–1953 | The **Kazanlak Arsenal** sells refurbished German and captured Soviet weapons through Swiss and Lebanese intermediaries (from 1950). Proceeds and foreign payments sit in the **Rila Fund** at a Zürich bank, controlled by the Privy Chancery | D-09, D-10 |
+| D-15 | 1947–1948 | Moscow promises in March 1947, as an unwritten part of Supplement VII-M, not to support Yugoslavia's claim to Pirin, but backs Tito in public until the Cominform expels Yugoslavia (28 June 1948). Tito keeps making the claim alone. The 1947 Bulgarian–Yugoslav federation talks of our history never happen. The Yugoslav rail corridor through Tsaribrod reopens to Bulgarian trade | D-02, D-08 |
+| D-16 | 1948–1953 | The **Rila Fund**, opened in 1948 at a Zürich bank and controlled by the Privy Chancery, receives British Swiss-franc payments under VII-L and Soviet gold under VII-M. From 1950 the **Kazanlak Arsenal** adds the proceeds of refurbished German and captured Soviet weapons sold through Swiss and Lebanese intermediaries | D-09, D-10 |
 | D-17 | 28 December 1953 | *Colonel Arkady Lomov (fictional)* of Soviet state security arrives in Sofia under diplomatic cover, carrying Beria's Bulgarian file (Beria executed 23 December 1953) | D-10 |
+| D-18 | 1949–1953 | The CIA's Bulgarian programme, **Project THORN**, opened in 1949, funds newspapers, émigré radio and promising politicians. A neutral Bulgaria with legal parties (Article 9) and no Western garrison is open to this kind of influence, and Washington has no other means of it | D-09, D-11 |
 
 ---
 
 ## 2. The world in brief
 
-On 1 January 1954 the Cold War is eight months past Stalin's death and five months past the Korean
+On 1 January 1954 the Cold War is ten months past Stalin's death and five months past the Korean
 armistice. Moscow is ruled collectively: Malenkov chairs the Council of Ministers, Khrushchev has led
 the party since September 1953, Voroshilov is head of state. Eisenhower has been President for a year.
 Churchill, 79, is in his third ministry. France is losing in Indochina; Dien Bien Phu will fall on
@@ -89,10 +90,10 @@ changes is how capitals think about Bulgaria.
 | Edirne Protocol (Bulgaria–Turkey) | Bulgaria, Turkey | 1950: trade, transit, minority rights | **DIVERGED** (D-12) | `docs/lore/timeline.md` |
 | Sino-Soviet Treaty of Friendship, Alliance and Mutual Assistance | USSR, People's Republic of China | Concluded 14 February 1950 | REAL | [Wilson Center](https://wilsoncenter.org/blog-post/sino-soviet-alliance-70-years-later) |
 | ANZUS | Australia, New Zealand, USA | Signed 1 September 1951, San Francisco | REAL | [Office of the Historian](https://history.state.gov/milestones/1945-1952/anzus) |
-| US–Japan Security Treaty | USA, Japan | Signed at San Francisco in September 1951 *(exact day unverified)* | REAL | [Presidio Trust](https://presidio.gov/explore/blog/the-signing-of-the-pacific-security-treaties-in-the-presidio) |
-| US–Republic of Korea Mutual Defense Treaty | USA, South Korea | Signed October 1953 *(exact date unverified)*; in force from November 1954 *(unverified)* | REAL | — |
+| US–Japan Security Treaty | USA, Japan | Signed at San Francisco on 8 September 1951; in force 28 April 1952 ([Wikipedia](https://en.wikipedia.org/wiki/Security_Treaty_Between_the_United_States_and_Japan)) | REAL | [Presidio Trust](https://presidio.gov/explore/blog/the-signing-of-the-pacific-security-treaties-in-the-presidio) |
+| US–Republic of Korea Mutual Defense Treaty | USA, South Korea | Signed 1 October 1953; in force from 18 November 1954 | REAL | [Wikipedia](https://en.wikipedia.org/wiki/Mutual_Defense_Treaty_(United_States%E2%80%93South_Korea)) |
 | Inter-American Treaty of Reciprocal Assistance (Rio Pact) | USA and the Latin American republics | Signed 1947 | REAL | [Stimson Center](https://stimson.org/2025/the-quiet-demise-of-the-rio-treaty/) |
-| League of Arab States | Egypt, Iraq, Jordan, Lebanon, Saudi Arabia, Syria, Yemen; Libya *(accession date unverified, probably 1953)* | Founded 1945 | REAL | [Britannica](https://www.britannica.com/topic/Arab-League), [Wikipedia](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) |
+| League of Arab States | Egypt, Iraq, Jordan, Lebanon, Saudi Arabia, Syria, Yemen; Libya (joined 1953) | Founded 1945 | REAL | [Britannica](https://www.britannica.com/topic/Arab-League), [Wikipedia](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) |
 
 Not yet founded on 1 January 1954: SEATO (8 September 1954), the Western European Union (Paris
 Agreements, 23 October 1954), the Baghdad Pact (1955), the Warsaw Pact (14 May 1955).
@@ -103,7 +104,7 @@ Agreements, 23 October 1954), the Baghdad Pact (1955), the Warsaw Pact (14 May 1
 |---|---|---|---|---|
 | First Indochina War | France, the State of Vietnam, Laos and Cambodia against the Viet Minh (Democratic Republic of Vietnam) | Open war. Dien Bien Phu is under construction as a French base; it falls on 7 May 1954 after 56 days of siege. Geneva Accords 21 July 1954 | REAL | [Chemins de mémoire](https://www.cheminsdememoire.gouv.fr/en/node/7042), [FRUS 1952–54 XIII](https://history.state.gov/historicaldocuments/frus1952-54v13p2/persons) |
 | Malayan Emergency | British and Commonwealth forces against the Malayan National Liberation Army | Declared June 1948; ends 1960 | REAL | [National Army Museum](https://www.nam.ac.uk/explore/malayan-emergency), [IWM](https://www.iwm.org.uk/history/cold-war/end-of-empire/malayan-emergency) |
-| Mau Mau uprising | British colonial government of Kenya against the Kenya Land and Freedom Army | State of emergency since October 1952 *(exact date unverified)* | REAL | — |
+| Mau Mau uprising | British colonial government of Kenya against the Kenya Land and Freedom Army | State of emergency since 20 October 1952 | REAL | [Wikipedia: Mau Mau rebellion](https://en.wikipedia.org/wiki/Mau_Mau_rebellion) |
 | Korean War | — | **Not a war on 1 January 1954**: armistice of 27 July 1953 | REAL | `docs/lore/timeline.md` |
 | Chinese Civil War, unended | People's Republic of China against the Republic of China (Taiwan) | No peace; offshore islands contested. First Taiwan Strait Crisis from September 1954 | REAL | [Papers Past, 24 September 1954](https://paperspast.natlib.govt.nz/newspapers/CHP19540924.2.101) |
 | Algerian War | — | **Not yet**: begins 1 November 1954 | REAL | — |
@@ -121,8 +122,9 @@ microstates and territories without a game tag.
 ### 5.1 Bulgaria and the Balkans
 
 ### BUL · Kingdom of Bulgaria · DIVERGED
-- **Borders:** the frontiers of the Treaty of Neuilly (1919) less Southern Dobruja, which is Romanian
-  (D-06), and less Pirin, which is the Free Territory (D-08). The Western Outlands (Tsaribrod,
+- **Borders:** the frontiers of the Treaty of Neuilly (1919), less Pirin, which is the Free Territory
+  (D-08). Southern Dobruja, regained by the Treaty of Craiova on 7 September 1940, is Romanian again,
+  on the 1913–1940 line (D-06). The Western Outlands (Tsaribrod,
   Bosilegrad) remain Yugoslav, as since 1919. The Varna Naval District is Bulgarian land leased to the
   USSR until 14 March 1972 (D-07). A demilitarised strip runs along the Rhodope frontier with Greece
   (D-09). Population about 7.0 million.
@@ -148,17 +150,24 @@ microstates and territories without a game tag.
   his death at 14:00 on 8 January. Simeon II reigns under a Regency Council chaired by Prince Kiril
   until he comes of age on 16 June 1955.
 - **Real people whose lives differ:** Prince Kiril, Nikola Petkov and Traicho Kostov are alive. In our
-  history the People's Court executed Kiril in 1945, Petkov was hanged in 1947 and Kostov was executed
-  in 1949 *(years not re-checked in this pass)*. Here there was no communist government to try them
-  (D-02); Kostov is in Sliven prison (D-13). Valko Chervenkov, Prime Minister in our history, leads the
+  history the People's Court had Kiril shot on 1 February 1945, Petkov was hanged on 23 September 1947
+  and Kostov was executed on 16 December 1949. Here there was no communist government to try them
+  (D-02); Kostov is in Sliven prison (D-13). Dimitar Peshev, tried by the People's Court in our
+  history, is Chairman of the National Assembly. Dimitar Gichev leads BANU–Vrabcha and is Deputy
+  Prime Minister, and Kosta Lulchev chairs the Social Democratic Party; both were persecuted by the
+  communist government in our history *(their sentences unverified)*. Kimon Georgiev, Prime Minister
+  in Sofia from 1944 to 1946 in our history, lives in Moscow (D-09). Exarch Stefan I, forced to resign
+  on 6 September 1948 and interned in our history, is still Exarch. Valko Chervenkov, Prime Minister in our history, leads the
   banned party from Moscow (D-13). Todor Zhivkov, who became First Secretary on 4 March 1954 in our
   history, is an underground organiser in Sofia. Georgi Damyanov, our history's head of state
   (Chairman of the Presidium of the National Assembly, 1950–1958), holds no office.
-- **Cause:** D-00 through D-17.
+- **Cause:** D-00 through D-18.
 - **Sources (our history, for comparison):** [Georgi Damyanov](https://en.wikipedia.org/wiki/Georgi_Damyanov),
   [Todor Zhivkov](https://en.wikipedia.org/wiki/Todor_Zhivkov),
   [Valko Chervenkov](https://en.wikipedia.org/wiki/Valko_Chervenkov). This timeline:
   `docs/lore/timeline.md`, `docs/lore/factions.md`, `docs/design/parliament.md`.
+  Checked 5 December 2026: [Prince Kiril](https://en.wikipedia.org/wiki/Prince_Kiril_of_Bulgaria), [Nikola Petkov](https://en.wikipedia.org/wiki/Nikola_Petkov), [Traicho Kostov](https://en.wikipedia.org/wiki/Traicho_Kostov).
+  Checked 5 December 2026: [Dimitar Peshev](https://en.wikipedia.org/wiki/Dimitar_Peshev), [Kimon Georgiev](https://en.wikipedia.org/wiki/Kimon_Georgiev), [Stefan I of Bulgaria](https://en.wikipedia.org/wiki/Stefan_I_of_Bulgaria).
 
 ### PIR · Free Territory of Pirin · DIVERGED
 - **Borders:** Pirin Macedonia: Gorna Dzhumaya, Razlog, Bansko, Nevrokop, Sveti Vrach, Petrich,
@@ -204,10 +213,10 @@ microstates and territories without a game tag.
 ### GRE · Kingdom of Greece · DIVERGED
 - **Borders:** as in our history, including the Dodecanese (from Italy, 1947). The Rhodope
   demilitarised zone lies on the Bulgarian side of the frontier; Commission observers watch it (D-09).
-- **Head of state:** King Paul *(accession date not re-checked)*.
+- **Head of state:** King Paul, King of the Hellenes since 1 April 1947.
 - **Head of government:** Field Marshal Alexandros Papagos, Prime Minister since 19 November 1952
   (dies in office 4 October 1955).
-- **Ruling party:** Greek Rally, 240 of 300 seats in the election of 16 November 1952.
+- **Ruling party:** Greek Rally, 247 of 300 seats in the election of 16 November 1952.
 - **Ideology:** `natcon` / `paternal_conservatism`.
 - **Alliances:** NATO (since 18 February 1952). Balkan Pact. Accession protocol to the Rila
   Armistice (D-05).
@@ -221,6 +230,8 @@ microstates and territories without a game tag.
 - **Sources:** [Britannica: Papagos](https://www.britannica.com/biography/Alexandros-Papagos),
   [1952 Greek election](https://en.wikipedia.org/wiki/1952_Greek_parliamentary_election),
   [NATO](https://www.nato.int/cps/en/natohq/news_84445.htm).
+  Checked 5 December 2026: [Paul of Greece](https://en.wikipedia.org/wiki/Paul_of_Greece).
+  Checked 5 December 2026: [1952 Greek legislative election](https://en.wikipedia.org/wiki/1952_Greek_legislative_election).
 
 ### TUR · Republic of Turkey · DIVERGED
 - **Borders:** as in our history.
@@ -245,10 +256,11 @@ microstates and territories without a game tag.
   Northern Bukovina Soviet) **plus Southern Dobruja** on the 1913–1940 line: Bazargic (Dobrich), Balcic
   (Balchik), Silistra, Tutrakan, Kavarna (D-06). The region's Bulgarian majority stayed; there was no
   population exchange.
-- **Head of state:** Petru Groza, President of the Presidium of the Great National Assembly (since
-  1952; sources disagree on the start date).
-- **Head of government:** Gheorghe Gheorghiu-Dej, Chairman of the Council of Ministers since 1952 and
-  First Secretary of the Romanian Workers' Party.
+- **Head of state:** Petru Groza, President of the Presidium of the Great National Assembly since 12
+  June 1952.
+- **Head of government:** Gheorghe Gheorghiu-Dej, Chairman of the Council of Ministers since 2 June
+  1952 and General Secretary of the Romanian Workers' Party (since 1944; the post is abolished on 19
+  April 1954).
 - **Ruling party:** Romanian Workers' Party.
 - **Ideology:** `marxist` / `stalinism`.
 - **Alliances:** Comecon; Cominform; Soviet troops stationed (until 1958). Accession protocol to the
@@ -264,6 +276,7 @@ microstates and territories without a game tag.
   [Gheorghe Apostol](https://en.wikipedia.org/wiki/Gheorghe_Apostol),
   [Treaty of Peace with Romania (Avalon)](https://avalon.law.yale.edu/20th_century/usmu012.asp),
   [FRUS 1946 IV](https://history.state.gov/historicaldocuments/frus1946v04/d3).
+  Checked 5 December 2026: [Gheorghe Gheorghiu-Dej](https://en.wikipedia.org/wiki/Gheorghe_Gheorghiu-Dej), [Gheorghe Apostol](https://en.wikipedia.org/wiki/Gheorghe_Apostol).
 
 ### ALB · People's Republic of Albania · REAL
 - **Borders:** the 1939 frontiers.
@@ -319,14 +332,14 @@ microstates and territories without a game tag.
 - **Conflicts:** none open; supports France in Indochina with money and equipment.
 - **Cause:** D-03 (American air power supported the 1945 Rhodope campaign; no American ground troops
   fought in Bulgaria); D-05 and D-10 (Washington endorsed Supplement VII-L by an exchange of letters);
-  D-16 (the CIA's Bulgarian programme, Project THORN, funds newspapers, émigré radio and politicians).
+  D-18 (the CIA's Bulgarian programme, Project THORN, funds newspapers, émigré radio and politicians).
 - **Sources:** [Senate inaugural history](https://www.inaugural.senate.gov/42nd-inaugural-ceremonies),
   [Eisenhower Library](https://www.eisenhowerlibrary.gov/eisenhowers-presidential-years/inaugurations),
   [83rd Congress](https://en.wikipedia.org/wiki/83rd_United_States_Congress).
 
 ### ENG · United Kingdom of Great Britain and Northern Ireland · DIVERGED
 - **Borders:** as in our history, with the colonial empire of 1954 (§5.12).
-- **Head of state:** Queen Elizabeth II *(dates not re-checked)*.
+- **Head of state:** Queen Elizabeth II, reigning since 6 February 1952 (crowned 2 June 1953).
 - **Head of government:** Sir Winston Churchill, Prime Minister of his third ministry since 26 October
   1951 (retires 5 April 1955). Anthony Eden is Foreign Secretary.
 - **Ruling party:** Conservative Party.
@@ -340,6 +353,7 @@ microstates and territories without a game tag.
   Fund).
 - **Sources:** [Third Churchill ministry](https://en.wikipedia.org/wiki/Third_Churchill_ministry),
   [Hansard 1954](https://api.parliament.uk/historic-hansard/people/mr-winston-churchill/1954).
+  Checked 5 December 2026: [Elizabeth II](https://en.wikipedia.org/wiki/Elizabeth_II).
 
 ### FRA · French Republic · REAL
 - **Borders:** metropolitan France with the colonial empire of 1954 (§5.12). The Saar is a French
@@ -348,7 +362,7 @@ microstates and territories without a game tag.
   at the 13th ballot, takes office on 16 January 1954.
 - **Head of government:** Joseph Laniel, President of the Council since 28 June 1953.
 - **Ruling party:** a centre-right coalition led by the Independents and Peasants (Laniel's party)
-  *(coalition composition not re-checked)*.
+  *(coalition composition unverified)*.
 - **Ideology:** `liberal` / `conservative_liberalism`.
 - **Alliances:** NATO.
 - **Conflicts:** the First Indochina War. Algeria from 1 November 1954.
@@ -389,7 +403,8 @@ microstates and territories without a game tag.
   the occupation; NATO membership follows on 9 May 1955.
 - **Conflicts:** none.
 - **On Bulgaria:** West Germany is again the main buyer of Bulgarian tobacco, a trade route that does
-  not pass through Washington (no cause needed: it was the pre-war pattern).
+  not pass through Washington. Cause: D-11 (outside Comecon, Bulgaria sells its tobacco west, as it
+  did before the war).
 - **Sources:** [Second Adenauer cabinet](https://en.wikipedia.org/wiki/Second_Adenauer_cabinet),
   [bpb: 20 October 1953](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131310/20-oktober-1953/),
   [Bundestag: Federal Convention 1954](https://www.bundestag.de/dokumente/textarchiv/1954-07-17-bundesversammlung-650874),
@@ -437,7 +452,9 @@ microstates and territories without a game tag.
 - **Head of state:** the Federal Council collectively; Rodolphe Rubattel is President of the
   Confederation for 1954.
 - **Head of government:** the Federal Council.
-- **Ruling party:** the Federal Council parties *(composition on 1 January 1954 not re-checked)*.
+- **Ruling party:** the Federal Council: four Radicals (Free Democrats: Rubattel, Petitpierre, Kobelt,
+  Streuli), two Catholic Conservatives (Etter, Escher) and one Farmers' Party member (Feldmann). The
+  Social Democrats have had no seat since Max Weber resigned in December 1953.
 - **Ideology:** `liberal` / `classical_liberalism`.
 - **Alliances:** none; permanent neutrality.
 - **Conflicts:** none.
@@ -446,10 +463,11 @@ microstates and territories without a game tag.
   Swiss state is not a party, so the entry stays REAL. Swiss relief reached the Redoubt through Turkey
   in 1946 (D-12).
 - **Sources:** [Rodolphe Rubattel](https://en.wikipedia.org/wiki/Rodolphe_Rubattel).
+  Checked 5 December 2026: [List of members of the Swiss Federal Council](https://en.wikipedia.org/wiki/List_of_members_of_the_Swiss_Federal_Council).
 
 ### BEL · Kingdom of Belgium · REAL
 - **Borders:** as in our history; colonies: the Belgian Congo; trust territory: Ruanda-Urundi.
-- **Head of state:** King Baudouin, since 16 July 1951.
+- **Head of state:** King Baudouin, since 17 July 1951 (his father Leopold III abdicated on 16 July).
 - **Head of government:** Jean Van Houtte, Prime Minister since 15 January 1952.
 - **Ruling party:** Christian Social Party (CVP–PSC).
 - **Ideology:** `chrdem` / `christian_social`.
@@ -460,10 +478,11 @@ microstates and territories without a game tag.
 - **Sources:** [1954 in Belgium](https://en.wikipedia.org/wiki/1954_in_Belgium),
   [Jean Van Houtte](https://www.wikiwand.com/en/Jean_Van_Houtte),
   [Royalty accessions](https://royaltymonarchy.com/royfacts/accessions.html).
+  Checked 5 December 2026: [Baudouin of Belgium](https://en.wikipedia.org/wiki/Baudouin_of_Belgium).
 
 ### HOL · Kingdom of the Netherlands · REAL
 - **Borders:** as in our history; Suriname, the Netherlands Antilles and Netherlands New Guinea.
-- **Head of state:** Queen Juliana, since 6 September 1948.
+- **Head of state:** Queen Juliana, since 4 September 1948 (inaugurated 6 September).
 - **Head of government:** Willem Drees (Labour Party), Prime Minister; second Drees cabinet since
   2 September 1952.
 - **Ruling party:** Labour Party (PvdA) with the Catholic People's Party, the Anti-Revolutionary Party
@@ -474,6 +493,7 @@ microstates and territories without a game tag.
 - **Sources:** [Rijksoverheid: Drees II](https://www.rijksoverheid.nl/regering/over-de-regering/kabinetten-sinds-1945/kabinet-drees-ii),
   [Parlement.com: Drees III](https://www.parlement.com/id/vh8lnhronvwh),
   [Royalty accessions](https://royaltymonarchy.com/royfacts/accessions.html).
+  Checked 5 December 2026: [Juliana of the Netherlands](https://en.wikipedia.org/wiki/Juliana_of_the_Netherlands).
 
 ### LUX · Grand Duchy of Luxembourg · REAL
 - **Borders:** as in our history.
@@ -510,7 +530,7 @@ microstates and territories without a game tag.
 - **Conflicts:** none.
 - **Sources:** [Government of Norway: Oscar Torp](https://www.regjeringen.no/en/the-government/previous-governments/ministries-and-offices/offices/prime-minister-since-1814/oscar-fredrik-torp/id463390/).
 
-### SWE · Kingdom of Sweden · DIVERGED
+### SWE · Kingdom of Sweden · REAL
 - **Borders:** as in our history.
 - **Head of state:** King Gustaf VI Adolf, since 29 October 1950.
 - **Head of government:** Tage Erlander, Prime Minister.
@@ -518,9 +538,10 @@ microstates and territories without a game tag.
 - **Ideology:** `socdem` / `reformist_socdem`.
 - **Alliances:** none; neutral.
 - **Conflicts:** none.
-- **Cause:** D-08. At the Tripartite Commission's request a Swedish diplomat, *Gustaf Ekström
-  (fictional)*, has served as Neutral Administrator of Pirin since November 1947. Stockholm is
-  answerable for an official it cannot instruct.
+- **On Bulgaria:** at the Tripartite Commission's request a Swedish diplomat, *Gustaf Ekström
+  (fictional)*, has served as Neutral Administrator of Pirin since November 1947 (D-08). He is on
+  leave from the Swedish foreign service and answers to the Commission. Stockholm can end his leave,
+  and so recall him, but cannot instruct him.
 - **Sources:** [Riksdagen: governments](https://riksdagen.se/en/how-the-riksdag-works/democracy/forming-a-government/previous-formations-of-government-and-prime-ministers),
   [Tage Erlander](https://en.wikipedia.org/wiki/Tage_Erlander),
   [Gustaf VI Adolf](https://en.wikipedia.org/wiki/Gustaf_VI_Adolf).
@@ -533,21 +554,24 @@ microstates and territories without a game tag.
   1953 to 5 May 1954. (Not Urho Kekkonen, whose government had fallen.)
 - **Ruling party:** none; a caretaker cabinet.
 - **Ideology:** `liberal` / `conservative_liberalism` (Paasikivi).
-- **Alliances:** none; the 1948 treaty with the USSR *(not re-checked)*.
+- **Alliances:** none; the Treaty of Friendship, Cooperation and Mutual Assistance with the USSR,
+  signed 6 April 1948.
 - **Conflicts:** none.
-- **Later in 1954:** Ralf Törngren's government from 5 May *(later changes not re-checked)*.
+- **Later in 1954:** Ralf Törngren's government from 5 May *(later changes unverified)*.
 - **Sources:** [Finnish Government: Tuomioja](https://valtioneuvosto.fi/en/governments-and-ministers/governments/-/gov/tuomioja),
   [Tuomioja cabinet](https://en.wikipedia.org/wiki/Tuomioja_cabinet).
+  Checked 5 December 2026: [Finno-Soviet Treaty of 1948](https://en.wikipedia.org/wiki/Finno-Soviet_Treaty_of_1948).
 
 ### ICE · Republic of Iceland · REAL
 - **Borders:** as in our history.
 - **Head of state:** Ásgeir Ásgeirsson, President.
 - **Head of government:** Ólafur Thors, Prime Minister since 11 September 1953.
-- **Ruling party:** Independence Party *(coalition partner not re-checked)*.
+- **Ruling party:** Independence Party, in coalition with the Progressive Party *(partner unverified)*.
 - **Ideology:** `liberal` / `conservative_liberalism`.
 - **Alliances:** NATO.
 - **Conflicts:** none.
 - **Sources:** [Britannica: Ólafur Thors](https://www.britannica.com/biography/Olafur-Thors).
+  Checked 5 December 2026: [Ólafur Thors](https://en.wikipedia.org/wiki/%C3%93lafur_Thors).
 
 ### IRE · Ireland · REAL
 - **Borders:** as in our history.
@@ -568,13 +592,15 @@ microstates and territories without a game tag.
   Guinea.
 - **Head of state:** Francisco Franco, Head of State.
 - **Head of government:** Franco, also President of the Government (since 30 January 1938).
-- **Ruling party:** the National Movement, the only legal party *(not re-checked)*.
+- **Ruling party:** the National Movement, the only legal party *(unverified)*.
 - **Ideology:** `natcon` / `authoritarian_nationalism`.
-- **Alliances:** the 1953 defence and aid agreements with the United States *(date not re-checked)*;
+- **Alliances:** the Pacts of Madrid with the United States, three executive agreements signed on 23
+  September 1953;
   outside NATO.
 - **Conflicts:** none.
 - **Sources:** [Britannica: Franco](https://www.britannica.com/biography/Francisco-Franco),
   [Archontology: Franco](https://archontology.org/nations/spain/spain_1936s/franco.php).
+  Checked 5 December 2026: [Pact of Madrid](https://en.wikipedia.org/wiki/Pact_of_Madrid).
 
 ### POR · Portuguese Republic · REAL
 - **Borders:** as in our history; Angola, Mozambique, Portuguese Guinea, Cape Verde, São Tomé and
@@ -593,9 +619,10 @@ microstates and territories without a game tag.
 - **Borders:** the former Soviet zone, with East Berlin; the Oder–Neisse line to Poland.
 - **Head of state:** Wilhelm Pieck, President (re-elected October 1953).
 - **Head of government:** Otto Grotewohl, Minister-President.
-- **Ruling party:** Socialist Unity Party (SED), led by Walter Ulbricht. His title is General
-  Secretary until the IV Party Congress (opens 30 March 1954), which renames it First Secretary;
-  English-language sources often call him First Secretary from 1950.
+- **Ruling party:** Socialist Unity Party (SED), led by Walter Ulbricht, First Secretary of the
+  Central Committee. He was elected General Secretary on 25 July 1950; the office was renamed First
+  Secretary in 1953, after the June uprising. (One German source found by search dates the renaming
+  to the IV Party Congress in 1954; see §6.)
 - **Ideology:** `marxist` / `stalinism`.
 - **Alliances:** Comecon (since September 1950); Soviet troops stationed.
 - **Conflicts:** none; the uprising of 17 June 1953 was crushed.
@@ -608,8 +635,10 @@ microstates and territories without a game tag.
 ### POL · Polish People's Republic · REAL
 - **Borders:** the post-war frontiers: the Oder–Neisse line in the west; the eastern lands Soviet.
 - **Head of state:** Aleksander Zawadzki, Chairman of the Council of State since 20 November 1952.
-- **Head of government:** Bolesław Bierut, Chairman of the Council of Ministers since 21 November 1952,
-  and leader of the Polish United Workers' Party *(his party title on 1 January 1954 not re-checked)*.
+- **Head of government:** Bolesław Bierut, Chairman of the Council of Ministers since 21 November 1952
+  (until 18 March 1954), and leader of the Polish United Workers' Party since 22 December 1948. His
+  party title is given as Chairman of the Central Committee in most accounts and as General Secretary
+  in English Wikipedia's summary; it becomes First Secretary in March 1954.
 - **Ruling party:** Polish United Workers' Party.
 - **Ideology:** `marxist` / `stalinism`.
 - **Alliances:** Comecon; Cominform; Soviet troops stationed.
@@ -618,6 +647,7 @@ microstates and territories without a game tag.
 - **Sources:** [Aleksander Zawadzki](https://en.wikipedia.org/wiki/Aleksander_Zawadzki),
   [Bolesław Bierut](https://en.wikipedia.org/wiki/Boles%C5%82aw_Bierut),
   [Józef Cyrankiewicz](https://en.wikipedia.org/wiki/J%C3%B3zef_Cyrankiewicz).
+  Checked 5 December 2026: [Bolesław Bierut](https://en.wikipedia.org/wiki/Boles%C5%82aw_Bierut).
 
 ### CZE · Czechoslovak Republic · REAL
 - **Borders:** the pre-Munich frontiers without Carpathian Ruthenia (Soviet), plus the three villages
@@ -670,7 +700,7 @@ microstates and territories without a game tag.
   Deputy Prime Minister and Minister of the Interior (since 18 June 1953) and vice-chairman of the
   council.
 - **Ruling party:** none; rule by the Revolutionary Command Council *(the status of the old parties
-  not re-checked)*.
+  unverified)*.
 - **Ideology:** `junta` / `caretaker_junta`.
 - **Alliances:** Arab League.
 - **Conflicts:** armistice with Israel; the dispute with Britain over the Canal Zone.
@@ -696,7 +726,7 @@ microstates and territories without a game tag.
 - **Borders:** as in our history.
 - **Head of state:** King Faisal II.
 - **Head of government:** Muhammad Fadhel al-Jamali, Prime Minister since 17 September 1953.
-- **Ruling party:** no single party; a royal cabinet *(party alignments not re-checked)*.
+- **Ruling party:** no single party; a royal cabinet *(party alignments unverified)*.
 - **Ideology:** `constitutionalist` / `conservative_monarchism`.
 - **Alliances:** Arab League.
 - **Conflicts:** none.
@@ -735,7 +765,7 @@ microstates and territories without a game tag.
 
 ### JOR · Hashemite Kingdom of Jordan · REAL
 - **Borders:** the East Bank with the West Bank and East Jerusalem.
-- **Head of state:** King Hussein.
+- **Head of state:** King Hussein, since 11 August 1952 (crowned 2 May 1953).
 - **Head of government:** Fawzi al-Mulki, Prime Minister since 5 May 1953.
 - **Ruling party:** none; royal cabinets.
 - **Ideology:** `royalist` / `paternal_monarchy`.
@@ -743,6 +773,7 @@ microstates and territories without a game tag.
 - **Conflicts:** armistice with Israel.
 - **Later in 1954:** Tawfiq Abu al-Huda becomes Prime Minister on 4 May.
 - **Sources:** [FRUS 1952–54 IX, list of persons](https://history.state.gov/historicaldocuments/frus1952-54v09p1/persons).
+  Checked 5 December 2026: [Hussein of Jordan](https://en.wikipedia.org/wiki/Hussein_of_Jordan).
 
 ### SAU · Kingdom of Saudi Arabia · REAL
 - **Borders:** as in our history.
@@ -775,7 +806,7 @@ microstates and territories without a game tag.
 - **Head of government:** the Sultan.
 - **Ruling party:** none.
 - **Ideology:** `royalist` / `paternal_monarchy`.
-- **Alliances:** treaty relations with Britain *(not re-checked)*.
+- **Alliances:** treaty relations with Britain *(unverified)*.
 - **Conflicts:** none open.
 - **Sources:** [Cambridge, *A History of Modern Oman*: "Sultanate as nation, 1932–1959"](https://cambridge.org/core/books/abs/history-of-modern-oman/sultanate-as-nation-19321959/9C17A20B10BB74D2AFD6B9D268CADD33),
   [Qatar Digital Library: the abdication of Taimur bin Faisal and accession of Said bin Taimur](https://www.qdl.qa/en/archive/81055/vdc_100023513985.0x000002),
@@ -811,14 +842,16 @@ microstates and territories without a game tag.
 ### ETH · Ethiopian Empire · REAL
 - **Borders:** Ethiopia, with Eritrea federated under the Ethiopian Crown since 11 September 1952
   (UN General Assembly resolution 390 A (V), 2 December 1950).
-- **Head of state:** Emperor Haile Selassie *(reign dates not re-checked)*.
-- **Head of government:** the Prime Minister *(holder not re-checked)*.
+- **Head of state:** Emperor Haile Selassie, reigning since 2 April 1930 (in exile 1936–1941, restored
+  in Addis Ababa on 5 May 1941).
+- **Head of government:** Ras Bitwoded Makonnen Endalkachew, Prime Minister since 14 May 1942.
 - **Ruling party:** none.
 - **Ideology:** `royalist` / `paternal_monarchy`.
 - **Alliances:** none.
 - **Conflicts:** none.
 - **Sources:** [Federation of Ethiopia and Eritrea](https://en.wikipedia.org/wiki/Federation_of_Ethiopia_and_Eritrea),
   [Britannica: Eritrea](https://www.britannica.com/place/Eritrea/Federation-with-Ethiopia).
+  Checked 5 December 2026: [Haile Selassie](https://en.wikipedia.org/wiki/Haile_Selassie), [worldstatesmen: Ethiopia](https://www.worldstatesmen.org/Ethiopia.html).
 
 ### LIB · Republic of Liberia · REAL
 - **Borders:** as in our history.
@@ -833,7 +866,8 @@ microstates and territories without a game tag.
 
 ### SAF · Union of South Africa · REAL
 - **Borders:** as in our history; administers South West Africa.
-- **Head of state:** Queen Elizabeth II, represented by a Governor-General *(holder not re-checked)*.
+- **Head of state:** Queen Elizabeth II, represented by the Governor-General, Ernest George Jansen
+  (since 1 January 1951).
 - **Head of government:** D. F. Malan, Prime Minister since 1948.
 - **Ruling party:** National Party.
 - **Ideology:** `natcon` / `authoritarian_nationalism`.
@@ -843,6 +877,7 @@ microstates and territories without a game tag.
 - **Sources:** [Second cabinet of D. F. Malan](https://en.wikipedia.org/wiki/Second_cabinet_of_D._F._Malan),
   [SAHO: Malan retires](https://sahistory.org.za/dated-event/df-malan-retires-prime-minister),
   [Britannica: Strijdom](https://www.britannica.com/biography/Johannes-Gerhardus-Strijdom).
+  Checked 5 December 2026: [worldstatesmen: South Africa](https://www.worldstatesmen.org/South_Africa.html).
 
 ### 5.7 South Asia
 
@@ -871,13 +906,15 @@ microstates and territories without a game tag.
 
 ### CEY · Dominion of Ceylon · REAL
 - **Borders:** as in our history.
-- **Head of state:** Queen Elizabeth II, represented by a Governor-General *(holder not re-checked)*.
+- **Head of state:** Queen Elizabeth II, represented by the Governor-General, Lord Soulbury (since 6
+  July 1949; succeeded by Sir Oliver Goonetilleke on 17 July 1954).
 - **Head of government:** Sir John Kotelawala, Prime Minister since 12 October 1953.
 - **Ruling party:** United National Party.
 - **Ideology:** `liberal` / `conservative_liberalism`.
 - **Alliances:** none.
 - **Conflicts:** none.
 - **Sources:** [Kotelawala cabinet](https://en.wikipedia.org/wiki/Kotelawala_cabinet).
+  Checked 5 December 2026: [worldstatesmen: Sri Lanka](https://www.worldstatesmen.org/Sri_Lanka.html).
 
 ### BRM · Union of Burma · REAL
 - **Borders:** as in our history.
@@ -886,7 +923,7 @@ microstates and territories without a game tag.
 - **Ruling party:** Anti-Fascist People's Freedom League.
 - **Ideology:** `socdem` / `democratic_socialism`.
 - **Alliances:** none; neutral.
-- **Conflicts:** internal insurgencies since 1948 *(details not re-checked)*.
+- **Conflicts:** internal insurgencies since 1948 *(details unverified)*.
 - **Sources:** [Heads of state of Myanmar](https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Myanmar_since_1948),
   [The Irrawaddy](https://www.irrawaddy.com/specials/on-this-day/post-independent-myanmars-second-president-takes-oath-office.html),
   [FRUS 1952–54 XVI, doc. 383](https://history.state.gov/historicaldocuments/frus1952-54v16/d383).
@@ -895,31 +932,34 @@ microstates and territories without a game tag.
 - **Borders:** as in our history.
 - **Head of state:** King Tribhuvan.
 - **Head of government:** Matrika Prasad Koirala, Prime Minister (second term) since 15 June 1953.
-- **Ruling party:** Koirala's government *(party label not re-checked)*.
+- **Ruling party:** Koirala's government. Koirala had left the Nepali Congress after a split with his
+  half-brother B. P. Koirala *(the name of his own party unverified)*.
 - **Ideology:** `constitutionalist` / `conservative_monarchism`.
 - **Alliances:** none.
 - **Conflicts:** none.
 - **Sources:** [Second Matrika Prasad Koirala cabinet](https://en.wikipedia.org/wiki/Second_Matrika_Prasad_Koirala_cabinet),
   [List of prime ministers of Nepal](https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Nepal).
+  Checked 5 December 2026: [Matrika Prasad Koirala](https://en.wikipedia.org/wiki/Matrika_Prasad_Koirala).
 
 ### BHU · Kingdom of Bhutan · REAL
 - **Borders:** as in our history.
 - **Head of state and government:** King Jigme Dorji Wangchuck, the third Druk Gyalpo, since his
-  father's death in March 1952 (sources give 24 or 30 March); crowned at Punakha Dzong on 27 October
+  father's death on 30 March 1952 (one source gives 24 March); crowned at Punakha Dzong on 27 October
   1952.
 - **Ruling party:** none.
 - **Ideology:** `royalist` / `paternal_monarchy`.
-- **Alliances:** foreign relations guided by India *(not re-checked)*.
+- **Alliances:** foreign relations guided by India *(unverified)*.
 - **Conflicts:** none.
 - **Sources:** [Britannica: Jigme Dorji Wangchuk](https://www.britannica.com/biography/Jigme-Dorji-Wangchuk),
   [Jigme Dorji Wangchuck](https://en.wikipedia.org/wiki/Jigme_Dorji_Wangchuck),
   [*Time*, 1952: the coronation](https://time.com/archive/6619525/bhutan-twos-a-coronation-crowd).
+  Checked 5 December 2026: [worldstatesmen: Bhutan](https://www.worldstatesmen.org/Bhutan.html).
 
 ### 5.8 East and South-East Asia
 
 ### JAP · Japan · REAL
 - **Borders:** the home islands. Okinawa and the Ryukyus are under US administration.
-- **Head of state:** Emperor Hirohito *(not re-checked)*.
+- **Head of state:** Emperor Hirohito, reigning since 25 December 1926.
 - **Head of government:** Shigeru Yoshida, Prime Minister; fifth Yoshida cabinet since 21 May 1953.
 - **Ruling party:** Liberal Party.
 - **Ideology:** `liberal` / `conservative_liberalism`.
@@ -929,6 +969,7 @@ microstates and territories without a game tag.
   replaces Yoshida on 10 December (the cabinet resigned on 7 December).
 - **Sources:** [Fifth Yoshida cabinet](https://en.wikipedia.org/wiki/Fifth_Yoshida_cabinet),
   [Britannica: Yoshida](https://www.britannica.com/biography/Yoshida-Shigeru).
+  Checked 5 December 2026: [Hirohito](https://en.wikipedia.org/wiki/Hirohito).
 
 ### CHI · Republic of China · REAL
 - **Borders:** Taiwan, the Pescadores, Kinmen, Matsu and other offshore islands.
@@ -950,11 +991,12 @@ microstates and territories without a game tag.
 - **Head of state:** Syngman Rhee, President.
 - **Head of government:** Paik Too-chin, Prime Minister (confirmed by the National Assembly on
   24 April 1953; serves until June 1954).
-- **Ruling party:** Liberal Party *(not re-checked)*.
+- **Ruling party:** Liberal Party, founded by Rhee's supporters on 17 December 1951.
 - **Ideology:** `natcon` / `authoritarian_nationalism`.
 - **Alliances:** the Mutual Defense Treaty with the USA, signed in October 1953.
 - **Conflicts:** armistice with North Korea and China; no peace.
 - **Sources:** [Paik Too-chin](https://en.wikipedia.org/wiki/Paik_Too-chin).
+  Checked 5 December 2026: [Liberal Party (South Korea)](https://en.wikipedia.org/wiki/Liberal_Party_(South_Korea)).
 
 ### NKR · Democratic People's Republic of Korea · REAL
 - **Borders:** north of the armistice line.
@@ -989,13 +1031,15 @@ microstates and territories without a game tag.
 - **Borders:** as in our history.
 - **Head of state:** King Bhumibol Adulyadej, reigning since 9 June 1946 (crowned 5 May 1950).
 - **Head of government:** Field Marshal Plaek Phibunsongkhram, Prime Minister since 1948.
-- **Ruling party:** a military-backed government *(party label not re-checked)*.
+- **Ruling party:** none; a military-backed government. Phibun founds the Seri Manangkhasila Party
+  only in 1955.
 - **Ideology:** `junta` / `praetorianism`.
 - **Alliances:** none yet (SEATO, September 1954).
 - **Conflicts:** none.
 - **Sources:** [Britannica: Phibunsongkhram](https://www.britannica.com/biography/Luang-Phibunsongkhram),
   [Bhumibol Adulyadej](https://en.wikipedia.org/wiki/Bhumibol_Adulyadej),
   [Country Studies: Thailand](https://countrystudies.us/thailand/25.htm).
+  Checked 5 December 2026: [Plaek Phibunsongkhram](https://en.wikipedia.org/wiki/Plaek_Phibunsongkhram).
 
 ### INS · Republic of Indonesia · REAL
 - **Borders:** the former Netherlands East Indies without West New Guinea (Dutch).
@@ -1004,7 +1048,7 @@ microstates and territories without a game tag.
 - **Ruling party:** a coalition led by the Indonesian National Party (PNI).
 - **Ideology:** `liberal` / `liberal_republicanism`.
 - **Alliances:** none.
-- **Conflicts:** internal rebellions *(details not re-checked)*.
+- **Conflicts:** internal rebellions *(details unverified)*.
 - **Sources:** [First Ali Sastroamidjojo Cabinet](https://en.wikipedia.org/wiki/First_Ali_Sastroamidjojo_Cabinet).
 
 ### PHI · Republic of the Philippines · REAL
@@ -1013,21 +1057,24 @@ microstates and territories without a game tag.
   Vice President Carlos P. Garcia.
 - **Ruling party:** Nacionalista Party.
 - **Ideology:** `liberal` / `conservative_liberalism`.
-- **Alliances:** treaty relations with the USA *(not re-checked)*.
-- **Conflicts:** the Hukbalahap insurgency *(not re-checked)*.
+- **Alliances:** Mutual Defense Treaty with the USA, signed 30 August 1951.
+- **Conflicts:** the Hukbalahap insurgency, much weakened since 1951 *(its state on 1 January 1954
+  unverified)*.
 - **Sources:** [Inauguration of Ramon Magsaysay](https://en.wikipedia.org/wiki/Inauguration_of_Ramon_Magsaysay),
   [Inquirer: 10 November 1953](https://usa.inquirer.net/160039/november-10-1953-election-of-ramon-magsaysay-as-president).
+  Checked 5 December 2026: [Mutual Defense Treaty (United States–Philippines)](https://en.wikipedia.org/wiki/Mutual_Defense_Treaty_(United_States%E2%80%93Philippines)).
 
 ### CAM · Kingdom of Cambodia · REAL
 - **Borders:** as in our history.
 - **Head of state:** King Norodom Sihanouk.
-- **Head of government:** Chan Nak, Prime Minister *(start date not checked)*.
+- **Head of government:** Chan Nak, Prime Minister since 23 November 1953 (until 7 April 1954).
 - **Ruling party:** none dominant.
 - **Ideology:** `royalist` / `partyless_regime`.
 - **Alliances:** none.
 - **Conflicts:** Viet Minh forces on its territory.
 - **Later in 1954:** Sihanouk himself is Prime Minister from 7 to 18 April, then Penn Nouth.
 - **Sources:** [1954 in Cambodia](https://en.wikipedia.org/wiki/1954_in_Cambodia).
+  Checked 5 December 2026: [Chan Nak](https://en.wikipedia.org/wiki/Chan_Nak).
 
 ### LAO · Kingdom of Laos · REAL
 - **Borders:** as in our history.
@@ -1050,9 +1097,11 @@ microstates and territories without a game tag.
 - **Ideology:** `royalist` / `partyless_regime`.
 - **Alliances:** the French Union.
 - **Conflicts:** the Indochina War against the Viet Minh.
-- **Later in 1954:** Ngô Đình Diệm becomes Prime Minister in June *(exact date not checked)*; Geneva
+- **Later in 1954:** Bảo Đại asks Ngô Đình Diệm to be Prime Minister on 16 June; Diệm forms his
+  government on 7 July. Geneva
   Accords 21 July, partition at the 17th parallel.
 - **Sources:** [FRUS 1952–54 XIII, list of persons](https://history.state.gov/historicaldocuments/frus1952-54v13p2/persons).
+  Checked 5 December 2026: [Ngo Dinh Diem](https://en.wikipedia.org/wiki/Ngo_Dinh_Diem).
 
 ### DRV · Democratic Republic of Vietnam · REAL
 - **Borders:** no recognised borders; the Viet Minh holds the northern highlands and large rural
@@ -1060,7 +1109,7 @@ microstates and territories without a game tag.
 - **Head of state:** Hồ Chí Minh, President.
 - **Head of government:** Hồ Chí Minh; Phạm Văn Đồng is Vice-Chairman of the Council of Ministers and
   acting Foreign Minister (he leads the delegation at Geneva).
-- **Ruling party:** Workers' Party of Vietnam *(not re-checked)*.
+- **Ruling party:** Workers' Party of Vietnam *(unverified)*.
 - **Ideology:** `marxist` / `vanguardism`.
 - **Alliances:** supplied by China and the USSR.
 - **Conflicts:** the Indochina War against France and the State of Vietnam.
@@ -1093,7 +1142,7 @@ microstates and territories without a game tag.
 ### GUA · Republic of Guatemala · REAL
 - **Borders:** as in our history.
 - **Head of state and government:** Jacobo Árbenz, President since 15 March 1951.
-- **Ruling party:** a coalition of revolutionary parties *(not re-checked)*.
+- **Ruling party:** a coalition of revolutionary parties *(unverified)*.
 - **Ideology:** `socdem` / `democratic_socialism`.
 - **Alliances:** Rio Pact.
 - **Conflicts:** none on 1 January 1954.
@@ -1119,16 +1168,17 @@ microstates and territories without a game tag.
 - **Borders:** as in our history.
 - **Head of state and government:** Óscar Osorio, President from 14 September 1950 to 14 September
   1956.
-- **Ruling party:** the army's official party *(name not re-checked)*.
+- **Ruling party:** the Revolutionary Party of Democratic Unification (PRUD), the army's party.
 - **Ideology:** `junta` / `modernising_junta`.
 - **Alliances:** Rio Pact.
 - **Conflicts:** none.
 - **Sources:** [Óscar Osorio](https://en.wikipedia.org/wiki/Oscar_Osorio).
+  Checked 5 December 2026: [Revolutionary Party of Democratic Unification](https://en.wikipedia.org/wiki/Revolutionary_Party_of_Democratic_Unification).
 
 ### NIC · Republic of Nicaragua · REAL
 - **Borders:** as in our history.
 - **Head of state and government:** Anastasio Somoza García, President.
-- **Ruling party:** Somoza's Nationalist Liberal Party *(not re-checked)*.
+- **Ruling party:** Somoza's Nationalist Liberal Party *(unverified)*.
 - **Ideology:** `junta` / `praetorianism`.
 - **Alliances:** Rio Pact.
 - **Conflicts:** none.
@@ -1137,7 +1187,7 @@ microstates and territories without a game tag.
 ### COS · Republic of Costa Rica · REAL
 - **Borders:** as in our history.
 - **Head of state and government:** José Figueres Ferrer, President since 8 November 1953.
-- **Ruling party:** National Liberation Party *(not re-checked)*.
+- **Ruling party:** National Liberation Party *(unverified)*.
 - **Ideology:** `socdem` / `reformist_socdem`.
 - **Alliances:** Rio Pact.
 - **Conflicts:** none.
@@ -1148,24 +1198,31 @@ microstates and territories without a game tag.
 - **Borders:** as in our history; the Canal Zone is under the United States.
 - **Head of state and government:** José Antonio Remón Cantera, President since 1 October 1952
   (assassinated 2 January 1955).
-- **Ruling party:** Remón's coalition *(not re-checked)*.
+- **Ruling party:** the National Patriotic Coalition (CPN), founded in 1952 to elect Remón and
+  reorganised as a single party in 1953.
 - **Ideology:** `junta` / `praetorianism`.
 - **Alliances:** Rio Pact.
 - **Conflicts:** none.
 - **Sources:** [José Antonio Remón Cantera](https://en.wikipedia.org/wiki/Jos%C3%A9_Antonio_Rem%C3%B3n_Cantera),
   [American Presidency Project](https://www.presidency.ucsb.edu/documents/statement-the-president-the-death-president-remon-panama).
+  Checked 5 December 2026: [National Patriotic Coalition](https://en.wikipedia.org/wiki/National_Patriotic_Coalition).
 
 ### CUB · Republic of Cuba · REAL
 - **Borders:** as in our history; the US base at Guantánamo.
 - **Head of state:** Fulgencio Batista, President since the coup of 10 March 1952.
-- **Head of government:** Batista; a Prime Minister's office exists *(holder not re-checked)*.
-- **Ruling party:** Batista's coalition *(not re-checked)*.
+- **Head of government:** Batista. The office of Prime Minister has been vacant since 4 April 1952
+  (Batista held it himself for the first weeks after the coup); Jorge García Montes fills it on 24
+  February 1955.
+- **Ruling party:** Batista's Progressive Action Party (founded in 1948 as the Unitary Action Party)
+  and allies.
 - **Ideology:** `junta` / `praetorianism`.
 - **Alliances:** Rio Pact.
-- **Conflicts:** none; the Moncada attack of 26 July 1953 has failed *(not re-checked)*.
+- **Conflicts:** none open; the attack on the Moncada Barracks in Santiago de Cuba on 26 July 1953
+  failed, and Fidel Castro is in prison.
 - **Later in 1954:** Batista steps aside on 14 August to stand for election; Andrés Domingo y Morales
   del Castillo is acting President; Batista is inaugurated for a new term on 24 February 1955.
 - **Sources:** [Fulgencio Batista](https://en.wikipedia.org/wiki/Fulgencio_Batista).
+  Checked 5 December 2026: [worldstatesmen: Cuba](https://www.worldstatesmen.org/Cuba.html), [Progressive Action Party](https://en.wikipedia.org/wiki/Progressive_Action_Party), [Moncada Barracks](https://en.wikipedia.org/wiki/Moncada_Barracks).
 
 ### HAI · Republic of Haiti · REAL
 - **Borders:** as in our history.
@@ -1181,7 +1238,7 @@ microstates and territories without a game tag.
 - **Borders:** as in our history.
 - **Head of state and government:** Héctor Trujillo, President from 16 August 1952 to 3 August 1960,
   elected unopposed. Real power belongs to his brother Rafael Trujillo, Generalissimo since 1934.
-- **Ruling party:** Dominican Party *(not re-checked)*.
+- **Ruling party:** Dominican Party *(unverified)*.
 - **Ideology:** `junta` / `colonels_regime`.
 - **Alliances:** Rio Pact.
 - **Conflicts:** none.
@@ -1198,7 +1255,7 @@ microstates and territories without a game tag.
 - **Ruling party:** none; military government.
 - **Ideology:** `junta` / `caretaker_junta`.
 - **Alliances:** Rio Pact.
-- **Conflicts:** the rural violence of *La Violencia* continues *(not re-checked)*.
+- **Conflicts:** the rural violence of *La Violencia* continues *(unverified)*.
 - **Sources:** [1953 Colombian coup](https://en.wikipedia.org/wiki/1953_Colombian_coup_d%27%C3%A9tat),
   [Gustavo Rojas Pinilla](https://en.wikipedia.org/wiki/Gustavo_Rojas_Pinilla).
 
@@ -1216,7 +1273,7 @@ microstates and territories without a game tag.
 ### ECU · Republic of Ecuador · REAL
 - **Borders:** as in our history.
 - **Head of state and government:** José María Velasco Ibarra, President (third term, 1952–1956).
-- **Ruling party:** Velasquista movement *(not re-checked)*.
+- **Ruling party:** Velasquista movement *(unverified)*.
 - **Ideology:** `natcon` / `national_populism`.
 - **Alliances:** Rio Pact.
 - **Conflicts:** none.
@@ -1246,7 +1303,7 @@ microstates and territories without a game tag.
 - **Borders:** as in our history.
 - **Head of state and government:** Carlos Ibáñez del Campo, President, elected as an independent on
   4 September 1952 for 1952–1958.
-- **Ruling party:** a shifting Ibañista coalition *(not re-checked)*.
+- **Ruling party:** a shifting Ibañista coalition *(unverified)*.
 - **Ideology:** `natcon` / `national_populism`.
 - **Alliances:** Rio Pact.
 - **Conflicts:** none.
@@ -1267,7 +1324,7 @@ microstates and territories without a game tag.
 - **Borders:** as in our history.
 - **Head of state and government:** the National Council of Government (a collegiate executive since
   1952), presided over by Andrés Martínez Trueba until 1 March 1955.
-- **Ruling party:** Colorado Party *(not re-checked)*.
+- **Ruling party:** Colorado Party *(unverified)*.
 - **Ideology:** `liberal` / `social_liberalism`.
 - **Alliances:** Rio Pact.
 - **Conflicts:** none.
@@ -1288,8 +1345,8 @@ microstates and territories without a game tag.
 
 ### BRA · United States of Brazil · REAL
 - **Borders:** as in our history.
-- **Head of state and government:** Getúlio Vargas, President *(start of term not re-checked)*.
-- **Ruling party:** Brazilian Labour Party and allies *(not re-checked)*.
+- **Head of state and government:** Getúlio Vargas, President since 31 January 1951 (elected).
+- **Ruling party:** Brazilian Labour Party and allies *(unverified)*.
 - **Ideology:** `natcon` / `national_populism`.
 - **Alliances:** Rio Pact.
 - **Conflicts:** none.
@@ -1297,30 +1354,35 @@ microstates and territories without a game tag.
   Filho succeeds him.
 - **Sources:** [1954 in Brazil](https://en.wikipedia.org/wiki/1954_in_Brazil),
   [CIA: the Vargas suicide](https://www.cia.gov/readingroom/node/1919461).
+  Checked 5 December 2026: [worldstatesmen: Brazil](https://www.worldstatesmen.org/Brazil.html).
 
 ### 5.11 Oceania
 
 ### AST · Commonwealth of Australia · REAL
 - **Borders:** as in our history; administers Papua and the trust territory of New Guinea.
-- **Head of state:** Queen Elizabeth II, represented by a Governor-General *(holder not re-checked)*.
+- **Head of state:** Queen Elizabeth II, represented by the Governor-General, Field Marshal Sir William
+  Slim (since 8 May 1953).
 - **Head of government:** Robert Menzies, Prime Minister since December 1949.
 - **Ruling party:** Liberal Party in coalition with the Country Party.
 - **Ideology:** `liberal` / `conservative_liberalism`.
 - **Alliances:** ANZUS.
-- **Conflicts:** none; Australian forces serve in Malaya *(not re-checked)*.
+- **Conflicts:** none; Australian forces serve in Malaya *(unverified)*.
 - **Later in 1954:** the coalition wins the election of 29 May.
 - **Sources:** [National Archives of Australia: Menzies](https://www.naa.gov.au/explore-collection/australias-prime-ministers/robert-menzies/during-office),
   [Museum of Australian Democracy: 1954](https://www.moadoph.gov.au/explore/democracy/election-speeches/robert-menzies-1954).
+  Checked 5 December 2026: [William Slim](https://en.wikipedia.org/wiki/William_Slim,_1st_Viscount_Slim).
 
 ### NZL · New Zealand · REAL
 - **Borders:** as in our history.
-- **Head of state:** Queen Elizabeth II, represented by a Governor-General *(holder not re-checked)*.
+- **Head of state:** Queen Elizabeth II, represented by the Governor-General, Lieutenant-General Sir
+  Willoughby Norrie (since 2 December 1952).
 - **Head of government:** Sidney Holland, Prime Minister from 13 December 1949 to 20 September 1957.
 - **Ruling party:** National Party.
 - **Ideology:** `liberal` / `conservative_liberalism`.
 - **Alliances:** ANZUS.
 - **Conflicts:** none.
 - **Sources:** [Sidney Holland](https://en.wikipedia.org/wiki/Sidney_Holland).
+  Checked 5 December 2026: [Willoughby Norrie](https://en.wikipedia.org/wiki/Willoughby_Norrie,_1st_Baron_Norrie).
 
 ### 5.12 Colonial empires
 
@@ -1346,69 +1408,69 @@ item** in this pass (§6).
 |---|---|---|---|
 | Saar | French protectorate. Minister-President Johannes Hoffmann (Christian People's Party) since 20 December 1947, in coalition with the Social Democrats; French High Commissioner Gilbert Grandval. Saar Statute in the Paris Agreements of 23 October 1954 | REAL | [Johannes Hoffmann](https://en.wikipedia.org/wiki/Johannes_Hoffmann_(CVP_politician)), [Gilbert Grandval](https://en.wikipedia.org/wiki/Gilbert_Grandval), [CVCE](https://www.cvce.eu/en/unit-content/-/unit/5cc6b004-33b7-4e44-b6db-f5f9e6c01023/6ab611e4-b37f-4d33-a1e0-ba8869997c9e) |
 | Free Territory of Trieste | Zone A (the city) under Anglo-American military government, last commander Major-General John Winterton (1951–1954); Zone B under Yugoslav military administration. London Memorandum initialled 5 October 1954: Zone A to Italian, Zone B to Yugoslav civil administration | REAL | [Free Territory of Trieste](https://en.wikipedia.org/wiki/Free_Territory_of_Trieste), [FRUS 1952–54 VIII](https://history.state.gov/historicaldocuments/frus1952-54v08/ch2), [UN S/3301](https://digitallibrary.un.org/record/593466/files/S_3301-EN.pdf) |
-| Anglo-Egyptian Sudan | Condominium under a British Governor-General *(holder not re-checked)*. Elections of 2 and 25 November 1953: the National Unionist Party wins 51 of 97 seats. Ismail al-Azhari becomes Chief Minister in January 1954 (6 or 9 January), so not yet on 1 January. Independence 1 January 1956 | REAL | [1953 Sudanese election](https://en.wikipedia.org/wiki/1953_Sudanese_parliamentary_election), [Ismail al-Azhari](https://en.wikipedia.org/wiki/Ismail_al-Azhari), [UCA: Sudan](https://uca.edu/politicalscience/dadm-project/middle-eastnorth-africapersian-gulf-region/anglo-egyptian-sudan-1922-1956) |
+| Anglo-Egyptian Sudan | Condominium under a British Governor-General, Sir Robert Howe (8 April 1947 – 29 March 1954). Elections of 2 and 25 November 1953: the National Unionist Party wins 51 of 97 seats. Ismail al-Azhari becomes Chief Minister in January 1954 (6 or 9 January), so not yet on 1 January. Independence 1 January 1956 | REAL | [1953 Sudanese election](https://en.wikipedia.org/wiki/1953_Sudanese_parliamentary_election), [Ismail al-Azhari](https://en.wikipedia.org/wiki/Ismail_al-Azhari), [UCA: Sudan](https://uca.edu/politicalscience/dadm-project/middle-eastnorth-africapersian-gulf-region/anglo-egyptian-sudan-1922-1956) |
 | Varna Naval District | Bulgarian land leased to the USSR until 14 March 1972: the bay, the port, Euxinograd palace, the Galata headland. Soviet naval headquarters at Euxinograd | **DIVERGED** (D-07) | `docs/lore/timeline.md` |
 | Rhodope demilitarised zone | A Bulgarian strip along the Greek frontier, watched by Commission observers | **DIVERGED** (D-09) | `docs/lore/timeline.md` |
-| Porkkala | Finnish land leased to the USSR (returned January 1956 *(not re-checked)*) | REAL | — |
-| Port Arthur | Soviet naval base in China (until May 1955 *(not re-checked)*) | REAL | — |
+| Porkkala | Finnish land leased to the USSR (returned January 1956) | REAL | [Wikipedia](https://en.wikipedia.org/wiki/Porkkala_Naval_Base) |
+| Port Arthur | Soviet naval base in China (Soviet troops leave in 1955) | REAL | [Wikipedia](https://en.wikipedia.org/wiki/L%C3%BCshunkou_District) |
 | Berlin | West Berlin under the United States, Britain and France; East Berlin the capital of the GDR | REAL | — |
 | San Marino | Captains Regent Giordano Giacomini and Giuseppe Renzi (1 October 1953 – 1 April 1954) | REAL | [List of captains regent](https://en.wikipedia.org/wiki/List_of_captains_regent_of_San_Marino) |
 | Liechtenstein | Prince Franz Joseph II; Prime Minister Alexander Frick (3 September 1945 – 16 July 1962) | REAL | [Alexander Frick](https://en.wikipedia.org/wiki/Alexander_Frick), [Government of Liechtenstein](https://www.regierung.li/files/attachments/20250502-liste-alt-regierungsmitglieder-en.pdf) |
 | Monaco | Prince Rainier III (since 9 May 1949); Minister of State Henry Soum (since 15 November 1953) | REAL | [Henry Soum](https://en.wikipedia.org/wiki/Henry_Soum), [Government of Monaco](https://en.gouv.mc/Government-Institutions/History-and-Heritage/Personalities/Rainier-III) |
 | Vatican City | Pope Pius XII (1939–1958) | REAL | [List of state leaders in 1955](https://www.liquisearch.com/list_of_state_leaders_in_1955/europe) |
-| Andorra | Co-principality of the President of France and the Bishop of Urgell *(not re-checked)* | REAL | — |
+| Andorra | Co-principality of the President of France and the Bishop of Urgell *(unverified)* | REAL | — |
 
 ---
 
 ## 6. What could not be verified
 
 Each item below is either unconfirmed by any source found, or confirmed only by a source that is not
-authoritative. None of them is used as a fact in the game until it is checked.
+authoritative. None of them is used as a fact in the game until it is checked. Items resolved on 5
+December 2026, once Wikipedia and worldstatesmen.org could be read directly, are listed at the end.
 
 **Offices and titles**
-- Exact accession dates of King Paul (Greece), Queen Elizabeth II, Emperor Hirohito, Emperor Haile
-  Selassie and King Hussein (Jordan). Their reigns on 1 January 1954 are not in doubt; the dates were
-  not searched. King Jigme Dorji Wangchuck's accession (Bhutan) is given as 24 March 1952 by one
-  source and 30 March 1952 by another.
-- Holders not checked: the Governors-General of Australia, New Zealand, South Africa, Ceylon and the
-  Sudan; Ethiopia's Prime Minister; Cuba's Prime Minister.
-- Bolesław Bierut's party title on 1 January 1954 (Chairman of the Central Committee or First
-  Secretary).
-- Walter Ulbricht's title: English sources call him First Secretary from 1950; the German Federal
-  Agency for Civic Education says the title changed from General Secretary to First Secretary at the
-  IV Party Congress (March–April 1954). This file follows the German source.
-- Petru Groza's start date as head of state (sources disagree).
-- Chan Nak's start date as Prime Minister of Cambodia.
-- The start of Getúlio Vargas's elected term.
+- The exact form of Bolesław Bierut's party title on 1 January 1954 (Chairman of the Central Committee
+  or General Secretary). Either way he leads the party and the government.
+- Walter Ulbricht's title: English Wikipedia (two articles) says General Secretary was renamed First
+  Secretary in 1953; a German source summarised by search places the change at the IV Party Congress
+  (March–April 1954). This file follows the two Wikipedia articles.
+- Haiti, Honduras and the smaller Latin American cabinets: the heads of government are checked, the
+  ministers are not.
 
-**Parties and coalitions** (marked *not re-checked* in place): France (Laniel's coalition),
-Switzerland (Federal Council composition), Iceland (coalition partner), Spain (the National Movement),
-Iraq, Nepal, Thailand, South Korea, the DRV, El Salvador, Nicaragua, Costa Rica, Panama, Cuba,
-Ecuador, Chile, Uruguay, Brazil, Guatemala, the Dominican Republic.
+**Parties, coalitions and conflicts** (each marked *unverified* in place): the parties of Laniel's
+coalition (France); Iceland's coalition partner; the name of Matrika Prasad Koirala's party (Nepal);
+the status of the old parties in Egypt; party alignments in Iraq's cabinet; Spain's National
+Movement as the only legal party; the governing parties of the DRV, Guatemala, Nicaragua, Costa
+Rica, the Dominican Republic, Ecuador, Chile, Uruguay and Brazil; the state on 1 January 1954 of the
+Hukbalahap insurgency, the Burmese and Indonesian rebellions and *La Violencia* in Colombia;
+Australian forces in Malaya; Finland's later government changes in 1954; Andorra's co-princes.
+These are well known and unlikely to be wrong; they were not checked against a source in this pass.
 
 **Treaties and dates**
-- The exact signing dates of the US–Japan Security Treaty (September 1951), the US–Republic of Korea
-  Mutual Defense Treaty (October 1953) and Spain's 1953 agreements with the United States; Libya's
-  accession to the Arab League.
-- The Finno-Soviet treaty of 1948; Oman's treaty relations with Britain; Bhutan's relations with India.
-- The date of the Kenyan state of emergency (October 1952).
-- The return dates of Porkkala (January 1956) and Port Arthur (May 1955).
+- Oman's treaty relations with Britain; Bhutan's relations with India.
 - The colonial holdings in §5.12, item by item.
-
-**Our history's Bulgarian fates** (used only to explain divergences): the years of execution of
-Prince Kiril (1945), Nikola Petkov (1947) and Traicho Kostov (1949).
 
 **Sources that disagree** (both dates kept in the entry): Tito's election (13 or 14 January 1953);
 Mendès France's appointment (18 or 19 June 1954); Chaves's overthrow (4 or 5 May 1954); Shishakli's
-fall (23–26 February 1954); al-Azhari's appointment (6 or 9 January 1954); Strijdom's accession
-(30 November or 3 December 1954); Pérez Jiménez's election (17 or 19 April 1953); Katay Don
-Sasorith's appointment (20 or 25 October 1954).
+fall (23–26 February 1954); al-Azhari's appointment (6 or 9 January 1954; worldstatesmen gives 9
+January); Strijdom's accession (30 November or 3 December 1954); Pérez Jiménez's election (17 or 19
+April 1953); Katay Don Sasorith's appointment (20 or 25 October 1954); Jigme Dorji Wangchuck's
+accession (24 or 30 March 1952; worldstatesmen gives 30 March).
 
-**How to close these gaps:** allow `en.wikipedia.org` (and optionally `www.worldstatesmen.org`) in
-this environment's network settings, so that the pages can be read directly instead of through
-search summaries.
-
----
+**Resolved on 5 December 2026** (now stated in the entries, with links): the accession dates of King
+Paul (1 April 1947), Elizabeth II (6 February 1952), Hirohito (25 December 1926), Haile Selassie (2
+April 1930) and King Hussein (11 August 1952; crowned 2 May 1953); the Governors-General of Australia
+(Sir William Slim, from 8 May 1953), New Zealand (Sir Willoughby Norrie, from 2 December 1952), South
+Africa (E. G. Jansen, from 1 January 1951), Ceylon (Lord Soulbury, from 6 July 1949) and the Sudan
+(Sir Robert Howe, from 8 April 1947); Ethiopia's Prime Minister (Makonnen Endalkachew, from 14 May
+1942); Cuba's Prime Minister (office vacant from 4 April 1952 to 24 February 1955); Petru Groza as
+head of state from 12 June 1952; Chan Nak from 23 November 1953; Vargas from 31 January 1951; the
+US–Japan treaty (8 September 1951), the US–Korea treaty (1 October 1953), the Pacts of Madrid (23
+September 1953), the US–Philippines treaty (30 August 1951), the Finno-Soviet treaty (6 April 1948);
+the Kenyan emergency (20 October 1952); Libya in the Arab League (1953); Porkkala returned in January
+1956 and Port Arthur evacuated in 1955; the Swiss Federal Council; the parties of El Salvador,
+Panama, South Korea and Cuba; and the deaths of Prince Kiril (1 February 1945), Nikola Petkov (23
+September 1947) and Traicho Kostov (16 December 1949) in our history.
 
 ## 7. Open questions for the owner
 
@@ -1423,6 +1485,7 @@ happened. The rule "where there is no cause, keep real history" gives a recommen
 | Q-04 | Do Greece and Bulgaria have diplomatic relations on 1 January 1954? | No relations until a joint declaration on 22 May 1954 | No. The reasons of our history (the war of 1945 and reparations) apply even more strongly here (D-03, D-11). Contact runs through the Commission; restoring relations becomes an event or decision |
 | Q-05 | How large is Bulgaria's Turkish minority? `docs/lore/world.md` says about 650,000 | About 154,000 Turks were expelled in 1950–51, which does not happen here (D-14); but Southern Dobruja, which had a Turkish population, is Romanian (D-06) | Check the 1946 census and the Southern Dobruja figures before Step 5, then correct the lore number |
 | Q-06 | Who is the Dominican Republic's country leader in the game? | Héctor Trujillo was President; his brother Rafael held power as Generalissimo | Keep Rafael Trujillo as the in-game leader (he made the decisions), and name Héctor as President in his description |
+| Q-07 | Queen Giovanna is the second signatory of the Rila Fund until Simeon's majority (`docs/lore/secrets.md` §3), and the Fund has paid politicians. Does this break the real-person rule? | — (this timeline only) | Keep it, with a firm rule for scripts: she signs without knowing what the account is (as the lore already says), never knowingly authorises a payment, and no event blames her for one. If you prefer no risk at all, move the second signature to a fictional court official, the Marshal of the Court |
 
 ---
 
@@ -1434,7 +1497,8 @@ Made in the same commit as this file, because they are errors of fact rather tha
 |---|---|---|---|
 | ISR leader | David Ben-Gurion (Prime Minister) | Moshe Sharett (acting Prime Minister) | Ben-Gurion resigned on 6 or 7 December 1953 |
 | PAR leader | Federico Chávez | Federico Chaves | Spelling in every source checked |
-| DDR leader title | First Secretary | General Secretary of the SED | The title changed at the IV Congress (March–April 1954); see §6 |
+| EGY leader | Mohammed Naguib | Mohamed Naguib | The spelling of the sources linked in the EGY entry |
+| DDR leader title | First Secretary | First Secretary of the SED (unchanged after a check) | A search summary placed the renaming at the IV Congress of 1954; English Wikipedia (two articles) dates it to 1953; see §6 |
 | §5, Italy | Pella falls 18 January | Pella resigns 5 January; Fanfani 18 January; Scelba 10 February | FRUS and the Pella government sources |
 | §5, additions | — | France 16 January (Coty), Poland 18 March, Egypt 18 April, Romania 19 April, Albania 20 July, Republic of China 7 June, Mongolia 7 July, Cuba 14 August, Honduras 16 November, and the prime-ministerial changes in Lebanon, Jordan, Iraq, Libya and Finland | Office changes the history files must allow for |
 
@@ -1478,7 +1542,7 @@ that puts Boris's death "in the early hours" of 8 January) are written so that t
 | Mendès France | `Mendès France` | 18 June 1954 \| 19 June 1954 |
 | Geneva Accords | `Geneva Accords\|Geneva event` | 21 July 1954 |
 | Bled military alliance | `Bled` | 9 August 1954 |
-| Vargas's death | `Vargas` | 24 August 1954 |
+| Vargas's death | `Vargas (dies\|died\|shoots\|kills\|takes his)\|death of Vargas\|Vargas's (death\|suicide)\|suicide of Vargas` | 24 August 1954 |
 | SEATO | `SEATO` | 8 September 1954 |
 | London Memorandum on Trieste | `London Memorandum` | 5 October 1954 |
 | Algerian War begins | `Algeria` | 1 November 1954 |
