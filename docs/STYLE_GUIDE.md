@@ -65,7 +65,7 @@ has done that it would rather hide, and something it would sacrifice (`CLAUDE.md
 each of those its reason.
 
 - **Give the act and its reason in the same place.** Danailov ordered the Zhelezen Dol reprisal after
-  an ambush killed eleven of his soldiers; 41 villagers were shot. Both facts, always together, and no
+  an ambush killed 11 of his soldiers; 41 villagers were shot. Both facts, always together, and no
   adjective that tells the reader which one matters more.
 - **No narrator verdicts.** Not "London calls it occupation. It is." but what the occupation consisted
   of, and who called it what.

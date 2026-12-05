@@ -209,7 +209,7 @@ Bulgaria belongs to no one. That is its pride and its danger.
 
 ## The first week
 
-On New Year's Day 1954 the Tsar is at Vrana, writing. He has called a joint session of the National
+On New Year's Day 1954 the Tsar is at Vrana, writing. He has called a special sitting of the National
 Assembly for **10 January**. Three people know what the speech will say: Kantardzhiev, now Chief of the
 Privy Chancery; the Tsar's private secretary **Nadezhda Rusinova**, who typed every draft; and
 **Professor Kalin Nedev**, director of the Buhovo mines.

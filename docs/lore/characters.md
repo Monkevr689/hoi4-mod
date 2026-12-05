@@ -19,29 +19,30 @@ with them). Arcs are options, not destinies; which happen depends on the player.
   kingdom; his part in each is disputed. In this timeline he survives on 28 August 1943, orders Plan
   Iron Rose on 7 September 1944, holds the mountains until the Armistice, and authorises both secret
   supplements to Protocol VII. From 1948 he deceives London about Buhovo through Nedev's false survey,
-  and from 1949 has Nedev hide the Rose Reserve. From the middle of December 1953 he drafts the
-  Address. He dies on the evening of 7 January 1954.
+  and from 1949 has Nedev hide the Rose Reserve. From the middle of December 1953 he drafts the Address.
+  He dies on the evening of 7 January 1954.
 - **Wants:** to disclose both supplements himself at the special sitting of 10 January, refuse the
   renewal of VII-M and offer Buhovo to the atomic agency Eisenhower proposed on 8 December 1953, before
   Moscow discloses VII-M for him.
 - **Fears:** that Lomov's photostats reach Washington first. Bulgaria would then be treated in the West
   as a Soviet uranium supplier and lose the Western trade and the Turkish transit it has lived on since
   1946, while Moscow kept its hold through Varna.
-- **Hides:** acts of state only (D-014): the two supplements, the false survey, the Rose Reserve and
-  the Rila Fund.
+- **Hides:** acts of state only (D-014): the two supplements, the false survey, the Rose Reserve and the
+  Rila Fund.
 - **Would sacrifice:** his own name. The Address takes personal responsibility for both supplements.
 - **Relationships:** Kantardzhiev, his negotiator since 1943 and the only other man who has read both
   supplements, argues against the Address on 3 January. Danailov he trusts with the army and with his
-  son's safety, never with a secret, because Danailov cannot keep one from his face. Nedev keeps his
-  two worst secrets. Rusinova types every draft.
+  son's safety, but not with this secret, because Danailov would act on it. Nedev keeps his two worst
+  secrets. Rusinova types every draft.
 - **Voice (D-014: he may be quoted):** long sentences with an ironic turn, bookkeeping words, no talk of
   glory. *"I sold the mountain twice, Stoyan. A wise man sells it once, and an honest man not at all. I
-  find I would rather end as the second than continue as the first."* (Letter to Kantardzhiev,
-  2 January 1954; Archive.)
-- **In the game:** in person in the prologue week (1–7 January). Afterwards he appears through four
-  papers in the Archive. They are the draft Address (Rusinova's copy, given in full), his letters to
-  Kantardzhiev of 1946–47 on the protocols, a letter to Simeon to be opened at his majority, and his
-  notes in the margins of Nedev's survey. No invented private scandals.
+  have been neither; I should like at least to be the man who says so."* (Letter to Kantardzhiev, 2
+  January 1954; Archive.)
+- **In the game:** in person in the prologue week (1–7 January). Afterwards he appears through five
+  papers in the Archive. They are the draft Address (Rusinova's copy, given in full), his letter to
+  Kantardzhiev of 2 January 1954 and his letters to him of 1946–47 on the protocols. The others are a
+  letter to Simeon to be opened at his majority and his notes in the margins of Nedev's survey. No
+  invented private scandals.
 
 ### Simeon II *(historical, living)* — Tsar from 7 January 1954, aged 16
 - Comes of age on 16 June 1955. Until then the Regency Council governs in his name.
@@ -62,56 +63,57 @@ with them). Arcs are options, not destinies; which happen depends on the player.
   for his wartime ties to Germany and by the left for being a prince. His decisions are the player's in
   the Regency Council events; his character is never given invented words.
 
-### Stoyan Kantardzhiev *(fictional)* — Chief of the Privy Chancery; Regent from 8 January, 59
-- **Record.** A career diplomat. Sent to Istanbul in October 1943 to open contacts with the British;
-  one of the two men who know that Grozdanov's telephone warning saved the palace on 9 September 1944,
-  and Grozdanov's controller ever since. Negotiates in Istanbul with Moscow and London separately in 1946, and signs
-  Supplements VII-M and VII-L for the Tsar on 14 March 1947. Controls the Rila Fund in Zürich since
-  1948 (about CHF 40 million remain). Builds the Kazanlak Plot of 1951 with Grozdanov from loose talk
-  and forged plans. Argues for four hours against the Address on 3 January 1954. On 7 January has
-  Tsonchev give the Tsar an overdose, takes the protocols and every draft of the Address from Vrana,
-  and has the testament he drafted "found" the next morning (`secrets.md` §2).
-- **Wants:** Protocol VII kept secret; VII-M renewed quietly or Lomov's deadline outlasted; the regency
-  in his hands until Simeon's majority on 16 June 1955.
+### Stoyan Kantardzhiev *(fictional)* — Chief of the Privy Chancery; named regent in the testament, 59
+- **Record.** A career diplomat. Sent to Istanbul in October 1943 to open contacts with the British; one
+  of the two men who know that Grozdanov's telephone warning saved the palace on 9 September 1944, and
+  Grozdanov's controller ever since. Negotiates in Istanbul with Moscow and London separately in 1946,
+  and signs Supplements VII-M and VII-L for the Tsar on 14 March 1947. Controls the Rila Fund in Zürich
+  since 1948 (about CHF 40 million remain). Builds the Kazanlak Plot of 1951 with Grozdanov from loose
+  talk and forged plans, so that the government can ban the Communist Party and imprison Kostov. Argues
+  for four hours against the Address on 3 January 1954. On 7 January has Tsonchev give the Tsar an
+  overdose, takes the Tsar's copies of both supplements and every draft of the Address from Vrana
+  (`secrets.md` §2). On 9 January he produces at the Council of Ministers the testament he drafted for
+  the Tsar in 1951, which names him one of three regents.
+- **Wants:** the supplements to Protocol VII kept secret; VII-M renewed quietly or Lomov's deadline
+  outlasted; the regency in his hands until Simeon's majority on 16 June 1955.
 - **Fears:** the gallows. Specifically: Rusinova's envelope, Belchev's gate log, Tsonchev's conscience
   and Mutafov's ledger, each of which can put him at Vrana or at the Fund.
 - **Hides:** the murder; the notebooks and the 1946–47 letters in the safe of his villa at Boyana;
   Grozdanov; the forged plans of 1951.
-- **Would sacrifice:** himself, if that keeps the protocols out of court. He believes he saved Bulgaria
-  in 1947 and that the Tsar's conscience was about to undo it.
+- **Would sacrifice:** himself, if that keeps the supplements out of court. He believes he saved
+  Bulgaria in 1947 and that the Tsar's conscience was about to undo it.
 - **Relationships:** Danailov, his fellow regent, suspects him of something he cannot yet name, and
   Kantardzhiev needs the army Danailov commands. Petkov's Pladne has called the Chancery a second
-  government since 1948. Mutafov runs the Crown Bloc for him and keeps a ledger of every Fund payment
-  as insurance. Tsonchev did what he asked because Kantardzhiev held the file on Tsonchev's son.
-- **Voice:** even, courteous, conditional; legal and diplomatic words; never raises his voice or says
-  "I want". *"His Majesty will rest this evening. The bulletin can wait until the regents have been
+  government since 1948. Mutafov runs the Crown Bloc for him and keeps a ledger of every Fund payment as
+  insurance. Tsonchev did what he asked: he was told the Address meant invasion, he believed the Tsar
+  had months to live, and Kantardzhiev held the file on his son (`secrets.md` §2).
+- **Voice:** even, courteous, conditional; legal and diplomatic words; never raises his voice or says "I
+  want". *"His Majesty will rest this evening. The bulletin can wait until the regents have been
   informed; one would not want them to learn it from the wireless."*
 - **Arcs:** the power behind the regency; Prime Minister or regent-dictator on Royal Authoritarian
   paths; exposed and tried; exposed and pardoned because the state needs him; suicide; flight to
-  Switzerland with the Fund; a deal with Moscow; a deal with London. He is the most competent statesman
-  in the country, and he killed the Tsar.
+  Switzerland with the Fund; a deal with Moscow; a deal with London.
 
 ### Nadezhda "Nadya" Rusinova *(fictional)* — the Tsar's private secretary, 33
 - **Record.** In the Privy Chancery since 1946 and the Tsar's private secretary since 1950. Types every
-  draft of the Address, twelve between the middle of December and 6 January, and burns the carbon of
-  each. On 2 January asks whether a
-  copy of the Tsar's letter to Kantardzhiev should go in the secretariat file. On 6 January receives a
-  sealed envelope with the twelfth draft and papers she did not type. On 8 January finds the drafts
-  gone from the Tsar's study.
+  draft of the Address, 11 between the middle of December and 5 January, and burns the carbon of each.
+  On 2 January asks whether a copy of the Tsar's letter to Kantardzhiev should go in the secretariat
+  file. On 6 January receives a sealed envelope with the twelfth draft, in the Tsar's own hand, and
+  papers she did not type. On 8 January finds the drafts gone from the Tsar's study.
 - **Wants:** to do what Boris asked of her: put the envelope in the hands of the right reader.
 - **Fears:** Kantardzhiev, her superior in the Chancery, who holds a key to every safe in Vrana; and
   being asked a direct question by anyone before she has decided whom to trust.
 - **Hides:** the envelope, and the copy of the 2 January letter if she kept it.
-- **Would sacrifice:** her post and her safety for the envelope, once she is sure. She may never be
-  sure.
-- **Relationships:** Boris, whose desk she kept for four years. Belchev, who saw the night from the
-  gate as she saw the days from the study; neither knows what the other knows. Mavrodieva, who will
-  come looking for her. Peshev, the Exarch, Danailov and Simeon, any of whom could receive the envelope.
-- **Voice:** precise, often a question; documents, carbons, keys and file numbers; offers no opinion
-  she has not been asked for. *"Twelve drafts, Inspector. I typed every one and burned every carbon. What
-  you are looking for is not in my files."*
-- **Arcs:** gives the envelope to Mavrodieva, to Peshev, to the Exarch, to Danailov, to Simeon at his
-  majority, or to no one; disappears; is found by Kantardzhiev first.
+- **Would sacrifice:** her post and her safety for the envelope, once she is sure whom to give it to.
+- **Relationships:** Boris, whose desk she kept for four years. Belchev, who saw the night from the gate
+  as she saw the days from the study; neither knows what the other knows. Mavrodieva, who will come
+  looking for her. Peshev, the Exarch, the Queen, Danailov and Simeon, any of whom could receive the
+  envelope.
+- **Voice:** precise, often a question; documents, carbons, keys and file numbers; offers no opinion she
+  has not been asked for. *"Eleven drafts, Inspector, and I burned the carbon of every one. Which of
+  them did you expect to find in my files?"*
+- **Arcs:** gives the envelope to Mavrodieva, to Peshev, to the Exarch, to the Queen, to Danailov, to
+  Simeon at his majority, or to no one; disappears; is found by Kantardzhiev first.
 
 ### Dr Lazar Tsonchev *(fictional)* — the royal physician, 45
 - **Role:** saved Boris in 1943; administered the fatal dose in 1954.
@@ -130,29 +132,30 @@ with them). Arcs are options, not destinies; which happen depends on the player.
 
 ## The Army
 
-### General Boyan Danailov *(fictional)* — Chief of the General Staff; Regent from 8 January, 56
+### General Boyan Danailov *(fictional)* — Chief of the General Staff; named regent in the testament, 56
 - **Record.** An officer since the First World War. Holds the Shipka Pass in the Battle of the Passes
   (12 October – 20 November 1944), which makes him "the Lion of Shipka" and the most trusted soldier in
-  the country. In February 1946, after a partisan ambush kills eleven of his soldiers, orders the
-  reprisal at Zhelezen Dol in the Western Rhodopes: 41 villagers are shot, among them Rada Kirova's
-  husband, and the Second Bureau seals the report. Both his sons are killed in 1945. Chief of the
-  General Staff since the Armistice; holds the only full register of the 41 Mountain Caches. Named
-  regent in the testament.
+  the country. In February 1946, commanding the Rhodope sector, after a partisan ambush kills 11 of his
+  soldiers, orders the reprisal at Zhelezen Dol in the Western Rhodopes: 41 villagers are shot, among
+  them Rada Kirova's husband, and the Second Bureau seals the report. Both his sons, junior officers,
+  are killed in 1945: the elder at the Kresna gorge in July, the younger of typhus in the Rhodopes in
+  December. Chief of the General Staff since the Armistice; holds the only full register of the 41
+  Mountain Caches.
 - **Wants:** the army intact and obedient, the caches kept, and the Tsar's son safe until his majority
   on 16 June 1955.
-- **Fears:** that the politicians will trade the caches for a concession; a second 9 September; the
-  army split between parties.
+- **Fears:** that the politicians will trade the caches for a concession; a second 9 September; the army
+  split between parties.
 - **Hides:** Zhelezen Dol; the cache register.
-- **Would sacrifice:** the constitution, if the choice is between it and the dynasty. He is loyal to
-  the dynasty more than to any law.
+- **Would sacrifice:** the constitution, if the choice is between it and the dynasty. He is loyal to the
+  dynasty more than to any law.
 - **Relationships:** Kantardzhiev, his fellow regent, whom he suspects without knowing of what.
   Yankulov, whom he trained and who now secretly chairs the Military League; Danailov does not know.
-  Chakalov, who held Troyan while Danailov held Shipka, and who refused Yankulov twice without
-  reporting it. Rada Kirova, who
-  has spent eight years looking for the officer who gave the Zhelezen Dol order.
+  Chakalov, who held Troyan while Danailov held Shipka, and who refused Yankulov twice without reporting
+  it. Rada Kirova, whose husband was shot at Zhelezen Dol, believes the order was his and has spent
+  eight years trying to prove it.
 - **Voice:** short declaratives and orders; units, places, distances and times; never an adjective he
-  can avoid, never his sons. *"Tell the garrison commander in Plovdiv: no live rounds on the streets.
-  If he thinks he needs them, he telephones me first. Me, not the Ministry."*
+  can avoid, never his sons. *"Tell the garrison commander in Plovdiv: no live rounds on the streets. If
+  he thinks he needs them, he telephones me first. Me, not the Ministry."*
 - **Arcs:** the loyal shield of the young Tsar; a reluctant junta leader if the state breaks; exposed
   for Zhelezen Dol and forced out; the general who refuses to fire on a crowd; the general who does.
 
@@ -283,23 +286,23 @@ with them). Arcs are options, not destinies; which happen depends on the player.
 - **Record.** A mining engineer and economist; the unofficial patron of the Zveno Circle (six seats).
   Writes the Buhovo survey of 1948, which certifies the deposit as low-grade and uneconomic, on the
   Tsar's orders, so that Soviet-bound ore can leave through Varna recorded as "pyrite concentrate for
-  reparations" without alarming London. From 1949 records about a fifth of the concentrate as
-  processing losses and seals it in Gallery 9 at Buhovo: the Rose Reserve, about 180 tonnes by 1954.
-  The Address quotes his true figures.
+  reparations" without alarming London. From 1949 records about a fifth of the concentrate as processing
+  losses and seals it in Gallery 9 at Buhovo: the Rose Reserve, about 180 tonnes by 1954. The Address
+  quotes his true figures.
 - **Wants:** a state that plans by numbers rather than by parties, and Buhovo's ore used for Bulgaria
   rather than sold to anyone.
-- **Fears:** that the Address names him as the author of the false survey; that any great power finds
-  Gallery 9.
-- **Hides:** the false survey and the Rose Reserve. Only Boris and he knew of the Reserve; after
-  7 January only he does.
-- **Would sacrifice:** his professional honour, which he already has; the Zveno Circle's
+- **Fears:** what the Address will do to him: it quotes his true figures, so on 10 January the country
+  learns that his survey of 1948 was false. Also that any great power finds Gallery 9.
+- **Hides:** the false survey and the Rose Reserve. Only Boris and he knew of the Reserve; after 7
+  January only he does.
+- **Would sacrifice:** his professional honour, already spent on the survey of 1948; the Zveno Circle's
   respectability, if the Reserve needs a government to protect it.
-- **Relationships:** Boris, the only other man who knew. Kantardzhiev, who knows the survey is false
-  but not where the missing fifth went. The Soviet "reparations inspectors" at Buhovo, uranium
+- **Relationships:** Boris, the only other man who knew. Kantardzhiev, who knows the survey is false but
+  takes the processing losses at face value. The Soviet "reparations inspectors" at Buhovo, uranium
   specialists who check his output every month.
 - **Voice:** measured; tonnes, grades and margins of error; never more certainty than the data allow.
-  *"The survey says four hundredths of one per cent. The ore says three tenths. Both figures are mine,
-  Your Majesty; only one was published."*
+  *"The survey says four hundredths of one per cent. The ore says three tenths, within ten per cent.
+  Both figures are mine, Your Majesty; only one was published."*
 - **Arcs:** technocratic Prime Minister; father of a Bulgarian nuclear programme; star witness against
   Kantardzhiev; defector.
 

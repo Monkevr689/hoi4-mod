@@ -39,7 +39,7 @@ commit Paradox files or unlicensed images.
 | 3. Map | Not started; needs Step 1 and approval of Step 2 |
 | 4. Leaders | **4a done:** `docs/LEADERS_1954_1976.md`, successions 1954–1976 for USA, SOV, ENG, FRA, GER, ITA, PRC, JAP, GRE, TUR, ROM (72 changes of leader), start cabinets and commanders for these plus BUL, YUG, ALB; every date and birth year checked against Wikipedia on 2026-12-05; four new fictional Bulgarian officers added to `docs/lore/characters.md`. **4b done:** `tools/gen_leaders.py` writes 130 characters (62 successors, 56 ministers and service chiefs, 12 commanders), 72 succession events and 2 later-commander events (`events/BUR_world_succession.txt`, namespace `BUR_wsuc`), the start setup `BUR_setup_world_cabinets` (called from `BUR_on_startup`) and their localisation; 12 advisor traits (`common/country_leader/BUR_advisor_traits.txt`); Bulgaria's start cabinet and three commanders by hand; every leader described from the bible; 10 shared placeholder busts in large and small, 7 new Bulgarian portraits and 6 small Bulgarian advisor portraits, all marked and registered in `docs/ASSETS.md`. Leaders are set by a startup effect, not history files, until Step 3 can write those. **To check in game:** see *Step 4 items to check in game* below |
 | 5. Style guide and opening | **Done, waiting for the owner's approval of the voice.** `docs/STYLE_GUIDE.md` (seven rules, voice sheets for the five main characters, a banned-phrase table, names and titles, text types). Rewritten to it: the timeline 1943–1954 (`docs/lore/timeline.md`), the entries for Boris III, Kantardzhiev, Danailov, Rusinova and Nedev (`docs/lore/characters.md`), and `BUR_prologue.1`–`.5` (keys and effects unchanged). Old and new side by side: `docs/review/opening_side_by_side.html`. The rest of the lore and events are rewritten only after approval |
-| Checks | `tools/tests/test_world_bible.py` (18 tests): bible structure, spec ↔ bible, fictional people, canon dates and spellings in all docs and English localisation, planted errors. `tools/tests/test_leaders.py` (37 tests): every country's 1954 leader is defined with the spec's ideology and installed; every successor is defined with his ideology; the chain of predecessors, ruling ideologies, flags and scheduled days is unbroken; a player can leave the track and the AI cannot; every advisor and commander has the documented role, trait and skill; traits are defined and named; portraits exist and are registered placeholders; event numbers are never reused; planted errors. `tools/tests/test_style.py` (14 tests): the texts listed in the style guide's §10 contain no banned phrase (read from the guide's table), no one-line paragraph in an event description, no rhetorical question or exclamation mark in narration, no intensifier, -ize spelling or sentence over 40 words, and no "joint session" or "Speaker"; planted errors. Still to add with Step 3: valid leader per country in history files, one owner per state, no 1936 history loads |
+| Checks | `tools/tests/test_world_bible.py` (18 tests): bible structure, spec ↔ bible, fictional people, canon dates and spellings in all docs and English localisation, planted errors. `tools/tests/test_leaders.py` (37 tests): every country's 1954 leader is defined with the spec's ideology and installed; every successor is defined with his ideology; the chain of predecessors, ruling ideologies, flags and scheduled days is unbroken; a player can leave the track and the AI cannot; every advisor and commander has the documented role, trait and skill; traits are defined and named; portraits exist and are registered placeholders; event numbers are never reused; planted errors. `tools/tests/test_style.py` (16 tests): the texts listed in the style guide's §10 contain no banned phrase (read from the guide's table), no one-line paragraph in an event description, no rhetorical question or exclamation mark in narration, no intensifier, -ize spelling or sentence over 40 words, no number of 10 or more in words outside speech and clock times, and no "joint session" or "Speaker"; planted errors. Still to add with Step 3: valid leader per country in history files, one owner per state, no 1936 history loads |
 
 **Independent review (2026-12-05).** A fresh reviewer agent read the bible against the lore, design
 and localisation. Fixed: 14 contradictions (Neuilly borders, ten months since Stalin, THORN given its
@@ -55,6 +55,34 @@ signature). **Deferred to Step 5 (the voice rewrite):** the generic writing the 
 anything important since 1950"), strings of three adjectives in `characters.md` and `world.md`,
 paragraph endings that explain the mood in `factions.md`, `README.md` and `characters.md`, and the
 mechanism missing from "lose its Western lifeline and its neutrality in a single week" (`secrets.md`).
+
+**Independent review of Step 5 (2026-12-05).** A fresh reviewer agent read the rewritten opening
+against the bible, `secrets.md`, the other lore and the later events. Fixed: 14 contradictions
+(Grozdanov no longer a public witness in 1951; Rusinova typed 11 drafts, the twelfth is in the Tsar's
+hand; the Varna lease extended to 1982, not "to match"; Kantardzhiev does not know of the missing fifth;
+five Archive papers for Boris, not four; the regents are "named in the testament", which is produced on
+9 January as in `BUR_succession.2`; the supplements, not Protocol VII, are secret; Boris's copies stay in
+his safe; Belchev is officer of the guard in the guard room, not at the gate; the 1948 election moves to
+7 March to fit Article 9; Soviet troops stay in the Varna district; Grozdanov knows of his own warning;
+Bulgaria never declared war on Germany). Writing fixed: option `BUR_prologue.1.b` was the obvious choice
+and now costs −3 Eastern standing with a tooltip; Boris's aphorism made logical; his two answers to Lomov
+in his voice; numbers of 10 and above in figures; abbreviations spelled out on first use; claims without
+a consequence given one or cut (the raids, Potsdam, Khrushchev, Truman); narrator verdicts and
+foreshadowing cut. "Joint session" replaced by "special sitting" in every file, including texts not yet
+rewritten (`BUR_prologue.7`, the bookmark, the Tsar's spirit and description, the release README and
+LORE). Nedev still knows the Address, as the in-game description and `LORE.md` say; his fear is now
+what it will do to him.
+**Deferred to the full rewrite (after approval of the voice):** the Kresna gorge is still called Pirin's
+"northern gate" in `WORLD_1954.md` and `geography.md`; `factions.md` "Chairman (Speaker)"; the bookmark
+says "He has a week" (it is nine days); `BUR_prologue.7.d` says Danailov "could not keep a secret from
+his face"; `BUR_prologue.9.d` "as on every evening" against "the doctor was early"; the gendarmerie in
+`BUR_bulgaria_l_english.yml` against the troops of the timeline at Plovdiv; `eras.md` lists Lomov among
+the audiences and an early or late envelope, where the events offer four audiences and home or safe;
+`secrets.md` dates the hungry spring to 1947 (the timeline ends the famine in spring 1946), leaves the
+Arsenal out of the Fund's sources, puts the testament in scare quotes and still says "a single week"
+without the mechanism; `LORE.md` leaves Bulgaria out of the Danube Commission (the timeline makes it an
+observer); the Tsonchev entry in `characters.md` has Soviet troops "back to Varna"; the partyless Prime
+Minister of 1948–1952 has no name yet; 10 January 1954 is a Sunday, now noted in `BUR_prologue.4` only.
 
 Research access: the session now runs in the owner's `hoi4-mod` cloud environment, which allows
 `en.wikipedia.org` and `www.worldstatesmen.org` (approved 2026-12-05). Wikipedia pages were read as raw
@@ -97,7 +125,8 @@ sheets, make a contact sheet, list what is still without an icon.
    each fits the event window or scrolls, and that the options stay visible.
 2. **Characters:** curly quotes (“ ”), the en dash in "BANU–Pladne" and "1946–47" display in the
    event font.
-3. **Tooltips:** the yellow tooltips of options 2.a, 3.a, 4.e and 5.b show on hover.
+3. **Tooltips:** the yellow tooltips of options 1.b, 2.a, 3.a, 4.e and 5.b show on hover, and 1.b
+   shows the −3 Eastern standing of `BUR_east_down_3` beside its own tooltip.
 
 ### Step 4 items to check in game
 
@@ -342,4 +371,4 @@ The tools encode these assumptions; each must be checked against the installed v
 | 2026-12-05 | 1 | Alpha 0.2 on the owner's request (D-018): custom UI and superevents, Mountain Caches and Design Bureau minigames, Cold War arms, procedural art, the Bureau's story, lore; 55 tests |
 | 2026-12-05 | 1 | Overhaul pass: vanilla audit (`docs/AUDIT.md`); `state_report.py` for Stage 1 (blocked on game files); owner's icon sheets cut and installed (`import_art.py`): every focus, spirit and technology has an icon; 74 tests |
 | 2026-12-05 | 1 | Next pass Step 4b: `gen_leaders.py` (successions 1954–1976, start cabinets, commanders, advisor traits), Bulgarian start cabinet, shared placeholder portraits, display fix for en dashes; 129 tests |
-| 2026-12-05 | 1 | Next pass Step 5: `docs/STYLE_GUIDE.md`; timeline 1943–1954, five main characters and `BUR_prologue.1`–`.5` rewritten; `test_style.py`; side-by-side review page; 143 tests. Stopped for approval of the voice |
+| 2026-12-05 | 1 | Next pass Step 5: `docs/STYLE_GUIDE.md`; timeline 1943–1954, five main characters and `BUR_prologue.1`–`.5` rewritten; `test_style.py`; side-by-side review page; reviewer's 14 contradictions and writing faults fixed; 145 tests. Stopped for approval of the voice |

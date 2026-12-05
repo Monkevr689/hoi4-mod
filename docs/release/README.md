@@ -84,7 +84,7 @@ No DLC is required.
 
 ## How to play the opening
 
-- **1–7 January 1954:** the Tsar's last week. He is preparing a speech to a joint session of the
+- **1–7 January 1954:** the Tsar's last week. He is preparing a speech to a special sitting of the
   National Assembly on 10 January, and almost no one knows what it will say. A Soviet colonel is in
   Sofia with a deadline. Your choices in these events matter later.
 - **7–8 January:** the succession. Choose how the regency is formed (by the late Tsar's testament, by

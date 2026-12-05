@@ -7,6 +7,7 @@ The guide's §10 lists the texts written to it so far; this module reads that li
   dramatic one-liner);
 - no rhetorical question and no exclamation mark in event narration (§6, §7);
 - no intensifier, no American -ize spelling, and no sentence over 40 words (§7);
+- numbers of 10 and above in figures outside speech and clock times (§3);
 - the Assembly holds sittings, never a "joint session", and its chairman is not a "Speaker" (§8).
 
 Patterns a search cannot catch (three adjectives in a row, mood-explaining endings, explaining the
@@ -37,6 +38,10 @@ INTENSIFIERS = re.compile(r"\b(very|deeply|utterly|truly|incredibly|extremely|te
 # American -ize spellings; words that are spelt with z in British English too are allowed.
 IZE = re.compile(r"\b(\w+)iz(?:e|es|ed|ing|ation|ations)\b", re.I)
 IZE_ALLOWED = {"s", "se", "pr", "caps", "ba", "ma"}
+# Numbers of 10 and above written as words (§3). Speech, quoted titles and clock times are exempt.
+NUMBER_WORDS = re.compile(r"\b(ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|"
+                          r"nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\b"
+                          r"(?!\s+(?:o'clock|past|to\b))", re.I)
 FORBIDDEN_TERMS = {
     r"\bjoint session\b": "the Assembly has one chamber: write \"sitting\" or \"special sitting\"",
     r"\bSpeaker\b": "write \"Chairman of the National Assembly\"",
@@ -184,6 +189,18 @@ def check_plain_english(texts):
     return problems
 
 
+def check_number_words(texts):
+    problems = []
+    for where, paragraphs in texts.items():
+        for paragraph in paragraphs:
+            told = re.sub(r'"[^"]*"', "", narration(paragraph))
+            told = re.sub(r"\b(twenty|thirty|forty|fifty)-(one|two|three|four|five|six|seven|eight|nine)"
+                          r"\s+(?:past|to)\b", "", told, flags=re.I)
+            for m in NUMBER_WORDS.finditer(told):
+                problems.append(f"{where}: '{m.group(0)}' (figures for 10 and above)")
+    return problems
+
+
 def check_terms(texts):
     problems = []
     for where, text in texts.items():
@@ -253,6 +270,13 @@ class RewrittenTextsTests(unittest.TestCase):
         problems = check_plain_english(texts)
         self.assertEqual(problems, [], "\n".join(problems))
 
+    def test_numbers_in_figures(self):
+        texts = {"timeline.md": prose_lines(self.timeline)}
+        texts.update({f"characters.md ({n})": prose_lines(t) for n, t in self.characters.items()})
+        texts.update({k: v.split("\n\n") for k, v in self.events.items()})
+        problems = check_number_words(texts)
+        self.assertEqual(problems, [], "\n".join(problems))
+
     def test_assembly_terms(self):
         problems = check_terms(self.all_texts())
         self.assertEqual(problems, [], "\n".join(problems))
@@ -290,6 +314,13 @@ class PlantedErrorTests(unittest.TestCase):
         long_sentence = " ".join(["word"] * (MAX_SENTENCE_WORDS + 1)) + "."
         self.assertTrue(check_plain_english({"planted": [long_sentence]}))
         self.assertFalse(check_plain_english({"clean": ["They organised the vote. The size was 41."]}))
+
+    def test_number_words(self):
+        self.assertTrue(check_number_words({"planted": ["About forty villagers were shot."]}))
+        self.assertTrue(check_number_words({"planted": ["He served twelve years in Sliven."]}))
+        clean = ["At twenty past six he left. “Ten days,” he said. The paper called it \"Nineteen Hours\"."]
+        self.assertFalse(check_number_words({"clean": clean}))
+        self.assertFalse(check_number_words({"clean": ["The meeting began at ten o'clock."]}))
 
     def test_assembly_terms(self):
         self.assertTrue(check_terms({"planted": "a joint session of the Assembly"}))
