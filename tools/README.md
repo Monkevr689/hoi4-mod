@@ -13,6 +13,7 @@ game install.
 | `map_backup.py` | Timestamped backups of `map/` and `history/states/`; run before every map edit |
 | `package.py` | Validates, then builds a clean release copy in `dist/` (folder, zip, launcher `.mod`) |
 | `gen_world.py` | Writes the 1954 world leaders, start-of-game politics and blocs from `docs/design/world_1954.md` |
+| `state_report.py` | Lists every state with owner, controller, cores and claims on 1 January 1954 (game files plus the mod's) and flags what does not fit the 1954 spec |
 | `gen_art.py` | Draws the mod's procedural art (portraits, icons, event and superevent pictures, interface textures) and keeps `docs/ASSETS.md` in step |
 | `gen_gui.py` | Writes the custom interface and the minigame plumbing (windows, sprites, scripted GUIs, scripted localisation, generated effects and triggers) |
 | `preview_gui.py` | Renders the custom windows to PNG with their longest possible texts, and reports text overflow, labels too wide for buttons and overlaps |
@@ -68,7 +69,7 @@ per check, and the test fails if any is missed or anything unplanted is reported
 ```
 tools/
 ├── validate.py, gen_placeholders.py, map_backup.py, package.py, gen_world.py
-├── gen_art.py, gen_gui.py, preview_gui.py
+├── gen_art.py, gen_gui.py, preview_gui.py, state_report.py
 ├── validate_config.json   prefixes, ignored folders, derived sprite names, map limits, accepted issues
 ├── burlib/                script parser (pdx), localisation reader, project model, index, report,
 │                          image writers, asset register, world spec reader (worldspec)
@@ -128,4 +129,19 @@ Draws each window of `interface/BUR_ui.gui` with its textures and English texts.
 with its longest possible value (the longest branch of a scripted localisation, three-digit numbers),
 so the preview is the worst case. It reports `OVERFLOW`, `WIDE` and `OVERLAP` and exits 1 if there are
 any; a test runs it. It is a layout check, not a screenshot: the game's fonts differ slightly.
+
+## state_report.py
+
+```bash
+python3 tools/state_report.py --vanilla "PATH/TO/Hearts of Iron IV" --out state_report.md [--strict]
+```
+
+The Stage 1 checklist. Reads the state history files the game would load (the mod's, plus the
+game's unless replaced), applies dated history blocks up to `--date` (default 1954.1.1) and writes one
+row per state with its owner, controller, cores, claims and flags. It compares owners with the
+countries of `docs/design/world_1954.md`, and with `docs/design/states_1954.md` (state ID → `Owner
+1954`) once that table exists. Flags marked `!` (`OWNER_NOT_IN_SPEC`, `CONTROLLER_DIFFERS`,
+`EXPECTED_OWNER`, `CAPITAL_NOT_OWNED`, `SPEC_COUNTRY_LANDLESS`) must be fixed before Stage 1 is
+finished; `--strict` exits 1 while any remain. Start-of-game scripts are not applied: the report shows
+the history files themselves. Without the game folder it lists only the mod's own states and says so.
 
