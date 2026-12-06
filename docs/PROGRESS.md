@@ -5,12 +5,11 @@ Update this file at the end of every session. A new session must be able to cont
 ## Current state
 
 - **Phase:** 1 — The mod loads. **Status:** in progress. Phase 0 approved by the owner on 2026-12-05.
-- **Release:** **alpha 0.2.1** ("The Grey Drawings"): alpha 0.1 plus a custom interface, superevents,
-  the Mountain Caches and Kazanlak Design Bureau minigames, the first Cold War weapons and procedural
-  art; 0.2.1 adds the owner's icons for every focus, spirit and technology. Published on the `release`
-  branch.
+- **Release:** **alpha 0.3.0** ("The Special Sitting"), the Stage 1 test build: 0.2.1 plus leaders for
+  14 countries with 72 successions, the rewritten opening (timeline, five characters, events 1–5) and
+  placeholder portraits. Published on the `release` branch on 2026-12-06.
   Download: <https://github.com/Monkevr689/hoi4-mod/archive/refs/heads/release.zip>.
-  **Not yet tested in game** (neither 0.1 nor 0.2). Player guide and lore primer:
+  **Not yet tested in game** (no build so far: 0.1, 0.2, 0.2.1, 0.3.0). Player guide and lore primer:
   `docs/release/README.md`, `docs/release/LORE.md`.
 - **Milestones:** 1.2 Tooling **done**. 1.3 Skeleton **done for the alpha** (descriptor, defines,
   bookmark). 1.4 Ideologies **done for the alpha** (14 ideologies, 55 sub-ideologies, loc).
@@ -34,9 +33,9 @@ checked.
 
 | Stage | Done when | Status |
 |---|---|---|
-| Access | The session can read the game folder (1.20.1, read-only) and the user data folder | **Blocked.** The brief was written for a session on the owner's laptop; this one runs in the cloud. The laptop lists two "Hearts of Iron IV" folders and Desktop for Remote Control, but does not offer them to cloud sessions |
+| Access | The session can read the game folder (1.20.1, read-only) and the user data folder | **Worked around** (2026-12-06): the owner installs and tests the build locally and sends `error.log`. Still **blocked** for reading vanilla files. The brief was written for a session on the owner's laptop; this one runs in the cloud. The laptop lists two "Hearts of Iron IV" folders and Desktop for Remote Control, but does not offer them to cloud sessions |
 | Tools for Stage 1 | `tools/install.py` and `tools/errorlog.py` work and are tested | **Done** (2026-12-06): install writes only `mod/iron_rose/` and `mod/iron_rose.mod`, refuses the game folder and other mods; errorlog keeps a dated copy of `error.log` in `backups/logs/` (gitignored) and groups its lines into ours, vanilla and other. Tested here on a temporary folder, not yet on Windows |
-| 1. Stable | The game loads to 1954 with no errors from our files | Not started: needs the current `error.log` |
+| 1. Stable | The game loads to 1954 with no errors from our files | **In progress:** test build 0.3.0 published on `release` (checklist in `docs/release/README.md`, *Testing the 0.3.0 build*); waiting for the owner's `error.log`. Then fix every line our files cause, rebuild, repeat |
 | 2. Map | No 1936 history loads, every state has one owner, previews of the world, Europe and the Balkans | Not started: needs the game's `history/` and `map/` files (was Step 3 of the previous pass) |
 | 3. UI | No overlaps or clipped text at 1920×1080 in the owner's screenshots; politics mock-up approved first | Not started |
 | 4. Art | The contact sheet shows no placeholders; `docs/ART_PROMPTS.md` in batches of ten | Not started |
@@ -362,10 +361,9 @@ The tools encode these assumptions; each must be checked against the installed v
 
 ## Next steps
 
-1. **Owner:** install the current release, start Bulgaria, play to spring 1954, send `error.log`, the
-   game version and screenshots of the bookmark screen, the political screen (national spirits), the
-   Regency tree (focus icons), the top bar and the Assembly, Caches and Bureau windows, and the first
-   superevent (The Iron Rose, now with the owner's collage).
+1. **Owner:** install alpha 0.3.0 from the `release` branch, follow *Testing the 0.3.0 build* in its
+   README (Bulgaria, play to March 1954), send `error.log`, the game version and screenshots of anything
+   wrong. Then run `tools/errorlog.py --log <the file>` here and fix every line in *Ours*.
 2. **Owner:** share the game folder (see *Waiting on the owner*); it unblocks Stage 1, the vanilla
    screen reskins of Stage 2 and Stage 4. Name the sources of the four held photographs.
 3. Fix everything in that log (this is the version check of 1.1 for the alpha's syntax).
@@ -398,4 +396,5 @@ The tools encode these assumptions; each must be checked against the installed v
 | 2026-12-05 | 1 | Overhaul pass: vanilla audit (`docs/AUDIT.md`); `state_report.py` for Stage 1 (blocked on game files); owner's icon sheets cut and installed (`import_art.py`): every focus, spirit and technology has an icon; 74 tests |
 | 2026-12-05 | 1 | Next pass Step 4b: `gen_leaders.py` (successions 1954–1976, start cabinets, commanders, advisor traits), Bulgarian start cabinet, shared placeholder portraits, display fix for en dashes; 129 tests |
 | 2026-12-06 | 2 | Owner's five-stage brief recorded; `install.py` and `errorlog.py` for Stage 1; blocked on access to the laptop |
+| 2026-12-06 | 1 | Stage 1 test build: alpha 0.3.0 published on `release` with a test checklist; owner tests locally; 159 tests |
 | 2026-12-05 | 1 | Next pass Step 5: `docs/STYLE_GUIDE.md`; timeline 1943–1954, five main characters and `BUR_prologue.1`–`.5` rewritten; `test_style.py`; side-by-side review page; reviewer's 14 contradictions and writing faults fixed; 145 tests. Stopped for approval of the voice |

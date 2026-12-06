@@ -1,4 +1,4 @@
-# Iron Rose — alpha 0.2.1 ("The Grey Drawings")
+# Iron Rose — alpha 0.3.0 ("The Special Sitting"), Stage 1 test build
 
 An original alternate-history total conversion for **Hearts of Iron IV**, centred on the Kingdom of
 Bulgaria from **1 January 1954** to **31 December 1976**.
@@ -13,7 +13,21 @@ The full story so far is in **[LORE.md](LORE.md)**.
 
 ## What this version is (please read)
 
-This is an **early alpha**, not the finished mod.
+This is an **early alpha**, not the finished mod. **0.3.0 is a test build:** its purpose is to find
+every error the mod causes in Hearts of Iron IV 1.20.1, so that the next build loads cleanly. Please
+play it as far as the checklist below and send `error.log` (see *Reporting problems*).
+
+### New in 0.3
+- **The world's leaders to 1976.** Fourteen countries (the United States, the Soviet Union, Britain,
+  France, West Germany, Italy, China, Japan, Greece, Turkey, Romania, Yugoslavia, Albania and Bulgaria)
+  start 1954 with their real heads of government, ministers and service chiefs as advisors, and their
+  generals and admirals. 72 changes of leader follow on their historical dates, from Malenkov to
+  Khrushchev in February 1955 to the 1970s. Each one is an event: follow history, or keep the present
+  government and leave the historical track.
+- **The opening week rewritten.** The Tsar's first five events, and the timeline and main characters in
+  [LORE.md](LORE.md), were rewritten to a new style guide: plainer, more specific, with a reason for
+  everything. The Tsar now asks for a **special sitting** of the Assembly on 10 January.
+- **Placeholder portraits** for the new leaders, marked as placeholders. Real portraits come later.
 
 ### New in 0.2
 - **A custom interface.** A dark top bar under the game's own shows the seven national meters (coalition,
@@ -102,7 +116,7 @@ No DLC is required.
   each network's suspicion, and on the Inspectorate's announcements.
 - This alpha's story ends in **spring 1954**. After that the game runs on as a sandbox.
 
-## Known gaps in alpha 0.2.1
+## Known gaps in alpha 0.3.0
 
 - The map is vanilla's late-1930s map, corrected by script at game start (Austria, Czechoslovakia,
   Albania and many Asian and Middle Eastern states restored; the Baltic states in the USSR; the
@@ -110,7 +124,9 @@ No DLC is required.
   Vietnam, the Republic of China on Taiwan, Poland's post-war borders, the Free Territory of Pirin and
   the Soviet naval district at Varna.
 - Armies, navies, air forces and technology are vanilla's, not 1954's.
-- Other countries have correct 1954 governments but no content of their own yet.
+- Other countries have correct 1954 governments but no content of their own yet. Leaders, ministers
+  and generals are set by script on the first day, not by history files, so for a moment at the start
+  the game may show 1930s figures.
 - The Assembly window shows the seats; votes, laws and elections come later.
 - The armour in the caches cannot be drawn yet; the Bureau has no aircraft, armour or naval projects
   yet; the Cold War generations cover infantry weapons, anti-tank, air defence and artillery only.
@@ -125,6 +141,23 @@ menu) and screenshots of anything that looks wrong. The log is in:
 - Windows: `Documents\Paradox Interactive\Hearts of Iron IV\logs\error.log`
 - macOS: `~/Documents/Paradox Interactive/Hearts of Iron IV/logs/error.log`
 - Linux: `~/.local/share/Paradox Interactive/Hearts of Iron IV/logs/error.log`
+
+The game rewrites the log every time it starts, so copy it as soon as you have quit, before starting
+the game again.
+
+### Testing the 0.3.0 build
+
+1. Install as above, with **Iron Rose as the only mod** in the playset.
+2. Start the game. Note the version at the bottom left of the main menu.
+3. Choose the bookmark **The Iron Rose** and **Bulgaria**. Start, and let the game run at normal speed
+   until the superevent of the Tsar's death (8 January). Answer each event as it comes.
+4. On the way, look at: the text of the first five events (does it fit the window, or does it scroll?),
+   the yellow tooltips on the event options, the meter strip under the top bar, and the Assembly,
+   Caches and Bureau windows (open each one and close it).
+5. Open the political screen of Bulgaria, then of the Soviet Union and the United States: is there a
+   leader, are there advisors to hire?
+6. Keep playing to about March 1954, then quit to the desktop.
+7. Send `error.log` and screenshots of anything that looks wrong.
 
 ## Content note
 
