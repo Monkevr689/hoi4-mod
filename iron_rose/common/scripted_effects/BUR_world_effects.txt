@@ -13,6 +13,8 @@ BUR_on_startup = {
 		set_global_flag = BUR_world_setup_done
 		BUR_setup_world_fixes = yes
 		BUR_setup_world_1954 = yes
+		# Start cabinets, commanders and the scheduled successions to 1976 (tools/gen_leaders.py).
+		BUR_setup_world_cabinets = yes
 		BUR_setup_blocs_1954 = yes
 		BUR_setup_bulgaria = yes
 		BUR_setup_world_fallback = yes

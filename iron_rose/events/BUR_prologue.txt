@@ -21,7 +21,10 @@ country_event = {
 		name = BUR_prologue.1.b
 		ai_chance = { factor = 50 }
 		add_political_power = 25
+		# The Soviet inspectors at Buhovo log the Director's journeys (prologue.1.b.tt).
+		BUR_east_down_3 = yes
 		set_country_flag = BUR_nedev_summoned
+		custom_effect_tooltip = BUR_prologue.1.b.tt
 	}
 }
 

@@ -179,6 +179,7 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/BUL/BUR_BUL_kalin_nedev.dds"
+				small = "gfx/interface/ideas/BUR/BUR_BUL_kalin_nedev_small.dds"
 			}
 		}
 		country_leader = {
@@ -186,6 +187,15 @@ characters = {
 			ideology = BUR_planning_technocracy
 			expire = "1990.1.1.1"
 			id = -1
+		}
+		# Director of the Buhovo Mining Directorate (docs/LEADERS_1954_1976.md, BUL start cabinet).
+		advisor = {
+			slot = political_advisor
+			idea_token = BUR_BUL_kalin_nedev_advisor
+			allowed = { original_tag = BUL }
+			traits = { BUR_adv_planner }
+			cost = 150
+			ai_will_do = { factor = 1 }
 		}
 	}
 	BUR_BUL_kosta_pandev = {
@@ -200,6 +210,143 @@ characters = {
 			ideology = BUR_socialist_federalism
 			expire = "1990.1.1.1"
 			id = -1
+		}
+	}
+	# --- The start cabinet and commanders (docs/LEADERS_1954_1976.md, BUL) ---
+	# Deputy Prime Minister, leader of BANU-Vrabcha (historical; public role only).
+	BUR_BUL_dimitar_gichev = {
+		name = BUR_BUL_dimitar_gichev
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_dimitar_gichev.dds"
+				small = "gfx/interface/ideas/BUR/BUR_BUL_dimitar_gichev_small.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = BUR_BUL_dimitar_gichev_advisor
+			allowed = { original_tag = BUL }
+			traits = { BUR_adv_party_manager }
+			cost = 150
+			ai_will_do = { factor = 1 }
+		}
+	}
+	# Chief designer, Kazanlak Arsenal Design Bureau (fictional).
+	BUR_BUL_asparuh_teofilov = {
+		name = BUR_BUL_asparuh_teofilov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUL/BUR_BUL_asparuh_teofilov.dds"
+				small = "gfx/interface/ideas/BUR/BUR_BUL_asparuh_teofilov_small.dds"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = BUR_BUL_asparuh_teofilov_advisor
+			ledger = army
+			allowed = { original_tag = BUL }
+			traits = { BUR_adv_designer }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	# Chief of the General Staff; Regent from 7 January (fictional).
+	BUR_BUL_boyan_danailov = {
+		name = BUR_BUL_boyan_danailov
+		portraits = {
+			army = {
+				large = "gfx/leaders/BUL/BUR_BUL_boyan_danailov.dds"
+				small = "gfx/interface/ideas/BUR/BUR_BUL_boyan_danailov_small.dds"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = BUR_BUL_boyan_danailov_advisor
+			ledger = army
+			allowed = { original_tag = BUL }
+			traits = { BUR_adv_army_chief }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	# Commander of the Air Force (fictional).
+	BUR_BUL_lyubomir_pandurski = {
+		name = BUR_BUL_lyubomir_pandurski
+		portraits = {
+			army = {
+				large = "gfx/leaders/BUL/BUR_BUL_lyubomir_pandurski.dds"
+				small = "gfx/interface/ideas/BUR/BUR_BUL_lyubomir_pandurski_small.dds"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = BUR_BUL_lyubomir_pandurski_advisor
+			ledger = air
+			allowed = { original_tag = BUL }
+			traits = { BUR_adv_air_chief }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	# Commander of the Coastal Flotilla, Burgas (fictional).
+	BUR_BUL_yordan_mavrov = {
+		name = BUR_BUL_yordan_mavrov
+		portraits = {
+			navy = {
+				large = "gfx/leaders/BUL/BUR_BUL_yordan_mavrov.dds"
+				small = "gfx/interface/ideas/BUR/BUR_BUL_yordan_mavrov_small.dds"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = BUR_BUL_yordan_mavrov_advisor
+			ledger = navy
+			allowed = { original_tag = BUL }
+			traits = { BUR_adv_navy_chief }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+		navy_leader = {
+			traits = { }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	# Inspector of the Mountain Troops (fictional).
+	BUR_BUL_rusi_chakalov = {
+		name = BUR_BUL_rusi_chakalov
+		portraits = {
+			army = {
+				large = "gfx/leaders/BUL/BUR_BUL_rusi_chakalov.dds"
+			}
+		}
+		field_marshal = {
+			traits = { }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	# Commander of the Sofia garrison and the Armoured Brigade (fictional).
+	BUR_BUL_nikifor_dryanovski = {
+		name = BUR_BUL_nikifor_dryanovski
+		portraits = {
+			army = {
+				large = "gfx/leaders/BUL/BUR_BUL_nikifor_dryanovski.dds"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
 		}
 	}
 }

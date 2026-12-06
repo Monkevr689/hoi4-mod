@@ -17,6 +17,14 @@ BUR_setup_bulgaria = {
 		recruit_character = BUR_BUL_ognyan_vulchev
 		recruit_character = BUR_BUL_kalin_nedev
 		recruit_character = BUR_BUL_kosta_pandev
+		# The start cabinet and commanders (docs/LEADERS_1954_1976.md, BUL).
+		recruit_character = BUR_BUL_dimitar_gichev
+		recruit_character = BUR_BUL_asparuh_teofilov
+		recruit_character = BUR_BUL_boyan_danailov
+		recruit_character = BUR_BUL_lyubomir_pandurski
+		recruit_character = BUR_BUL_yordan_mavrov
+		recruit_character = BUR_BUL_rusi_chakalov
+		recruit_character = BUR_BUL_nikifor_dryanovski
 
 		set_popularities = {
 			BUR_agrarian = 29

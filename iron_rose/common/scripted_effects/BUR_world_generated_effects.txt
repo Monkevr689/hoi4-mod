@@ -336,10 +336,10 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = ISR }
 		ISR = {
-			recruit_character = BUR_ISR_david_ben_gurion
+			recruit_character = BUR_ISR_moshe_sharett
 			set_popularities = { BUR_socdem = 52 BUR_liberal = 29 BUR_natcon = 15 BUR_marxist = 4 }
 			set_politics = { ruling_party = BUR_socdem elections_allowed = no }
-			promote_character = BUR_ISR_david_ben_gurion
+			promote_character = BUR_ISR_moshe_sharett
 			set_country_flag = BUR_world_1954_set
 		}
 	}
@@ -347,10 +347,10 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = EGY }
 		EGY = {
-			recruit_character = BUR_EGY_mohammed_naguib
+			recruit_character = BUR_EGY_mohamed_naguib
 			set_popularities = { BUR_junta = 45 BUR_federalist = 15 BUR_liberal = 15 BUR_natcon = 15 BUR_marxist = 5 BUR_royalist = 5 }
 			set_politics = { ruling_party = BUR_junta elections_allowed = no }
-			promote_character = BUR_EGY_mohammed_naguib
+			promote_character = BUR_EGY_mohamed_naguib
 			set_country_flag = BUR_world_1954_set
 		}
 	}
@@ -908,10 +908,10 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = PAR }
 		PAR = {
-			recruit_character = BUR_PAR_federico_chavez
+			recruit_character = BUR_PAR_federico_chaves
 			set_popularities = { BUR_natcon = 60 BUR_junta = 20 BUR_liberal = 15 BUR_marxist = 5 }
 			set_politics = { ruling_party = BUR_natcon elections_allowed = no }
-			promote_character = BUR_PAR_federico_chavez
+			promote_character = BUR_PAR_federico_chaves
 			set_country_flag = BUR_world_1954_set
 		}
 	}
