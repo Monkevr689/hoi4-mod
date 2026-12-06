@@ -17,6 +17,10 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Never commit game logs (tools/errorlog.py keeps its copies in backups/logs/)
+*.log
+logs/
+
 # Never commit vanilla game files or local paths
 vanilla/
 .env

@@ -12,6 +12,8 @@ game install.
 | `gen_placeholders.py` | Creates marked placeholder art for every `needed` row in `docs/ASSETS.md` |
 | `map_backup.py` | Timestamped backups of `map/` and `history/states/`; run before every map edit |
 | `package.py` | Validates, then builds a clean release copy in `dist/` (folder, zip, launcher `.mod`) |
+| `install.py` | Validates, packages and installs the build into the user data `mod` folder (only `mod/iron_rose/` and `mod/iron_rose.mod`; refuses the game folder and other mods) |
+| `errorlog.py` | Saves a dated copy of the game's `error.log` in `backups/logs/` and writes a report: lines from our files, by file; vanilla lines, by pattern; the rest |
 | `gen_world.py` | Writes the 1954 world leaders, start-of-game politics and blocs from `docs/design/world_1954.md` |
 | `gen_leaders.py` | Writes the successions 1954–1976, start cabinets and commanders of the major powers and Balkan states from `docs/LEADERS_1954_1976.md` |
 | `state_report.py` | Lists every state with owner, controller, cores and claims on 1 January 1954 (game files plus the mod's) and flags what does not fit the 1954 spec |
@@ -56,6 +58,20 @@ Exit code: 0 clean, 1 errors (or warnings with `--strict`), 2 bad usage.
 
 Accepted warnings go in `validate_config.json` under `"accepted"` as
 `{"code": "...", "path": "glob", "contains": "text"}` and are listed in `docs/PROGRESS.md`.
+
+## install.py and errorlog.py (on the owner's computer)
+
+```bash
+python tools/install.py                 # validate, package, install into the user data mod folder
+python tools/install.py --dry-run       # report what would change
+python tools/errorlog.py                # copy logs/error.log to backups/logs/ and write a report
+```
+
+Both find the user data folder from `--user-data`, then `$HOI4_USER_DATA`, then
+`Documents/Paradox Interactive/Hearts of Iron IV` under the home folder. `install.py` writes only
+`mod/iron_rose/` (with a marker file, so it never replaces a folder it did not install) and
+`mod/iron_rose.mod` (with the absolute path the launcher reads). It refuses a folder that looks like
+the game install. Game logs are never committed: `*.log` and `logs/` are in `.gitignore`.
 
 ## Tests
 

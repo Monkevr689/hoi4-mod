@@ -17,11 +17,32 @@ Update this file at the end of every session. A new session must be able to cont
   1.5 The 1954 world: specification done; leaders and politics **generated** (`tools/gen_world.py`);
   borders only corrected by script (history files still need 1.1). 1.1 Access and version: **still
   blocked** on access to the game.
-- **Game version:** **not yet checked** (expected 1.20.x). See *Rule 3 deviation* below.
+- **Game version:** **1.20.1, as reported by the owner on 2026-12-06**; not yet confirmed from the game
+  files. See *Rule 3 deviation* below.
 - **Vanilla access:** none yet. The game is on the owner's computer; this cloud container cannot see it.
   No computer is attached to the session (Remote Control lists no folders).
 - **Git:** branch `main`, pushed to `origin` = GitHub `Monkevr689/hoi4-mod` (a **public** repository,
   the owner's choice on 2026-12-05). Push after every working session.
+
+## Five stages (owner's brief of 2026-12-06)
+
+Work one stage at a time. After each: validators, commit, install the build into the owner's user data
+mod folder, a short test checklist, **stop**. After the owner tests, read `logs/error.log` and fix it
+before moving on. Never edit the game folder or the owner's other mods; never commit Paradox files,
+logs or unlicensed images; copy nothing from other mods; never call something working until it is
+checked.
+
+| Stage | Done when | Status |
+|---|---|---|
+| Access | The session can read the game folder (1.20.1, read-only) and the user data folder | **Blocked.** The brief was written for a session on the owner's laptop; this one runs in the cloud. The laptop lists two "Hearts of Iron IV" folders and Desktop for Remote Control, but does not offer them to cloud sessions |
+| Tools for Stage 1 | `tools/install.py` and `tools/errorlog.py` work and are tested | **Done** (2026-12-06): install writes only `mod/iron_rose/` and `mod/iron_rose.mod`, refuses the game folder and other mods; errorlog keeps a dated copy of `error.log` in `backups/logs/` (gitignored) and groups its lines into ours, vanilla and other. Tested here on a temporary folder, not yet on Windows |
+| 1. Stable | The game loads to 1954 with no errors from our files | Not started: needs the current `error.log` |
+| 2. Map | No 1936 history loads, every state has one owner, previews of the world, Europe and the Balkans | Not started: needs the game's `history/` and `map/` files (was Step 3 of the previous pass) |
+| 3. UI | No overlaps or clipped text at 1920×1080 in the owner's screenshots; politics mock-up approved first | Not started |
+| 4. Art | The contact sheet shows no placeholders; `docs/ART_PROMPTS.md` in batches of ten | Not started |
+| 5. Revise the game | Ranked list chosen by the owner; Assembly Vote minigame first | Not started |
+
+Still open from the previous pass: **approval of the voice** (Step 5, `docs/review/opening_side_by_side.html`).
 
 ## Next pass: a proper 1954 world and professional lore (owner's brief of 2026-12-05)
 
@@ -324,6 +345,11 @@ The tools encode these assumptions; each must be checked against the installed v
 
 ## Waiting on the owner
 
+- **Run the five-stage brief on the laptop.** Start Claude Code in the repository folder on the laptop
+  (the Claude desktop app, or `claude remote-control` in a terminal there), or make the shared folders
+  usable from cloud sessions. Then `python tools/errorlog.py` saves the current `error.log` and
+  `python tools/install.py` installs the build.
+
 0. **Sources of four photographs** sent with the icon sheets (MiG-21, National Assembly, Shipka
    memorial, Alexander Nevsky Cathedral). Held back from the public repository until their licence is
    known (`art_raw/README.md`).
@@ -371,4 +397,5 @@ The tools encode these assumptions; each must be checked against the installed v
 | 2026-12-05 | 1 | Alpha 0.2 on the owner's request (D-018): custom UI and superevents, Mountain Caches and Design Bureau minigames, Cold War arms, procedural art, the Bureau's story, lore; 55 tests |
 | 2026-12-05 | 1 | Overhaul pass: vanilla audit (`docs/AUDIT.md`); `state_report.py` for Stage 1 (blocked on game files); owner's icon sheets cut and installed (`import_art.py`): every focus, spirit and technology has an icon; 74 tests |
 | 2026-12-05 | 1 | Next pass Step 4b: `gen_leaders.py` (successions 1954–1976, start cabinets, commanders, advisor traits), Bulgarian start cabinet, shared placeholder portraits, display fix for en dashes; 129 tests |
+| 2026-12-06 | 2 | Owner's five-stage brief recorded; `install.py` and `errorlog.py` for Stage 1; blocked on access to the laptop |
 | 2026-12-05 | 1 | Next pass Step 5: `docs/STYLE_GUIDE.md`; timeline 1943–1954, five main characters and `BUR_prologue.1`–`.5` rewritten; `test_style.py`; side-by-side review page; reviewer's 14 contradictions and writing faults fixed; 145 tests. Stopped for approval of the voice |
