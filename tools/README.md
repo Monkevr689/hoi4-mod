@@ -19,6 +19,8 @@ game install.
 | `gen_history.py` | Writes `history/countries/<TAG> - Iron Rose.txt` for every country with Iron Rose characters (the only place the game allows `recruit_character`) and `BUR_check_history`, which logs to `game.log` any country whose file did not load |
 | `publish_release.py` | Packages the committed state and replaces the build on the `release` branch (mod folder, launcher file, INSTALL.txt, RELEASE_NOTES.md, README, LORE); `--push` pushes it |
 | `state_report.py` | Lists every state with owner, controller, cores and claims on 1 January 1954 (game files plus the mod's) and flags what does not fit the 1954 spec |
+| `leakage_report.py` | Stage 0 of "MAKE IT REAL": which game files still load in each area (history, focus, technologies, ideas, characters, countries, interface, map); writes `docs/LEAKAGE.md` |
+| `world_check.py` | Stage 1 check: state owners, no-owner and doubly-defined states, 1936 countries, leaders, capitals, wars, factions, focus completions, proof that no game history file loads; map previews by owner |
 | `gen_art.py` | Writes every texture: the procedural art (portraits, event and superevent pictures, ideology icons, interface textures) and the owner's icons at game size; keeps `docs/ASSETS.md` in step |
 | `import_art.py` | Cuts the owner's icon sheets in `art_raw/` into icons (black background removed), holds the table of which icon each focus, spirit, technology and superevent uses, makes a contact sheet, and imports single pictures named after a placeholder (`--drops` lists them) |
 | `gen_gui.py` | Writes the custom interface and the minigame plumbing (windows, sprites, scripted GUIs, scripted localisation, generated effects and triggers) |
@@ -100,6 +102,7 @@ rewritten, add it to §10 and to the test's list.
 tools/
 ├── validate.py, gen_placeholders.py, map_backup.py, package.py, gen_world.py, gen_leaders.py
 ├── gen_art.py, import_art.py, gen_gui.py, gen_assembly.py, preview_gui.py, state_report.py
+├── leakage_report.py, world_check.py
 ├── validate_config.json   prefixes, ignored folders, derived sprite names, map limits, accepted issues
 ├── burlib/                script parser (pdx), localisation reader, project model, index, report,
 │                          image writers, asset register, world spec reader (worldspec),
@@ -253,4 +256,35 @@ countries of `docs/design/world_1954.md`, and with `docs/design/states_1954.md` 
 `EXPECTED_OWNER`, `CAPITAL_NOT_OWNED`, `SPEC_COUNTRY_LANDLESS`) must be fixed before Stage 1 is
 finished; `--strict` exits 1 while any remain. Start-of-game scripts are not applied: the report shows
 the history files themselves. Without the game folder it lists only the mod's own states and says so.
+
+## leakage_report.py
+
+```bash
+python3 tools/leakage_report.py --vanilla "PATH/TO/Hearts of Iron IV" --out docs/LEAKAGE.md [--list 25]
+```
+
+Stage 0 of the owner's brief "MAKE IT REAL". For each area the brief names it counts the game's files,
+the mod's files, the game files that still load (all except those in a folder replaced with
+`replace_path`, which covers that folder and not its subfolders, and those overridden by a file of the
+same path), and gives a status: `ours`, `mixed`, `vanilla`, `EMPTY` (replaced with nothing in it) or
+`absent`. It lists the game files still loading, 25 per area by default. Without the game folder it
+proves only what the mod alone shows (a replaced folder loads no game file; an area where the mod ships
+nothing is wholly vanilla) and marks the rest `?`. Re-run after every stage.
+
+## world_check.py
+
+```bash
+python3 tools/world_check.py --vanilla "PATH/TO/Hearts of Iron IV" --out world_check.md --previews previews/
+```
+
+The Stage 1 check. Reads the history files the game would load, applies dated blocks up to `--date`
+(default 1954.1.1) and reports `VANILLA_HISTORY_LOADS` (or `NOT_PROVEN` without the game files, unless
+the folder is replaced), `NO_OWNER`, `TWO_DEFINITIONS`, `PROVINCE_TWO_STATES`, `COUNTRY_NOT_1954`,
+`NO_HISTORY`, `NO_CAPITAL`, `CAPITAL_NOT_OWNED`, `NO_RULING_PARTY`, `NO_LEADER` (no recruited character
+or `create_country_leader` with a `country_leader` role in the ruling party's ideology), `WAR_AT_START`,
+`FACTION` (NATO is the only faction at the start, with the members of `docs/design/world_1954.md` §2) and
+`FOCUS_IN_HISTORY`. `--out` writes every state's owner. `--previews` renders `world.png`, `europe.png`
+and `balkans.png` coloured by owner from `map/provinces.bmp`, `map/definition.csv` and the countries'
+map colours (`common/countries/colors.txt`, else the country file); needs Pillow and numpy. Exits 1 while
+any problem remains.
 

@@ -191,11 +191,13 @@ class Project:
 
     # -- registers in docs/FILE_STRUCTURE.md ----------------------------------
     def doc_registers(self) -> Optional[dict[str, set]]:
-        """Backticked paths in the replace_path register (§4) and the override register (§5)."""
+        """Backticked paths in the replace_path register (docs/REPLACED_PATHS.md, and the older table in
+        FILE_STRUCTURE.md §4) and the override register (FILE_STRUCTURE.md §5)."""
         doc = self.mod_root / "docs" / "FILE_STRUCTURE.md"
-        if not doc.exists():
+        replaced = self.mod_root / "docs" / "REPLACED_PATHS.md"
+        if not doc.exists() and not replaced.exists():
             return None
-        text = doc.read_text(encoding="utf-8")
+        text = doc.read_text(encoding="utf-8") if doc.exists() else ""
         out = {"replace_path": set(), "override": set()}
         section = None
         for line in text.split("\n"):
@@ -209,4 +211,16 @@ class Project:
                 if len(cells) > 1:
                     for m in re.finditer(r"`([^`]+)`", cells[1]):
                         out[section].add(m.group(1).strip("/"))
+        # docs/REPLACED_PATHS.md holds the register since the "MAKE IT REAL" brief: only its "In use"
+        # table registers a replace_path (planned entries do not).
+        if replaced.exists():
+            in_use = False
+            for line in replaced.read_text(encoding="utf-8").split("\n"):
+                if line.startswith("## "):
+                    in_use = line.lower().startswith("## in use")
+                    continue
+                cells = line.split("|")
+                if in_use and line.startswith("|") and len(cells) > 1:
+                    for m in re.finditer(r"`([^`]+)`", cells[1]):
+                        out["replace_path"].add(m.group(1).strip("/"))
         return out

@@ -1,5 +1,5 @@
 """descriptor.mod, the replace_path register and the vanilla override register
-(docs/FILE_STRUCTURE.md §4 and §5), and file naming."""
+(docs/REPLACED_PATHS.md and docs/FILE_STRUCTURE.md §5), and file naming."""
 
 from __future__ import annotations
 
@@ -30,7 +30,7 @@ def check(project, index, report) -> None:
         for rp, line in desc.replace_paths:
             if registers is not None and rp not in registers["replace_path"]:
                 report.error("REPLACE_PATH_UNREGISTERED", desc.path, line,
-                             f"replace_path '{rp}' is not in the register (docs/FILE_STRUCTURE.md §4)")
+                             f"replace_path '{rp}' is not in the register (docs/REPLACED_PATHS.md, \"In use\")")
             if not any(rel.startswith(rp + "/") for rel in project.mod_files):
                 report.warning("REPLACE_PATH_EMPTY", desc.path, line,
                                f"replace_path '{rp}' removes vanilla files but the mod ships none there")

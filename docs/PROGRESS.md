@@ -32,6 +32,33 @@ Update this file at the end of every session. A new session must be able to cont
 - **Git:** branch `main`, pushed to `origin` = GitHub `Monkevr689/hoi4-mod` (a **public** repository,
   the owner's choice on 2026-12-05). Push after every working session.
 
+## MAKE IT REAL (owner's brief of 2026-12-07, second part; replaces the continuous build)
+
+Goal: the map, history, research tree and interface the player sees become ours by **replacing** the
+game's files (`replace_path` for every folder fully replaced, listed in `docs/REPLACED_PATHS.md`), not
+by fixing them at game start. Nothing is "done" until its stage's check passes. The checklist is
+`docs/LEAKAGE.md` (`tools/leakage_report.py`), re-run after every stage.
+
+| Stage | Status (2026-12-07) |
+|---|---|
+| 0. Measure the leakage | **Tool done, game side not measured.** `tools/leakage_report.py` (6 tests) and `docs/LEAKAGE.md`. From the mod alone it proves: `common/national_focus` loads no game file (replaced); `history/states`, `history/units`, `common/technology_tags`, `common/countries` and `map` are wholly the game's; the rest are mixed. The counts of game files still loading need the game folder |
+| 1. World and map data | **Blocked on the game files.** Every item needs real state IDs, province IDs, tags and file names. The check is ready: `tools/world_check.py` (5 tests; problems listed in `tools/README.md`) and map previews (world, Europe, Balkans). On the mod today it fails as it should: no history folder replaced, NATO not in history. Factions follow the bible (`docs/design/world_1954.md` §2), as the brief says: NATO from the start, no Soviet faction until the Warsaw Pact event of May 1955, the Balkan Pact scripted and not a faction |
+| 2. Research tree | **Blocked on the game files**: the replacement must supply every technology, equipment and unit ID the remaining game files still name |
+| 3. Interface | **Blocked on the game files** for overriding the game's `.gui` and `.gfx` by the same names. The generated `ui_style` textures and fonts could start without them |
+| 4. Superevents | Not started. Possible without the game files (the window exists; 5 superevents so far), except the sound cue's file format, which needs a game file to match |
+| 5. Art pipeline | Mostly in place from earlier stages (`docs/ASSETS.md`, `docs/ART_PROMPTS.md`, `tools/import_art.py`); `ASSET_REGISTER.md`, `CREDITS.md` and the contact sheet still to do |
+
+**Where to continue.** In a Claude Code session on the laptop (or in this one once the laptop offers
+the game folder to cloud sessions), from the repository:
+
+```
+python tools/leakage_report.py --vanilla "C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV" --out docs/LEAKAGE.md
+python tools/world_check.py --vanilla "C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV" --out world_check.md --previews previews
+```
+
+Then Stage 1 from item 1: read `history/states`, `map/definition.csv`, `common/country_tags` and
+the history file names, and generate the replacement files from `docs/WORLD_1954.md`.
+
 ## Continuous build (owner's brief of 2026-12-07; replaces the five-stage brief of 2026-12-06)
 
 The owner no longer tests between steps: work through the stages in order, **ship a downloadable build
@@ -365,7 +392,8 @@ The tools encode these assumptions; each must be checked against the installed v
 
 ## Waiting on the owner
 
-1. **The game files, for Stage 2 (the 1954 map) and the vanilla screens of Stage 3.** Remote Control
+1. **The game files, for every stage of "MAKE IT REAL" from Stage 1 on** (before: Stage 2, the 1954 map,
+   and the vanilla screens of Stage 3). Remote Control
    lists the laptop's "Hearts of Iron IV" folder, but as `not_available` to cloud sessions. Either
    update the Claude desktop app on the laptop and allow cloud sessions to use the folder (Settings →
    Claude Code → Remote Control), or run the Stage 2 task in a Claude Code session on the laptop.
@@ -413,6 +441,7 @@ The tools encode these assumptions; each must be checked against the installed v
 | 2026-12-05 | 1 | Overhaul pass: vanilla audit (`docs/AUDIT.md`); `state_report.py` for Stage 1 (blocked on game files); owner's icon sheets cut and installed (`import_art.py`): every focus, spirit and technology has an icon; 74 tests |
 | 2026-12-05 | 1 | Next pass Step 4b: `gen_leaders.py` (successions 1954–1976, start cabinets, commanders, advisor traits), Bulgarian start cabinet, shared placeholder portraits, display fix for en dashes; 129 tests |
 | 2026-12-06 | 2 | Owner's five-stage brief recorded; `install.py` and `errorlog.py` for Stage 1; blocked on access to the laptop |
+| 2026-12-07 | 1 | "MAKE IT REAL" brief: Stage 0 tool `leakage_report.py` and `docs/LEAKAGE.md` (mod side only), Stage 1 check `world_check.py` with map previews, `docs/REPLACED_PATHS.md` as the `replace_path` register; Stages 1–3 blocked on the game files; 220 tests |
 | 2026-12-07 | 1 | Motion of no confidence, three successor cabinets, the Soviet crisis and the Soviet-occupation ending with superevent 5, shipped as 0.7.0; motion wording in the window; `gen_art.py --only` register fix; 209 tests |
 | 2026-12-07 | 1 | Stage 3 (windows at both resolutions), Stage 4 (`art_prompts.py`, drop-in import) and the Assembly Vote (`gen_assembly.py`, `test_assembly.py` with a script interpreter) shipped as 0.6.0; 197 tests |
 | 2026-12-07 | 1 | Voice shipped as 0.5.0: about 150 style fixes in localisation and lore, deferred contradictions fixed, succession descriptions restructured, `test_style.py` covers every text |

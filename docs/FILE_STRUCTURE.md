@@ -133,22 +133,9 @@ The validator reads §4 and §5 below: keep each path in backticks in the first 
 
 ## 4. `replace_path` register
 
-Each entry needs a reason. Candidates (confirmed or rejected in Phase 1 after reading vanilla):
-
-| Path | Reason | Status |
-|---|---|---|
-| `history/countries` | Every country gets a 1954 history file; vanilla 1936 files would leak | Candidate |
-| `history/states` | 1954 ownership for every state; new and re-cut states | Candidate |
-| `history/units` | 1954 orders of battle; vanilla 1936 OOBs reference vanilla templates | Candidate |
-| `common/national_focus` | Vanilla trees reference vanilla ideologies and 1936 events | **Used** since alpha 0.1 (unverified against vanilla: rule 3 deviation, see PROGRESS.md) |
-| `events` | Vanilla events reference vanilla ideologies, characters and 1936 situations | Candidate |
-| `common/decisions` (and categories) | Same reason | Candidate |
-| `common/characters` | Vanilla characters carry vanilla ideologies | Candidate |
-| `common/ai_strategy`, `common/ai_strategy_plans` | 1936 strategies | Candidate |
-| `common/bookmarks` | Only our bookmark should appear | **Used** since alpha 0.1 |
-| `common/on_actions` | Vanilla on-actions fire 1936 events; must check for engine-required entries first | Candidate (careful) |
-| `common/scripted_effects`, `common/scripted_triggers` | Only if vanilla ones break with our ideologies | To evaluate |
-| `common/ideas` | Country-specific vanilla ideas; generic laws may be kept | To evaluate |
+Moved to **[REPLACED_PATHS.md](REPLACED_PATHS.md)** (owner's brief "MAKE IT REAL", 2026-12-07): every
+`replace_path` in use with its reason and the game files that depend on it, and the planned ones. The
+validator reads the register there.
 
 ## 5. Vanilla override register
 
