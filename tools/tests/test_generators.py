@@ -75,6 +75,25 @@ class PreviewTests(unittest.TestCase):
             status = preview_gui.main([tmp])
         self.assertEqual(status, 0, out.getvalue())
 
+    def test_windows_fit_both_screens_below_the_top_bars(self):
+        for screen in preview_gui.SCREENS:
+            w, h = (int(v) for v in screen.split("x"))
+            placed = preview_gui.placements(w, h)
+            self.assertGreaterEqual(len(placed), 5, screen)
+            for top, block, rect in placed:
+                problems = preview_gui.screen_problems(block.value("name"), rect, w, h, top.startswith("BUR_topbar"))
+                self.assertEqual(problems, [], screen)
+
+    def test_screen_checks_find_planted_errors(self):
+        self.assertTrue(preview_gui.screen_problems("planted", (1500, 300, 2100, 700), 1920, 1080, False))
+        self.assertTrue(preview_gui.screen_problems("planted", (500, 40, 1100, 600), 1920, 1080, False))
+        self.assertFalse(preview_gui.screen_problems("clean", (500, 200, 1100, 800), 1920, 1080, False))
+
+    def test_centred_and_nested_windows_are_placed_from_their_anchor(self):
+        placed = {b.value("name"): r for _t, b, r in preview_gui.placements(1920, 1080)}
+        self.assertEqual(placed["BUR_assembly_window"][:2], (960 - 390, 540 - 310))
+        self.assertEqual(placed["BUR_topbar_strip"][:2], (960 - 510, 64))
+
 
 @NEEDS_PIL
 class GenArtTests(unittest.TestCase):

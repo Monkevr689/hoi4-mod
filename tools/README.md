@@ -22,7 +22,7 @@ game install.
 | `gen_art.py` | Writes every texture: the procedural art (portraits, event and superevent pictures, ideology icons, interface textures) and the owner's icons at game size; keeps `docs/ASSETS.md` in step |
 | `import_art.py` | Cuts the owner's icon sheets in `art_raw/` into icons (black background removed), holds the table of which icon each focus, spirit, technology and superevent uses, and makes a contact sheet |
 | `gen_gui.py` | Writes the custom interface and the minigame plumbing (windows, sprites, scripted GUIs, scripted localisation, generated effects and triggers) |
-| `preview_gui.py` | Renders the custom windows to PNG with their longest possible texts, and reports text overflow, labels too wide for buttons and overlaps |
+| `preview_gui.py` | Renders the custom windows to PNG with their longest possible texts, and reports text overflow, labels too wide for buttons and overlaps; with `--screen`, lays them out on a 1920×1080 or 2560×1440 screen and reports windows off the screen or over the top bars |
 
 ## validate.py
 
@@ -206,13 +206,19 @@ meters and the superevents are tables at the top of the file. Texts live in the 
 ## preview_gui.py
 
 ```bash
-python3 tools/preview_gui.py OUT_DIR [--window NAME]
+python3 tools/preview_gui.py OUT_DIR [--window NAME] [--screen 1920x1080 --screen 2560x1440]
 ```
 
 Draws each window of `interface/BUR_ui.gui` with its textures and English texts. Every text is filled
 with its longest possible value (the longest branch of a scripted localisation, three-digit numbers),
 so the preview is the worst case. It reports `OVERFLOW`, `WIDE` and `OVERLAP` and exits 1 if there are
-any; a test runs it. It is a layout check, not a screenshot: the game's fonts differ slightly.
+any; a test runs it. It is a layout check, not a screenshot: the game's fonts differ slightly, and
+colour codes (`§Y`) are not drawn.
+
+With `--screen WxH` it also places every window by its position and orientation on a screen of that
+size, under a band for the game's own top bar (64 px, an assumption until checked in game), and saves
+`screen_<W>x<H>_<window>.png`. It reports `OFFSCREEN` for a window that does not fit and `TOPBAR` for
+one that starts above the bottom of our top bar. The tests check both resolutions of Stage 3.
 
 ## state_report.py
 

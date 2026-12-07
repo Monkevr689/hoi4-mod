@@ -11,10 +11,16 @@ case. Problems are printed:
   WIDE      a button label is wider than its button
   OVERLAP   two texts or buttons of one window cover each other
 
+With --screen WxH (repeatable) every window is also placed on a screen of that size by its position and
+orientation, beside the top bar, and saved as screen_<W>x<H>_<window>.png. Two more problems:
+
+  OFFSCREEN a window does not fit on the screen
+  TOPBAR    a window covers the game's top bar or ours (the band above TOPBAR_BOTTOM)
+
 This is a layout check, not a screenshot: the game's fonts, colours and scaling differ. Exit status is
 1 when there are problems.
 
-Usage: python3 tools/preview_gui.py OUT_DIR [--window NAME]
+Usage: python3 tools/preview_gui.py OUT_DIR [--window NAME] [--screen 1920x1080 --screen 2560x1440]
 """
 
 from __future__ import annotations
@@ -47,6 +53,11 @@ FONTS = {
 }
 FONT_DIRS = [Path("/usr/share/fonts/truetype/liberation"), Path("/usr/share/fonts/truetype/dejavu")]
 TEXT = (226, 214, 190)
+# The game's own top bar ends at about y = 64 at UI scale 1 (our strip is placed there, see gen_gui.py);
+# ours is 44 px below it. A window must stay below both. The 64 is an assumption until checked in game.
+GAME_TOPBAR = 64
+TOPBAR_BOTTOM = GAME_TOPBAR + 44
+SCREENS = ("1920x1080", "2560x1440")
 WARN = (230, 40, 30)
 
 
@@ -262,21 +273,102 @@ def windows(only: str | None):
                 yield block
 
 
+def anchor(orientation: str | None, w: int, h: int) -> tuple[int, int]:
+    """The point of a parent of size w x h that a child's position counts from."""
+    o = (orientation or "UPPER_LEFT").upper()
+    x = w // 2 if o == "CENTER" else w if o.endswith("RIGHT") else 0
+    y = h // 2 if o == "CENTER" else h if o.startswith("LOWER") else 0
+    return x, y
+
+
+def size_of(block: pdx.Block, parent_w: int, parent_h: int) -> tuple[int, int]:
+    s = block.block("size")
+    def dim(v, whole):
+        v = str(v)
+        return whole * int(v[:-1]) // 100 if v.endswith("%") else int(v)
+    return dim(s.value("width"), parent_w), dim(s.value("height"), parent_h)
+
+
+def placements(screen_w: int, screen_h: int):
+    """(top-level name, window block, (x0, y0, x1, y1)) for every window, nested ones included."""
+    res, _ = pdx.parse_file(ROOT / GUI_FILE)
+    out = []
+    def place(block, top, px, py, pw, ph):
+        w, h = size_of(block, pw, ph)
+        ax, ay = anchor(block.value("orientation"), pw, ph)
+        x, y = pos(block)
+        x0, y0 = px + ax + x, py + ay + y
+        inner = [p.value for p in block.pairs() if p.key == "containerWindowType"]
+        if inner:
+            for child in inner:
+                place(child, top, x0, y0, w, h)
+        else:
+            out.append((top, block, (x0, y0, x0 + w, y0 + h)))
+    for pair in res.root.block("guiTypes").pairs():
+        if pair.key == "containerWindowType" and isinstance(pair.value, pdx.Block):
+            place(pair.value, pair.value.value("name"), 0, 0, screen_w, screen_h)
+    return out
+
+
+def screen_problems(name: str, rect, screen_w: int, screen_h: int, is_topbar: bool) -> list[str]:
+    x0, y0, x1, y1 = rect
+    tag = f"{screen_w}x{screen_h}"
+    problems = []
+    if x0 < 0 or y0 < 0 or x1 > screen_w or y1 > screen_h:
+        problems.append(f"OFFSCREEN {tag} {name}: at ({x0}, {y0})-({x1}, {y1})")
+    if not is_topbar and y0 < TOPBAR_BOTTOM:
+        problems.append(f"TOPBAR    {tag} {name}: starts at y = {y0}, the top bars end at {TOPBAR_BOTTOM}")
+    return problems
+
+
+def render_screens(out: Path, screen: str, images: dict[str, Image.Image]) -> list[str]:
+    sw, sh = (int(v) for v in screen.lower().split("x"))
+    placed = placements(sw, sh)
+    problems = []
+    bars = [(n, r) for top, b, r in placed for n in [b.value("name")] if top.startswith("BUR_topbar")]
+    for top, block, rect in placed:
+        name = block.value("name")
+        problems += screen_problems(name, rect, sw, sh, top.startswith("BUR_topbar"))
+    for top, block, rect in placed:
+        name = block.value("name")
+        if top.startswith("BUR_topbar") or name not in images:
+            continue
+        canvas = Image.new("RGB", (sw, sh), (58, 62, 58))
+        d = ImageDraw.Draw(canvas)
+        d.rectangle((0, 0, sw, GAME_TOPBAR - 1), fill=(24, 26, 24))
+        fnt, _ = font("hoi_16mbs")
+        d.text((12, GAME_TOPBAR // 2 - 8), "the game's own top bar (assumed height)", font=fnt, fill=(150, 150, 140))
+        for bar, brect in bars:
+            if bar in images:
+                canvas.paste(images[bar].convert("RGB"), brect[:2])
+        canvas.paste(images[name].convert("RGB"), rect[:2])
+        canvas.save(out / f"screen_{sw}x{sh}_{name}.png")
+    return problems
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("out", help="folder for the preview PNGs")
     ap.add_argument("--window", help="only windows whose name contains this text")
+    ap.add_argument("--screen", action="append", default=[],
+                    help=f"also lay the windows out on a screen of this size, e.g. {SCREENS[0]} (repeatable)")
     args = ap.parse_args(argv)
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     sprites, textures, res = load_sprites(), {}, Resolver()
     problems = []
+    images = {}
     for block in windows(args.window):
         w = Window(block, sprites, textures, res)
         w.run()
         w.img.convert("RGB").save(out / f"{w.name}.png")
+        images[w.name] = w.img
         problems += w.problems
         print(f"{w.name}: {w.w}x{w.h}, {len(w.problems)} problem(s)")
+    for screen in args.screen:
+        found = render_screens(out, screen, images)
+        problems += found
+        print(f"screen {screen}: {len(found)} problem(s)")
     for p in problems:
         print(p)
     return 1 if problems else 0
