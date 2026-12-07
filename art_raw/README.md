@@ -19,6 +19,12 @@ licences are unknown, and the repository is public. They go in once the owner na
 the licence allows it (a Wikimedia Commons file, for example, needs its author and licence credited
 in `docs/ASSETS.md` and in the release notes).
 
+**Single pictures (drop-ins).** A picture saved here under a name from `docs/ART_PROMPTS.md` (for
+example `BUR_evt_press.png`) replaces that placeholder the next time `tools/gen_art.py` runs: it is cut
+to the game's size, icons lose their black background, and the advisor portrait is cut from the large
+one. `python3 tools/import_art.py --drops` lists the pictures found and what each replaces. A
+photograph of a real person needs its source and licence added to this file.
+
 The names of the icons, in reading order, are in `tools/import_art.py` (`FOCUS`, `SPIRIT`, `TECH`,
 `BANNERS`). To add a sheet with the same grid: put it here, add its file name and its names there, and
 run `gen_art.py` and `gen_gui.py`.

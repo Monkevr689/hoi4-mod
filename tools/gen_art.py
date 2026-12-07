@@ -1180,7 +1180,27 @@ def entries():
                     (lambda g=g, c=colors.get(key, (120, 120, 120)), s=900 + i: make_ideology_icon(g, c, s))))
     out.append(("Mod thumbnail", "Launcher thumbnail", (512, 512), "thumbnail.png", "placeholder",
                 "Provisional (gen_art.py), stamped", lambda: make_thumbnail(42)))
-    return out
+    return [with_drop_in(e) for e in out]
+
+
+def with_drop_in(entry):
+    """A placeholder whose drop-in picture is in art_raw/ (docs/ART_PROMPTS.md) is made from it and becomes
+    final. An advisor-size portrait ('<name> small') is cut from the drop-in of its large portrait."""
+    name, kind, size, rel, status, notes, build = entry
+    if status != "placeholder":
+        return entry
+    large = name[:-len(" small")] if name.endswith(" small") else None
+    src = import_art.drop_in(large or name)
+    if src is None:
+        return entry
+    note = f"Owner's art: art_raw/{src.name}"
+    if large:
+        def build(p=src, s=tuple(size)):
+            return import_art.small_from_large(import_art.from_drop(p, PORTRAIT_SIZE, "Leader portrait"), s)
+    else:
+        def build(p=src, s=tuple(size), k=kind):
+            return import_art.from_drop(p, s, k)
+    return (name, kind, size, rel, "final", note, build)
 
 
 def owner_icons():

@@ -8,6 +8,10 @@ pixel block on flags too small for text) so they can never be mistaken for final
 Status values: `needed` (not yet in the mod), `placeholder` (marked placeholder in the mod),
 `final` (real art supplied).
 
+**Replacing a placeholder:** `docs/ART_PROMPTS.md` (written by `tools/art_prompts.py`) has an image
+prompt for every placeholder row, with the file name to save it under in `art_raw/`. `tools/gen_art.py`
+makes the game file from that picture and turns the row `final` ("Owner's art: art_raw/<file>").
+
 ## Standard sizes
 
 Sizes and formats are confirmed against the installed game's vanilla assets at the start of Phase 1;

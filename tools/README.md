@@ -20,8 +20,9 @@ game install.
 | `publish_release.py` | Packages the committed state and replaces the build on the `release` branch (mod folder, launcher file, INSTALL.txt, RELEASE_NOTES.md, README, LORE); `--push` pushes it |
 | `state_report.py` | Lists every state with owner, controller, cores and claims on 1 January 1954 (game files plus the mod's) and flags what does not fit the 1954 spec |
 | `gen_art.py` | Writes every texture: the procedural art (portraits, event and superevent pictures, ideology icons, interface textures) and the owner's icons at game size; keeps `docs/ASSETS.md` in step |
-| `import_art.py` | Cuts the owner's icon sheets in `art_raw/` into icons (black background removed), holds the table of which icon each focus, spirit, technology and superevent uses, and makes a contact sheet |
+| `import_art.py` | Cuts the owner's icon sheets in `art_raw/` into icons (black background removed), holds the table of which icon each focus, spirit, technology and superevent uses, makes a contact sheet, and imports single pictures named after a placeholder (`--drops` lists them) |
 | `gen_gui.py` | Writes the custom interface and the minigame plumbing (windows, sprites, scripted GUIs, scripted localisation, generated effects and triggers) |
+| `art_prompts.py` | Writes `docs/ART_PROMPTS.md`: an image prompt, file name and size for every placeholder in `docs/ASSETS.md` (real people get a request for a licensed photograph instead); `--check` |
 | `preview_gui.py` | Renders the custom windows to PNG with their longest possible texts, and reports text overflow, labels too wide for buttons and overlaps; with `--screen`, lays them out on a 1920×1080 or 2560×1440 screen and reports windows off the screen or over the top bars |
 
 ## validate.py

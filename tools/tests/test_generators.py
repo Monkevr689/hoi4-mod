@@ -8,15 +8,18 @@ import io
 import re
 import tempfile
 import unittest
+from pathlib import Path
 
 from tests.helpers import TOOLS
 
 try:  # the art and GUI tools need Pillow and numpy; the rest of the tools do not
     import gen_art
     import gen_gui
+    import import_art
     import preview_gui
 except ImportError:  # pragma: no cover
-    gen_art = gen_gui = preview_gui = None
+    gen_art = gen_gui = import_art = preview_gui = None
+import art_prompts
 NEEDS_PIL = unittest.skipIf(gen_art is None, "Pillow and numpy are not installed")
 
 REPO = TOOLS.parent
@@ -133,3 +136,70 @@ class GenHistoryTests(unittest.TestCase):
             lines = f.read_text(encoding="utf-8").splitlines()
             self.assertEqual(lines[-1], f"set_country_flag = {gen_history.FLAG}", f.name)
             self.assertTrue(any(ln.startswith("recruit_character") for ln in lines), f.name)
+
+
+@NEEDS_PIL
+class ArtPromptTests(unittest.TestCase):
+    """Stage 4: every placeholder has a prompt, and a picture saved under its name replaces it."""
+
+    REAL_PEOPLE = ("BUR_BUL_boris_iii", "BUR_BUL_prince_kiril", "BUR_BUL_kosta_lulchev", "BUR_BUL_nikola_petkov",
+                   "BUR_BUL_traicho_kostov", "BUR_BUL_dimitar_gichev")
+
+    def test_every_placeholder_has_a_prompt(self):
+        self.assertEqual(art_prompts.missing(), [])
+        self.assertGreaterEqual(len(art_prompts.placeholders()), 60)
+
+    def test_the_prompt_file_is_up_to_date(self):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            status = art_prompts.main(["--check"])
+        self.assertEqual(status, 0, out.getvalue())
+
+    def test_each_prompt_says_hoi4_mod_label_file_and_size(self):
+        text = read(art_prompts.OUT)
+        for row in art_prompts.placeholders():
+            block = text.split(f"### {row.name}\n", 1)[1].split("\n### ", 1)[0]
+            self.assertIn(f"`art_raw/{art_prompts.file_name(row)}`", block, row.name)
+            self.assertIn(f"in game {row.size}", block, row.name)
+            self.assertRegex(block, r"\*\*(REAL PLACE|FICTIONAL|REAL PERSON)\*\*", row.name)
+            if row.name not in self.REAL_PEOPLE:
+                self.assertIn("Hearts of Iron IV mod", block, row.name)
+
+    def test_real_people_are_never_generated(self):
+        text = read(art_prompts.OUT)
+        for name in self.REAL_PEOPLE:
+            self.assertEqual(art_prompts.PROMPTS[name][0], "REAL PERSON")
+            if f"### {name}\n" in text:
+                block = text.split(f"### {name}\n", 1)[1].split("\n### ", 1)[0]
+                self.assertIn("Do not generate", block)
+                self.assertNotIn("```text", block)
+
+    def test_file_names_match_the_importer(self):
+        for row in art_prompts.placeholders():
+            self.assertEqual(art_prompts.file_name(row), import_art.drop_stem(row.name) + ".png")
+
+    def test_a_drop_in_replaces_its_placeholder(self):
+        from PIL import Image
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            raw = Path(tmp)
+            Image.new("RGB", (1024, 1536), (120, 60, 40)).save(raw / "BUR_BUL_kalin_nedev.png")
+            icon = Image.new("RGB", (1024, 1024), (0, 0, 0))
+            icon.paste((200, 160, 40), (400, 400, 624, 624))
+            icon.save(raw / "BUR_royalist_icon.png")
+            self.assertEqual(import_art.drop_in("BUR_BUL_kalin_nedev", raw).name, "BUR_BUL_kalin_nedev.png")
+            self.assertIsNone(import_art.drop_in("BUR_BUL_kosta_pandev", raw))
+            portrait = import_art.from_drop(raw / "BUR_BUL_kalin_nedev.png", (156, 210), "Leader portrait")
+            self.assertEqual(portrait.size, (156, 210))
+            emblem = import_art.from_drop(raw / "BUR_royalist_icon.png", (32, 32), "Ideology icon")
+            self.assertEqual(emblem.size, (32, 32))
+            self.assertEqual(emblem.getpixel((0, 0))[3], 0, "the black background should be transparent")
+            def fake_drop_in(name):
+                return raw / "BUR_BUL_kalin_nedev.png" if name == "BUR_BUL_kalin_nedev" else None
+            with mock.patch.object(import_art, "drop_in", fake_drop_in):
+                rows = {e[0]: e for e in gen_art.entries()}
+                big, small = rows["BUR_BUL_kalin_nedev"], rows["BUR_BUL_kalin_nedev small"]
+                self.assertEqual((big[4], small[4]), ("final", "final"))
+                self.assertIn("Owner's art: art_raw/BUR_BUL_kalin_nedev.png", big[5])
+                self.assertEqual(small[6]().size, gen_art.SMALL_PORTRAIT_SIZE)
+                self.assertEqual(rows["BUR_BUL_kosta_pandev"][4], "placeholder")

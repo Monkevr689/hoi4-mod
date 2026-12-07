@@ -10,9 +10,14 @@ It never writes game files itself: `tools/gen_art.py` calls `render()` and write
 The tables at the bottom are the only place to change which picture a focus, spirit, technology,
 superevent or event uses.
 
+Single pictures ("drop-ins"): a file in art_raw/ named after a placeholder of docs/ASSETS.md, as
+docs/ART_PROMPTS.md gives it (`BUR_evt_press.png`), replaces that placeholder. `drop_in()` finds it and
+`from_drop()` cuts it to the game's size; `tools/gen_art.py` writes it and marks the row final.
+
 Usage:
   python3 tools/import_art.py --sheet OUT.png     contact sheet of every icon and where it is used
   python3 tools/import_art.py --missing           focuses, spirits and technologies without an icon
+  python3 tools/import_art.py --drops             the drop-in files found and what they replace
 """
 
 from __future__ import annotations
@@ -281,7 +286,9 @@ def photo(name: str, size: tuple[int, int]) -> Image.Image:
     return _cover(img, size)
 
 
-def _cover(img: Image.Image, size: tuple[int, int]) -> Image.Image:
+def _cover(img: Image.Image, size: tuple[int, int], top: float = 0.5) -> Image.Image:
+    """Crop to the aspect of `size` and resize. `top` places a vertical crop: 0 keeps the top, 0.5 the
+    middle (portraits use 0.2 so the face stays in)."""
     w, h = size
     target = w / h
     if img.width / img.height > target:
@@ -290,9 +297,45 @@ def _cover(img: Image.Image, size: tuple[int, int]) -> Image.Image:
         img = img.crop((x, 0, x + nw, img.height))
     else:
         nh = round(img.width / target)
-        y = (img.height - nh) // 2
+        y = round((img.height - nh) * top)
         img = img.crop((0, y, img.width, y + nh))
     return img.resize(size, Image.LANCZOS)
+
+
+# --- drop-ins: single pictures named after a placeholder ------------------------------------------------
+DROP_EXTS = (".png", ".jpg", ".jpeg", ".webp")
+PORTRAIT_KINDS = ("Leader portrait", "Leader portrait (shared)")
+
+
+def drop_stem(asset: str) -> str:
+    """The file name (without extension) for an asset of docs/ASSETS.md: 'BUR_royalist icon' ->
+    'BUR_royalist_icon'. tools/art_prompts.py gives the same names."""
+    return re.sub(r"[^A-Za-z0-9_]+", "_", asset).strip("_")
+
+
+def drop_in(asset: str, raw: Path = RAW) -> Path | None:
+    for ext in DROP_EXTS:
+        for p in (raw / (drop_stem(asset) + ext), raw / (drop_stem(asset) + ext.upper())):
+            if p.is_file():
+                return p
+    return None
+
+
+def from_drop(path: Path, size: tuple[int, int], kind: str) -> Image.Image:
+    """A drop-in picture cut to the game's size. Icons lose their black background; portraits keep the
+    upper part of the picture."""
+    img = Image.open(path)
+    if kind == "Ideology icon":
+        return fit(cut_out(np.asarray(img.convert("RGB"))), size)
+    if kind in PORTRAIT_KINDS:
+        return _cover(img.convert("RGB"), size, top=0.2)
+    return _cover(img.convert("RGB"), size)
+
+
+def small_from_large(big: Image.Image, size: tuple[int, int]) -> Image.Image:
+    """The advisor portrait: the head and shoulders of the large portrait (gen_art.make_small_portrait)."""
+    h = round(big.width * size[1] / size[0])
+    return big.crop((0, 0, big.width, h)).resize(size, Image.LANCZOS)
 
 
 # --- where each picture is used -----------------------------------------------------------------------
@@ -511,6 +554,7 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--sheet", help="write a contact sheet PNG here")
     ap.add_argument("--missing", action="store_true", help="list focuses, spirits and techs without an icon")
+    ap.add_argument("--drops", action="store_true", help="list drop-in pictures in art_raw/ and what they replace")
     args = ap.parse_args(argv)
     for kind in SHEETS:
         print(f"{SHEETS[kind].file}: {len(cells(kind))} icons")
@@ -523,6 +567,14 @@ def main(argv=None) -> int:
             print(f"{kind} without an icon: {len(items)}")
             for item in items:
                 print(f"  {item}")
+    if args.drops:
+        import art_prompts
+        names = {drop_stem(r.name): r for r in art_prompts.placeholders()}
+        sheets = {s.file for s in SHEETS.values()} | {BANNER_FILE} | {f for f, _box in PHOTOS.values()}
+        for f in sorted(RAW.iterdir()):
+            if f.suffix.lower() in DROP_EXTS and f.name not in sheets:
+                row = names.get(f.stem)
+                print(f"  {f.name}: " + (f"replaces {row.name} ({row.kind})" if row else "matches no placeholder"))
     return 0
 
 
