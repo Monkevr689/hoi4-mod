@@ -1,0 +1,116 @@
+# Iron Rose: the Soviet crisis and the early ending of a Soviet occupation (decision D-016).
+# BUR_crisis_monthly (common/scripted_effects/BUR_crisis_effects.txt) starts the chain.
+add_namespace = BUR_crisis
+
+# Moscow's note: the warning.
+country_event = {
+	id = BUR_crisis.1
+	title = BUR_crisis.1.t
+	picture = GFX_BUR_evt_soviet_colonel
+	desc = BUR_crisis.1.d
+	is_triggered_only = yes
+
+	# Accept the security mission.
+	option = {
+		name = BUR_crisis.1.a
+		ai_chance = { factor = 70 }
+		BUR_soviet_mission_accept = yes
+	}
+	# Ask the Armistice Commission to examine the claim: Moscow waits 60 days.
+	option = {
+		name = BUR_crisis.1.b
+		ai_chance = { factor = 30 }
+		add_political_power = -50
+		BUR_west_up_5 = yes
+		custom_effect_tooltip = BUR_crisis.1.b.tt
+		hidden_effect = { country_event = { id = BUR_crisis.9 days = 60 } }
+	}
+	# Refuse: Moscow waits 30 days.
+	option = {
+		name = BUR_crisis.1.c
+		ai_chance = { factor = 0 }
+		BUR_east_down_5 = yes
+		BUR_army_up_5 = yes
+		custom_effect_tooltip = BUR_crisis.1.c.tt
+		hidden_effect = { country_event = { id = BUR_crisis.9 days = 30 } }
+	}
+}
+
+# The final note: the last chance.
+country_event = {
+	id = BUR_crisis.2
+	title = BUR_crisis.2.t
+	picture = GFX_BUR_evt_soviet_colonel
+	desc = BUR_crisis.2.d
+	is_triggered_only = yes
+
+	# Accept the mission after all.
+	option = {
+		name = BUR_crisis.2.a
+		ai_chance = { factor = 100 }
+		BUR_soviet_mission_accept = yes
+		BUR_prestige_down_5 = yes
+	}
+	# Refuse again: the campaign ends.
+	option = {
+		name = BUR_crisis.2.b
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = BUR_crisis.2.b.tt
+		hidden_effect = { country_event = { id = BUR_crisis.3 days = 7 } }
+	}
+}
+
+# The ending: the ships at Varna.
+country_event = {
+	id = BUR_crisis.3
+	title = BUR_crisis.3.t
+	picture = GFX_BUR_evt_soviet_colonel
+	desc = BUR_crisis.3.d
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { BUR_ending_soviet_occupation = yes }
+	}
+	option = {
+		name = BUR_crisis.3.a
+		hidden_effect = { country_event = { id = BUR_crisis.4 days = 1 } }
+	}
+}
+
+# The epilogue: what became of them.
+country_event = {
+	id = BUR_crisis.4
+	title = BUR_crisis.4.t
+	picture = GFX_BUR_evt_vrana_night
+	desc = BUR_crisis.4.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_crisis.4.a
+	}
+}
+
+# Moscow lets its note lapse: the pretext is gone.
+country_event = {
+	id = BUR_crisis.5
+	title = BUR_crisis.5.t
+	picture = GFX_BUR_evt_chancery_papers
+	desc = BUR_crisis.5.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_crisis.5.a
+		BUR_prestige_up_5 = yes
+	}
+}
+
+# Hidden: Moscow looks again at the end of its delay.
+country_event = {
+	id = BUR_crisis.9
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		BUR_crisis_check = yes
+	}
+}

@@ -131,6 +131,25 @@ ideas = {
 				war_support_factor = -0.03
 			}
 		}
+		# --- The Soviet crisis (events/BUR_crisis.txt) ------------------------------------------
+		BUR_soviet_security_mission = {
+			picture = BUR_soviet_security_mission
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = -0.10
+			}
+		}
+		BUR_soviet_occupation = {
+			picture = BUR_soviet_occupation
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.10
+				political_power_factor = -0.25
+			}
+		}
 		# --- The meters at their edges (BUR_update_meter_spirits) -------------------------------
 		BUR_spirit_unrest = {
 			picture = BUR_spirit_unrest

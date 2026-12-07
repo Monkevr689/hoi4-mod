@@ -1,0 +1,64 @@
+# Iron Rose: the Soviet crisis and the early ending of a Soviet occupation (events/BUR_crisis.txt;
+# docs/design/systems.md §8, decision D-016). Every step is signposted: a note, a final note whose
+# refusal says that the campaign ends, then the ending. The player may play on as a sandbox.
+
+# Monthly (on_monthly_BUL): Moscow sends its note when the pretext holds.
+BUR_crisis_monthly = {
+	if = {
+		limit = {
+			has_country_flag = BUR_boris_dead
+			date > 1954.3.1
+			NOT = { has_country_flag = BUR_soviet_crisis_active }
+			NOT = { has_country_flag = BUR_soviet_crisis_cooldown }
+			NOT = { has_country_flag = BUR_soviet_mission }
+			NOT = { has_global_flag = BUR_ending_soviet_occupation }
+			BUR_soviet_pretext = yes
+		}
+		set_country_flag = BUR_soviet_crisis_active
+		country_event = { id = BUR_crisis.1 }
+	}
+}
+
+# Fired by the hidden check BUR_crisis.9: the final note if the pretext still holds, otherwise Moscow
+# lets the matter drop for a year.
+BUR_crisis_check = {
+	if = {
+		limit = { BUR_soviet_pretext = yes }
+		country_event = { id = BUR_crisis.2 }
+	}
+	else = {
+		clr_country_flag = BUR_soviet_crisis_active
+		set_country_flag = { flag = BUR_soviet_crisis_cooldown days = 365 value = 1 }
+		country_event = { id = BUR_crisis.5 }
+	}
+}
+
+# The Soviet security mission is accepted: the crisis ends, at a price.
+BUR_soviet_mission_accept = {
+	clr_country_flag = BUR_soviet_crisis_active
+	set_country_flag = BUR_soviet_mission
+	add_ideas = BUR_soviet_security_mission
+	BUR_east_up_15 = yes
+	BUR_west_down_10 = yes
+	BUR_prestige_down_10 = yes
+	BUR_army_down_5 = yes
+	BUR_unrest_down_10 = yes
+}
+
+# The ending: Bulgaria under Soviet occupation. The game goes on as a sandbox.
+BUR_ending_soviet_occupation = {
+	clr_country_flag = BUR_soviet_crisis_active
+	set_global_flag = BUR_ending_soviet_occupation
+	set_country_flag = BUR_game_over
+	add_ideas = BUR_soviet_occupation
+	if = {
+		limit = { country_exists = SOV }
+		SOV = { puppet = BUL }
+	}
+	BUR_superevent_varna_ships = yes
+}
+
+BUR_superevent_varna_ships = {
+	set_variable = { global.BUR_superevent_id = 5 }
+	BUR_superevent_show = yes
+}

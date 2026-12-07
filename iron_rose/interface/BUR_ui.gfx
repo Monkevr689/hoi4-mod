@@ -189,4 +189,8 @@ spriteTypes = {
 		name = "GFX_BUR_super_first_cache"
 		texturefile = "gfx/interface/superevents/BUR_super_first_cache.dds"
 	}
+	spriteType = {
+		name = "GFX_BUR_super_varna_ships"
+		texturefile = "gfx/interface/superevents/BUR_super_varna_ships.dds"
+	}
 }

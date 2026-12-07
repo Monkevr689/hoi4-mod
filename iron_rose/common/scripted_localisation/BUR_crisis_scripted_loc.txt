@@ -1,0 +1,17 @@
+# Iron Rose: texts chosen by state in the Soviet crisis (events/BUR_crisis.txt).
+# The epilogue of the Soviet occupation: what the investigation of the Tsar's death had found
+# (the ladder in docs/lore/secrets.md).
+defined_text = {
+	name = BUR_GetSovietEndingTruth
+	text = {
+		trigger = { check_variable = { BUR_investigation_rung > 2 } }
+		localization_key = BUR_ending_truth_3
+	}
+	text = {
+		trigger = { check_variable = { BUR_investigation_rung > 0 } }
+		localization_key = BUR_ending_truth_1
+	}
+	text = {
+		localization_key = BUR_ending_truth_0
+	}
+}

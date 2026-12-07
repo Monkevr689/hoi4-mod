@@ -1,4 +1,4 @@
-# Iron Rose — alpha 0.6.0 ("The Assembly Votes")
+# Iron Rose — alpha 0.7.0 ("No Confidence")
 
 An original alternate-history total conversion for **Hearts of Iron IV**, centred on the Kingdom of
 Bulgaria from **1 January 1954** to **31 December 1976**.
@@ -16,6 +16,14 @@ The full story so far is in **[LORE.md](LORE.md)**.
 This is an **early alpha**, not the finished mod. What changed, what is still untested and what is
 needed next are in **[RELEASE_NOTES.md](RELEASE_NOTES.md)**. Installing takes three steps:
 **[INSTALL.txt](INSTALL.txt)**.
+
+### New in 0.7
+- **Governments can fall.** When Coalition Stability drops below 31, the opposition tables a motion of
+  no confidence. If it passes, the Regency Council appoints one of three new cabinets, and the parties
+  in government change with it.
+- **The Soviet crisis and the first early ending.** If Eastern Influence climbs too high while the
+  country looks ungovernable, Moscow demands a Soviet security mission. Refusing its final note ends
+  the campaign. You are warned twice before that choice.
 
 ### New in 0.6
 - **The Assembly votes.** Six bills of 1954 can be tabled from the decisions: the budget, the Army
@@ -72,6 +80,13 @@ Choose the only bookmark, **The Iron Rose**, and pick **Bulgaria**.
   Assembly window on the count: how each party votes and how many of its deputies break ranks. The
   budget needs 121 votes for; every other bill needs more votes for than against. Between 0 and 4
   deputies are absent on the day, so a bill with no votes to spare can still fail.
+- **A motion of no confidence** comes when Coalition Stability falls below 31. The window counts it as
+  votes for the government, and the vote is held within 14 days. A motion cannot be withdrawn. If it
+  passes, choose the next cabinet: Hadzhiev again, a cabinet of the centre, or Petkov's Agrarian
+  Concord.
+- **Watch Eastern Influence.** Above 74, with Public Unrest above 69 or Army Loyalty below 26, the
+  Soviet Embassy sends a note. You can accept a Soviet security mission, ask the Armistice Commission
+  to examine the claim, or refuse. Refusing the final note ends the campaign, and its tooltip says so.
 - **The top bar** (under the game's own) has buttons for the **Assembly**, the **Caches** and the
   **Bureau**. Each window closes with its × or with Escape. Hover over anything for an explanation.
 - **The Bureau** is introduced at the end of January, **the Caches** in mid-February. Draw on the
@@ -86,7 +101,9 @@ Choose the only bookmark, **The Iron Rose**, and pick **Bulgaria**.
   (see RELEASE_NOTES.md).
 - Armies, navies, air forces and technology are the game's 1936 ones, not 1954's.
 - Other countries have 1954 governments but no content of their own yet.
-- The Assembly votes on six bills of 1954. More bills, elections and changes of government come later.
+- The Assembly votes on six bills of 1954, and a lost motion of no confidence changes the cabinet.
+  More bills, elections, ministries and the investiture vote come later.
+- Of the three early endings in the design, only the Soviet occupation exists so far.
 - The armour in the caches cannot be drawn yet.
 
 ## Reporting problems

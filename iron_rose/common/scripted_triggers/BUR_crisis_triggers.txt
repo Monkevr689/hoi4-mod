@@ -1,0 +1,11 @@
+# Iron Rose: the Soviet crisis (events/BUR_crisis.txt; docs/design/systems.md §8, decision D-016).
+
+# Moscow's pretext for a "security mission": high Eastern Influence while the state looks unable to keep
+# order (high Public Unrest or a disloyal army).
+BUR_soviet_pretext = {
+	check_variable = { BUR_meter_east > 74 }
+	OR = {
+		check_variable = { BUR_meter_unrest > 69 }
+		check_variable = { BUR_meter_army < 26 }
+	}
+}

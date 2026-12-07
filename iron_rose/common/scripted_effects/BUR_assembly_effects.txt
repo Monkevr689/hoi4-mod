@@ -7,6 +7,7 @@ BUR_assembly_setup = {
 	set_variable = { BUR_bill_last = 0 }
 	set_variable = { BUR_bill_bribes = 0 }
 	set_variable = { BUR_scandal_risk = 0 }
+	set_variable = { BUR_cabinet = 1 }
 	set_variable = { BUR_discipline_pladne = 60 }
 	set_variable = { BUR_trust_pladne = -30 }
 	set_variable = { BUR_base_pladne = 0 }
@@ -195,6 +196,224 @@ BUR_bill_table_arsenal_export = {
 		if = { limit = { is_ai = no } set_country_flag = BUR_ui_assembly_open clr_country_flag = BUR_ui_caches_open clr_country_flag = BUR_ui_bureau_open }
 	}
 	if = { limit = { is_ai = yes } BUR_vote_ai_lobby = yes BUR_vote_hold = yes }
+}
+
+# The opposition tables a motion of no confidence: government parties stand at 1, the others at their
+# opposition stance. The vote is held after 14 days (BUR_assembly.5) unless the player holds it sooner.
+BUR_motion_table = {
+	set_variable = { BUR_bill_active = 7 }
+	set_variable = { BUR_bill_majority = 0 }
+	set_country_flag = BUR_bill_motion
+	if = { limit = { check_variable = { BUR_in_government_pladne = 1 } } set_variable = { BUR_base_pladne = 1 } } else = { set_variable = { BUR_base_pladne = -2 } }
+	if = { limit = { check_variable = { BUR_in_government_vrabcha = 1 } } set_variable = { BUR_base_vrabcha = 1 } } else = { set_variable = { BUR_base_vrabcha = -1 } }
+	if = { limit = { check_variable = { BUR_in_government_crown = 1 } } set_variable = { BUR_base_crown = 1 } } else = { set_variable = { BUR_base_crown = -1 } }
+	if = { limit = { check_variable = { BUR_in_government_democrats = 1 } } set_variable = { BUR_base_democrats = 1 } } else = { set_variable = { BUR_base_democrats = -1 } }
+	if = { limit = { check_variable = { BUR_in_government_tarnovo = 1 } } set_variable = { BUR_base_tarnovo = 1 } } else = { set_variable = { BUR_base_tarnovo = -1 } }
+	if = { limit = { check_variable = { BUR_in_government_socdem = 1 } } set_variable = { BUR_base_socdem = 1 } } else = { set_variable = { BUR_base_socdem = -2 } }
+	if = { limit = { check_variable = { BUR_in_government_natunion = 1 } } set_variable = { BUR_base_natunion = 1 } } else = { set_variable = { BUR_base_natunion = 0 } }
+	if = { limit = { check_variable = { BUR_in_government_ulf = 1 } } set_variable = { BUR_base_ulf = 1 } } else = { set_variable = { BUR_base_ulf = -2 } }
+	if = { limit = { check_variable = { BUR_in_government_cdu = 1 } } set_variable = { BUR_base_cdu = 1 } } else = { set_variable = { BUR_base_cdu = -1 } }
+	if = { limit = { check_variable = { BUR_in_government_zveno = 1 } } set_variable = { BUR_base_zveno = 1 } } else = { set_variable = { BUR_base_zveno = 0 } }
+	if = { limit = { check_variable = { BUR_in_government_balkan = 1 } } set_variable = { BUR_base_balkan = 1 } } else = { set_variable = { BUR_base_balkan = -1 } }
+	if = { limit = { check_variable = { BUR_in_government_rights = 1 } } set_variable = { BUR_base_rights = 1 } } else = { set_variable = { BUR_base_rights = -1 } }
+	BUR_bill_reset_tools = yes
+	BUR_vote_compute = yes
+	country_event = { id = BUR_assembly.5 days = 14 }
+	if = { limit = { is_ai = no } set_country_flag = BUR_ui_assembly_open clr_country_flag = BUR_ui_caches_open clr_country_flag = BUR_ui_bureau_open country_event = { id = BUR_assembly.4 } }
+	if = { limit = { is_ai = yes } BUR_vote_ai_lobby = yes BUR_vote_hold = yes }
+}
+# Monthly (on_monthly_BUL): below 31 Coalition Stability the opposition may table a motion (50% a month).
+BUR_assembly_monthly = {
+	if = {
+		limit = {
+			has_country_flag = BUR_boris_dead
+			check_variable = { BUR_meter_coalition < 31 }
+			check_variable = { BUR_bill_active = 0 }
+			NOT = { has_country_flag = BUR_motion_cooldown }
+		}
+		random_list = {
+			50 = { BUR_motion_table = yes }
+			50 = { }
+		}
+	}
+}
+
+# Cabinets the Regency Council can appoint (BUR_assembly.7): who is in government, and their trust.
+BUR_cabinet_form_concord = {
+	custom_effect_tooltip = BUR_cabinet_concord_tt
+	hidden_effect = {
+		set_variable = { BUR_cabinet = 1 }
+		if = { limit = { check_variable = { BUR_in_government_pladne = 1 } } subtract_from_variable = { BUR_trust_pladne = 15 } }
+		set_variable = { BUR_in_government_pladne = 0 }
+		if = { limit = { check_variable = { BUR_trust_vrabcha < 20 } } set_variable = { BUR_trust_vrabcha = 20 } }
+		set_variable = { BUR_in_government_vrabcha = 1 }
+		if = { limit = { check_variable = { BUR_trust_crown < 20 } } set_variable = { BUR_trust_crown = 20 } }
+		set_variable = { BUR_in_government_crown = 1 }
+		if = { limit = { check_variable = { BUR_trust_democrats < 20 } } set_variable = { BUR_trust_democrats = 20 } }
+		set_variable = { BUR_in_government_democrats = 1 }
+		if = { limit = { check_variable = { BUR_trust_tarnovo < 20 } } set_variable = { BUR_trust_tarnovo = 20 } }
+		set_variable = { BUR_in_government_tarnovo = 1 }
+		if = { limit = { check_variable = { BUR_in_government_socdem = 1 } } subtract_from_variable = { BUR_trust_socdem = 15 } }
+		set_variable = { BUR_in_government_socdem = 0 }
+		if = { limit = { check_variable = { BUR_in_government_natunion = 1 } } subtract_from_variable = { BUR_trust_natunion = 15 } }
+		set_variable = { BUR_in_government_natunion = 0 }
+		if = { limit = { check_variable = { BUR_in_government_ulf = 1 } } subtract_from_variable = { BUR_trust_ulf = 15 } }
+		set_variable = { BUR_in_government_ulf = 0 }
+		if = { limit = { check_variable = { BUR_trust_cdu < 20 } } set_variable = { BUR_trust_cdu = 20 } }
+		set_variable = { BUR_in_government_cdu = 1 }
+		if = { limit = { check_variable = { BUR_in_government_zveno = 1 } } subtract_from_variable = { BUR_trust_zveno = 15 } }
+		set_variable = { BUR_in_government_zveno = 0 }
+		if = { limit = { check_variable = { BUR_in_government_balkan = 1 } } subtract_from_variable = { BUR_trust_balkan = 15 } }
+		set_variable = { BUR_in_government_balkan = 0 }
+		if = { limit = { check_variable = { BUR_in_government_rights = 1 } } subtract_from_variable = { BUR_trust_rights = 15 } }
+		set_variable = { BUR_in_government_rights = 0 }
+		set_variable = { BUR_seats_government = 0 }
+		if = { limit = { check_variable = { BUR_in_government_pladne = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_pladne } }
+		if = { limit = { check_variable = { BUR_in_government_vrabcha = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_vrabcha } }
+		if = { limit = { check_variable = { BUR_in_government_crown = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_crown } }
+		if = { limit = { check_variable = { BUR_in_government_democrats = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_democrats } }
+		if = { limit = { check_variable = { BUR_in_government_tarnovo = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_tarnovo } }
+		if = { limit = { check_variable = { BUR_in_government_socdem = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_socdem } }
+		if = { limit = { check_variable = { BUR_in_government_natunion = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_natunion } }
+		if = { limit = { check_variable = { BUR_in_government_ulf = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_ulf } }
+		if = { limit = { check_variable = { BUR_in_government_cdu = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_cdu } }
+		if = { limit = { check_variable = { BUR_in_government_zveno = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_zveno } }
+		if = { limit = { check_variable = { BUR_in_government_balkan = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_balkan } }
+		if = { limit = { check_variable = { BUR_in_government_rights = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_rights } }
+		BUR_update_ui_frames = yes
+	}
+}
+BUR_cabinet_form_concord_ii = {
+	custom_effect_tooltip = BUR_cabinet_concord_ii_tt
+	hidden_effect = {
+		set_variable = { BUR_cabinet = 2 }
+		if = { limit = { check_variable = { BUR_in_government_pladne = 1 } } subtract_from_variable = { BUR_trust_pladne = 15 } }
+		set_variable = { BUR_in_government_pladne = 0 }
+		if = { limit = { check_variable = { BUR_trust_vrabcha < 20 } } set_variable = { BUR_trust_vrabcha = 20 } }
+		set_variable = { BUR_in_government_vrabcha = 1 }
+		if = { limit = { check_variable = { BUR_trust_crown < 20 } } set_variable = { BUR_trust_crown = 20 } }
+		set_variable = { BUR_in_government_crown = 1 }
+		if = { limit = { check_variable = { BUR_trust_democrats < 20 } } set_variable = { BUR_trust_democrats = 20 } }
+		set_variable = { BUR_in_government_democrats = 1 }
+		if = { limit = { check_variable = { BUR_trust_tarnovo < 20 } } set_variable = { BUR_trust_tarnovo = 20 } }
+		set_variable = { BUR_in_government_tarnovo = 1 }
+		if = { limit = { check_variable = { BUR_in_government_socdem = 1 } } subtract_from_variable = { BUR_trust_socdem = 15 } }
+		set_variable = { BUR_in_government_socdem = 0 }
+		if = { limit = { check_variable = { BUR_in_government_natunion = 1 } } subtract_from_variable = { BUR_trust_natunion = 15 } }
+		set_variable = { BUR_in_government_natunion = 0 }
+		if = { limit = { check_variable = { BUR_in_government_ulf = 1 } } subtract_from_variable = { BUR_trust_ulf = 15 } }
+		set_variable = { BUR_in_government_ulf = 0 }
+		if = { limit = { check_variable = { BUR_trust_cdu < 20 } } set_variable = { BUR_trust_cdu = 20 } }
+		set_variable = { BUR_in_government_cdu = 1 }
+		if = { limit = { check_variable = { BUR_in_government_zveno = 1 } } subtract_from_variable = { BUR_trust_zveno = 15 } }
+		set_variable = { BUR_in_government_zveno = 0 }
+		if = { limit = { check_variable = { BUR_in_government_balkan = 1 } } subtract_from_variable = { BUR_trust_balkan = 15 } }
+		set_variable = { BUR_in_government_balkan = 0 }
+		if = { limit = { check_variable = { BUR_in_government_rights = 1 } } subtract_from_variable = { BUR_trust_rights = 15 } }
+		set_variable = { BUR_in_government_rights = 0 }
+		set_variable = { BUR_seats_government = 0 }
+		if = { limit = { check_variable = { BUR_in_government_pladne = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_pladne } }
+		if = { limit = { check_variable = { BUR_in_government_vrabcha = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_vrabcha } }
+		if = { limit = { check_variable = { BUR_in_government_crown = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_crown } }
+		if = { limit = { check_variable = { BUR_in_government_democrats = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_democrats } }
+		if = { limit = { check_variable = { BUR_in_government_tarnovo = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_tarnovo } }
+		if = { limit = { check_variable = { BUR_in_government_socdem = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_socdem } }
+		if = { limit = { check_variable = { BUR_in_government_natunion = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_natunion } }
+		if = { limit = { check_variable = { BUR_in_government_ulf = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_ulf } }
+		if = { limit = { check_variable = { BUR_in_government_cdu = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_cdu } }
+		if = { limit = { check_variable = { BUR_in_government_zveno = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_zveno } }
+		if = { limit = { check_variable = { BUR_in_government_balkan = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_balkan } }
+		if = { limit = { check_variable = { BUR_in_government_rights = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_rights } }
+		BUR_update_ui_frames = yes
+	}
+}
+BUR_cabinet_form_centre = {
+	custom_effect_tooltip = BUR_cabinet_centre_tt
+	hidden_effect = {
+		set_variable = { BUR_cabinet = 3 }
+		if = { limit = { check_variable = { BUR_in_government_pladne = 1 } } subtract_from_variable = { BUR_trust_pladne = 15 } }
+		set_variable = { BUR_in_government_pladne = 0 }
+		if = { limit = { check_variable = { BUR_trust_vrabcha < 20 } } set_variable = { BUR_trust_vrabcha = 20 } }
+		set_variable = { BUR_in_government_vrabcha = 1 }
+		if = { limit = { check_variable = { BUR_in_government_crown = 1 } } subtract_from_variable = { BUR_trust_crown = 15 } }
+		set_variable = { BUR_in_government_crown = 0 }
+		if = { limit = { check_variable = { BUR_trust_democrats < 20 } } set_variable = { BUR_trust_democrats = 20 } }
+		set_variable = { BUR_in_government_democrats = 1 }
+		if = { limit = { check_variable = { BUR_trust_tarnovo < 20 } } set_variable = { BUR_trust_tarnovo = 20 } }
+		set_variable = { BUR_in_government_tarnovo = 1 }
+		if = { limit = { check_variable = { BUR_trust_socdem < 20 } } set_variable = { BUR_trust_socdem = 20 } }
+		set_variable = { BUR_in_government_socdem = 1 }
+		if = { limit = { check_variable = { BUR_in_government_natunion = 1 } } subtract_from_variable = { BUR_trust_natunion = 15 } }
+		set_variable = { BUR_in_government_natunion = 0 }
+		if = { limit = { check_variable = { BUR_in_government_ulf = 1 } } subtract_from_variable = { BUR_trust_ulf = 15 } }
+		set_variable = { BUR_in_government_ulf = 0 }
+		if = { limit = { check_variable = { BUR_trust_cdu < 20 } } set_variable = { BUR_trust_cdu = 20 } }
+		set_variable = { BUR_in_government_cdu = 1 }
+		if = { limit = { check_variable = { BUR_trust_zveno < 20 } } set_variable = { BUR_trust_zveno = 20 } }
+		set_variable = { BUR_in_government_zveno = 1 }
+		if = { limit = { check_variable = { BUR_in_government_balkan = 1 } } subtract_from_variable = { BUR_trust_balkan = 15 } }
+		set_variable = { BUR_in_government_balkan = 0 }
+		if = { limit = { check_variable = { BUR_in_government_rights = 1 } } subtract_from_variable = { BUR_trust_rights = 15 } }
+		set_variable = { BUR_in_government_rights = 0 }
+		set_variable = { BUR_seats_government = 0 }
+		if = { limit = { check_variable = { BUR_in_government_pladne = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_pladne } }
+		if = { limit = { check_variable = { BUR_in_government_vrabcha = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_vrabcha } }
+		if = { limit = { check_variable = { BUR_in_government_crown = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_crown } }
+		if = { limit = { check_variable = { BUR_in_government_democrats = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_democrats } }
+		if = { limit = { check_variable = { BUR_in_government_tarnovo = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_tarnovo } }
+		if = { limit = { check_variable = { BUR_in_government_socdem = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_socdem } }
+		if = { limit = { check_variable = { BUR_in_government_natunion = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_natunion } }
+		if = { limit = { check_variable = { BUR_in_government_ulf = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_ulf } }
+		if = { limit = { check_variable = { BUR_in_government_cdu = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_cdu } }
+		if = { limit = { check_variable = { BUR_in_government_zveno = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_zveno } }
+		if = { limit = { check_variable = { BUR_in_government_balkan = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_balkan } }
+		if = { limit = { check_variable = { BUR_in_government_rights = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_rights } }
+		BUR_update_ui_frames = yes
+	}
+}
+BUR_cabinet_form_agrarian = {
+	custom_effect_tooltip = BUR_cabinet_agrarian_tt
+	hidden_effect = {
+		set_variable = { BUR_cabinet = 4 }
+		if = { limit = { check_variable = { BUR_trust_pladne < 20 } } set_variable = { BUR_trust_pladne = 20 } }
+		set_variable = { BUR_in_government_pladne = 1 }
+		if = { limit = { check_variable = { BUR_trust_vrabcha < 20 } } set_variable = { BUR_trust_vrabcha = 20 } }
+		set_variable = { BUR_in_government_vrabcha = 1 }
+		if = { limit = { check_variable = { BUR_in_government_crown = 1 } } subtract_from_variable = { BUR_trust_crown = 15 } }
+		set_variable = { BUR_in_government_crown = 0 }
+		if = { limit = { check_variable = { BUR_trust_democrats < 20 } } set_variable = { BUR_trust_democrats = 20 } }
+		set_variable = { BUR_in_government_democrats = 1 }
+		if = { limit = { check_variable = { BUR_in_government_tarnovo = 1 } } subtract_from_variable = { BUR_trust_tarnovo = 15 } }
+		set_variable = { BUR_in_government_tarnovo = 0 }
+		if = { limit = { check_variable = { BUR_trust_socdem < 20 } } set_variable = { BUR_trust_socdem = 20 } }
+		set_variable = { BUR_in_government_socdem = 1 }
+		if = { limit = { check_variable = { BUR_in_government_natunion = 1 } } subtract_from_variable = { BUR_trust_natunion = 15 } }
+		set_variable = { BUR_in_government_natunion = 0 }
+		if = { limit = { check_variable = { BUR_in_government_ulf = 1 } } subtract_from_variable = { BUR_trust_ulf = 15 } }
+		set_variable = { BUR_in_government_ulf = 0 }
+		if = { limit = { check_variable = { BUR_in_government_cdu = 1 } } subtract_from_variable = { BUR_trust_cdu = 15 } }
+		set_variable = { BUR_in_government_cdu = 0 }
+		if = { limit = { check_variable = { BUR_in_government_zveno = 1 } } subtract_from_variable = { BUR_trust_zveno = 15 } }
+		set_variable = { BUR_in_government_zveno = 0 }
+		if = { limit = { check_variable = { BUR_in_government_balkan = 1 } } subtract_from_variable = { BUR_trust_balkan = 15 } }
+		set_variable = { BUR_in_government_balkan = 0 }
+		if = { limit = { check_variable = { BUR_in_government_rights = 1 } } subtract_from_variable = { BUR_trust_rights = 15 } }
+		set_variable = { BUR_in_government_rights = 0 }
+		set_variable = { BUR_seats_government = 0 }
+		if = { limit = { check_variable = { BUR_in_government_pladne = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_pladne } }
+		if = { limit = { check_variable = { BUR_in_government_vrabcha = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_vrabcha } }
+		if = { limit = { check_variable = { BUR_in_government_crown = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_crown } }
+		if = { limit = { check_variable = { BUR_in_government_democrats = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_democrats } }
+		if = { limit = { check_variable = { BUR_in_government_tarnovo = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_tarnovo } }
+		if = { limit = { check_variable = { BUR_in_government_socdem = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_socdem } }
+		if = { limit = { check_variable = { BUR_in_government_natunion = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_natunion } }
+		if = { limit = { check_variable = { BUR_in_government_ulf = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_ulf } }
+		if = { limit = { check_variable = { BUR_in_government_cdu = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_cdu } }
+		if = { limit = { check_variable = { BUR_in_government_zveno = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_zveno } }
+		if = { limit = { check_variable = { BUR_in_government_balkan = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_balkan } }
+		if = { limit = { check_variable = { BUR_in_government_rights = 1 } } add_to_variable = { BUR_seats_government = BUR_seats_rights } }
+		BUR_update_ui_frames = yes
+	}
 }
 
 # Clears the tools used on the bill before.
@@ -624,6 +843,13 @@ BUR_vote_hold = {
 	if = { limit = { check_variable = { BUR_bargain_rights = 1 } } add_to_variable = { BUR_trust_rights = 5 } }
 	clamp_variable = { var = BUR_trust_rights min = -100 max = 100 }
 	if = {
+		limit = { has_country_flag = BUR_bill_motion }
+		clr_country_flag = BUR_bill_motion
+		set_country_flag = { flag = BUR_motion_cooldown days = 180 value = 1 }
+		if = { limit = { check_variable = { BUR_vote_margin > -1 } } country_event = { id = BUR_assembly.6 } }
+		else = { country_event = { id = BUR_assembly.7 } }
+	}
+	else_if = {
 		limit = { check_variable = { BUR_vote_margin > -1 } }
 		if = { limit = { check_variable = { BUR_bill_active = 1 } } set_country_flag = BUR_law_budget_1954 }
 		if = { limit = { check_variable = { BUR_bill_active = 2 } } set_country_flag = BUR_law_army_estimates }
