@@ -23,10 +23,10 @@ tobacco. Two secret supplements were signed the same night in separate rooms of 
 
 **Supplement VII-M (Moscow)**, signed by Kantardzhiev for the Tsar and by a representative of Beria's
 Special Committee:
-- For ten years (to 14 March 1957), all uranium ore and concentrate from Buhovo and any future Bulgarian
+- For 10 years (to 14 March 1957), all uranium ore and concentrate from Buhovo and any future Bulgarian
   deposit are sold exclusively to the USSR at a fixed price, shipped through the Varna naval district.
 - Soviet "reparations inspectors" (in fact uranium specialists) are stationed at Buhovo.
-- Payment in gold and in grain (the grain fed the mountain districts in the hungry spring of 1947, after the Winter of the Gallows).
+- Payment in gold and in grain (the grain fed the mountain districts in the spring of 1947, a year after the famine of the Winter of the Gallows had ended).
 - Unwritten understanding: Moscow will not support Yugoslavia's claim to Pirin. (After 1948 this cost
   Stalin nothing.)
 
@@ -48,8 +48,10 @@ Washington needed Soviet troops out of the Balkan interior and believed they had
 ### What changed in 1953
 Beria's fall put the Soviet copy of VII-M into the hands of men who saw it as leverage. Colonel Lomov
 came to Sofia with photostats and an offer: renew VII-M (and extend the Varna lease) or Moscow would hand
-the documents to Washington. A Bulgaria exposed as a secret Soviet uranium supplier would lose its
-Western lifeline and its neutrality in a single week.
+the documents to Washington. If Washington read them, the Edirne Protocol's credits and
+grain would stop, because Congress will not fund a secret uranium supplier of the USSR. The Commission's
+British and American members would call the secret sales a breach of Article 2, and the Armistice that
+keeps every foreign army out of Bulgaria would be open to revision by the three powers that signed it.
 
 ### What Boris intended
 To confess first. His address for 10 January 1954 would have disclosed both supplements, taken
@@ -68,15 +70,16 @@ Dr Lazar Tsonchev on the instructions of Stoyan Kantardzhiev.
 - Tsonchev believed Boris had months to live, was told the confession would mean invasion, and was
   reminded that his son's freedom (from a 1951 courier conviction) depended on the Chancery. He told
   himself it was mercy.
-- **The nineteen hours:** Tsonchev arrived at 18:40 on 7 January for the evening treatment. Boris died
+- **The 19 hours:** Tsonchev arrived at 18:40 on 7 January for the evening treatment. Boris died
   shortly before 19:00. Kantardzhiev arrived at 19:35, opened the Tsar's safe with the Chancery key, and
   left at 01:10 with two document cases: Boris's copies of VII-M and VII-L and every draft of the
   Address in the palace. The household was told the Tsar was resting. The valet "discovered" the death
-  at 07:00; the bulletin placed it "in the early hours"; the announcement came at 14:00, nineteen hours
-  after the real time of death, once Kantardzhiev had briefed the regents-to-be and the testament had
-  been "found".
-- **How the public learns of the gap:** a neighbour on the Tsarigradsko road saw the physician's car at
-  the gate at 18:40, and a palace maid was sent out of the Tsar's rooms at 19:00 and not allowed back.
+  at 07:00, and the bulletin placed it "in the early hours". The announcement came at 14:00, 19 hours
+  after the real time of death. By then Kantardzhiev had briefed the regents-to-be and had taken the
+  testament from the Tsar's safe, where he said it was found.
+- **How the public learns of the gap:** from two witnesses. A neighbour on the Tsarigradsko road saw the
+  physician's car at the gate at 18:40. A palace maid was sent out of the Tsar's rooms at 19:00 and not
+  allowed back.
   Mavrodieva's article "Nineteen Hours" is built on those two witnesses.
 - The official autopsy commission (chaired by a Chancery-appointed professor) found coronary
   thrombosis. Tsonchev signed the certificate.
@@ -115,7 +118,8 @@ Dr Lazar Tsonchev on the instructions of Stoyan Kantardzhiev.
 
 ## 3. The Rila Fund
 
-- **Truth:** British Swiss-franc payments and Soviet gold, deposited in Zürich (Bank Haldimann & Cie)
+- **Truth:** British Swiss-franc payments, Soviet gold and, since 1950, the Kazanlak Arsenal's rifle sales
+  abroad (`arsenal_and_caches.md`), deposited in Zürich (Bank Haldimann & Cie)
   in accounts controlled by the Privy Chancery. About CHF 40 million remain in January 1954.
 - **Used for:** the hidden army (Labour Service units), maintenance of the Mountain Caches, Crown Bloc
   campaigns, payments to Vrabcha ministers, Boris's reserve for "the day after".
@@ -131,7 +135,7 @@ Dr Lazar Tsonchev on the instructions of Stoyan Kantardzhiev.
 ## 4. The Mountain Caches
 
 - **Truth:** 41 hidden depots in mines, tunnels and monastery cellars across Rila, the Balkan range and
-  the Western Rhodopes, holding roughly 140 tanks and assault guns, 600 guns and mortars and small arms
+  the Western Rhodopes. They hold roughly 140 tanks and assault guns, 600 guns and mortars and small arms
   for 200,000 men, all forbidden by the Armistice.
 - **Who knows:** Danailov holds the full register. Yankulov has copied about half. The Legion knows of
   three. HEATHER knows of seven. Moscow knows of two (and has told no one, because exposing them would
@@ -141,8 +145,8 @@ Dr Lazar Tsonchev on the instructions of Stoyan Kantardzhiev.
 
 ## 5. Zhelezen Dol (February 1946)
 
-- **Truth:** after a partisan ambush killed eleven soldiers, General Danailov ordered a reprisal at the
-  village of Zhelezen Dol in the Western Rhodopes. Forty-one villagers were shot, including Rada
+- **Truth:** after a partisan ambush killed 11 soldiers, General Danailov ordered a reprisal at the
+  village of Zhelezen Dol in the Western Rhodopes. His troops shot 41 villagers, including Rada
   Kirova's husband, who had come down from the hills to see his mother. The report was sealed by the
   Second Bureau.
 - **Discovery routes:** Kirova's own search, the Second Bureau archive, a survivor's testimony, the

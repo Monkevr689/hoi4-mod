@@ -61,7 +61,7 @@ the Bulgarian uranium channel, is executed on 23 December 1953. His papers reach
 28 December a Soviet emissary shows Boris photostats of Supplement VII-M and demands its renewal on
 harsher terms. Boris decides to confess everything to the National Assembly on 10 January 1954 and to
 offer Buhovo to the international atomic agency that Eisenhower has just proposed. He dies on the
-evening of 7 January, Orthodox Christmas. The death is announced nineteen hours later.
+evening of 7 January, Orthodox Christmas. The death is announced 19 hours later.
 
 **What the player does not know at the start:** that Boris was killed (see `secrets.md`).
 
@@ -76,7 +76,7 @@ evening of 7 January, Orthodox Christmas. The death is announced nineteen hours 
    Greece's own crisis and by Italy. Bulgaria was never anyone's first priority until it was too late to
    take it cheaply.
 3. **Rivalry.** After the Moscow percentages meeting of October 1944 (in this timeline Bulgaria was
-   rated fifty-fifty, because British troops were fighting there too) neither side would let the other
+   rated 50–50, because British troops were fighting there too) neither side would let the other
    take Sofia alone. Each great power found a neutral, mutilated Bulgaria preferable to a Bulgaria in
    the other camp.
 4. **Secret deals.** After Hiroshima, Bulgarian uranium mattered. Boris sold the same mountain twice:

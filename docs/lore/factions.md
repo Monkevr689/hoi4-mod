@@ -23,7 +23,7 @@ election (240 seats; majority 121). Mechanics live in `docs/design/parliament.md
 | Union for Rights and Equality | Liberal Democracy | 4 | *Ismail Halilov* | Opposition |
 
 Government of National Concord: 122 seats. Opposition: 118. Prime minister: *Ivan Hadzhiev*
-(partyless, appointed by the Tsar). Chairman (Speaker) of the Assembly: Dimitar Peshev (Tarnovo Union).
+(partyless, appointed by the Tsar). Chairman of the Assembly: Dimitar Peshev (Tarnovo Union).
 
 ---
 

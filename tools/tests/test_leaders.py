@@ -242,7 +242,7 @@ class SuccessionTests(unittest.TestCase):
                 continue
             for eid, s, _, _ in self.chain(tag):
                 self.assertIn(gen_world.display(s.name), self.loc[eid + ".t"], eid)
-                self.assertTrue(self.loc[eid + ".d"].startswith(gen_leaders.long_date(s.date) + "."), eid)
+                self.assertIn("Date: " + gen_leaders.long_date(s.date) + "\\n", self.loc[eid + ".d"], eid)
 
 
 class CabinetTests(unittest.TestCase):

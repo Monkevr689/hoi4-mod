@@ -254,7 +254,7 @@ what happened, why, and what it changed.
 
 - 7 Mar [A] The first post-war election, observed by the Commission. The Agrarian Union wins 41 per cent
   and the legal Communist Party 14 per cent. The Tsar will not make Petkov Prime Minister, so, as he has
-  done since 1935, he appoints a partyless Prime Minister, who heads a coalition of Agrarians, Democrats
+  done since 1935, he appoints a partyless Prime Minister, the jurist *Atanas Mladenov*, who heads a coalition of Agrarians, Democrats
   and the Tarnovo Constitutional Union. The quarrel over joining it splits the Agrarian Union in
   September.
 - 28 Jun [H] The Cominform expels Yugoslavia. [A] Tito loses Soviet backing for his claim to Pirin but

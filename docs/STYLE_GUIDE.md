@@ -209,14 +209,16 @@ no option is obviously right. Tooltips state the mechanical consequence plainly.
 
 ## 10. Texts already written to this guide
 
-The style test (`tools/tests/test_style.py`) checks these texts. Extend the list as the rest of the
-lore and events are rewritten.
+The style test (`tools/tests/test_style.py`) checks these texts. The first three rows were the
+approved sample; since release 0.5 the last row covers everything else, so a new text is checked the
+moment it is added.
 
 | Text | Where |
 |---|---|
 | The timeline 1943–1954 | `docs/lore/timeline.md` |
 | The five main characters: Boris III, Stoyan Kantardzhiev, Boyan Danailov, Nadezhda Rusinova, Kalin Nedev | `docs/lore/characters.md` |
 | The first five events: `BUR_prologue.1` to `BUR_prologue.5` | `localisation/english/BUR_prologue_l_english.yml` |
+| Every other text: all localisation, the lore bible, the player's `LORE.md` and `README.md` | `localisation/english/*.yml`, `docs/lore/*.md`, `docs/release/LORE.md`, `docs/release/README.md` |
 
 ## 11. Checklist before committing a text
 

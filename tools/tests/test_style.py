@@ -1,6 +1,8 @@
 """Tests for docs/STYLE_GUIDE.md: the texts already rewritten to the guide stay within its rules.
 
-The guide's §10 lists the texts written to it so far; this module reads that list and checks them:
+The guide's §10 lists the texts written to it. The first ones (the timeline, five characters, five
+events) are checked one by one; since the full rewrite of release 0.5 every other text is checked too:
+every localisation file, every lore file and the player documents LORE.md and README.md. The checks:
 - no phrase from the banned table in §6 (the table is read from the guide, so a phrase added there
   is checked at once);
 - no event-description paragraph that is a single sentence of fewer than eight words (§6, the
@@ -47,6 +49,9 @@ FORBIDDEN_TERMS = {
     r"\bSpeaker\b": "write \"Chairman of the National Assembly\"",
 }
 # Abbreviations that end in a full stop without ending a sentence.
+# A paragraph that is only a scripted-localisation call ("[BUR_GetBureauReport]") is filled by the
+# game with a whole paragraph, so it is not a one-liner.
+SCRIPTED_LOC = re.compile(r"^\s*\[[^\]]+\]\s*$")
 ABBREVIATIONS = re.compile(r"\b(Prof|Col|Gen|Maj|Lt|Capt|St|No|Mt|c|cf|e\.g|i\.e|vs)\.", re.I)
 LOC_LINE = re.compile(r'^ ([\w.]+):\d* "(.*)"\s*$')
 
@@ -129,6 +134,8 @@ def prose_lines(markdown):
         if line.startswith("|") or line.startswith("#"):
             keep.append("")
             continue
+        if line.lstrip().startswith(">"):
+            line = line.lstrip()[1:]
         keep.append(line)
     paragraphs, current = [], []
     for line in keep:
@@ -157,6 +164,8 @@ def check_one_liners(descriptions):
     problems = []
     for key, text in descriptions.items():
         for paragraph in text.split("\n\n"):
+            if SCRIPTED_LOC.match(paragraph):
+                continue
             parts = sentences(paragraph)
             if len(parts) == 1 and len(words(parts[0])) < ONE_LINER_WORDS:
                 problems.append(f"{key}: one-line paragraph '{paragraph.strip()}'")
@@ -282,6 +291,63 @@ class RewrittenTextsTests(unittest.TestCase):
         self.assertEqual(problems, [], "\n".join(problems))
 
 
+# Every text in the mod (§10, since release 0.5).
+LOC_DIR = REPO / "localisation/english"
+LORE_FILES = sorted((REPO / "docs/lore").glob("*.md")) + [REPO / "docs/release/LORE.md",
+                                                           REPO / "docs/release/README.md"]
+
+
+class WholeCorpusTests(unittest.TestCase):
+    """Every localisation entry and every lore file follows the guide (§10)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.phrases = banned_phrases(GUIDE.read_text(encoding="utf-8"))
+        cls.loc = {}
+        for path in sorted(LOC_DIR.glob("*.yml")):
+            for key, text in read_loc(path).items():
+                cls.loc[f"{path.name} {key}"] = text
+        cls.lore = {str(p.relative_to(REPO)): p.read_text(encoding="utf-8") for p in LORE_FILES}
+        cls.descriptions = {k: v for k, v in cls.loc.items() if k.endswith(".d")}
+
+    def full_texts(self):
+        return {**self.loc, **self.lore}
+
+    def paragraphs(self):
+        texts = {k: v.split("\n\n") for k, v in self.loc.items()}
+        texts.update({k: prose_lines(v) for k, v in self.lore.items()})
+        return texts
+
+    def test_the_corpus_is_read(self):
+        self.assertGreater(len(self.loc), 1000, "the localisation files were not read")
+        self.assertGreaterEqual(len(self.lore), 9)
+        self.assertGreater(len(self.descriptions), 100)
+
+    def test_no_banned_phrase(self):
+        problems = check_banned(self.full_texts(), self.phrases)
+        self.assertEqual(problems, [], "\n".join(problems))
+
+    def test_no_one_line_paragraph_in_event_descriptions(self):
+        problems = check_one_liners(self.descriptions)
+        self.assertEqual(problems, [], "\n".join(problems))
+
+    def test_no_question_or_exclamation_in_narration(self):
+        problems = check_narration(self.descriptions)
+        self.assertEqual(problems, [], "\n".join(problems))
+
+    def test_plain_english(self):
+        problems = check_plain_english(self.paragraphs())
+        self.assertEqual(problems, [], "\n".join(problems))
+
+    def test_numbers_in_figures(self):
+        problems = check_number_words(self.paragraphs())
+        self.assertEqual(problems, [], "\n".join(problems))
+
+    def test_assembly_terms(self):
+        problems = check_terms(self.full_texts())
+        self.assertEqual(problems, [], "\n".join(problems))
+
+
 class PlantedErrorTests(unittest.TestCase):
     """Each check finds an error planted in otherwise clean text."""
 
@@ -326,6 +392,14 @@ class PlantedErrorTests(unittest.TestCase):
         self.assertTrue(check_terms({"planted": "a joint session of the Assembly"}))
         self.assertTrue(check_terms({"planted": "the Speaker of the Assembly"}))
         self.assertFalse(check_terms({"clean": "a special sitting of the Assembly"}))
+
+    def test_one_liner_ignores_scripted_localisation(self):
+        text = "[BUR_GetBureauReport]\n\nThe report arrives in two copies, as everything from Kazanlak does."
+        self.assertFalse(check_one_liners({"clean.d": text}))
+
+    def test_block_quotes_are_split_into_sentences(self):
+        quoted = "> He breaks with the Axis in 1944.\n> The army " + " ".join(["holds"] * 35) + "."
+        self.assertEqual(check_plain_english({"clean": prose_lines(quoted)}), [])
 
     def test_one_liner_ignores_abbreviations(self):
         text = "Prof. Nedev sent the figures to Vrana by courier on 1 January."

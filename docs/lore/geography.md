@@ -33,7 +33,7 @@ Rose.
 
 ### The Sofia Basin and the West
 Sofia, Pernik (coal and steel), Botevgrad, Samokov, Kyustendil, Dupnitsa, Tran, Breznik. The capital and
-its coal. **Buhovo**, twenty kilometres east of Sofia in the Balkan foothills, is officially a minor
+its coal. **Buhovo**, 20 kilometres east of Sofia in the Balkan foothills, is officially a minor
 mining settlement. **Vrana Palace** lies on Sofia's eastern edge, **Boyana** (with Kantardzhiev's villa)
 on its southern slopes under Vitosha.
 
@@ -78,7 +78,8 @@ Queen Marie of Romania at Balcic is again a Romanian royal-turned-state property
 ### The Free Territory of Pirin
 Gorna Dzhumaya (Blagoevgrad in our history), Razlog, Bansko, Nevrokop (Gotse Delchev), Sveti Vrach
 (Sandanski), Petrich, Melnik. The Struma and Mesta valleys between Rila, Pirin and the Greek border. The
-**Kresna gorge**, where the British advance stopped in 1945, is the territory's northern gate. The
+**Kresna gorge**, where the British advance stopped in 1945, divides the territory: the British zone lay
+south of it, and Gorna Dzhumaya, Razlog and Bansko north of it were added in 1947. The
 **Rupel pass** leads south to Greece.
 
 ### The Western Outlands (Yugoslav since 1920)

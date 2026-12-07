@@ -31,7 +31,8 @@ Balkans are rearranged around a neutral, armed, resentful Bulgaria.
 
 ### Greece — the wound in the south
 - **1954:** Kingdom of Greece, NATO member since 1952, Field Marshal Papagos's government (Karamanlis
-  after Papagos dies in October 1955). Exhausted by the civil war, intensely anti-communist.
+  after Papagos dies in October 1955). The civil war ended in 1949;
+  the anti-communist laws passed during it are still in force.
 - **What changed:** Greek and British troops fought Bulgaria in Thrace, the Struma and the Rhodopes in
   1945. Greeks remember the occupation of 1941–44 and Bulgarian arms reaching the communist guerrillas
   in 1948–49. The Rila Armistice gave Greece the Rhodope demilitarised zone but not the border

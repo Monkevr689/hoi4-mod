@@ -118,7 +118,7 @@ with them). Arcs are options, not destinies; which happen depends on the player.
 ### Dr Lazar Tsonchev *(fictional)* — the royal physician, 45
 - **Role:** saved Boris in 1943; administered the fatal dose in 1954.
 - **Motive:** Kantardzhiev persuaded him that Boris was dying anyway and that his confession would
-  bring Soviet troops back to Varna and Burgas; Kantardzhiev also held the file on Tsonchev's son, arrested
+  bring Soviet troops out of the Varna district and back into the interior; Kantardzhiev also held the file on Tsonchev's son, arrested
   as a communist courier in 1951. Tsonchev told himself it was mercy.
 - **Flaw:** a decent man who accepted a terrible argument.
 - **After 8 January:** signs the death certificate, leaves Sofia in February, and becomes a lay brother
@@ -180,7 +180,7 @@ with them). Arcs are options, not destinies; which happen depends on the player.
 
 ### Major General Nikifor Dryanovski *(fictional)* — commander of the Sofia garrison and the Armoured Brigade, 51
 - As a captain on the night of 9 September 1944 he led the garrison companies that retook the War
-  Ministry. Boris promoted him four times in ten years.
+  Ministry. Boris promoted him four times between 1944 and 1954.
 - His brigade (Panzer IVs, StuG IIIs, captured T-34-85s) is the only force that can settle a coup in
   Sofia in one night, so every conspiracy has to win him over or begin by disarming him.
 - **Wants:** the brigade kept in Sofia, under his command. **Fears:** being ordered to choose before
@@ -196,7 +196,7 @@ with them). Arcs are options, not destinies; which happen depends on the player.
 - **Voice:** dry and technical; reports losses before successes.
 
 ### Captain First Rank Yordan Mavrov *(fictional)* — commander of the Coastal Flotilla, Burgas, 47
-- Commands the patrol and torpedo boats at Burgas, about ninety kilometres down the coast from the
+- Commands the patrol and torpedo boats at Burgas, about 90 kilometres down the coast from the
   Soviet squadron in the leased Varna Naval District.
 - His boats log every Soviet ship that leaves Varna. The logs go to the General Staff, which has no
   other way to watch the lease.
@@ -308,7 +308,8 @@ with them). Arcs are options, not destinies; which happen depends on the player.
 
 ### Kosta Pandev *(fictional)* — leader of the Balkan Union, 48
 - Born in Ohrid. Former member of the left-wing IMRO (United). His brother in Skopje calls himself a
-  Macedonian; Pandev calls himself a Balkan man. Gentle, persistent, naive about money.
+  Macedonian; Pandev calls himself a Balkan man. He has not missed a sitting since 1950, and he has never read the
+  Balkan Union's accounts, which suits its treasurer.
 
 ### Ismail Halilov *(fictional)* — leader of the Union for Rights and Equality, 43
 - Kardzhali lawyer. Caught between Bulgarian nationalists who call him Ankara's man and Turkish
@@ -352,14 +353,16 @@ with them). Arcs are options, not destinies; which happen depends on the player.
 
 ### Petar Kalchev, "the Bear" *(fictional)* — anarchist militia leader, Pirin, 49
 - Ex-partisan who fought everyone in turn. Runs a cooperative logging and smuggling network in Pirin.
-  Pragmatic, violent, generous.
+  He pays the villages that hide his men out of the timber money, and he has shot two informers.
 
 ### Ognyan Vulchev *(fictional)* — Commander of the Legion, 40
-- Decorated at Kresna. Charismatic, cruel, corrupt (he skims the Legion's protection money).
+- Decorated at Kresna. Young men join the Legion for his speeches; he has deserters beaten in front of
+  their units, and he skims the Legion's protection money.
 - **Writing rule:** shown through his victims and his hypocrisy; never given a heroic framing.
 
 ### Asen Lozenski *(fictional)* — IMRO chief in Pirin, 47
-- Runs Petrich like a fief. Pro-Bulgarian, anti-Belgrade, murderous towards rivals.
+- Runs Petrich like a fief. He holds Pirin to be Bulgarian and Belgrade to be the enemy, and he has had
+  rivals inside IMRO killed.
 
 ### Gligor Shandanov *(fictional)* — Pirin Council leader, 55
 - Schoolteacher from Razlog. "Pirin for Pirin." Neither Bulgarian nationalist nor Yugoslav agent; both

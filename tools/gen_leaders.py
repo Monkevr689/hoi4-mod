@@ -362,7 +362,9 @@ def build(mod_root: Path, the_plan: Plan | None = None) -> dict[str, str]:
             events += _succession_event(n, s, cid, prev_cid, prev_ruling)
             eff.append(f"\t\t\tcountry_event = {{ id = {NAMESPACE}.{n} days = {(s.date - game_start).days} }}\n")
             eid = f"{NAMESPACE}.{n}"
-            body = [f"{long_date(s.date)}.", "", text(s.cause), "",
+            # The date opens the details block rather than standing alone as a one-line paragraph
+            # (STYLE_GUIDE §6).
+            body = [text(s.cause), "", f"Date: {long_date(s.date)}",
                     f"Office: {text(s.office)}", f"Party: {text(s.party)}", f"Born: {s.born}"]
             loc += [loc_line(f"{eid}.t", f"Change of Leadership: {display(s.name)}"),
                     loc_line(f"{eid}.d", "\n".join(body)),

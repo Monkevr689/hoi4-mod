@@ -15,7 +15,7 @@ USA) the right to inspect any military, industrial or mining site in the Kingdom
 notice, with Bulgarian liaison officers present.
 
 - **The Inspectorate** sits in the old tobacco monopoly building in Plovdiv, close enough to the
-  Rhodope demilitarised zone to drive there in a morning. It has about forty officers and clerks.
+  Rhodope demilitarised zone to drive there in a morning. It has about 40 officers and clerks.
 - **The rule of two:** an inspection needs two of the three senior inspectors to agree on a target.
   This is why inspections happen at all (any two can outvote the third) and why they so often find
   nothing (any one can leak the target, and three weeks is a long time in the mountains).
@@ -45,7 +45,7 @@ Briton who wants to know and cannot prove it, and an American who would rather n
 
 ## 2. The Mountain Caches
 
-Forty-one depots in six networks. **General Danailov** holds the full register (`secrets.md` §4). They
+The register lists 41 depots in six networks. **General Danailov** holds the full register (`secrets.md` §4). They
 are guarded by Labour Service battalions and the Forest Guard and paid for from the Rila Fund. On paper
 the men are foresters, road menders and mine watchmen. Most of them were soldiers in 1946. Some were
 partisans on the other side.
@@ -79,11 +79,11 @@ minigame draws only weapons that men can carry or tow.
 
 The **State Military Factory** at Kazanlak was founded in 1924 and became the Arsenal everyone calls it.
 During the siege of 1945–46 it moved into tunnels and kept the Redoubt's guns firing. Since 1950 it sells
-refurbished weapons abroad (`systems.md` §1.5). It is legal, inspected and proud.
+refurbished weapons abroad (`systems.md` §1.5). It is legal and inspected every year.
 
 Inside it sits the **Design Bureau**, officially a department for "civil and hunting arms, mining
 equipment and tractor parts". It has two sets of drawings. The **blue set** is shown to the Commission:
-shotguns, rock drills, a very good tractor gearbox. The **grey set** is the real one.
+shotguns, rock drills, a good tractor gearbox. The **grey set** is the real one.
 
 - ***Engineer Asparuh Teofilov*** (49), chief designer. Trained at the Škoda works in Pilsen from 1928
   to 1931; at Kazanlak since 1932. He designed none of the guns the Arsenal built in the war and
@@ -109,7 +109,7 @@ shotguns, rock drills, a very good tractor gearbox. The **grey set** is the real
   She resigns and has an offer from Czechoslovakia. Letting her go sends what she knows to Prague and
   Moscow; keeping her passport is a small, visible repression that Pernik and the Assembly notice;
   sending Teofilov to her is a gamble.
-- **Three Hundred Gyroscopes.** Halfway through the M64 "Sokol" missile, Major Kessling comes alone
+- **The Swiss Gyroscopes.** Halfway through the M64 "Sokol" missile, Major Kessling comes alone
   with a Swiss customs declaration. A forged export contract, the truth off the record (the Americans
   become complicit, and Barinov learns that they are), or making the gyroscopes at Kazanlak, which only
   Grueva can do.

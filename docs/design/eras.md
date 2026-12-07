@@ -32,9 +32,9 @@ but the prologue's choices **seed** the rest of the game:
 
 | Prologue choice | Seeds |
 |---|---|
-| Whom the Tsar receives (Lomov, Tarrant, Petkov, Peshev, the Exarch) | Starting trust and influence values; which witness starts with a clue |
+| Whom the Tsar receives on 4 January (Petkov, Peshev, the Exarch or Major Tarrant; Lomov comes on 5 January in any case) | Starting trust and influence values; which witness starts with a clue |
 | Whether Danailov is told of the Address | Danailov starts suspicious of Kantardzhiev (investigation rung 1 from day one) |
-| Whether Rusinova is given the envelope early or late | How easy her chain is to find |
+| Whether Rusinova takes the envelope home or locks it in the secretariat safe | How easy her chain is to find |
 | Christmas liturgy and the address to the army | Royal Prestige and Army Loyalty at the start of the regency |
 | Kantardzhiev's four-hour argument (an event seen from the guard room) | A clue the player can recall later |
 

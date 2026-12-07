@@ -171,7 +171,8 @@ microstates and territories without a game tag.
 
 ### PIR · Free Territory of Pirin · DIVERGED
 - **Borders:** Pirin Macedonia: Gorna Dzhumaya, Razlog, Bansko, Nevrokop, Sveti Vrach, Petrich,
-  Melnik. The Kresna gorge is its northern gate. It borders Bulgaria to the north and east, Yugoslavia
+  Melnik. The Kresna gorge divides it: the British zone of 1945 lay south of the gorge, and Gorna Dzhumaya,
+  Razlog and Bansko to the north were added in 1947. It borders Bulgaria to the north and east, Yugoslavia
   to the west and Greece to the south. About 290,000 people.
 - **Head of state:** none of its own. Sovereign authority rests with the Tripartite Commission (USSR,
   United Kingdom, USA).

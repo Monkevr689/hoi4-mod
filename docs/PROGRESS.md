@@ -5,10 +5,12 @@ Update this file at the end of every session. A new session must be able to cont
 ## Current state
 
 - **Phase:** 1 — The mod loads. **Status:** in progress. Phase 0 approved by the owner on 2026-12-05.
-- **Release:** **alpha 0.4.0** ("Stable", Stage 1 of the continuous build): characters recruited in
-  history files, no unknown tags, Cold War technologies as modifiers, no custom equipment, top bar
-  without `CENTER_UP`, monthly world update from Bulgaria. Published on the `release` branch on
-  2026-12-07 with INSTALL.txt and RELEASE_NOTES.md.
+- **Release:** **alpha 0.5.0** ("Voice"): every text rewritten to `docs/STYLE_GUIDE.md`, the deferred
+  contradictions fixed, and `test_style.py` extended to every localisation and lore file. Before it,
+  **0.4.0** ("Stable", Stage 1): characters recruited in history files, no unknown tags, Cold War
+  technologies as modifiers, no custom equipment, top bar without `CENTER_UP`, monthly world update
+  from Bulgaria. Both published on the `release` branch on 2026-12-07 with INSTALL.txt and
+  RELEASE_NOTES.md.
   Download: <https://github.com/Monkevr689/hoi4-mod/archive/refs/heads/release.zip>.
   **Not yet tested in game** by any check of ours; the owner's log of 0.3.0 named the six error classes fixed in 0.4.0. Player guide and lore primer:
   `docs/release/README.md`, `docs/release/LORE.md`.
@@ -35,7 +37,8 @@ contradictions. Never claim something works unless a check or the game's log con
 | Stage | Done when | Status |
 |---|---|---|
 | 1. Stable | Every known error class fixed: equipment tokens, UI orientations, unknown tags, `recruit_character` outside history, on-action scope, vanilla history leaks | **Shipped as 0.4.0** (2026-12-07). Five classes fixed and guarded by `tools/checks/engine.py`; the history leaks are only partly fixed (characters now come from history files; the 1936/1939 armies, technologies, spirits and borders still load: Stage 2). Untested in game |
-| 2. Map | 1 January 1954 world replaces 1936 (WORLD_1954.md), leaders, Bulgaria and the Balkans in detail, preview PNGs | Needs the game files (state and province IDs, history file names, capitals) |
+| Voice | Rest of the lore and events rewritten to the guide, deferred contradictions fixed, style tests passing | **Shipped as 0.5.0** (2026-12-07). The style test now reads every localisation entry, every lore file and the player's LORE.md and README.md |
+| 2. Map | 1 January 1954 world replaces 1936 (WORLD_1954.md), leaders, Bulgaria and the Balkans in detail, preview PNGs | **Blocked** on the game files (state and province IDs, history file names, capitals). Remote Control lists the laptop's "Hearts of Iron IV" folder as `not_available` to cloud sessions (checked 2026-12-07) |
 | 3. UI | Dark style on every screen the player sees, 1920×1080 and 2560×1440 | Not started; vanilla screens need the game's `.gui` files |
 | 4. Art | Every placeholder listed, prompts in `docs/ART_PROMPTS.md`, `art_raw/` import | Not started |
 | 5. Gameplay | Cold War research tree, parliament and factions, AI, superevents, endings, Assembly Vote | Not started |
@@ -84,6 +87,8 @@ signature). **Deferred to Step 5 (the voice rewrite):** the generic writing the 
 anything important since 1950"), strings of three adjectives in `characters.md` and `world.md`,
 paragraph endings that explain the mood in `factions.md`, `README.md` and `characters.md`, and the
 mechanism missing from "lose its Western lifeline and its neutrality in a single week" (`secrets.md`).
+**Fixed in 0.5.0:** all of the above. The one-line endings, vague quantities, adjective strings and the
+missing mechanism are gone; the mechanical rules are now tested over every lore file.
 
 **Independent review of Step 5 (2026-12-05).** A fresh reviewer agent read the rewritten opening
 against the bible, `secrets.md`, the other lore and the later events. Fixed: 14 contradictions
@@ -112,6 +117,7 @@ Arsenal out of the Fund's sources, puts the testament in scare quotes and still 
 without the mechanism; `LORE.md` leaves Bulgaria out of the Danube Commission (the timeline makes it an
 observer); the Tsonchev entry in `characters.md` has Soviet troops "back to Varna"; the partyless Prime
 Minister of 1948–1952 has no name yet; 10 January 1954 is a Sunday, now noted in `BUR_prologue.4` only.
+**Fixed in 0.5.0:** every item of this list except the Sunday, which stays a note in `BUR_prologue.4`.
 
 Research access: the session now runs in the owner's `hoi4-mod` cloud environment, which allows
 `en.wikipedia.org` and `www.worldstatesmen.org` (approved 2026-12-05). Wikipedia pages were read as raw
@@ -353,33 +359,28 @@ The tools encode these assumptions; each must be checked against the installed v
 
 ## Waiting on the owner
 
-- **Run the five-stage brief on the laptop.** Start Claude Code in the repository folder on the laptop
-  (the Claude desktop app, or `claude remote-control` in a terminal there), or make the shared folders
-  usable from cloud sessions. Then `python tools/errorlog.py` saves the current `error.log` and
-  `python tools/install.py` installs the build.
-
-0. **Sources of four photographs** sent with the icon sheets (MiG-21, National Assembly, Shipka
+1. **The game files, for Stage 2 (the 1954 map) and the vanilla screens of Stage 3.** Remote Control
+   lists the laptop's "Hearts of Iron IV" folder, but as `not_available` to cloud sessions. Either
+   update the Claude desktop app on the laptop and allow cloud sessions to use the folder (Settings →
+   Claude Code → Remote Control), or run the Stage 2 task in a Claude Code session on the laptop.
+   The files are read only and never committed.
+2. **Art for Stage 4**, once `docs/ART_PROMPTS.md` exists: images generated from its prompts, placed in
+   `art_raw/` under the file names it gives.
+3. **Sources of four photographs** sent with the icon sheets (MiG-21, National Assembly, Shipka
    memorial, Alexander Nevsky Cathedral). Held back from the public repository until their licence is
    known (`art_raw/README.md`).
-
-1. **Access to the installed game** (blocks 1.1 and all game script). Either share the Hearts of
-   Iron IV folder through Remote Control in the Claude desktop app (Settings → Claude Code → Remote
-   Control) so this session can read it, or give a path that the tools can read with `--vanilla`.
-2. **Review of `docs/design/world_1954.md`** (optional before 1.1): the leaders, ideology mappings and
-   popularity splits are design calls; corrections are cheap now and expensive once generated.
+4. Optional: `error.log` and `game.log` after playing any build. Not needed to keep going.
 
 ## Next steps
 
-1. **Owner:** install alpha 0.3.0 from the `release` branch, follow *Testing the 0.3.0 build* in its
-   README (Bulgaria, play to March 1954), send `error.log`, the game version and screenshots of anything
-   wrong. Then run `tools/errorlog.py --log <the file>` here and fix every line in *Ours*.
-2. **Owner:** share the game folder (see *Waiting on the owner*); it unblocks Stage 1, the vanilla
-   screen reskins of Stage 2 and Stage 4. Name the sources of the four held photographs.
-3. Fix everything in that log (this is the version check of 1.1 for the alpha's syntax).
-4. Then the overhaul stages in order (Stage 1 first), each committed and stopped for testing.
-5. 1.1 proper as soon as the game folder is reachable: validator with `--vanilla`, the lists above.
-6. Then 1.5 history files from the spec (replacing the script corrections), 1.6 Bulgaria's states
-   (Pirin, Varna), remove the legacy ideology groups (1.4), and finish Phase 1.
+1. Stage 3, the parts that need no game files: the dark style for the mod's own windows (top bar,
+   Assembly, Caches, Bureau, superevent) checked at 1920×1080 and 2560×1440 with `tools/preview_gui.py`.
+   Ship.
+2. Stage 4: list every placeholder from `docs/ASSETS.md`, write `docs/ART_PROMPTS.md`, add the
+   `art_raw/` import. Ship.
+3. Stage 5: the Cold War research tree, parliament and faction mechanics, AI, superevents, endings,
+   then the Assembly Vote minigame; balance on paper. Ship after each part.
+4. Stage 2 and the vanilla screens of Stage 3 as soon as the game files are readable.
 
 ## Known issues
 
@@ -405,6 +406,7 @@ The tools encode these assumptions; each must be checked against the installed v
 | 2026-12-05 | 1 | Overhaul pass: vanilla audit (`docs/AUDIT.md`); `state_report.py` for Stage 1 (blocked on game files); owner's icon sheets cut and installed (`import_art.py`): every focus, spirit and technology has an icon; 74 tests |
 | 2026-12-05 | 1 | Next pass Step 4b: `gen_leaders.py` (successions 1954–1976, start cabinets, commanders, advisor traits), Bulgarian start cabinet, shared placeholder portraits, display fix for en dashes; 129 tests |
 | 2026-12-06 | 2 | Owner's five-stage brief recorded; `install.py` and `errorlog.py` for Stage 1; blocked on access to the laptop |
+| 2026-12-07 | 1 | Voice shipped as 0.5.0: about 150 style fixes in localisation and lore, deferred contradictions fixed, succession descriptions restructured, `test_style.py` covers every text |
 | 2026-12-07 | 1 | Continuous-build brief. Stage 1 shipped as 0.4.0: `gen_history.py` (84 history files), `checks/engine.py` (8 codes), tag list, technologies as modifiers, top bar anchor, on-actions; INSTALL.txt, RELEASE_NOTES.md, `publish_release.py`; 164 tests |
 | 2026-12-06 | 1 | Stage 1 test build: alpha 0.3.0 published on `release` with a test checklist; owner tests locally; 159 tests |
 | 2026-12-05 | 1 | Next pass Step 5: `docs/STYLE_GUIDE.md`; timeline 1943–1954, five main characters and `BUR_prologue.1`–`.5` rewritten; `test_style.py`; side-by-side review page; reviewer's 14 contradictions and writing faults fixed; 145 tests. Stopped for approval of the voice |
