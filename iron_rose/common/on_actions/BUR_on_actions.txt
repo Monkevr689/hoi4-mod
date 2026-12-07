@@ -1,21 +1,24 @@
 # Iron Rose on-actions. Vanilla on-actions are kept; these are added to them.
+# Scopes (the modding wiki, On actions page): on_startup has the scope "none", so everything it runs
+# names its country itself (BUR_on_startup uses tags and every_country only; tools/checks/engine.py
+# checks this). on_monthly_BUL runs in Bulgaria's scope, once a month, only while Bulgaria exists.
 on_actions = {
 	on_startup = {
 		effect = {
 			BUR_on_startup = yes
 		}
 	}
-	# Every country: Cold War weapons arrive by date; Bulgaria builds its own.
-	on_monthly = {
-		effect = {
-			BUR_coldwar_tech_grants = yes
-		}
-	}
-	# Bulgaria's national meters turn into national spirits when they reach the danger zones.
 	on_monthly_BUL = {
 		effect = {
+			# Bulgaria's national meters turn into national spirits when they reach the danger zones.
 			BUR_update_meter_spirits = yes
 			BUR_monthly_minigames = yes
+			# Cold War weapons reach the rest of the world by date: one pass a month for every country,
+			# from Bulgaria's on-action, instead of on_monthly (which runs once per country).
+			every_country = {
+				limit = { NOT = { original_tag = BUL } }
+				BUR_coldwar_tech_grants = yes
+			}
 		}
 	}
 }

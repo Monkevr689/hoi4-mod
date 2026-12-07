@@ -1,0 +1,12 @@
+IRON ROSE - INSTALLING ON WINDOWS (no tools needed)
+
+1. Open the folder "Documents\Paradox Interactive\Hearts of Iron IV\mod".
+   If it holds an older "iron_rose" folder, delete that folder first.
+
+2. Copy the folder "iron_rose" and the file "iron_rose.mod" from this download into that "mod" folder.
+
+3. Start Hearts of Iron IV. In the launcher, open Playsets, make a playset with Iron Rose as its only
+   mod, and press Play. Choose the bookmark "The Iron Rose" and the country Bulgaria.
+
+If the game shows problems: quit, then send "Documents\Paradox Interactive\Hearts of Iron IV\logs\error.log"
+and "game.log" from the same folder. Copy them before you start the game again; it overwrites them.
