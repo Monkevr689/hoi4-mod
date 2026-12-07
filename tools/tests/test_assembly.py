@@ -393,6 +393,8 @@ class MotionTests(unittest.TestCase):
         for p in ("vrabcha", "democrats"):
             bul.vars[f"BUR_trust_{p}"] = -30.0
         call(bul, "BUR_motion_table")
+        call(bul, "BUR_vote_whip")                      # parliament.md §6.2: even with the whip
+        self.assertIn("BUR_bill_whip", bul.flags)
         call(bul, "BUR_vote_hold")
         self.assertIn("BUR_assembly.7", bul.events)
 

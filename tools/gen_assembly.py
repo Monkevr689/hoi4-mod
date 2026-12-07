@@ -146,6 +146,12 @@ CABINET_EFFECTS = {
 }
 CABINET_AI = {"concord_ii": 50, "centre": 30, "agrarian": 20}
 
+# Each cabinet's name and head of government, for its tooltip and the balance table.
+CABINET_HEADS = {"concord": ("The Government of National Concord", "under Ivan Hadzhiev"),
+                 "concord_ii": ("Hadzhiev's second cabinet", "under Ivan Hadzhiev"),
+                 "centre": ("A cabinet of the centre", "under Mihail Gendov"),
+                 "agrarian": ("The Agrarian Concord", "under Nikola Petkov")}
+
 # The window's tools: element, label key, x, y. Their effects and conditions are in the effect file.
 VOTE_BUTTONS = [("whip", 330), ("crown", 366), ("bribe", 402), ("hold", 454), ("withdraw", 490)]
 VOTE_PANEL_X = 556
@@ -890,10 +896,7 @@ def build_loc() -> str:
     def listed(parties):
         items = [names[p] for p in PARTIES if p in parties]
         return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
-    heads = {"concord": ("The Government of National Concord", "under Ivan Hadzhiev"),
-             "concord_ii": ("Hadzhiev's second cabinet", "under Ivan Hadzhiev"),
-             "centre": ("A cabinet of the centre", "under Mihail Gendov"),
-             "agrarian": ("The Agrarian Concord", "under Nikola Petkov")}
+    heads = CABINET_HEADS
     after = {"concord": "", "concord_ii": " Coalition Stability is set to 35.",
              "centre": " Coalition Stability is set to 45.", "agrarian": " Coalition Stability is set to 45."}
     for _cid, key, members in CABINETS:
@@ -945,7 +948,8 @@ def build() -> dict[str, str]:
 
 
 def balance() -> list[str]:
-    """The paper balance of every bill: the count with no tools, with the whip, with one bargain."""
+    """The paper balance of every bill: the count with no tools, with the whip, with one bargain. Then the
+    motion of no confidence against each cabinet, counted as votes for the government (it survives at 100%)."""
     rows = ["| Bill | Majority | No tools | Whip | Whip + best bargain |", "|---|---|---|---|---|"]
     for _bid, key, absolute, *_r in BILLS:
         cells = []
@@ -963,7 +967,36 @@ def balance() -> list[str]:
                 y, n, _a, _pp = count(key, whip=whip, bargained=bargained)
                 cells.append(f"{y}–{n}, {pass_chance(key, y, n)}%")
         rows.append(f"| {BILL_TEXT[key][0]} | {'absolute' if absolute else 'simple'} | " + " | ".join(cells) + " |")
+    rows += ["", f"| Motion against | Seats | Coalition {MOTION_COALITION - 2}, no tools | Whip | "
+                 "Whip + best bargain |", "|---|---|---|---|---|"]
+    for _cid, ckey, members in CABINETS:
+        trust = cabinet_trust(members)
+        kw = {"trust": trust, "government": members, "coalition": MOTION_COALITION - 2}
+        cells = []
+        for whip in (False, True):
+            y, n, _a, _pp = count(MOTION_KEY, whip=whip, **kw)
+            cells.append(f"{y}–{n}, {pass_chance(MOTION_KEY, y, n)}%")
+        best = None
+        for p in PARTIES:
+            if base_stance(MOTION_KEY, p, members) > -2 and stance(MOTION_KEY, p, trust, government=members) < 2:
+                y, n, _a, _pp = count(MOTION_KEY, whip=True, bargained=(p,), **kw)
+                if best is None or margin(MOTION_KEY, y, n) > best[0]:
+                    best = (margin(MOTION_KEY, y, n), p, y, n)
+        _m, p, y, n = best
+        cells.append(f"{y}–{n}, {pass_chance(MOTION_KEY, y, n)}% ({p})")
+        rows.append(f"| {CABINET_HEADS[ckey][0]} | {sum(SEATS[p] for p in members)} | " + " | ".join(cells) + " |")
     return rows
+
+
+def cabinet_trust(members) -> dict:
+    """Party trust right after the first government falls and this cabinet is formed (BUR_cabinet_form_*)."""
+    trust = dict(TRUST)
+    for p in PARTIES:
+        if p in members and p not in GOVERNMENT:
+            trust[p] = max(trust[p], CABINET_JOIN_TRUST)
+        elif p in GOVERNMENT and p not in members:
+            trust[p] -= CABINET_LEAVE_TRUST
+    return trust
 
 
 def main(argv=None) -> int:

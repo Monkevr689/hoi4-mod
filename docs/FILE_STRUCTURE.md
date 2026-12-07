@@ -34,9 +34,10 @@ iron_rose/
 │   │                               BUR_world_cabinet_effects.txt (gen_leaders.py) are generated too,
 │   │                               and so is BUR_assembly_effects.txt (gen_assembly.py)
 │   ├── scripted_guis/              BUR_ui.txt (generated: top bar, Assembly, Caches, Bureau, superevents)
-│   ├── scripted_localisation/      BUR_scripted_loc.txt, BUR_assembly_scripted_loc.txt (generated)
-│   ├── scripted_triggers/          BUR_minigame_triggers.txt; BUR_generated_triggers.txt and
-│   │                               BUR_assembly_triggers.txt (generated)
+│   ├── scripted_localisation/      BUR_scripted_loc.txt, BUR_assembly_scripted_loc.txt (generated),
+│   │                               BUR_crisis_scripted_loc.txt (the Soviet ending's epilogue)
+│   ├── scripted_triggers/          BUR_minigame_triggers.txt, BUR_crisis_triggers.txt;
+│   │                               BUR_generated_triggers.txt and BUR_assembly_triggers.txt (generated)
 │   ├── technologies/               BUR_coldwar.txt (0.2: hidden techs, no folder; more in P4.0)
 │   ├── (units/equipment/           none since 0.4: the Cold War technologies give modifiers)
 │   └── ai_strategy/ ai_strategy_plans/  BUR_*.txt

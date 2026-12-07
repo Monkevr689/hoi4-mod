@@ -5,9 +5,12 @@ Update this file at the end of every session. A new session must be able to cont
 ## Current state
 
 - **Phase:** 1 — The mod loads. **Status:** in progress. Phase 0 approved by the owner on 2026-12-05.
-- **Release:** **alpha 0.6.0** ("The Assembly Votes", 2026-12-07): the Assembly Vote
-  (`tools/gen_assembly.py`, six bills, five tools, results, the bribery scandal), the windows checked at
-  both resolutions (Stage 3) and the art prompts and drop-in import (Stage 4). Before it, **0.5.0**
+- **Release:** **alpha 0.7.0** ("No Confidence", 2026-12-07): the motion of no confidence and three
+  successor cabinets (`parliament.md` §6.2), the Soviet crisis and the first early ending of D-016,
+  Soviet occupation, with superevent 5 (`systems.md` §8.1). Before it, **0.6.0** ("The Assembly
+  Votes"): the Assembly Vote (`tools/gen_assembly.py`, six bills, five tools, results, the bribery
+  scandal), the windows checked at both resolutions (Stage 3) and the art prompts and drop-in import
+  (Stage 4). Before that, **0.5.0**
   ("Voice"): every text rewritten to `docs/STYLE_GUIDE.md`, the deferred contradictions fixed, and
   `test_style.py` extended to every localisation and lore file. Before that,
   **0.4.0** ("Stable", Stage 1): characters recruited in history files, no unknown tags, Cold War
@@ -44,7 +47,7 @@ contradictions. Never claim something works unless a check or the game's log con
 | 2. Map | 1 January 1954 world replaces 1936 (WORLD_1954.md), leaders, Bulgaria and the Balkans in detail, preview PNGs | **Blocked** on the game files (state and province IDs, history file names, capitals). Remote Control lists the laptop's "Hearts of Iron IV" folder as `not_available` to cloud sessions (checked 2026-12-07) |
 | 3. UI | Dark style on every screen the player sees, 1920×1080 and 2560×1440 | **Own windows done** (2026-12-07): top bar, Assembly, Caches, Bureau and superevent are dark and checked at both resolutions by `preview_gui.py --screen` (no window off screen or over the top bars; tested). **Vanilla screens blocked** (events, focus tree, decisions, politics, diplomacy, production, main menu): restyling them means overriding the game's `.gui`/`.gfx` files or textures at their exact paths and sizes, which needs the game files. Shipped with 0.6.0 |
 | 4. Art | Every placeholder listed, prompts in `docs/ART_PROMPTS.md`, `art_raw/` import | **Done, waiting for the owner's pictures** (2026-12-07). `tools/art_prompts.py` writes 68 entries in batches of 10 (55 fictional, 7 real places, 6 real people who get a licensed-photo request instead of a prompt). A picture saved in `art_raw/` under its entry's name replaces the placeholder at the next `gen_art.py` run (drop-ins, tested). Until then the placeholders stay, stamped |
-| 5. Gameplay | Cold War research tree, parliament and factions, AI, superevents, endings, Assembly Vote | **In progress.** The Assembly Vote **shipped as 0.6.0** (2026-12-07): six bills of 1954 as decisions, the count of `parliament.md` §6 with discipline and trust per party, bargain, whip, the Crown's appeal, bought votes, withdrawal, the AI's lobbying, result events and the scandal; balance on paper in §6.1. A test runs the generated script through an interpreter and checks it against the Python model; untested in game. **Next:** Regency endings and superevents, then faction mechanics and AI. **Research tree held back:** new technologies need modifier names for armour, air and naval units that could not be verified without the game files (the wiki serves a bot check; no other source had them). Only modifiers the mod already uses are safe until then |
+| 5. Gameplay | Cold War research tree, parliament and factions, AI, superevents, endings, Assembly Vote | **In progress.** The Assembly Vote **shipped as 0.6.0** (2026-12-07): six bills of 1954 as decisions, the count of `parliament.md` §6 with discipline and trust per party, bargain, whip, the Crown's appeal, bought votes, withdrawal, the AI's lobbying, result events and the scandal; balance on paper in §6.1. A test runs the generated script through an interpreter and checks it against the Python model; untested in game. **Next:** Regency endings and superevents, then faction mechanics and AI. **Research tree held back:** new technologies need modifier names for armour, air and naval units that could not be verified without the game files (the wiki serves a bot check; no other source had them). Only modifiers the mod already uses are safe until then. **0.7.0** (2026-12-07): the motion of no confidence (below Coalition Stability 31, held within 14 days, cannot be withdrawn) and three successor cabinets that change who is in government (§6.2, with its balance table); the Soviet crisis with a warning, a last chance, the security mission and the Soviet-occupation ending (`systems.md` §8.1). Interpreter tests cover the motion, the cabinets and the whole crisis chain; untested in game |
 
 Facts used for Stage 1 (sources, since the game folder is unreachable):
 - `recruit_character` is "Only usable in history files"; a recruitment on the last line of a block
@@ -377,10 +380,10 @@ The tools encode these assumptions; each must be checked against the installed v
 
 ## Next steps
 
-1. Stage 5, next part: the Regency's endings (the early game-overs of D-016, each with a warning
-   event and a last chance) and their superevents. Ship.
-2. Stage 5: faction mechanics (party trust and discipline outside votes, coalition crises) and the AI's
-   Bulgaria. Ship.
+1. Stage 5: faction mechanics (party trust and discipline outside votes, coalition crises, the
+   election due by October 1956) and the AI's Bulgaria. Ship.
+2. Stage 5: the other two early endings of D-016 (civil war, nuclear catastrophe), once the content
+   that leads to them exists (the political paths; the 1960s), and the Archive's sealing summary.
 3. Stage 5: the research tree, once modifier names can be checked against the game files.
 4. Stage 2 and the vanilla screens of Stage 3 as soon as the game files are readable.
 5. Import the owner's pictures as soon as they appear in `art_raw/` (`import_art.py --drops`, then
@@ -410,6 +413,7 @@ The tools encode these assumptions; each must be checked against the installed v
 | 2026-12-05 | 1 | Overhaul pass: vanilla audit (`docs/AUDIT.md`); `state_report.py` for Stage 1 (blocked on game files); owner's icon sheets cut and installed (`import_art.py`): every focus, spirit and technology has an icon; 74 tests |
 | 2026-12-05 | 1 | Next pass Step 4b: `gen_leaders.py` (successions 1954–1976, start cabinets, commanders, advisor traits), Bulgarian start cabinet, shared placeholder portraits, display fix for en dashes; 129 tests |
 | 2026-12-06 | 2 | Owner's five-stage brief recorded; `install.py` and `errorlog.py` for Stage 1; blocked on access to the laptop |
+| 2026-12-07 | 1 | Motion of no confidence, three successor cabinets, the Soviet crisis and the Soviet-occupation ending with superevent 5, shipped as 0.7.0; motion wording in the window; `gen_art.py --only` register fix; 209 tests |
 | 2026-12-07 | 1 | Stage 3 (windows at both resolutions), Stage 4 (`art_prompts.py`, drop-in import) and the Assembly Vote (`gen_assembly.py`, `test_assembly.py` with a script interpreter) shipped as 0.6.0; 197 tests |
 | 2026-12-07 | 1 | Voice shipped as 0.5.0: about 150 style fixes in localisation and lore, deferred contradictions fixed, succession descriptions restructured, `test_style.py` covers every text |
 | 2026-12-07 | 1 | Continuous-build brief. Stage 1 shipped as 0.4.0: `gen_history.py` (84 history files), `checks/engine.py` (8 codes), tag list, technologies as modifiers, top bar anchor, on-actions; INSTALL.txt, RELEASE_NOTES.md, `publish_release.py`; 164 tests |

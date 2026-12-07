@@ -194,6 +194,43 @@ Reading: the budget fails without help and is a coin toss with the whip alone; o
 Union) makes it safe. The amnesty needs two bargains (Pladne and the CDU). The Arsenal Export Act is
 close. The Army Estimates, the Press Act and the Cooperative Act pass on the government's own votes.
 
+### 6.2 Motion of no confidence and successor cabinets (0.7)
+
+- **When:** each month after Boris's death, while Coalition Stability is below 31 and no bill is in the
+  Assembly, the opposition tables a motion with a 50% chance. 31 is the threshold at which government
+  parties already lose 10 discipline, so a motion can actually pass; at 35 (§8) it never could.
+  After a motion, none comes for 180 days.
+- **The count:** the same arithmetic as a bill, by simple majority, counted as votes **for the
+  government**: government parties stand at +1, the opposition at its own stance (Pladne, the ULF and
+  the Social Democrats −2; the National Union and Zveno 0; the rest −1). The window says "Supports" and
+  "Opposes" and "For the government" so that "for" never reads as "for the motion".
+- **The tools** work as for a bill, except that a motion cannot be withdrawn. The vote is held when the
+  player holds it or after 14 days at the latest (hidden event `BUR_assembly.5`).
+- **Survives** (`BUR_assembly.6`): Coalition Stability +5. **Falls** (`BUR_assembly.7`): the Regency
+  Council appoints one of three cabinets. Each sets who is in government and the government's seats. A
+  party that joins gains trust up to 20; a party that leaves loses 15.
+
+| Cabinet | Parties | Seats | Other effects | AI weight |
+|---|---|---|---|---|
+| Hadzhiev's second cabinet | the five parties of the National Concord | 122 | Coalition Stability 35, Royal Prestige −5 | 50 |
+| A cabinet of the centre (Mihail Gendov) | Vrabcha, Democrats, Tarnovo, Social Democrats, CDU, Zveno | 122 | Coalition Stability 45, Western Influence +5, Army Loyalty −5 | 30 |
+| The Agrarian Concord (Nikola Petkov) | Pladne, Vrabcha, Social Democrats, Democrats | 126 | Coalition Stability 45, Army Loyalty −10, Unrest −10, Royal Prestige −5, agrarian popularity +3% | 20 |
+
+Balance on paper of a motion against each cabinet, as it stands right after it is formed but with
+Coalition Stability at 29 (the government survives at 100%):
+
+| Motion against | Seats | Coalition 29, no tools | Whip | Whip + best bargain |
+|---|---|---|---|---|
+| The Government of National Concord | 122 | 107–104, 75% | 116–95, 100% | 134–97, 100% (natunion) |
+| Hadzhiev's second cabinet | 122 | 107–104, 75% | 116–95, 100% | 134–97, 100% (natunion) |
+| A cabinet of the centre | 122 | 105–113, 0% | 114–104, 100% | 113–77, 100% (crown) |
+| The Agrarian Concord | 126 | 108–106, 50% | 119–95, 100% | 118–68, 100% (crown) |
+
+Reading: the first cabinet survives three times in four without help and is safe with the whip. The
+cabinet of the centre falls without the whip, because the Crown Bloc it left out now opposes it. The
+Agrarian Concord is a coin toss without the whip. Distrust (−30) in two government parties brings down
+the first cabinet even with the whip (tested in `tools/tests/test_assembly.py`).
+
 ## 7. Elections
 
 ### 7.1 When
@@ -239,7 +276,9 @@ Shown in a results event and in the hemicycle, followed by government formation.
   elections, a non-party "government of experts" (technocracy route), or an extra-constitutional
   solution.
 - **Confidence:** the opposition can table a motion of no confidence when Coalition Stability is below
-  35 or after a scandal. Losing it brings down the government.
+  31 (35 in the first draft; see §6.2 for why) or after a scandal. Losing it brings down the government.
+  The 0.7 build implements the motion and three successor cabinets (§6.2); mandates, ministries and the
+  investiture vote are still to come.
 - **Cabinet panel** in the Assembly screen lists the ministers, their party and their loyalty.
 
 ## 9. Grand National Assembly, dissolution and abolition
@@ -266,7 +305,7 @@ variables, and through threshold events. Each meter's tooltip lists its current 
 ### Coalition Stability (`BUR_meter_coalition`) / Regime Cohesion
 - **Up:** majority margin; ideological closeness of partners; promises kept; votes won; coalition summits.
 - **Down:** lost votes; broken promises; scandals; partners losing support; crises.
-- **Thresholds:** below 35, no-confidence motions possible; below 20, government collapse chain;
+- **Thresholds:** below 31, no-confidence motions possible (§6.2); below 20, government collapse chain;
   above 75, bills cost less political power.
 
 ### Army Loyalty (`BUR_meter_army`)

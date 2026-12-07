@@ -241,6 +241,32 @@ Optional; listed as assets. No copyrighted music.
   preceded by a warning event and a last-chance choice with a tooltip stating that the campaign can end.
   A game-over plays its own epilogue, seals the Archive, and offers sandbox continuation.
 
+### 8.1 First early ending: Soviet occupation (0.7, `events/BUR_crisis.txt`)
+
+- **Pretext** (`BUR_soviet_pretext`): Eastern Influence above 74, and either Public Unrest above 69 or
+  Army Loyalty below 26. Checked monthly (`BUR_crisis_monthly`, on_monthly_BUL) once the Tsar is dead.
+  The earliest note can come in March 1954. None comes while a crisis, mission, cooldown or ending is
+  in place.
+- **The warning** (`BUR_crisis.1`, Ambassador Gusarov's note): accept a Soviet security mission; ask
+  the Armistice Commission to examine the claim (−50 political power, Western Influence +5, Moscow
+  looks again in 60 days); or refuse (Eastern Influence −5, Army Loyalty +5, Moscow looks again in 30
+  days). The refusal's tooltip already says that refusing the final note ends the campaign.
+- **The check** (hidden `BUR_crisis.9`): if the pretext still holds, **the last chance**
+  (`BUR_crisis.2`, the final note); if not, Moscow lets the note lapse (`BUR_crisis.5`, Royal Prestige
+  +5) and sends no new note for 365 days.
+- **The security mission** (accepted at either note): the spirit `BUR_soviet_security_mission`
+  (stability +5%, political power −10%), Eastern Influence +15, Western Influence −10, Royal Prestige
+  −10, Army Loyalty −5, Unrest −10. No further notes while it stands. Accepting at the final note costs
+  5 more Royal Prestige.
+- **The ending** (refusing the final note): `BUR_crisis.3` seven days later, superevent 5 ("The Ships
+  at Varna"), the global flag `BUR_ending_soviet_occupation`, the country flag `BUR_game_over`, the
+  spirit `BUR_soviet_occupation` (stability −10%, political power −25%) and, if the USSR exists, Bulgaria
+  becomes its puppet. The epilogue `BUR_crisis.4` ("What Became of Them") says how far the investigation
+  of the Tsar's death had come (`BUR_GetSovietEndingTruth`, by `BUR_investigation_rung`) and lets the
+  player continue as a sandbox. Simeon II goes into exile without abdicating; he is not harmed.
+- **Still to do:** the Archive's sealing summary, and the two other early endings (civil war,
+  nuclear catastrophe).
+
 ## 9. Technical constraints and conventions
 
 - **Performance:** no monthly `every_country` loops; the political pulse runs on `BUL` only; foreign

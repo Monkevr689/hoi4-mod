@@ -3,7 +3,7 @@
  BUR_crisis.1.d:0 "Ambassador Gusarov delivered the note in person, with Colonel Lomov one step behind him. The Soviet Government, it says, is concerned for the security of the Varna naval district and of the railway that supplies it, because the Bulgarian authorities no longer appear able to keep order. It proposes a Soviet security mission of two divisions to guard the district, the railway to Ruse and the port of Burgas.\n\nThe Foreign Ministry's lawyers find nothing in the Rila Armistice that allows it, and nothing the Commission could enforce against it. The British and American members of the Commission will protest. Moscow has a pretext, and the pretext is the state of the country.\n\n§YThe pretext ends if Eastern Influence falls below 75, or if Public Unrest falls below 70 and Army Loyalty rises above 25.§!"
  BUR_crisis.1.a:0 "Accept the mission. Two divisions are better than a war."
  BUR_crisis.1.b:0 "Ask the Armistice Commission to examine the claim."
- BUR_crisis.1.b.tt:0 "§YThe Commission's inquiry buys 60 days. If Moscow still has its pretext then, it will send a final note.§!"
+ BUR_crisis.1.b.tt:0 "§YThe Commission's inquiry buys 60 days. If Moscow still has its pretext then, it will send a final note, and refusing that one ends the campaign.§!"
  BUR_crisis.1.c:0 "Refuse. Order in Bulgaria is a Bulgarian matter."
  BUR_crisis.1.c.tt:0 "§RMoscow will look again in 30 days. If it still has its pretext, it will send a final note, and refusing that one ends the campaign.§!"
  BUR_crisis.2.t:0 "The Final Note"
