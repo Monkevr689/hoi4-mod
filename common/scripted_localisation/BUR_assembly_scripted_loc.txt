@@ -26,6 +26,10 @@ defined_text = {
 		localization_key = BUR_bill_arsenal_export
 	}
 	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } }
+		localization_key = BUR_bill_confidence
+	}
+	text = {
 		localization_key = BUR_super_none
 	}
 }
@@ -54,6 +58,10 @@ defined_text = {
 	text = {
 		trigger = { check_variable = { BUR_bill_last = 6 } }
 		localization_key = BUR_bill_arsenal_export
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_last = 7 } }
+		localization_key = BUR_bill_confidence
 	}
 	text = {
 		localization_key = BUR_super_none
@@ -120,7 +128,29 @@ defined_text = {
 	}
 }
 defined_text = {
+	name = BUR_GetCabinet_notes
+	text = {
+		trigger = { check_variable = { BUR_cabinet = 2 } }
+		localization_key = BUR_cabinet_concord_ii_notes
+	}
+	text = {
+		trigger = { check_variable = { BUR_cabinet = 3 } }
+		localization_key = BUR_cabinet_centre_notes
+	}
+	text = {
+		trigger = { check_variable = { BUR_cabinet = 4 } }
+		localization_key = BUR_cabinet_agrarian_notes
+	}
+	text = {
+		localization_key = BUR_assembly_notes
+	}
+}
+defined_text = {
 	name = BUR_GetBillMajority
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } }
+		localization_key = BUR_vote_majority_motion
+	}
 	text = {
 		trigger = { check_variable = { BUR_bill_majority = 1 } }
 		localization_key = BUR_vote_majority_absolute
@@ -130,7 +160,29 @@ defined_text = {
 	}
 }
 defined_text = {
+	name = BUR_GetVoteCount
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } }
+		localization_key = BUR_vote_count_motion
+	}
+	text = {
+		localization_key = BUR_vote_count_bill
+	}
+}
+defined_text = {
 	name = BUR_GetVoteVerdict
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_margin < 0 } }
+		localization_key = BUR_vote_verdict_falls
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_margin < 4 } }
+		localization_key = BUR_vote_verdict_motion_close
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } }
+		localization_key = BUR_vote_verdict_survives
+	}
 	text = {
 		trigger = { check_variable = { BUR_vote_margin < 0 } }
 		localization_key = BUR_vote_verdict_fails
@@ -145,6 +197,22 @@ defined_text = {
 }
 defined_text = {
 	name = BUR_GetVoteLine_pladne
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_pladne = 2 } }
+		localization_key = BUR_vote_line_motion_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_pladne = 1 } }
+		localization_key = BUR_vote_line_motion_lean_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_pladne = -1 } }
+		localization_key = BUR_vote_line_motion_lean_against
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_pladne = -2 } }
+		localization_key = BUR_vote_line_motion_against
+	}
 	text = {
 		trigger = { check_variable = { BUR_vote_stance_pladne = 2 } }
 		localization_key = BUR_vote_line_for
@@ -172,6 +240,22 @@ defined_text = {
 defined_text = {
 	name = BUR_GetVoteLine_vrabcha
 	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_vrabcha = 2 } }
+		localization_key = BUR_vote_line_motion_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_vrabcha = 1 } }
+		localization_key = BUR_vote_line_motion_lean_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_vrabcha = -1 } }
+		localization_key = BUR_vote_line_motion_lean_against
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_vrabcha = -2 } }
+		localization_key = BUR_vote_line_motion_against
+	}
+	text = {
 		trigger = { check_variable = { BUR_vote_stance_vrabcha = 2 } }
 		localization_key = BUR_vote_line_for
 	}
@@ -197,6 +281,22 @@ defined_text = {
 }
 defined_text = {
 	name = BUR_GetVoteLine_crown
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_crown = 2 } }
+		localization_key = BUR_vote_line_motion_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_crown = 1 } }
+		localization_key = BUR_vote_line_motion_lean_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_crown = -1 } }
+		localization_key = BUR_vote_line_motion_lean_against
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_crown = -2 } }
+		localization_key = BUR_vote_line_motion_against
+	}
 	text = {
 		trigger = { check_variable = { BUR_vote_stance_crown = 2 } }
 		localization_key = BUR_vote_line_for
@@ -224,6 +324,22 @@ defined_text = {
 defined_text = {
 	name = BUR_GetVoteLine_democrats
 	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_democrats = 2 } }
+		localization_key = BUR_vote_line_motion_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_democrats = 1 } }
+		localization_key = BUR_vote_line_motion_lean_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_democrats = -1 } }
+		localization_key = BUR_vote_line_motion_lean_against
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_democrats = -2 } }
+		localization_key = BUR_vote_line_motion_against
+	}
+	text = {
 		trigger = { check_variable = { BUR_vote_stance_democrats = 2 } }
 		localization_key = BUR_vote_line_for
 	}
@@ -249,6 +365,22 @@ defined_text = {
 }
 defined_text = {
 	name = BUR_GetVoteLine_tarnovo
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_tarnovo = 2 } }
+		localization_key = BUR_vote_line_motion_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_tarnovo = 1 } }
+		localization_key = BUR_vote_line_motion_lean_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_tarnovo = -1 } }
+		localization_key = BUR_vote_line_motion_lean_against
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_tarnovo = -2 } }
+		localization_key = BUR_vote_line_motion_against
+	}
 	text = {
 		trigger = { check_variable = { BUR_vote_stance_tarnovo = 2 } }
 		localization_key = BUR_vote_line_for
@@ -276,6 +408,22 @@ defined_text = {
 defined_text = {
 	name = BUR_GetVoteLine_socdem
 	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_socdem = 2 } }
+		localization_key = BUR_vote_line_motion_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_socdem = 1 } }
+		localization_key = BUR_vote_line_motion_lean_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_socdem = -1 } }
+		localization_key = BUR_vote_line_motion_lean_against
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_socdem = -2 } }
+		localization_key = BUR_vote_line_motion_against
+	}
+	text = {
 		trigger = { check_variable = { BUR_vote_stance_socdem = 2 } }
 		localization_key = BUR_vote_line_for
 	}
@@ -301,6 +449,22 @@ defined_text = {
 }
 defined_text = {
 	name = BUR_GetVoteLine_natunion
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_natunion = 2 } }
+		localization_key = BUR_vote_line_motion_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_natunion = 1 } }
+		localization_key = BUR_vote_line_motion_lean_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_natunion = -1 } }
+		localization_key = BUR_vote_line_motion_lean_against
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_natunion = -2 } }
+		localization_key = BUR_vote_line_motion_against
+	}
 	text = {
 		trigger = { check_variable = { BUR_vote_stance_natunion = 2 } }
 		localization_key = BUR_vote_line_for
@@ -328,6 +492,22 @@ defined_text = {
 defined_text = {
 	name = BUR_GetVoteLine_ulf
 	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_ulf = 2 } }
+		localization_key = BUR_vote_line_motion_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_ulf = 1 } }
+		localization_key = BUR_vote_line_motion_lean_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_ulf = -1 } }
+		localization_key = BUR_vote_line_motion_lean_against
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_ulf = -2 } }
+		localization_key = BUR_vote_line_motion_against
+	}
+	text = {
 		trigger = { check_variable = { BUR_vote_stance_ulf = 2 } }
 		localization_key = BUR_vote_line_for
 	}
@@ -353,6 +533,22 @@ defined_text = {
 }
 defined_text = {
 	name = BUR_GetVoteLine_cdu
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_cdu = 2 } }
+		localization_key = BUR_vote_line_motion_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_cdu = 1 } }
+		localization_key = BUR_vote_line_motion_lean_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_cdu = -1 } }
+		localization_key = BUR_vote_line_motion_lean_against
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_cdu = -2 } }
+		localization_key = BUR_vote_line_motion_against
+	}
 	text = {
 		trigger = { check_variable = { BUR_vote_stance_cdu = 2 } }
 		localization_key = BUR_vote_line_for
@@ -380,6 +576,22 @@ defined_text = {
 defined_text = {
 	name = BUR_GetVoteLine_zveno
 	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_zveno = 2 } }
+		localization_key = BUR_vote_line_motion_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_zveno = 1 } }
+		localization_key = BUR_vote_line_motion_lean_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_zveno = -1 } }
+		localization_key = BUR_vote_line_motion_lean_against
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_zveno = -2 } }
+		localization_key = BUR_vote_line_motion_against
+	}
+	text = {
 		trigger = { check_variable = { BUR_vote_stance_zveno = 2 } }
 		localization_key = BUR_vote_line_for
 	}
@@ -406,6 +618,22 @@ defined_text = {
 defined_text = {
 	name = BUR_GetVoteLine_balkan
 	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_balkan = 2 } }
+		localization_key = BUR_vote_line_motion_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_balkan = 1 } }
+		localization_key = BUR_vote_line_motion_lean_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_balkan = -1 } }
+		localization_key = BUR_vote_line_motion_lean_against
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_balkan = -2 } }
+		localization_key = BUR_vote_line_motion_against
+	}
+	text = {
 		trigger = { check_variable = { BUR_vote_stance_balkan = 2 } }
 		localization_key = BUR_vote_line_for
 	}
@@ -431,6 +659,22 @@ defined_text = {
 }
 defined_text = {
 	name = BUR_GetVoteLine_rights
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_rights = 2 } }
+		localization_key = BUR_vote_line_motion_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_rights = 1 } }
+		localization_key = BUR_vote_line_motion_lean_for
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_rights = -1 } }
+		localization_key = BUR_vote_line_motion_lean_against
+	}
+	text = {
+		trigger = { check_variable = { BUR_bill_active = 7 } check_variable = { BUR_vote_stance_rights = -2 } }
+		localization_key = BUR_vote_line_motion_against
+	}
 	text = {
 		trigger = { check_variable = { BUR_vote_stance_rights = 2 } }
 		localization_key = BUR_vote_line_for

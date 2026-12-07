@@ -30,6 +30,84 @@ country_event = {
 	}
 }
 
+# The opposition tables a motion of no confidence (BUR_motion_table).
+country_event = {
+	id = BUR_assembly.4
+	title = BUR_assembly.4.t
+	picture = GFX_BUR_evt_raised_voices
+	desc = BUR_assembly.4.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_assembly.4.a
+	}
+}
+
+# The motion's day: the vote is held unless it was held sooner.
+country_event = {
+	id = BUR_assembly.5
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { has_country_flag = BUR_bill_motion check_variable = { BUR_bill_active = 7 } }
+			BUR_vote_hold = yes
+		}
+	}
+}
+
+# The government survives the motion.
+country_event = {
+	id = BUR_assembly.6
+	title = BUR_assembly.6.t
+	picture = GFX_BUR_evt_assembly_hall
+	desc = BUR_assembly.6.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_assembly.6.a
+		BUR_coalition_up_5 = yes
+	}
+}
+
+# The government falls: the Regency Council appoints a new cabinet.
+country_event = {
+	id = BUR_assembly.7
+	title = BUR_assembly.7.t
+	picture = GFX_BUR_evt_audience_hall
+	desc = BUR_assembly.7.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_assembly.7.a
+		ai_chance = { factor = 50 }
+		BUR_cabinet_form_concord_ii = yes
+		set_variable = { BUR_meter_coalition = 35 }
+		BUR_prestige_down_5 = yes
+	}
+
+	option = {
+		name = BUR_assembly.7.b
+		ai_chance = { factor = 30 }
+		BUR_cabinet_form_centre = yes
+		set_variable = { BUR_meter_coalition = 45 }
+		BUR_west_up_5 = yes
+		BUR_army_down_5 = yes
+	}
+
+	option = {
+		name = BUR_assembly.7.c
+		ai_chance = { factor = 20 }
+		BUR_cabinet_form_agrarian = yes
+		set_variable = { BUR_meter_coalition = 45 }
+		BUR_army_down_10 = yes
+		BUR_unrest_down_10 = yes
+		BUR_prestige_down_5 = yes
+		add_popularity = { ideology = BUR_agrarian popularity = 0.03 }
+	}
+}
+
 # Bought deputies talk: Svobodno Slovo prints the names (docs/lore/characters.md, Elena Mavrodieva).
 country_event = {
 	id = BUR_assembly.3

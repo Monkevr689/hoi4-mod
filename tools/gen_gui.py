@@ -81,7 +81,7 @@ AI_ORDER = ["rifle_52", "howitzer_54", "recoilless_55", "haemus", "signals_53", 
             "rockets_63", "atgm_64", "manpads_69", "rifle_67"]
 START_COST = 25
 
-SUPEREVENTS = [(1, "iron_rose"), (2, "tsar_is_dead"), (3, "funeral"), (4, "first_cache")]
+SUPEREVENTS = [(1, "iron_rose"), (2, "tsar_is_dead"), (3, "funeral"), (4, "first_cache"), (5, "varna_ships")]
 
 FONT = "hoi_16mbs"
 FONT_M = "hoi_18mbs"
@@ -199,7 +199,7 @@ def build_gui() -> str:
         g.button(f"BUR_asm_vote_bargain_{p}", "GFX_BUR_button_small", 430, y + 5, text="BUR_asm_vote_bargain",
                  tooltip="BUR_asm_vote_bargain_tt")
         g.icon(f"BUR_asm_gov_{p}", "GFX_BUR_gov_marker", 532, y + 9, tooltip="BUR_asm_gov_tt")
-    g.text("BUR_assembly_idle_notes", 556, 124, 200, 470, key="BUR_assembly_notes")
+    g.text("BUR_assembly_idle_notes", 556, 124, 200, 470, key="BUR_asm_idle_notes")
     vx = gen_assembly.VOTE_PANEL_X
     g.text("BUR_asm_vote_bill", vx, 124, 200, 44, font=FONT_M)
     g.text("BUR_asm_vote_majority", vx, 172, 200, 48)
@@ -657,7 +657,7 @@ def build_scripted_guis() -> str:
                    (f"BUR_asm_vote_bargain_{p}_click_enabled", f"BUR_vote_can_bargain_{p} = yes")]
         a_eff.append((f"BUR_asm_vote_bargain_{p}_click", f"BUR_vote_bargain_{p} = yes"))
     enabled = {"whip": "BUR_vote_can_whip = yes", "crown": "BUR_vote_can_crown = yes",
-               "bribe": "BUR_vote_can_bribe = yes", "hold": vote, "withdraw": vote}
+               "bribe": "BUR_vote_can_bribe = yes", "hold": vote, "withdraw": "BUR_vote_can_withdraw = yes"}
     for b, _y in gen_assembly.VOTE_BUTTONS:
         a_eff.append((f"BUR_asm_vote_{b}_click", f"BUR_vote_{b} = yes"))
         a_trig += [(f"BUR_asm_vote_{b}_visible", vote), (f"BUR_asm_vote_{b}_click_enabled", enabled[b])]

@@ -108,6 +108,12 @@ class GenArtTests(unittest.TestCase):
             self.assertTrue((REPO / rel).is_file(), f"{rel} has not been generated")
             self.assertIn(f"`{rel}`", register, f"{rel} is not in docs/ASSETS.md")
 
+    def test_only_keeps_the_whole_register(self):
+        before = read("docs/ASSETS.md")
+        with contextlib.redirect_stdout(io.StringIO()):
+            gen_art.main(["--only", "BUR_super_varna_ships"])
+        self.assertEqual(read("docs/ASSETS.md"), before)
+
     def test_every_event_picture_used_has_art(self):
         gfx = "".join(read(p.relative_to(REPO).as_posix()) for p in (REPO / "interface").glob("*.gfx"))
         defined = set(re.findall(r'name\s*=\s*"(GFX_BUR_[^"]+)"', gfx))

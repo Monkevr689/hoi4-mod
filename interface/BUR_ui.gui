@@ -943,7 +943,7 @@ guiTypes = {
 			name = "BUR_assembly_idle_notes"
 			position = { x = 556 y = 124 }
 			font = "hoi_16mbs"
-			text = "BUR_assembly_notes"
+			text = "BUR_asm_idle_notes"
 			maxWidth = 200
 			maxHeight = 470
 			format = left
@@ -2208,6 +2208,11 @@ guiTypes = {
 		iconType = {
 			name = "BUR_super_pic_first_cache"
 			spriteType = "GFX_BUR_super_first_cache"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_varna_ships"
+			spriteType = "GFX_BUR_super_varna_ships"
 			position = { x = 50 y = 96 }
 		}
 		instantTextBoxType = {

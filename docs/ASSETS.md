@@ -297,3 +297,4 @@ as `W × H`, put the path in backticks, and use only the three status values.
 | BUR_world_military_3 small | Advisor portrait (shared) | 65 × 67 | `gfx/interface/ideas/BUR/BUR_world_military_3_small.dds` | placeholder | 1 | Shared stand-in (gen_art.py), anonymous bust, corner notch |
 | BUR_world_military_4 | Leader portrait (shared) | 156 × 210 | `gfx/leaders/BUR_world/BUR_world_military_4.dds` | placeholder | 1 | Shared stand-in for characters outside Bulgaria (gen_art.py), anonymous bust, stamped |
 | BUR_world_military_4 small | Advisor portrait (shared) | 65 × 67 | `gfx/interface/ideas/BUR/BUR_world_military_4_small.dds` | placeholder | 1 | Shared stand-in (gen_art.py), anonymous bust, corner notch |
+| BUR_super_varna_ships | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_varna_ships.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |

@@ -115,6 +115,37 @@ IDEAS = [
     ("cooperative_act", ["stability_factor = 0.03", "consumer_goods_factor = -0.02"]),
 ]
 
+# The motion of no confidence (parliament.md §8). The opposition tables it when Coalition Stability is
+# below MOTION_COALITION; the vote is held after MOTION_DAYS. It is counted like a bill whose "for" side is
+# the government's: parties in government stand at 1 (divided, since the coalition is fragile), the others
+# at their stance below. The government survives if more deputies vote for it than against.
+MOTION_ID, MOTION_KEY = 7, "confidence"
+MOTION_COALITION = 31
+MOTION_GOVERNMENT_STANCE = 1
+MOTION_DAYS = 14
+MOTION_CHANCE = 50      # percent a month, once the conditions hold
+MOTION_COOLDOWN = 180   # days before another motion
+OPPOSITION_STANCE = {"pladne": -2, "vrabcha": -1, "crown": -1, "democrats": -1, "tarnovo": -1, "socdem": -2,
+                     "natunion": 0, "ulf": -2, "cdu": -1, "zveno": 0, "balkan": -1, "rights": -1}
+# Cabinets the Regency Council can appoint: id, key, parties. Trust of a party that joins rises to at least
+# CABINET_JOIN_TRUST; a party that leaves loses CABINET_LEAVE_TRUST.
+CABINETS = [
+    (1, "concord", {"vrabcha", "crown", "democrats", "tarnovo", "cdu"}),
+    (2, "concord_ii", {"vrabcha", "crown", "democrats", "tarnovo", "cdu"}),
+    (3, "centre", {"vrabcha", "democrats", "tarnovo", "socdem", "cdu", "zveno"}),
+    (4, "agrarian", {"pladne", "vrabcha", "socdem", "democrats"}),
+]
+CABINET_JOIN_TRUST = 20
+CABINET_LEAVE_TRUST = 15
+# What each choice of cabinet does besides the seats (BUR_assembly.7).
+CABINET_EFFECTS = {
+    "concord_ii": ["set_variable = { BUR_meter_coalition = 35 }", "BUR_prestige_down_5 = yes"],
+    "centre": ["set_variable = { BUR_meter_coalition = 45 }", "BUR_west_up_5 = yes", "BUR_army_down_5 = yes"],
+    "agrarian": ["set_variable = { BUR_meter_coalition = 45 }", "BUR_army_down_10 = yes", "BUR_unrest_down_10 = yes",
+                 "BUR_prestige_down_5 = yes", "add_popularity = { ideology = BUR_agrarian popularity = 0.03 }"],
+}
+CABINET_AI = {"concord_ii": 50, "centre": 30, "agrarian": 20}
+
 # The window's tools: element, label key, x, y. Their effects and conditions are in the effect file.
 VOTE_BUTTONS = [("whip", 330), ("crown", 366), ("bribe", 402), ("hold", 454), ("withdraw", 490)]
 VOTE_PANEL_X = 556
@@ -128,27 +159,33 @@ def rnd(x: float) -> int:
     return int(x + 0.5) if x >= 0 else -int(-x + 0.5)
 
 
-def stance(key: str, p: str, trust=None, bargained=(), crown=False) -> int:
-    stances = next(b[4] for b in BILLS if b[1] == key)
+def base_stance(key: str, p: str, government=GOVERNMENT) -> int:
+    if key == MOTION_KEY:
+        return MOTION_GOVERNMENT_STANCE if p in government else OPPOSITION_STANCE[p]
+    return next(b[4] for b in BILLS if b[1] == key)[p]
+
+
+def stance(key: str, p: str, trust=None, bargained=(), crown=False, government=GOVERNMENT) -> int:
     t = (trust or TRUST)[p]
-    s = stances[p] + (1 if p in bargained else 0)
+    s = base_stance(key, p, government) + (1 if p in bargained else 0)
     s += 1 if t >= TRUST_HIGH else -1 if t <= TRUST_LOW else 0
     s += 1 if crown and p in CROWN_PARTIES else 0
     return max(-2, min(2, s))
 
 
-def count(key: str, whip=False, bargained=(), crown=False, bribes=0, trust=None, coalition=45, unrest=30):
+def count(key: str, whip=False, bargained=(), crown=False, bribes=0, trust=None, coalition=45, unrest=30,
+          government=GOVERNMENT):
     """(yes, no, abstain, per-party (stance, rebels)) for a bill, before absences."""
     yes = no = abstain = 0
     parties = {}
     for p in PARTIES:
-        s = stance(key, p, trust, bargained, crown)
+        s = stance(key, p, trust, bargained, crown, government)
         d = DISCIPLINE[p]
-        if p in GOVERNMENT and whip:
+        if p in government and whip:
             d += WHIP_DISCIPLINE
-        if p in GOVERNMENT and coalition < 31:
+        if p in government and coalition < 31:
             d -= 10
-        if p not in GOVERNMENT and unrest > 69:
+        if p not in government and unrest > 69:
             d += 10
         d = max(0, min(100, d))
         share = REBEL_WEAK if abs(s) == 1 else REBEL_FIRM if abs(s) == 2 else 0
@@ -168,7 +205,7 @@ def count(key: str, whip=False, bargained=(), crown=False, bribes=0, trust=None,
 
 
 def margin(key: str, yes: int, no: int) -> int:
-    absolute = next(b[2] for b in BILLS if b[1] == key)
+    absolute = key != MOTION_KEY and next(b[2] for b in BILLS if b[1] == key)
     return yes - MAJORITY if absolute else yes - no - 1
 
 
@@ -188,8 +225,9 @@ def block(head: str, lines: list[str], depth: int = 0) -> list[str]:
     return [f"{t}{head} = {{\n"] + [f"{t}\t{ln}\n" for ln in lines] + [f"{t}}}\n"]
 
 
-def bill_ids():
-    return [(bid, key) for bid, key, *_r in BILLS]
+def bill_ids(motion=False):
+    """(id, key) of every bill; with motion=True the motion of no confidence too."""
+    return [(bid, key) for bid, key, *_r in BILLS] + ([(MOTION_ID, MOTION_KEY)] if motion else [])
 
 
 # --- common/scripted_effects -----------------------------------------------------------------------------
@@ -251,7 +289,8 @@ def build_effects() -> str:
 
     # setup
     lines = ["set_variable = { BUR_bill_active = 0 }", "set_variable = { BUR_bill_last = 0 }",
-             "set_variable = { BUR_bill_bribes = 0 }", "set_variable = { BUR_scandal_risk = 0 }"]
+             "set_variable = { BUR_bill_bribes = 0 }", "set_variable = { BUR_scandal_risk = 0 }",
+             "set_variable = { BUR_cabinet = 1 }"]
     for p in PARTIES:
         lines += [f"set_variable = {{ BUR_discipline_{p} = {DISCIPLINE[p]} }}",
                   f"set_variable = {{ BUR_trust_{p} = {TRUST[p]} }}",
@@ -271,6 +310,52 @@ def build_effects() -> str:
                   "clr_country_flag = BUR_ui_caches_open clr_country_flag = BUR_ui_bureau_open }", "}",
                   "if = { limit = { is_ai = yes } BUR_vote_ai_lobby = yes BUR_vote_hold = yes }"]
         o += block(f"BUR_bill_table_{key}", lines)
+    o.append("\n")
+
+    # the motion of no confidence
+    lines = ["set_variable = { BUR_bill_active = %d }" % MOTION_ID, "set_variable = { BUR_bill_majority = 0 }",
+             "set_country_flag = BUR_bill_motion"]
+    for p in PARTIES:
+        lines.append(f"if = {{ limit = {{ check_variable = {{ BUR_in_government_{p} = 1 }} }} "
+                     f"set_variable = {{ BUR_base_{p} = {MOTION_GOVERNMENT_STANCE} }} }} "
+                     f"else = {{ set_variable = {{ BUR_base_{p} = {OPPOSITION_STANCE[p]} }} }}")
+    lines += ["BUR_bill_reset_tools = yes", "BUR_vote_compute = yes",
+              f"country_event = {{ id = BUR_assembly.5 days = {MOTION_DAYS} }}",
+              "if = { limit = { is_ai = no } set_country_flag = BUR_ui_assembly_open "
+              "clr_country_flag = BUR_ui_caches_open clr_country_flag = BUR_ui_bureau_open "
+              "country_event = { id = BUR_assembly.4 } }",
+              "if = { limit = { is_ai = yes } BUR_vote_ai_lobby = yes BUR_vote_hold = yes }"]
+    o += [f"# The opposition tables a motion of no confidence: government parties stand at {MOTION_GOVERNMENT_STANCE}, "
+          f"the others at their\n# opposition stance. The vote is held after {MOTION_DAYS} days "
+          "(BUR_assembly.5) unless the player holds it sooner.\n"]
+    o += block("BUR_motion_table", lines)
+    lines = ["if = {", "\tlimit = {", "\t\thas_country_flag = BUR_boris_dead",
+             f"\t\tcheck_variable = {{ BUR_meter_coalition < {MOTION_COALITION} }}",
+             "\t\tcheck_variable = { BUR_bill_active = 0 }", "\t\tNOT = { has_country_flag = BUR_motion_cooldown }",
+             "\t}", "\trandom_list = {", f"\t\t{MOTION_CHANCE} = {{ BUR_motion_table = yes }}",
+             f"\t\t{100 - MOTION_CHANCE} = {{ }}", "\t}", "}"]
+    o += [f"# Monthly (on_monthly_BUL): below {MOTION_COALITION} Coalition Stability the opposition may table a motion "
+          f"({MOTION_CHANCE}% a month).\n"]
+    o += block("BUR_assembly_monthly", lines) + ["\n"]
+
+    o.append("# Cabinets the Regency Council can appoint (BUR_assembly.7): who is in government, and their trust.\n")
+    for cid, key, members in CABINETS:
+        lines = [f"custom_effect_tooltip = BUR_cabinet_{key}_tt", "hidden_effect = {",
+                 f"\tset_variable = {{ BUR_cabinet = {cid} }}"]
+        for p in PARTIES:
+            if p in members:
+                lines += [f"\tif = {{ limit = {{ check_variable = {{ BUR_trust_{p} < {CABINET_JOIN_TRUST} }} }} "
+                          f"set_variable = {{ BUR_trust_{p} = {CABINET_JOIN_TRUST} }} }}",
+                          f"\tset_variable = {{ BUR_in_government_{p} = 1 }}"]
+            else:
+                lines += [f"\tif = {{ limit = {{ check_variable = {{ BUR_in_government_{p} = 1 }} }} "
+                          f"subtract_from_variable = {{ BUR_trust_{p} = {CABINET_LEAVE_TRUST} }} }}",
+                          f"\tset_variable = {{ BUR_in_government_{p} = 0 }}"]
+        lines.append("\tset_variable = { BUR_seats_government = 0 }")
+        lines += [f"\tif = {{ limit = {{ check_variable = {{ BUR_in_government_{p} = 1 }} }} "
+                  f"add_to_variable = {{ BUR_seats_government = BUR_seats_{p} }} }}" for p in PARTIES]
+        lines += ["\tBUR_update_ui_frames = yes", "}"]
+        o += block(f"BUR_cabinet_form_{key}", lines)
     o.append("\n")
 
     lines = ["set_variable = { BUR_bill_bribes = 0 }", "clr_country_flag = BUR_bill_whip",
@@ -326,7 +411,11 @@ def build_effects() -> str:
         lines += [f"if = {{ limit = {{ check_variable = {{ BUR_bargain_{p} = 1 }} }} "
                   f"add_to_variable = {{ BUR_trust_{p} = 5 }} }}",
                   f"clamp_variable = {{ var = BUR_trust_{p} min = -100 max = 100 }}"]
-    lines += ["if = {", "\tlimit = { check_variable = { BUR_vote_margin > -1 } }"]
+    lines += ["if = {", "\tlimit = { has_country_flag = BUR_bill_motion }", "\tclr_country_flag = BUR_bill_motion",
+              f"\tset_country_flag = {{ flag = BUR_motion_cooldown days = {MOTION_COOLDOWN} value = 1 }}",
+              "\tif = { limit = { check_variable = { BUR_vote_margin > -1 } } country_event = { id = BUR_assembly.6 } }",
+              "\telse = { country_event = { id = BUR_assembly.7 } }", "}",
+              "else_if = {", "\tlimit = { check_variable = { BUR_vote_margin > -1 } }"]
     lines += [f"\tif = {{ limit = {{ check_variable = {{ BUR_bill_active = {bid} }} }} "
               f"set_country_flag = BUR_law_{key} }}" for bid, key in bill_ids()]
     lines += ["\tcountry_event = { id = BUR_assembly.1 }", "}",
@@ -406,6 +495,8 @@ def build_triggers() -> str:
                                       "NOT = { has_country_flag = BUR_bill_crown }",
                                       "has_country_flag = BUR_boris_dead",
                                       "check_variable = { BUR_meter_prestige > 39 }"])
+    o += block("BUR_vote_can_withdraw", ["check_variable = { BUR_bill_active > 0 }",
+                                         "NOT = { has_country_flag = BUR_bill_motion }"])
     o += block("BUR_vote_can_bribe", ["check_variable = { BUR_bill_active > 0 }",
                                       f"check_variable = {{ BUR_bill_bribes < {BRIBES_MAX} }}",
                                       "check_variable = { BUR_vote_no > 0 }",
@@ -457,21 +548,43 @@ def build_scripted_loc() -> str:
                       ("passed", "BUR_bill_last"), ("failed", "BUR_bill_last")):
         suffix = "" if part in ("name", "last") else f"_{part}"
         defined(f"BUR_GetBill_{part}", [(f"check_variable = {{ {var} = {bid} }}", f"BUR_bill_{key}{suffix}")
-                                        for bid, key in bill_ids()], default="BUR_super_none")
-    defined("BUR_GetBillMajority", [("check_variable = { BUR_bill_majority = 1 }", "BUR_vote_majority_absolute")],
+                                        for bid, key in bill_ids(motion=part in ("name", "last"))],
+                default="BUR_super_none")
+    defined("BUR_GetCabinet_notes", [(f"check_variable = {{ BUR_cabinet = {cid} }}", f"BUR_cabinet_{key}_notes")
+                                     for cid, key, _m in CABINETS[1:]], default="BUR_assembly_notes")
+    # In a motion of no confidence the count is of votes for the government, so the window says so.
+    motion = f"check_variable = {{ BUR_bill_active = {MOTION_ID} }}"
+    defined("BUR_GetBillMajority", [(motion, "BUR_vote_majority_motion"),
+                                    ("check_variable = { BUR_bill_majority = 1 }", "BUR_vote_majority_absolute")],
             default="BUR_vote_majority_simple")
-    defined("BUR_GetVoteVerdict", [("check_variable = { BUR_vote_margin < 0 }", "BUR_vote_verdict_fails"),
+    defined("BUR_GetVoteCount", [(motion, "BUR_vote_count_motion")], default="BUR_vote_count_bill")
+    defined("BUR_GetVoteVerdict", [(f"{motion} check_variable = {{ BUR_vote_margin < 0 }}", "BUR_vote_verdict_falls"),
+                                   (f"{motion} check_variable = {{ BUR_vote_margin < 4 }}",
+                                    "BUR_vote_verdict_motion_close"),
+                                   (motion, "BUR_vote_verdict_survives"),
+                                   ("check_variable = { BUR_vote_margin < 0 }", "BUR_vote_verdict_fails"),
                                    ("check_variable = { BUR_vote_margin < 4 }", "BUR_vote_verdict_close")],
             default="BUR_vote_verdict_safe")
     for p in PARTIES:
-        defined(f"BUR_GetVoteLine_{p}", [(f"check_variable = {{ BUR_vote_stance_{p} = {s} }}", f"BUR_vote_line_{n}")
-                                         for s, n in STANCE_NAMES.items()], default="BUR_vote_line_abstain")
+        defined(f"BUR_GetVoteLine_{p}",
+                [(f"{motion} check_variable = {{ BUR_vote_stance_{p} = {s} }}", f"BUR_vote_line_motion_{n}")
+                 for s, n in STANCE_NAMES.items() if s] +
+                [(f"check_variable = {{ BUR_vote_stance_{p} = {s} }}", f"BUR_vote_line_{n}")
+                 for s, n in STANCE_NAMES.items()], default="BUR_vote_line_abstain")
     return "".join(o)
 
 
 # --- events -------------------------------------------------------------------------------------------------------
 def build_events() -> str:
-    return HEADER + """# The Assembly Vote: results and the price of bought deputies (docs/design/parliament.md §5-6).
+    options = []
+    for letter, (_cid, key, _m) in zip("abc", CABINETS[1:]):
+        options.append("\n\toption = {\n\t\tname = BUR_assembly.7.%s\n\t\tai_chance = { factor = %d }\n"
+                       "\t\tBUR_cabinet_form_%s = yes\n%s\t}\n"
+                       % (letter, CABINET_AI[key], key, "".join(f"\t\t{ln}\n" for ln in CABINET_EFFECTS[key])))
+    return HEADER + EVENTS % {"mid": MOTION_ID, "cabinet_options": "".join(options)}
+
+
+EVENTS = """# The Assembly Vote: results and the price of bought deputies (docs/design/parliament.md §5-6).
 add_namespace = BUR_assembly
 
 # A bill passes (fired by BUR_vote_hold; the text is chosen by BUR_bill_last).
@@ -501,6 +614,56 @@ country_event = {
 		BUR_bill_failed_effects = yes
 	}
 }
+
+# The opposition tables a motion of no confidence (BUR_motion_table).
+country_event = {
+	id = BUR_assembly.4
+	title = BUR_assembly.4.t
+	picture = GFX_BUR_evt_raised_voices
+	desc = BUR_assembly.4.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_assembly.4.a
+	}
+}
+
+# The motion's day: the vote is held unless it was held sooner.
+country_event = {
+	id = BUR_assembly.5
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { has_country_flag = BUR_bill_motion check_variable = { BUR_bill_active = %(mid)d } }
+			BUR_vote_hold = yes
+		}
+	}
+}
+
+# The government survives the motion.
+country_event = {
+	id = BUR_assembly.6
+	title = BUR_assembly.6.t
+	picture = GFX_BUR_evt_assembly_hall
+	desc = BUR_assembly.6.d
+	is_triggered_only = yes
+
+	option = {
+		name = BUR_assembly.6.a
+		BUR_coalition_up_5 = yes
+	}
+}
+
+# The government falls: the Regency Council appoints a new cabinet.
+country_event = {
+	id = BUR_assembly.7
+	title = BUR_assembly.7.t
+	picture = GFX_BUR_evt_audience_hall
+	desc = BUR_assembly.7.d
+	is_triggered_only = yes
+%(cabinet_options)s}
 
 # Bought deputies talk: Svobodno Slovo prints the names (docs/lore/characters.md, Elena Mavrodieva).
 country_event = {
@@ -569,7 +732,7 @@ BILL_TEXT = {
         "Cheap credit for village cooperatives from the Agricultural Bank, drafted so that both wings of "
         "the Agrarian Union can vote for it. Land stays with the families that own it.",
         "The Cooperative Act passes. Both wings of the Agrarian Union vote for the same law for the first "
-        "time since 1947, and the Agricultural Bank opens credit lines for 3,000 cooperatives.",
+        "time since their split in 1948, and the Agricultural Bank opens credit lines for 3,000 cooperatives.",
         "The Cooperative Act fails. The village cooperatives wait another season for credit, and each wing "
         "of the Agrarian Union blames the other for the result."),
     "arsenal_export": (
@@ -628,12 +791,20 @@ def build_loc() -> str:
     add("BUR_asm_vote_majority", "[BUR_GetBillMajority]")
     add("BUR_vote_majority_absolute", "Absolute majority: §Y121§! of 240 must vote for it.")
     add("BUR_vote_majority_simple", "Simple majority: more votes for than against.")
-    add("BUR_asm_vote_count", "For: §G[?BUR_vote_yes|0]§!\\nAgainst: §R[?BUR_vote_no|0]§!\\n"
+    add("BUR_vote_majority_motion", "The government survives if more deputies vote for it than against it.")
+    add("BUR_asm_vote_count", "[BUR_GetVoteCount]")
+    add("BUR_vote_count_bill", "For: §G[?BUR_vote_yes|0]§!\\nAgainst: §R[?BUR_vote_no|0]§!\\n"
+        "Abstaining: [?BUR_vote_abstain|0]")
+    add("BUR_vote_count_motion", "For the government: §G[?BUR_vote_yes|0]§!\\nAgainst it: §R[?BUR_vote_no|0]§!\\n"
         "Abstaining: [?BUR_vote_abstain|0]")
     add("BUR_asm_vote_verdict", "[BUR_GetVoteVerdict]")
     add("BUR_vote_verdict_safe", "§GPasses§! with [?BUR_vote_margin|0] votes to spare.")
     add("BUR_vote_verdict_close", "§YClose§!: [?BUR_vote_margin|0] to spare. Absences could sink it.")
     add("BUR_vote_verdict_fails", "§RFails§!: [?BUR_vote_short|0] votes short.")
+    add("BUR_vote_verdict_survives", "§GThe government survives§! with [?BUR_vote_margin|0] votes to spare.")
+    add("BUR_vote_verdict_motion_close", "§YClose§!: [?BUR_vote_margin|0] to spare. Absences could bring the "
+        "government down.")
+    add("BUR_vote_verdict_falls", "§RThe government falls§!: it is [?BUR_vote_short|0] votes short.")
     add("BUR_asm_vote_help", "Hover over a tool for its price. The count already includes every tool you "
         "have used.")
     for p in PARTIES:
@@ -642,11 +813,15 @@ def build_loc() -> str:
         label = {2: "§GFor§!", 1: "§GFor, split§!", 0: "§YAbstains§!", -1: "§RAgainst, split§!",
                  -2: "§RAgainst§!"}[s]
         add(f"BUR_vote_line_{n}", label)
+        if s:
+            add(f"BUR_vote_line_motion_{n}", {2: "§GSupports§!", 1: "§GSupports, split§!", -1: "§ROpposes, split§!",
+                                               -2: "§ROpposes§!"}[s])
     add("BUR_asm_vote_pos_tt", "How the party votes, and how many of its deputies break ranks. A divided "
-        "party's rebels vote the other way; a united party's few rebels abstain.")
+        "party's rebels vote the other way; a united party's few rebels abstain. In a motion of no confidence, "
+        "a party that supports the government votes against the motion.")
     add("BUR_asm_vote_bargain", "Bargain")
     add("BUR_asm_vote_bargain_tt", f"Offer this party a promise it wants (§Y{BARGAIN_COST}§! political power). "
-        "Its stance moves one step towards the bill, and its trust in the government rises by 5 after the vote. "
+        "Its stance moves one step towards the government's position, and its trust in the government rises by 5 after the vote. "
         "A party that is firmly against cannot be bargained with. Concessions to the opposition cost "
         "§YCoalition Stability§!.")
     add("BUR_vote_bargain_tt", "The party's stance moves one step towards the bill.")
@@ -660,12 +835,13 @@ def build_loc() -> str:
                      f"power, {BRIBES_MAX} times a bill at most). Each payment adds {SCANDAL_PER_BRIBE} to the risk "
                      "that one of them talks.",
             "hold": "Hold the vote now. Between 0 and 4 deputies will be absent; they are taken from the votes for.",
-            "withdraw": "Withdraw the bill before the vote (§Y3§! Royal Prestige). It can be tabled again later."}
+            "withdraw": "Withdraw the bill before the vote (§Y3§! Royal Prestige). It can be tabled again later. "
+                        "A motion of no confidence belongs to the opposition and cannot be withdrawn."}
     for b, _y in VOTE_BUTTONS:
         add(f"BUR_asm_vote_{b}", labels[b])
         add(f"BUR_asm_vote_{b}_tt", tips[b])
     add("BUR_vote_whip_tt", f"Government parties gain §Y{WHIP_DISCIPLINE}§! discipline for this vote.")
-    add("BUR_vote_crown_tt", "The Crown Bloc, Tarnovo and Vrabcha move one step towards the bill.")
+    add("BUR_vote_crown_tt", "The Crown Bloc, Tarnovo and Vrabcha move one step towards the government's position.")
     add("BUR_vote_bribe_tt", f"§Y{BRIBE_DEPUTIES}§! deputies change their vote. The risk of a scandal rises.")
     add("BUR_vote_withdraw_tt", "The bill is withdrawn.")
 
@@ -673,12 +849,76 @@ def build_loc() -> str:
     record = ("The Chairman of the National Assembly reads the count twice, as the rules require: §G"
               "[?BUR_vote_yes|0]§! for, §R[?BUR_vote_no|0]§! against, [?BUR_vote_abstain|0] abstaining and "
               "[?BUR_vote_absent|0] absent. The stenographers enter it in the record of the sitting.")
+    record_motion = ("The Chairman of the National Assembly reads the count twice, as the rules require: §G"
+                     "[?BUR_vote_yes|0]§! for the government, §R[?BUR_vote_no|0]§! against it, "
+                     "[?BUR_vote_abstain|0] abstaining and [?BUR_vote_absent|0] absent. The stenographers enter it "
+                     "in the record of the sitting.")
     add("BUR_assembly.1.t", "Passed: [BUR_GetBill_last]")
     add("BUR_assembly.1.d", f"[BUR_GetBill_passed]\\n\\n{record}")
     add("BUR_assembly.1.a", "It is law.")
     add("BUR_assembly.2.t", "Defeated: [BUR_GetBill_last]")
     add("BUR_assembly.2.d", f"[BUR_GetBill_failed]\\n\\n{record}")
     add("BUR_assembly.2.a", "We count again next time.")
+    add(f"BUR_bill_{MOTION_KEY}", "Motion of No Confidence")
+    add("BUR_assembly.4.t", "A Motion of No Confidence")
+    add("BUR_assembly.4.d",
+        "The opposition has tabled a motion of no confidence in the government. Its leaders are counting on "
+        "the coalition's quarrels of the last weeks, and on deputies of the government parties who no longer "
+        f"answer their whips.\\n\\nUnder the rules of the Assembly the vote is held in {MOTION_DAYS} days. The "
+        "government survives if more deputies vote for it than against it. The Assembly window shows the count. "
+        "The tools work as they do for a bill, but the government cannot withdraw a motion of the opposition.")
+    add("BUR_assembly.4.a", "Count the votes.")
+    add("BUR_assembly.6.t", "The Government Survives")
+    add("BUR_assembly.6.d", "The motion fails. The government's whips leave the chamber after midnight, and the "
+        "coalition partners go back to their quarrels inside the cabinet.\\n\\n" + record_motion)
+    add("BUR_assembly.6.a", "Back to work.")
+    add("BUR_assembly.7.t", "The Government Falls")
+    add("BUR_assembly.7.d",
+        "The motion passes. The Prime Minister takes his resignation to the Regency Council the next morning, "
+        "and the regents consult the party leaders one by one, as the Tarnovo Constitution requires.\\n\\n"
+        "Three answers come back. The parties of the National Concord will serve again under Hadzhiev if "
+        "nothing else is offered. A cabinet of the centre is possible without the Crown Bloc. Nikola Petkov's "
+        "Pladne is ready to govern with BANU-Vrabcha, the Social Democrats and the Democrats.\\n\\n" + record_motion)
+    add("BUR_assembly.7.a", "Recall Hadzhiev with the parties of the National Concord.")
+    add("BUR_assembly.7.b", "A cabinet of the centre under Professor Mihail Gendov.")
+    add("BUR_assembly.7.c", "An Agrarian Concord under Nikola Petkov.")
+    names = {"pladne": "BANU-Pladne", "vrabcha": "BANU-Vrabcha", "crown": "the Crown Bloc", "democrats": "the Democrats",
+             "tarnovo": "the Tarnovo Union", "socdem": "the Social Democrats", "natunion": "the National Union",
+             "ulf": "the United Labour Front", "cdu": "the Christian Democrats", "zveno": "Zveno",
+             "balkan": "the Balkan Union", "rights": "the Union for Rights and Equality"}
+
+    def listed(parties):
+        items = [names[p] for p in PARTIES if p in parties]
+        return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
+    heads = {"concord": ("The Government of National Concord", "under Ivan Hadzhiev"),
+             "concord_ii": ("Hadzhiev's second cabinet", "under Ivan Hadzhiev"),
+             "centre": ("A cabinet of the centre", "under Mihail Gendov"),
+             "agrarian": ("The Agrarian Concord", "under Nikola Petkov")}
+    after = {"concord": "", "concord_ii": " Coalition Stability is set to 35.",
+             "centre": " Coalition Stability is set to 45.", "agrarian": " Coalition Stability is set to 45."}
+    for _cid, key, members in CABINETS:
+        head, under = heads[key]
+        seats = sum(SEATS[p] for p in members)
+        out_ = [p for p in GOVERNMENT if p not in members]
+        left = (f" {listed(out_)[0].upper() + listed(out_)[1:]} {'goes' if len(out_) == 1 else 'go'} into opposition."
+                if out_ else "")
+        add(f"BUR_cabinet_{key}_tt", f"§Y{head}§! {under}: {listed(members)} (§Y{seats}§! seats).{left}{after[key]}")
+    add("BUR_asm_idle_notes", "[BUR_GetCabinet_notes]")
+    add("BUR_cabinet_concord_ii_notes",
+        "§YHadzhiev's second cabinet§!\\nThe five parties of the National Concord, appointed again by the Regency "
+        "Council after a lost motion of no confidence.\\n\\nIt governs because the parties could agree on no "
+        "other majority. That reason lasts until they can.\\n\\n§GThe crown marks the parties in government.§!")
+    add("BUR_cabinet_centre_notes",
+        "§YThe cabinet of the centre§!\\nProfessor Mihail Gendov of the Tarnovo Union leads BANU-Vrabcha, the "
+        "Democrats, the Social Democrats, the Christian Democrats and Zveno.\\n\\nThe Crown Bloc sits in "
+        "opposition, and the palace reads every bill of the cabinet for what it says about the Crown."
+        "\\n\\n§GThe crown marks the parties in government.§!")
+    add("BUR_cabinet_agrarian_notes",
+        "§YThe Agrarian Concord§!\\nNikola Petkov's BANU-Pladne governs with its rivals of BANU-Vrabcha, the "
+        "Social Democrats and the Democrats.\\n\\nThe two wings of the Agrarian Union share a cabinet for the "
+        "first time since their split in 1948. The General Staff distrusts a government whose largest party "
+        "wants a third of the army's money spent on the villages.\\n\\n§GThe crown marks the parties in "
+        "government.§!")
     add("BUR_assembly.3.t", "The Price of a Vote")
     add("BUR_assembly.3.d",
         "Svobodno Slovo has the names. Elena Mavrodieva's front page lists the deputies who changed their "

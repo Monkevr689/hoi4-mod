@@ -232,6 +232,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/BUR/BUR_icon_spirit_red_star.dds"
 	}
 	spriteType = {
+		name = "GFX_idea_BUR_soviet_security_mission"
+		texturefile = "gfx/interface/ideas/BUR/BUR_icon_spirit_red_star.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_soviet_occupation"
+		texturefile = "gfx/interface/ideas/BUR/BUR_icon_spirit_ruins.dds"
+	}
+	spriteType = {
 		name = "GFX_idea_BUR_provisional_twelfths"
 		texturefile = "gfx/interface/ideas/BUR/BUR_icon_spirit_broken_bowl.dds"
 	}

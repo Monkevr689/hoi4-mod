@@ -146,6 +146,10 @@ BUR_vote_can_crown = {
 	has_country_flag = BUR_boris_dead
 	check_variable = { BUR_meter_prestige > 39 }
 }
+BUR_vote_can_withdraw = {
+	check_variable = { BUR_bill_active > 0 }
+	NOT = { has_country_flag = BUR_bill_motion }
+}
 BUR_vote_can_bribe = {
 	check_variable = { BUR_bill_active > 0 }
 	check_variable = { BUR_bill_bribes < 3 }

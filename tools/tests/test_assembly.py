@@ -16,6 +16,7 @@ import gen_assembly as ga
 
 REPO = TOOLS.parent
 EFFECTS = "common/scripted_effects/BUR_assembly_effects.txt"
+UI_EFFECTS = "common/scripted_effects/BUR_generated_effects.txt"
 TRIGGERS = "common/scripted_triggers/BUR_assembly_triggers.txt"
 SETUP = "common/scripted_effects/BUR_bulgaria_effects.txt"
 NUMBER = re.compile(r"^-?\d+(\.\d+)?$")
@@ -29,8 +30,9 @@ def parse(rel):
 class Country:
     """BUL as the interpreter sees it: variables, flags, political power and what else happened."""
 
-    def __init__(self, effects, triggers, rng=None, is_ai=False):
+    def __init__(self, effects, triggers, rng=None, is_ai=False, date="1954.6.1"):
         self.vars, self.flags, self.pp = {}, set(), 500.0
+        self.global_flags, self.ideas, self.date = set(), set(), tuple(int(x) for x in date.split("."))
         self.effects, self.triggers = effects, triggers
         self.calls, self.events, self.unknown = [], [], []
         self.rng = rng or random.Random(1)
@@ -57,6 +59,15 @@ class Country:
             return {"<": a < b, ">": a > b, "=": a == b, "<=": a <= b, ">=": a >= b}[inner.op]
         if k == "has_country_flag":
             return v.text in self.flags
+        if k == "has_global_flag":
+            return v.text in self.global_flags
+        if k == "has_idea":
+            return v.text in self.ideas
+        if k == "country_exists":
+            return True
+        if k == "date":
+            other = tuple(int(x) for x in v.text.split("."))
+            return {"<": self.date < other, ">": self.date > other}[p.op]
         if k == "has_political_power":
             return {"<": self.pp < float(v.text), ">": self.pp > float(v.text)}[p.op]
         if k == "is_ai":
@@ -119,7 +130,17 @@ class Country:
                     self.run(b)
                     break
         elif k == "set_country_flag":
-            self.flags.add(v.text)
+            self.flags.add(v.text if isinstance(v, pdx.Scalar) else v.value("flag"))
+        elif k == "set_global_flag":
+            self.global_flags.add(v.text)
+        elif k == "add_ideas":
+            self.ideas.add(v.text)
+        elif k == "remove_ideas":
+            self.ideas.discard(v.text)
+        elif k in ("add_stability", "add_popularity", "every_country") or re.match(r"^[A-Z]{3}$", k):
+            self.calls.append(k if not isinstance(v, pdx.Block) or not re.match(r"^[A-Z]{3}$", k)
+                              else f"{k}: " + " ".join(f"{x.key} = {getattr(x.value, 'text', '{...}')}"
+                                                       for x in v.pairs()))
         elif k == "clr_country_flag":
             self.flags.discard(v.text)
         elif k == "add_political_power":
@@ -137,9 +158,15 @@ class Country:
             self.unknown.append(f"effect {k}")
 
 
-def bulgaria(**kw) -> Country:
-    """BUL at the start: the setup's seats and government, the meters, then BUR_assembly_setup."""
-    bul = Country(parse(EFFECTS), parse(TRIGGERS), **kw)
+def bulgaria(effects=(), triggers=(), **kw) -> Country:
+    """BUL at the start: the setup's seats and government, the meters, then BUR_assembly_setup. More
+    effect and trigger files can be loaded beside the Assembly's."""
+    all_effects, all_triggers = parse(EFFECTS), parse(TRIGGERS)
+    for rel in effects:
+        all_effects.update(parse(rel))
+    for rel in triggers:
+        all_triggers.update(parse(rel))
+    bul = Country(all_effects, all_triggers, **kw)
     setup = (REPO / SETUP).read_text(encoding="utf-8")
     for name, value in re.findall(r"set_variable = \{ (BUR_(?:seats|meter)_\w+) = (\d+) \}", setup):
         bul.vars[name] = float(value)
@@ -152,6 +179,21 @@ def bulgaria(**kw) -> Country:
 
 def call(bul: Country, name: str) -> None:
     bul.run(pdx.Block(0, entries=[pdx.Pair(name, "=", pdx.Scalar("yes", 0), 0)]))
+
+
+def event(rel: str, eid: str) -> pdx.Block:
+    """The block of one event in an events file."""
+    res, _ = pdx.parse_file(REPO / rel)
+    for p in res.root.get_all("country_event"):
+        if p.value.value("id") == eid:
+            return p.value
+    raise KeyError(eid)
+
+
+def option(rel: str, eid: str, index: int = 0) -> pdx.Block:
+    """The effects of one option of an event, without its name, trigger and AI weight."""
+    block = [p.value for p in event(rel, eid).pairs() if p.key == "option"][index]
+    return pdx.Block(0, entries=[p for p in block.pairs() if p.key not in ("name", "trigger", "ai_chance")])
 
 
 class GeneratedTests(unittest.TestCase):
@@ -298,6 +340,176 @@ class VoteTests(unittest.TestCase):
         self.assertTrue(set(bul.events) & {"BUR_assembly.1", "BUR_assembly.2"})
         self.assertIn("BUR_vote_whip", bul.calls)
         self.assertNotIn("BUR_ui_assembly_open", bul.flags)
+
+
+class MotionTests(unittest.TestCase):
+    """The motion of no confidence and the cabinets that follow a lost one."""
+
+    def fragile(self, **kw):
+        bul = bulgaria(**kw)
+        bul.vars["BUR_meter_coalition"] = 29.0
+        return bul
+
+    def test_the_motion_is_counted_like_the_model(self):
+        bul = self.fragile()
+        call(bul, "BUR_motion_table")
+        self.assertEqual(bul.unknown, [])
+        yes, no, abstain, _pp = ga.count(ga.MOTION_KEY, coalition=29)
+        self.assertEqual((bul.vars["BUR_vote_yes"], bul.vars["BUR_vote_no"], bul.vars["BUR_vote_abstain"]),
+                         (yes, no, abstain))
+        self.assertIn("BUR_bill_motion", bul.flags)
+        self.assertEqual(sorted(bul.events), ["BUR_assembly.4", "BUR_assembly.5"])   # .5 holds it after 14 days
+        self.assertFalse(bul.check(parse(TRIGGERS)["BUR_vote_can_withdraw"]))
+        self.assertFalse(bul.check(parse(TRIGGERS)["BUR_bill_can_table_press_act"]))
+
+    def test_the_motion_comes_only_when_the_coalition_is_fragile(self):
+        tabled = 0
+        for seed in range(30):
+            bul = self.fragile(rng=random.Random(seed))
+            bul.flags.add("BUR_boris_dead")
+            call(bul, "BUR_assembly_monthly")
+            tabled += "BUR_bill_motion" in bul.flags
+        self.assertTrue(5 < tabled < 25, tabled)
+        bul = bulgaria()
+        for _ in range(12):
+            call(bul, "BUR_assembly_monthly")
+        self.assertNotIn("BUR_bill_motion", bul.flags)
+
+    def test_the_vote_is_held_on_the_day_and_sets_a_cooldown(self):
+        bul = self.fragile()
+        call(bul, "BUR_motion_table")
+        bul.run(event("events/BUR_assembly.txt", "BUR_assembly.5").block("immediate"))
+        self.assertTrue({"BUR_assembly.6", "BUR_assembly.7"} & set(bul.events))
+        self.assertNotIn("BUR_bill_motion", bul.flags)
+        self.assertIn("BUR_motion_cooldown", bul.flags)
+        self.assertEqual(bul.vars["BUR_bill_active"], 0)
+        self.assertFalse(any(f.startswith("BUR_law_") for f in bul.flags))
+        events_before = list(bul.events)
+        bul.run(event("events/BUR_assembly.txt", "BUR_assembly.5").block("immediate"))
+        self.assertEqual(bul.events, events_before)   # nothing left to hold
+
+    def test_a_distrusted_government_falls(self):
+        bul = self.fragile()
+        for p in ("vrabcha", "democrats"):
+            bul.vars[f"BUR_trust_{p}"] = -30.0
+        call(bul, "BUR_motion_table")
+        call(bul, "BUR_vote_hold")
+        self.assertIn("BUR_assembly.7", bul.events)
+
+    def test_the_window_counts_a_motion_as_votes_for_the_government(self):
+        """In a motion "for" means for the government, never for the motion: every text that shows the count
+        says so, and the motion's branch comes before the bill's."""
+        sloc = (REPO / "common/scripted_localisation/BUR_assembly_scripted_loc.txt").read_text(encoding="utf-8")
+        motion = f"check_variable = {{ BUR_bill_active = {ga.MOTION_ID} }}"
+        for name in ["BUR_GetBillMajority", "BUR_GetVoteCount", "BUR_GetVoteVerdict"] + [
+                f"BUR_GetVoteLine_{p}" for p in ga.PARTIES]:
+            block = sloc.split(f"name = {name}\n", 1)[1].split("defined_text", 1)[0]
+            self.assertIn(motion, block.split("text = {")[1], name)
+        loc = (REPO / "localisation/english/BUR_assembly_l_english.yml").read_text(encoding="utf-8-sig")
+        for key in ("BUR_assembly.6.d", "BUR_assembly.7.d", "BUR_vote_count_motion"):
+            line = next(x for x in loc.splitlines() if x.strip().startswith(key + ":"))
+            self.assertIn("for the government", line.lower(), key)
+
+    def test_each_cabinet_sets_the_government_and_its_seats(self):
+        for cid, key, members in ga.CABINETS:
+            bul = bulgaria(effects=(UI_EFFECTS,))
+            bul.run(option("events/BUR_assembly.txt", "BUR_assembly.7", cid - 2) if cid > 1
+                    else pdx.Block(0, entries=[pdx.Pair("BUR_cabinet_form_concord", "=", pdx.Scalar("yes", 0), 0)]))
+            self.assertEqual(bul.unknown, [], key)
+            self.assertEqual(bul.vars["BUR_cabinet"], cid)
+            self.assertEqual({p for p in ga.PARTIES if bul.vars[f"BUR_in_government_{p}"] == 1}, members, key)
+            self.assertEqual(bul.vars["BUR_seats_government"], sum(ga.SEATS[p] for p in members), key)
+            for p in ga.PARTIES:
+                if p in members and p not in ga.GOVERNMENT:
+                    self.assertEqual(bul.vars[f"BUR_trust_{p}"], max(ga.TRUST[p], ga.CABINET_JOIN_TRUST), key)
+                if p in ga.GOVERNMENT and p not in members:
+                    self.assertEqual(bul.vars[f"BUR_trust_{p}"], ga.TRUST[p] - ga.CABINET_LEAVE_TRUST, key)
+
+    def test_a_new_cabinet_changes_how_bills_are_counted(self):
+        bul = bulgaria(effects=(UI_EFFECTS,))
+        bul.run(option("events/BUR_assembly.txt", "BUR_assembly.7", 2))     # the Agrarian Concord
+        members = ga.CABINETS[3][2]
+        trust = {p: bul.vars[f"BUR_trust_{p}"] for p in ga.PARTIES}
+        call(bul, "BUR_bill_table_budget_1954")
+        call(bul, "BUR_vote_whip")
+        yes, no, _a, _pp = ga.count("budget_1954", whip=True, trust=trust, government=members,
+                                    coalition=bul.vars["BUR_meter_coalition"])
+        self.assertEqual((bul.vars["BUR_vote_yes"], bul.vars["BUR_vote_no"]), (yes, no))
+
+
+CRISIS = "events/BUR_crisis.txt"
+
+
+class CrisisTests(unittest.TestCase):
+    """The Soviet crisis: the note, the final note, the security mission and the early ending (D-016)."""
+
+    def land(self, east=80.0, unrest=75.0, army=50.0, **kw):
+        bul = bulgaria(effects=(UI_EFFECTS, "common/scripted_effects/BUR_crisis_effects.txt",
+                                "common/scripted_effects/BUR_meter_effects.txt",
+                                "common/scripted_effects/BUR_minigame_effects.txt"),
+                       triggers=("common/scripted_triggers/BUR_crisis_triggers.txt",), **kw)
+        bul.vars.update(BUR_meter_east=east, BUR_meter_unrest=unrest, BUR_meter_army=army)
+        return bul
+
+    def test_the_note_comes_once_and_only_on_a_pretext(self):
+        bul = self.land()
+        call(bul, "BUR_crisis_monthly")
+        call(bul, "BUR_crisis_monthly")
+        self.assertEqual(bul.events, ["BUR_crisis.1"])
+        self.assertIn("BUR_soviet_crisis_active", bul.flags)
+        for kw in ({"east": 74.0}, {"unrest": 60.0}, {"date": "1954.2.1"}):
+            quiet = self.land(**kw)
+            call(quiet, "BUR_crisis_monthly")
+            self.assertEqual(quiet.events, [], kw)
+        weak_army = self.land(unrest=10.0, army=25.0)
+        call(weak_army, "BUR_crisis_monthly")
+        self.assertEqual(weak_army.events, ["BUR_crisis.1"])
+
+    def test_the_final_note_or_the_note_lapses(self):
+        bul = self.land()
+        call(bul, "BUR_crisis_monthly")
+        bul.run(option(CRISIS, "BUR_crisis.1", 2))                  # refuse: Moscow looks again in 30 days
+        self.assertEqual(bul.events[-1], "BUR_crisis.9")
+        bul.run(event(CRISIS, "BUR_crisis.9").block("immediate"))
+        self.assertEqual(bul.events[-1], "BUR_crisis.2")
+        calm = self.land()
+        call(calm, "BUR_crisis_monthly")
+        calm.vars["BUR_meter_unrest"] = 40.0
+        calm.run(event(CRISIS, "BUR_crisis.9").block("immediate"))
+        self.assertEqual(calm.events[-1], "BUR_crisis.5")
+        self.assertNotIn("BUR_soviet_crisis_active", calm.flags)
+        self.assertIn("BUR_soviet_crisis_cooldown", calm.flags)
+        call(calm, "BUR_crisis_monthly")
+        self.assertEqual(calm.events[-1], "BUR_crisis.5")             # no new note during the cooldown
+
+    def test_the_mission_ends_the_crisis_at_a_price(self):
+        bul = self.land()
+        call(bul, "BUR_crisis_monthly")
+        bul.run(option(CRISIS, "BUR_crisis.1", 0))
+        self.assertEqual(bul.unknown, [])
+        self.assertIn("BUR_soviet_security_mission", bul.ideas)
+        self.assertNotIn("BUR_soviet_crisis_active", bul.flags)
+        self.assertEqual(bul.vars["BUR_meter_east"], 95.0)
+        self.assertEqual(bul.vars["BUR_meter_unrest"], 65.0)
+        call(bul, "BUR_crisis_monthly")
+        self.assertEqual(bul.events, ["BUR_crisis.1"])               # a mission in place: no new note
+
+    def test_a_second_refusal_ends_the_campaign(self):
+        bul = self.land()
+        call(bul, "BUR_crisis_monthly")
+        bul.run(option(CRISIS, "BUR_crisis.2", 1))
+        self.assertEqual(bul.events[-1], "BUR_crisis.3")
+        bul.run(event(CRISIS, "BUR_crisis.3").block("immediate"))
+        bul.run(option(CRISIS, "BUR_crisis.3", 0))
+        self.assertEqual(bul.unknown, [])
+        self.assertEqual(bul.events[-1], "BUR_crisis.4")
+        self.assertIn("BUR_ending_soviet_occupation", bul.global_flags)
+        self.assertIn("BUR_game_over", bul.flags)
+        self.assertIn("BUR_soviet_occupation", bul.ideas)
+        self.assertIn("SOV: puppet = BUL", bul.calls)
+        self.assertEqual(bul.vars["global.BUR_superevent_id"], 5)
+        call(bul, "BUR_crisis_monthly")
+        self.assertEqual(bul.events[-1], "BUR_crisis.4")             # nothing after the ending
 
 
 class BalanceTests(unittest.TestCase):

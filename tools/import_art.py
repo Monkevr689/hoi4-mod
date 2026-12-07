@@ -419,6 +419,9 @@ SPIRITS = {
     "mountain_signals": "tech:field_radio",
     "commission_scrutiny": "tech:spy_camera",
     "soviet_satellite": "spirit:red_star",
+    # the Soviet crisis (events/BUR_crisis.txt)
+    "soviet_security_mission": "spirit:red_star",
+    "soviet_occupation": "spirit:ruins",
     # bills of the Assembly (tools/gen_assembly.py)
     "provisional_twelfths": "spirit:broken_bowl",
     "army_estimates": "spirit:saluting_officer",

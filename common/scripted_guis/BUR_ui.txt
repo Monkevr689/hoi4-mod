@@ -134,7 +134,7 @@ scripted_gui = {
 			BUR_asm_vote_hold_visible = { BUR_bill_in_vote = yes }
 			BUR_asm_vote_hold_click_enabled = { BUR_bill_in_vote = yes }
 			BUR_asm_vote_withdraw_visible = { BUR_bill_in_vote = yes }
-			BUR_asm_vote_withdraw_click_enabled = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_withdraw_click_enabled = { BUR_vote_can_withdraw = yes }
 		}
 	}
 	BUR_caches = {
@@ -265,6 +265,7 @@ scripted_gui = {
 			BUR_super_pic_tsar_is_dead_visible = { check_variable = { global.BUR_superevent_id = 2 } }
 			BUR_super_pic_funeral_visible = { check_variable = { global.BUR_superevent_id = 3 } }
 			BUR_super_pic_first_cache_visible = { check_variable = { global.BUR_superevent_id = 4 } }
+			BUR_super_pic_varna_ships_visible = { check_variable = { global.BUR_superevent_id = 5 } }
 		}
 	}
 }

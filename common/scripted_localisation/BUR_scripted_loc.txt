@@ -18,6 +18,10 @@ defined_text = {
 		localization_key = BUR_super_first_cache_title
 	}
 	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 5 } }
+		localization_key = BUR_super_varna_ships_title
+	}
+	text = {
 		localization_key = BUR_super_none
 	}
 }
@@ -38,6 +42,10 @@ defined_text = {
 	text = {
 		trigger = { check_variable = { global.BUR_superevent_id = 4 } }
 		localization_key = BUR_super_first_cache_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 5 } }
+		localization_key = BUR_super_varna_ships_date
 	}
 	text = {
 		localization_key = BUR_super_none
@@ -62,6 +70,10 @@ defined_text = {
 		localization_key = BUR_super_first_cache_quote
 	}
 	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 5 } }
+		localization_key = BUR_super_varna_ships_quote
+	}
+	text = {
 		localization_key = BUR_super_none
 	}
 }
@@ -82,6 +94,10 @@ defined_text = {
 	text = {
 		trigger = { check_variable = { global.BUR_superevent_id = 4 } }
 		localization_key = BUR_super_first_cache_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 5 } }
+		localization_key = BUR_super_varna_ships_attribution
 	}
 	text = {
 		localization_key = BUR_super_none

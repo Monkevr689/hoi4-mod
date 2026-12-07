@@ -12,6 +12,10 @@ on_actions = {
 		effect = {
 			# Bulgaria's national meters turn into national spirits when they reach the danger zones.
 			BUR_update_meter_spirits = yes
+			# The opposition may table a motion of no confidence (tools/gen_assembly.py).
+			BUR_assembly_monthly = yes
+			# Moscow sends its note when it has a pretext (BUR_crisis_effects.txt).
+			BUR_crisis_monthly = yes
 			BUR_monthly_minigames = yes
 			# Cold War weapons reach the rest of the world by date: one pass a month for every country,
 			# from Bulgaria's on-action, instead of on_monthly (which runs once per country).

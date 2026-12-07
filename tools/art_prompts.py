@@ -109,6 +109,10 @@ PROMPTS = {
     "BUR_super_first_cache": ("FICTIONAL", "Inside a mountain adit: torch beams from the entrance light stacks of "
                               "wooden crates, rifles in racks and machine guns under oiled tarpaulins; three "
                               "inspectors stand silhouetted in the entrance."),
+    "BUR_super_varna_ships": ("REAL PLACE", "Varna harbour on the Black Sea at dusk, 1950s: two grey Soviet "
+                              "warships at the quay with smoke from their funnels, Soviet sailors coming down a "
+                              "gangway, a small silent crowd of townspeople in winter coats watching from the "
+                              "quay; no recognisable faces."),
     # Ideology icons
     "BUR_royalist icon": ("FICTIONAL", "Emblem: a simple royal crown, gold on black."),
     "BUR_constitutionalist icon": ("FICTIONAL", "Emblem: balanced scales over an open book, gold on black."),

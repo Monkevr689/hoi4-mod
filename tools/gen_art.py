@@ -639,6 +639,27 @@ def sc_first_cache(s: Scene):
     s.glow(0.50, 0.30, 0.18, power=200, lum=90)  # torch beam from outside
 
 
+def sc_varna_ships(s: Scene):
+    """Superevent: Soviet warships at Varna (the early ending of D-016)."""
+    s.sky(60, 14, 0.62)
+    s.glow(0.78, 0.55, 0.30, power=150, lum=70)  # low sun behind the haze
+    s.ridge(0.56, 0.05, 30)  # the far shore of the bay
+    s.rect(0.0, 0.62, 1.0, 1.0, 22)  # the water
+    for i in range(14):  # light on the water
+        y = 0.66 + i * 0.024
+        s.d.line([(s.X(0.62 + i * 0.006), s.Y(y)), (s.X(0.92 - i * 0.004), s.Y(y))], fill=60 - i * 2, width=s.s)
+    for x0, w, h in ((0.06, 0.30, 0.10), (0.40, 0.24, 0.08)):  # two warships in silhouette
+        base = 0.64
+        s.d.polygon([(s.X(x0), s.Y(base - h * 0.35)), (s.X(x0 + w), s.Y(base - h * 0.35)),
+                     (s.X(x0 + w * 0.94), s.Y(base)), (s.X(x0 + w * 0.05), s.Y(base))], fill=6)
+        s.rect(x0 + w * 0.30, base - h * 0.75, x0 + w * 0.62, base - h * 0.35, 6)  # superstructure
+        s.rect(x0 + w * 0.42, base - h * 1.35, x0 + w * 0.46, base - h * 0.75, 6)  # mast
+        s.rect(x0 + w * 0.52, base - h * 1.00, x0 + w * 0.58, base - h * 0.75, 6)  # funnel
+        s.smoke(x0 + w * 0.55, base - h * 1.05, 0.03, level=50, n=5)
+    s.rect(0.0, 0.88, 1.0, 1.0, 10)  # the quay
+    s.crowd(0.55, 0.98, 0.98, 0.16, 9, fill=4, hats=("cap", "none", "fedora"))
+
+
 SCENES = {
     "vrana_night": sc_vrana_night, "chancery_papers": sc_chancery_papers, "raised_voices": sc_raised_voices,
     "audience_hall": sc_audience_hall, "soviet_colonel": sc_soviet_colonel, "general_staff": sc_general_staff,
@@ -648,7 +669,7 @@ SCENES = {
     "inspectors": sc_inspectors, "arms_test": sc_arms_test,
 }
 SUPEREVENTS = {"iron_rose": sc_iron_rose, "tsar_is_dead": sc_tsar_is_dead, "funeral": sc_funeral,
-               "first_cache": sc_first_cache}
+               "first_cache": sc_first_cache, "varna_ships": sc_varna_ships}
 
 EVENT_SIZE = (210, 176)
 SUPER_SIZE = (900, 420)
@@ -1341,7 +1362,8 @@ def main(argv=None) -> int:
         for f in stale_files(rows):
             f.unlink()
             removed.append(f.relative_to(ROOT).as_posix())
-    changed = sync_register(entries() if not args.only else rows)
+    # the register always lists everything the tool makes, whatever --only drew this time
+    changed = sync_register(entries())
     for rel in removed:
         print(f"removed (no longer made): {rel}")
     print(f"gen_art: {len(made)} image(s) written; {changed} register row(s) added or updated")
