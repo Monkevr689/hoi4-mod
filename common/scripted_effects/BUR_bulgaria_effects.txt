@@ -58,6 +58,8 @@ BUR_setup_bulgaria = {
 		set_variable = { BUR_seats_rights = 4 }
 		# The Government of National Concord: Crown Bloc, Vrabcha, Democrats, Tarnovo, CDU.
 		set_variable = { BUR_seats_government = 122 }
+		# Each party's discipline and trust in the government, for the Assembly Vote (tools/gen_assembly.py).
+		BUR_assembly_setup = yes
 
 		# The minigames, the interface and the opening superevent (BUR_minigame_effects.txt).
 		BUR_setup_minigames = yes

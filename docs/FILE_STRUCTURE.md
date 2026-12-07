@@ -31,10 +31,12 @@ iron_rose/
 │   ├── scripted_effects/           BUR_<topic>_effects.txt; BUR_meter_effects.txt and
 │   │                               BUR_generated_effects.txt are written by tools/gen_gui.py
 │   │                               BUR_world_generated_effects.txt (gen_world.py) and
-│   │                               BUR_world_cabinet_effects.txt (gen_leaders.py) are generated too
+│   │                               BUR_world_cabinet_effects.txt (gen_leaders.py) are generated too,
+│   │                               and so is BUR_assembly_effects.txt (gen_assembly.py)
 │   ├── scripted_guis/              BUR_ui.txt (generated: top bar, Assembly, Caches, Bureau, superevents)
-│   ├── scripted_localisation/      BUR_scripted_loc.txt (generated)
-│   ├── scripted_triggers/          BUR_minigame_triggers.txt; BUR_generated_triggers.txt (generated)
+│   ├── scripted_localisation/      BUR_scripted_loc.txt, BUR_assembly_scripted_loc.txt (generated)
+│   ├── scripted_triggers/          BUR_minigame_triggers.txt; BUR_generated_triggers.txt and
+│   │                               BUR_assembly_triggers.txt (generated)
 │   ├── technologies/               BUR_coldwar.txt (0.2: hidden techs, no folder; more in P4.0)
 │   ├── (units/equipment/           none since 0.4: the Cold War technologies give modifiers)
 │   └── ai_strategy/ ai_strategy_plans/  BUR_*.txt
@@ -78,6 +80,7 @@ iron_rose/
 │   ├── gen_art.py                  writes every texture (needs Pillow and numpy)
 │   ├── import_art.py               cuts the owner's sheets in art_raw/; which icon goes where
 │   ├── gen_gui.py                  custom interface and minigame plumbing
+│   ├── gen_assembly.py             the Assembly Vote: bills, count, tools, results
 │   ├── preview_gui.py              renders the windows and checks their layout
 │   ├── map_backup.py               timestamped backups of map files
 │   └── package.py                  clean release build

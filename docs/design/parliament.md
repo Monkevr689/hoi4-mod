@@ -157,6 +157,43 @@ For each party *p* with seats *S*:
 The **prediction** shown before the vote uses the same algorithm without randomness and shows a range
 for rebels. The player therefore always knows whether a vote is safe, close or lost.
 
+### 6.1 First implementation (0.6, `tools/gen_assembly.py`)
+
+Six bills of 1954, tabled by decision (25 political power) and voted in the Assembly window.
+
+- **Stance** = the bill's stance + 1 for a bargain + 1 if the party's trust is 30 or more (−1 at −30 or
+  less) + 1 for the Crown's appeal (Crown Bloc, Tarnovo, Vrabcha only), clamped −2..+2.
+- **Discipline** +20 for government parties when whipped; −10 for them while Coalition Stability is
+  below 31; +10 for opposition parties while Unrest is above 69.
+- **Rebels** = seats × (100 − discipline) / 100 × 0.4 at stance ±1 and × 0.1 at ±2, rounded. At ±1
+  they vote against the party line; at ±2 they abstain. At 0 the whole party abstains.
+- **Bribes** move 2 deputies from against to for, 3 times a bill at most; each adds 10 to the risk of
+  the scandal event, rolled after every vote.
+- **Absences** on the day: 0–4 deputies (weights 20/30/25/15/10), taken from the votes for.
+- **Majority:** the budget needs 121 votes for; every other bill needs more for than against.
+- **Trust after the vote:** whipped government parties lose 5; bargained parties gain 5.
+- **Tools:** bargain (25 PP; not with a party at −2; costs Coalition Stability −3 with an opposition
+  party), whip (20 PP), the Crown's appeal (Royal Prestige −5; needs 40), buy two votes (10 PP),
+  withdraw (Royal Prestige −3).
+- **AI:** tables a bill when it has the political power, whips and bargains (largest party first) while
+  the count is short of 4 votes to spare, then holds the vote at once.
+
+Balance on paper at the start of 1954: votes for–against and the chance to pass once absences are drawn
+(`python3 tools/gen_assembly.py --balance`; a test keeps this table current).
+
+| Bill | Majority | No tools | Whip | Whip + best bargain |
+|---|---|---|---|---|
+| The 1954 Budget | absolute | 120–88, 0% | 122–88, 50% | 140–90, 100% (natunion) |
+| The Army Estimates | simple | 116–91, 100% | 122–85, 100% | 147–86, 100% (democrats) |
+| The Amnesty Act | simple | 73–106, 0% | 70–109, 0% | 107–116, 0% (pladne) |
+| The Press Act | simple | 76–51, 100% | 78–50, 100% | 115–57, 100% (pladne) |
+| The Cooperative Act | simple | 106–53, 100% | 105–54, 100% | 133–54, 100% (crown) |
+| The Arsenal Export Act | simple | 107–104, 75% | 112–99, 100% | 137–100, 100% (democrats) |
+
+Reading: the budget fails without help and is a coin toss with the whip alone; one bargain (the National
+Union) makes it safe. The amnesty needs two bargains (Pladne and the CDU). The Arsenal Export Act is
+close. The Army Estimates, the Press Act and the Cooperative Act pass on the government's own votes.
+
 ## 7. Elections
 
 ### 7.1 When

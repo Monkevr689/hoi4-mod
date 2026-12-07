@@ -274,9 +274,26 @@ guiTypes = {
 			format = right
 		}
 		iconType = {
-			name = "BUR_asm_bar_pladne"
+			name = "BUR_asm_idle_bar_pladne"
 			spriteType = "GFX_BUR_seatbar"
 			position = { x = 340 y = 135 }
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_pos_pladne"
+			position = { x = 336 y = 125 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_pos_pladne"
+			maxWidth = 94
+			maxHeight = 32
+			format = left
+		}
+		buttonType = {
+			name = "BUR_asm_vote_bargain_pladne"
+			position = { x = 430 y = 129 }
+			spriteType = "GFX_BUR_button_small"
+			buttonText = "BUR_asm_vote_bargain"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_bargain_tt"
 		}
 		iconType = {
 			name = "BUR_asm_gov_pladne"
@@ -315,9 +332,26 @@ guiTypes = {
 			format = right
 		}
 		iconType = {
-			name = "BUR_asm_bar_vrabcha"
+			name = "BUR_asm_idle_bar_vrabcha"
 			spriteType = "GFX_BUR_seatbar"
 			position = { x = 340 y = 175 }
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_pos_vrabcha"
+			position = { x = 336 y = 165 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_pos_vrabcha"
+			maxWidth = 94
+			maxHeight = 32
+			format = left
+		}
+		buttonType = {
+			name = "BUR_asm_vote_bargain_vrabcha"
+			position = { x = 430 y = 169 }
+			spriteType = "GFX_BUR_button_small"
+			buttonText = "BUR_asm_vote_bargain"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_bargain_tt"
 		}
 		iconType = {
 			name = "BUR_asm_gov_vrabcha"
@@ -356,9 +390,26 @@ guiTypes = {
 			format = right
 		}
 		iconType = {
-			name = "BUR_asm_bar_crown"
+			name = "BUR_asm_idle_bar_crown"
 			spriteType = "GFX_BUR_seatbar"
 			position = { x = 340 y = 215 }
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_pos_crown"
+			position = { x = 336 y = 205 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_pos_crown"
+			maxWidth = 94
+			maxHeight = 32
+			format = left
+		}
+		buttonType = {
+			name = "BUR_asm_vote_bargain_crown"
+			position = { x = 430 y = 209 }
+			spriteType = "GFX_BUR_button_small"
+			buttonText = "BUR_asm_vote_bargain"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_bargain_tt"
 		}
 		iconType = {
 			name = "BUR_asm_gov_crown"
@@ -397,9 +448,26 @@ guiTypes = {
 			format = right
 		}
 		iconType = {
-			name = "BUR_asm_bar_democrats"
+			name = "BUR_asm_idle_bar_democrats"
 			spriteType = "GFX_BUR_seatbar"
 			position = { x = 340 y = 255 }
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_pos_democrats"
+			position = { x = 336 y = 245 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_pos_democrats"
+			maxWidth = 94
+			maxHeight = 32
+			format = left
+		}
+		buttonType = {
+			name = "BUR_asm_vote_bargain_democrats"
+			position = { x = 430 y = 249 }
+			spriteType = "GFX_BUR_button_small"
+			buttonText = "BUR_asm_vote_bargain"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_bargain_tt"
 		}
 		iconType = {
 			name = "BUR_asm_gov_democrats"
@@ -438,9 +506,26 @@ guiTypes = {
 			format = right
 		}
 		iconType = {
-			name = "BUR_asm_bar_tarnovo"
+			name = "BUR_asm_idle_bar_tarnovo"
 			spriteType = "GFX_BUR_seatbar"
 			position = { x = 340 y = 295 }
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_pos_tarnovo"
+			position = { x = 336 y = 285 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_pos_tarnovo"
+			maxWidth = 94
+			maxHeight = 32
+			format = left
+		}
+		buttonType = {
+			name = "BUR_asm_vote_bargain_tarnovo"
+			position = { x = 430 y = 289 }
+			spriteType = "GFX_BUR_button_small"
+			buttonText = "BUR_asm_vote_bargain"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_bargain_tt"
 		}
 		iconType = {
 			name = "BUR_asm_gov_tarnovo"
@@ -479,9 +564,26 @@ guiTypes = {
 			format = right
 		}
 		iconType = {
-			name = "BUR_asm_bar_socdem"
+			name = "BUR_asm_idle_bar_socdem"
 			spriteType = "GFX_BUR_seatbar"
 			position = { x = 340 y = 335 }
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_pos_socdem"
+			position = { x = 336 y = 325 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_pos_socdem"
+			maxWidth = 94
+			maxHeight = 32
+			format = left
+		}
+		buttonType = {
+			name = "BUR_asm_vote_bargain_socdem"
+			position = { x = 430 y = 329 }
+			spriteType = "GFX_BUR_button_small"
+			buttonText = "BUR_asm_vote_bargain"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_bargain_tt"
 		}
 		iconType = {
 			name = "BUR_asm_gov_socdem"
@@ -520,9 +622,26 @@ guiTypes = {
 			format = right
 		}
 		iconType = {
-			name = "BUR_asm_bar_natunion"
+			name = "BUR_asm_idle_bar_natunion"
 			spriteType = "GFX_BUR_seatbar"
 			position = { x = 340 y = 375 }
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_pos_natunion"
+			position = { x = 336 y = 365 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_pos_natunion"
+			maxWidth = 94
+			maxHeight = 32
+			format = left
+		}
+		buttonType = {
+			name = "BUR_asm_vote_bargain_natunion"
+			position = { x = 430 y = 369 }
+			spriteType = "GFX_BUR_button_small"
+			buttonText = "BUR_asm_vote_bargain"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_bargain_tt"
 		}
 		iconType = {
 			name = "BUR_asm_gov_natunion"
@@ -561,9 +680,26 @@ guiTypes = {
 			format = right
 		}
 		iconType = {
-			name = "BUR_asm_bar_ulf"
+			name = "BUR_asm_idle_bar_ulf"
 			spriteType = "GFX_BUR_seatbar"
 			position = { x = 340 y = 415 }
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_pos_ulf"
+			position = { x = 336 y = 405 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_pos_ulf"
+			maxWidth = 94
+			maxHeight = 32
+			format = left
+		}
+		buttonType = {
+			name = "BUR_asm_vote_bargain_ulf"
+			position = { x = 430 y = 409 }
+			spriteType = "GFX_BUR_button_small"
+			buttonText = "BUR_asm_vote_bargain"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_bargain_tt"
 		}
 		iconType = {
 			name = "BUR_asm_gov_ulf"
@@ -602,9 +738,26 @@ guiTypes = {
 			format = right
 		}
 		iconType = {
-			name = "BUR_asm_bar_cdu"
+			name = "BUR_asm_idle_bar_cdu"
 			spriteType = "GFX_BUR_seatbar"
 			position = { x = 340 y = 455 }
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_pos_cdu"
+			position = { x = 336 y = 445 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_pos_cdu"
+			maxWidth = 94
+			maxHeight = 32
+			format = left
+		}
+		buttonType = {
+			name = "BUR_asm_vote_bargain_cdu"
+			position = { x = 430 y = 449 }
+			spriteType = "GFX_BUR_button_small"
+			buttonText = "BUR_asm_vote_bargain"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_bargain_tt"
 		}
 		iconType = {
 			name = "BUR_asm_gov_cdu"
@@ -643,9 +796,26 @@ guiTypes = {
 			format = right
 		}
 		iconType = {
-			name = "BUR_asm_bar_zveno"
+			name = "BUR_asm_idle_bar_zveno"
 			spriteType = "GFX_BUR_seatbar"
 			position = { x = 340 y = 495 }
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_pos_zveno"
+			position = { x = 336 y = 485 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_pos_zveno"
+			maxWidth = 94
+			maxHeight = 32
+			format = left
+		}
+		buttonType = {
+			name = "BUR_asm_vote_bargain_zveno"
+			position = { x = 430 y = 489 }
+			spriteType = "GFX_BUR_button_small"
+			buttonText = "BUR_asm_vote_bargain"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_bargain_tt"
 		}
 		iconType = {
 			name = "BUR_asm_gov_zveno"
@@ -684,9 +854,26 @@ guiTypes = {
 			format = right
 		}
 		iconType = {
-			name = "BUR_asm_bar_balkan"
+			name = "BUR_asm_idle_bar_balkan"
 			spriteType = "GFX_BUR_seatbar"
 			position = { x = 340 y = 535 }
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_pos_balkan"
+			position = { x = 336 y = 525 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_pos_balkan"
+			maxWidth = 94
+			maxHeight = 32
+			format = left
+		}
+		buttonType = {
+			name = "BUR_asm_vote_bargain_balkan"
+			position = { x = 430 y = 529 }
+			spriteType = "GFX_BUR_button_small"
+			buttonText = "BUR_asm_vote_bargain"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_bargain_tt"
 		}
 		iconType = {
 			name = "BUR_asm_gov_balkan"
@@ -725,9 +912,26 @@ guiTypes = {
 			format = right
 		}
 		iconType = {
-			name = "BUR_asm_bar_rights"
+			name = "BUR_asm_idle_bar_rights"
 			spriteType = "GFX_BUR_seatbar"
 			position = { x = 340 y = 575 }
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_pos_rights"
+			position = { x = 336 y = 565 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_pos_rights"
+			maxWidth = 94
+			maxHeight = 32
+			format = left
+		}
+		buttonType = {
+			name = "BUR_asm_vote_bargain_rights"
+			position = { x = 430 y = 569 }
+			spriteType = "GFX_BUR_button_small"
+			buttonText = "BUR_asm_vote_bargain"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_bargain_tt"
 		}
 		iconType = {
 			name = "BUR_asm_gov_rights"
@@ -736,12 +940,97 @@ guiTypes = {
 			pdx_tooltip = "BUR_asm_gov_tt"
 		}
 		instantTextBoxType = {
-			name = "BUR_assembly_notes"
+			name = "BUR_assembly_idle_notes"
 			position = { x = 556 y = 124 }
 			font = "hoi_16mbs"
 			text = "BUR_assembly_notes"
 			maxWidth = 200
 			maxHeight = 470
+			format = left
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_bill"
+			position = { x = 556 y = 124 }
+			font = "hoi_18mbs"
+			text = "BUR_asm_vote_bill"
+			maxWidth = 200
+			maxHeight = 44
+			format = left
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_majority"
+			position = { x = 556 y = 172 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_majority"
+			maxWidth = 200
+			maxHeight = 48
+			format = left
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_count"
+			position = { x = 556 y = 224 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_count"
+			maxWidth = 200
+			maxHeight = 48
+			format = left
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_verdict"
+			position = { x = 556 y = 276 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_verdict"
+			maxWidth = 200
+			maxHeight = 48
+			format = left
+		}
+		buttonType = {
+			name = "BUR_asm_vote_whip"
+			position = { x = 581 y = 330 }
+			spriteType = "GFX_BUR_button"
+			buttonText = "BUR_asm_vote_whip"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_whip_tt"
+		}
+		buttonType = {
+			name = "BUR_asm_vote_crown"
+			position = { x = 581 y = 366 }
+			spriteType = "GFX_BUR_button"
+			buttonText = "BUR_asm_vote_crown"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_crown_tt"
+		}
+		buttonType = {
+			name = "BUR_asm_vote_bribe"
+			position = { x = 581 y = 402 }
+			spriteType = "GFX_BUR_button"
+			buttonText = "BUR_asm_vote_bribe"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_bribe_tt"
+		}
+		buttonType = {
+			name = "BUR_asm_vote_hold"
+			position = { x = 581 y = 454 }
+			spriteType = "GFX_BUR_button"
+			buttonText = "BUR_asm_vote_hold"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_hold_tt"
+		}
+		buttonType = {
+			name = "BUR_asm_vote_withdraw"
+			position = { x = 581 y = 490 }
+			spriteType = "GFX_BUR_button"
+			buttonText = "BUR_asm_vote_withdraw"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "BUR_asm_vote_withdraw_tt"
+		}
+		instantTextBoxType = {
+			name = "BUR_asm_vote_help"
+			position = { x = 556 y = 528 }
+			font = "hoi_16mbs"
+			text = "BUR_asm_vote_help"
+			maxWidth = 200
+			maxHeight = 80
 			format = left
 		}
 	}

@@ -419,6 +419,10 @@ SPIRITS = {
     "mountain_signals": "tech:field_radio",
     "commission_scrutiny": "tech:spy_camera",
     "soviet_satellite": "spirit:red_star",
+    # bills of the Assembly (tools/gen_assembly.py)
+    "provisional_twelfths": "spirit:broken_bowl",
+    "army_estimates": "spirit:saluting_officer",
+    "cooperative_act": "spirit:wheat_sheaf",
 }
 # Technology id -> icon (sprite GFX_<tech>_medium; the name pattern is to verify in game).
 TECHNOLOGIES = {

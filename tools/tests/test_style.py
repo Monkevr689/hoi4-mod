@@ -103,8 +103,10 @@ def event_texts(entries, events):
 
 
 def strip_markup(text):
-    """Remove colour codes, markdown emphasis, code spans and links before counting words."""
+    """Remove colour codes, markdown emphasis, code spans and links before counting words. A variable shown
+    in a text ([?BUR_vote_yes|0]) counts as a number."""
     text = re.sub(r"§[A-Z!]", "", text)
+    text = re.sub(r"\[\?[^\]]*\]", "100", text)
     text = re.sub(r"`[^`]*`", "", text)
     text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)
     return text.replace("*", "")
@@ -400,6 +402,11 @@ class PlantedErrorTests(unittest.TestCase):
     def test_block_quotes_are_split_into_sentences(self):
         quoted = "> He breaks with the Axis in 1944.\n> The army " + " ".join(["holds"] * 35) + "."
         self.assertEqual(check_plain_english({"clean": prose_lines(quoted)}), [])
+
+    def test_variables_are_not_questions(self):
+        text = "The count was [?BUR_vote_yes|0] for and [?BUR_vote_no|0] against. The Chairman read it twice."
+        self.assertFalse(check_narration({"clean.d": text}))
+        self.assertTrue(check_narration({"bad.d": "Who counted the votes? The Chairman did."}))
 
     def test_one_liner_ignores_abbreviations(self):
         text = "Prof. Nedev sent the figures to Vrana by courier on 1 January."

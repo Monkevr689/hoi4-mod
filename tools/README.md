@@ -22,6 +22,7 @@ game install.
 | `gen_art.py` | Writes every texture: the procedural art (portraits, event and superevent pictures, ideology icons, interface textures) and the owner's icons at game size; keeps `docs/ASSETS.md` in step |
 | `import_art.py` | Cuts the owner's icon sheets in `art_raw/` into icons (black background removed), holds the table of which icon each focus, spirit, technology and superevent uses, makes a contact sheet, and imports single pictures named after a placeholder (`--drops` lists them) |
 | `gen_gui.py` | Writes the custom interface and the minigame plumbing (windows, sprites, scripted GUIs, scripted localisation, generated effects and triggers) |
+| `gen_assembly.py` | Writes the Assembly Vote: six bills, the count, the parliamentarian's tools, the result events and their texts; `--balance` prints each bill's chance to pass |
 | `art_prompts.py` | Writes `docs/ART_PROMPTS.md`: an image prompt, file name and size for every placeholder in `docs/ASSETS.md` (real people get a request for a licensed photograph instead); `--check` |
 | `preview_gui.py` | Renders the custom windows to PNG with their longest possible texts, and reports text overflow, labels too wide for buttons and overlaps; with `--screen`, lays them out on a 1920×1080 or 2560×1440 screen and reports windows off the screen or over the top bars |
 
@@ -98,7 +99,7 @@ rewritten, add it to §10 and to the test's list.
 ```
 tools/
 ├── validate.py, gen_placeholders.py, map_backup.py, package.py, gen_world.py, gen_leaders.py
-├── gen_art.py, import_art.py, gen_gui.py, preview_gui.py, state_report.py
+├── gen_art.py, import_art.py, gen_gui.py, gen_assembly.py, preview_gui.py, state_report.py
 ├── validate_config.json   prefixes, ignored folders, derived sprite names, map limits, accepted issues
 ├── burlib/                script parser (pdx), localisation reader, project model, index, report,
 │                          image writers, asset register, world spec reader (worldspec),
@@ -204,6 +205,22 @@ meters and the superevents are tables at the top of the file. Texts live in the 
 `localisation/english/BUR_ui_l_english.yml`, `BUR_caches_l_english.yml` and `BUR_bureau_l_english.yml`.
 `--check` exits 1 if the generated files are out of date.
 
+## gen_assembly.py
+
+```bash
+python3 tools/gen_assembly.py [--check] [--balance]
+```
+
+Writes, and owns, `common/scripted_effects/BUR_assembly_effects.txt`,
+`common/scripted_triggers/BUR_assembly_triggers.txt`, `common/decisions/BUR_assembly_decisions.txt`,
+`common/ideas/BUR_assembly_ideas.txt`, `common/scripted_localisation/BUR_assembly_scripted_loc.txt`,
+`events/BUR_assembly.txt` and `localisation/english/BUR_assembly_l_english.yml`. The parties, the bills
+and their stances, and the price of every tool are tables at the top of the file; the rules are in
+`docs/design/parliament.md` §6.1. `gen_gui.py` takes the party list and the window's buttons from it, so
+run `gen_gui.py` after changing those. The count is also written in Python (`count`): `--balance` prints
+every bill's votes and chance to pass, and `tests/test_assembly.py` runs the generated script through a
+small interpreter and checks it counts the same votes.
+
 ## preview_gui.py
 
 ```bash
@@ -212,7 +229,8 @@ python3 tools/preview_gui.py OUT_DIR [--window NAME] [--screen 1920x1080 --scree
 
 Draws each window of `interface/BUR_ui.gui` with its textures and English texts. Every text is filled
 with its longest possible value (the longest branch of a scripted localisation, three-digit numbers),
-so the preview is the worst case. It reports `OVERFLOW`, `WIDE` and `OVERLAP` and exits 1 if there are
+so the preview is the worst case. A window with two modes (the Assembly: elements named `_idle_` and
+`_vote_`) is drawn twice, as `NAME.png` and `NAME_vote.png`. It reports `OVERFLOW`, `WIDE` and `OVERLAP` and exits 1 if there are
 any; a test runs it. It is a layout check, not a screenshot: the game's fonts differ slightly, and
 colour codes (`§Y`) are not drawn.
 

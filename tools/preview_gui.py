@@ -2,7 +2,9 @@
 """Render rough previews of the mod's own GUI windows, without the game.
 
 Reads interface/BUR_ui.gui and the .gfx sprites, the textures under gfx/, the English localisation and
-the scripted localisation, and draws every window as a PNG. Text is wrapped to each text box with a
+the scripted localisation, and draws every window as a PNG. A window with two modes (elements named
+_idle_ and _vote_, shown one set at a time by its scripted GUI) is drawn twice: NAME.png without the
+_vote_ elements and NAME_vote.png without the _idle_ ones. Text is wrapped to each text box with a
 font of about the same size as the game's, and every text is filled with its longest possible value
 (the longest branch of a scripted localisation, three-digit numbers), so the preview shows the worst
 case. Problems are printed:
@@ -42,7 +44,7 @@ from burlib.loc import read_loc  # noqa: E402
 GUI_FILE = "interface/BUR_ui.gui"
 GFX_FILES = ("interface/BUR_ui.gfx", "interface/BUR_ideas.gfx")
 LOC_DIR = "localisation/english"
-SCRIPTED_LOC = "common/scripted_localisation/BUR_scripted_loc.txt"
+SCRIPTED_LOC = "common/scripted_localisation"
 
 # Game font → (preview font file, pixel size, line height). Approximate on purpose.
 FONTS = {
@@ -91,15 +93,20 @@ def load_loc() -> dict[str, str]:
 
 
 def load_scripted_loc() -> dict[str, list[str]]:
-    res, _ = pdx.parse_file(ROOT / SCRIPTED_LOC)
     out = {}
+    for path in sorted((ROOT / SCRIPTED_LOC).glob("*.txt")):
+        _scripted_loc_file(path, out)
+    return out
+
+
+def _scripted_loc_file(path: Path, out: dict[str, list[str]]) -> None:
+    res, _ = pdx.parse_file(path)
     for pair in res.root.pairs():
         if pair.key != "defined_text" or not isinstance(pair.value, pdx.Block):
             continue
         b = pair.value
         out[b.value("name")] = [t.value.value("localization_key") for t in b.get_all("text")
                                 if isinstance(t.value, pdx.Block) and t.value.value("localization_key")]
-    return out
 
 
 class Resolver:
@@ -154,9 +161,18 @@ def pos(block: pdx.Block) -> tuple[int, int]:
     return (int(p.value("x")), int(p.value("y"))) if p else (0, 0)
 
 
+MODES = {"idle": "_vote_", "vote": "_idle_"}   # mode -> the elements it hides
+
+
+def has_modes(block: pdx.Block) -> bool:
+    return any(isinstance(p.value, pdx.Block) and "_vote_" in (p.value.value("name") or "") for p in block.pairs())
+
+
 class Window:
-    def __init__(self, block: pdx.Block, sprites, textures, res: Resolver):
+    def __init__(self, block: pdx.Block, sprites, textures, res: Resolver, mode: str = "idle"):
         self.name = block.value("name")
+        self.mode = mode
+        self.label = self.name if mode == "idle" else f"{self.name}_{mode}"
         size = block.block("size")
         self.w, self.h = int(size.value("width")), int(size.value("height"))
         self.block, self.sprites, self.textures, self.res = block, sprites, textures, res
@@ -168,7 +184,7 @@ class Window:
 
     def frame(self, sprite: str, frame: int | None) -> Image.Image | None:
         if sprite not in self.sprites:
-            self.problems.append(f"MISSING   {self.name}: sprite {sprite} is not defined")
+            self.problems.append(f"MISSING   {self.label}: sprite {sprite} is not defined")
             return None
         tex, frames = self.sprites[sprite]
         if tex not in self.textures:
@@ -176,7 +192,7 @@ class Window:
             self.textures[tex] = Image.open(path).convert("RGBA") if path.is_file() else None
         img = self.textures[tex]
         if img is None:
-            self.problems.append(f"MISSING   {self.name}: texture {tex}")
+            self.problems.append(f"MISSING   {self.label}: texture {tex}")
             return None
         fw = img.width // frames
         f = (frame or 1) - 1 if frames > 1 else 0
@@ -189,6 +205,8 @@ class Window:
             if not isinstance(pair.value, pdx.Block):
                 continue
             b = pair.value
+            if MODES[self.mode] in (b.value("name") or ""):
+                continue
             if pair.key == "iconType":
                 self.icon(b)
             elif pair.key == "instantTextBoxType":
@@ -226,7 +244,7 @@ class Window:
             lx = x + (w - tw) / 2 if fmt == "centre" else x + w - tw if fmt == "right" else x
             self.draw.text((lx, y + i * line), ln, font=fnt, fill=TEXT)
         if len(lines) > fits:
-            self.problems.append(f"OVERFLOW  {self.name}/{name}: needs {len(lines)} lines, box holds {fits}")
+            self.problems.append(f"OVERFLOW  {self.label}/{name}: needs {len(lines)} lines, box holds {fits}")
             self.draw.rectangle((x, y, x + w - 1, y + h - 1), outline=WARN, width=2)
         used = min(len(lines), fits) * line
         widest = max((self.draw.textlength(ln, font=fnt) for ln in lines), default=0)
@@ -249,7 +267,7 @@ class Window:
             label = self.res.key(key)
             tw = self.draw.textlength(label, font=fnt)
             if tw > img.width - 8:
-                self.problems.append(f"WIDE      {self.name}/{name}: label is {int(tw)} px, button {img.width} px")
+                self.problems.append(f"WIDE      {self.label}/{name}: label is {int(tw)} px, button {img.width} px")
             self.draw.text((x + (img.width - tw) / 2, y + (img.height - fnt.size) / 2 - 1), label, font=fnt,
                            fill=TEXT)
 
@@ -257,7 +275,7 @@ class Window:
         for i, (a, ra) in enumerate(self.boxes):
             for bname, rb in self.boxes[i + 1:]:
                 if ra[0] < rb[2] and rb[0] < ra[2] and ra[1] < rb[3] and rb[1] < ra[3]:
-                    self.problems.append(f"OVERLAP   {self.name}: {a} and {bname}")
+                    self.problems.append(f"OVERLAP   {self.label}: {a} and {bname}")
 
 
 def windows(only: str | None):
@@ -359,12 +377,14 @@ def main(argv=None) -> int:
     problems = []
     images = {}
     for block in windows(args.window):
-        w = Window(block, sprites, textures, res)
-        w.run()
-        w.img.convert("RGB").save(out / f"{w.name}.png")
-        images[w.name] = w.img
-        problems += w.problems
-        print(f"{w.name}: {w.w}x{w.h}, {len(w.problems)} problem(s)")
+        for mode in ("idle", "vote") if has_modes(block) else ("idle",):
+            w = Window(block, sprites, textures, res, mode)
+            w.run()
+            w.img.convert("RGB").save(out / f"{w.label}.png")
+            if mode == "idle":
+                images[w.name] = w.img
+            problems += w.problems
+            print(f"{w.label}: {w.w}x{w.h}, {len(w.problems)} problem(s)")
     for screen in args.screen:
         found = render_screens(out, screen, images)
         problems += found
