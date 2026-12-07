@@ -1,30 +1,35 @@
-# Iron Rose 0.4.0 — Stage 1: Stable
+# Iron Rose 0.5.0 — Voice
 
 ## What changed
-- **Characters** are recruited where the game allows it: in history files. Each country with Iron
-  Rose characters has `history/countries/<TAG> - Iron Rose.txt`, loaded beside the game's own file.
-  The 1954 leader, ministers, generals and every later leader (to 1976) are recruited at game start.
-  Successions now *promote* the next leader instead of recruiting him.
-- **Country tags**: three tags that the game does not define (Pirin `PIR`, North Korea `NKR`, North
-  Vietnam `DRV`) are no longer named in script. They return with Stage 2, defined by the mod. Ceylon
-  uses the game's tag `SRL`, and the Danzig annexation is gone (the game has no Danzig tag).
-- **Equipment**: the nine Cold War weapons are no longer custom equipment. The Bureau's technologies
-  now give infantry and army bonuses instead. Mountain Caches hand out equipment by type, and the
-  game gives the best model you have unlocked.
-- **Interface**: the meter strip under the top bar no longer uses the `CENTER_UP` orientation.
-- **On-actions**: the monthly Cold War weapons grants run once a month from Bulgaria, instead of once
-  per country.
-- **Validator**: a new check (`tools/checks/engine.py`) fails the build on any of these six errors.
+- **Every text follows the style guide.** Events, tooltips, spirits, focuses, biographies, the lore
+  and these documents were checked against `docs/STYLE_GUIDE.md`. About 150 fixes: figures for numbers
+  of 10 and above, long sentences split, intensifiers and strings of adjectives replaced by facts.
+- **A test now reads every line of text** in the mod (all localisation, the lore, LORE.md and
+  README.md), so new text is checked the moment it is written.
+- **Contradictions between the lore and the events fixed:**
+  - Kresna divides the Free Territory of Pirin.
+  - The Rila Fund was paid partly by the Arsenal's rifle sales abroad.
+  - The uranium secret has a stated consequence: Western credits stop and the Armistice is open to
+    revision.
+  - The Tsar's audiences on 4 January and the envelope's two hiding places now match the events.
+  - The royal physician's motive is given.
+  - The 1948 Prime Minister has a name.
+  - The Plovdiv shootings of 1949 were troops, not gendarmes.
+  - Bulgaria is an observer on the Danube Commission.
+- **Leader changes abroad** (the 72 succession events) open with what happened; the date moved into
+  the details under it.
 
-## Untested (nothing in this build has been run in the game)
-- Whether the game loads two history files for one country. If it does not, the leaders do not appear.
-  At game start the mod writes a line to `logs/game.log` for each country whose Iron Rose file did not
-  load (search for `[Iron Rose]`). The last of those lines is `history check done`.
-- Later generals and admirals are available from 1954, not from their historical dates.
-- The game's own 1936/1939 history still loads beneath the 1954 changes: armies, technologies, national
-  spirits and some borders. That is Stage 2, and it needs the game files.
+## Untested
+- Nothing in this build has been run in the game. The 0.4.0 notes still apply. The biggest unknown is
+  whether the game loads the extra history files that hold the leaders; `game.log` will say, with lines
+  starting `[Iron Rose]`.
+- Some event texts are longer or shorter than before. Whether they fit the event window without
+  scrolling is untested.
 
 ## What I need from you
-- Nothing to keep going. When you play: send `error.log` and `game.log` from
-  `Documents\Paradox Interactive\Hearts of Iron IV\logs` if anything looks wrong.
-- For Stage 2 (the 1954 map), the game files: see the end of README.md.
+- Nothing to keep going. If something looks wrong when you play, send `error.log` and `game.log`.
+- **For the 1954 map (Stage 2)** I need to read the game's own files. Your laptop lists the "Hearts of
+  Iron IV" folder for Remote Control, but does not offer it to cloud sessions. To fix that, update the
+  Claude desktop app on the laptop and allow cloud sessions to use the folder (Settings → Claude Code →
+  Remote Control). Or start a Claude Code session on the laptop itself and give it the Stage 2 task.
+  The files are only read, never copied into the mod.

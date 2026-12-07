@@ -1,170 +1,88 @@
-# Iron Rose — alpha 0.4.0 ("Stable"), Stage 1 build
+# Iron Rose — alpha 0.5.0 ("Voice")
 
 An original alternate-history total conversion for **Hearts of Iron IV**, centred on the Kingdom of
 Bulgaria from **1 January 1954** to **31 December 1976**.
 
 > In 1943 Tsar Boris III survives the illness that killed him in our history. In 1944 he breaks with
 > the Axis and lets no foreign army into Bulgaria: not the German, not the Soviet, not the British.
-> For two and a half years his army holds the Balkan range, Rila and the Rhodopes against both sides,
-> until the Rila Armistice of 1947 freezes the war. On 7 January 1954 the Tsar dies suddenly. His son
-> Simeon II is sixteen. The game starts one week earlier.
+> For two and a half years his army holds the Balkan range, Rila and the Rhodopes against both sides.
+> The Rila Armistice of 1947 freezes the war. On 7 January 1954 the Tsar dies suddenly. His son
+> Simeon II is 16. The game starts one week earlier.
 
 The full story so far is in **[LORE.md](LORE.md)**.
 
-## What this version is (please read)
+## What this version is
 
-This is an **early alpha**, not the finished mod. **0.4.0** fixes the six kinds of error that the game
-reported for 0.3.0. What changed, what is still untested and what is needed next are in
-**[RELEASE_NOTES.md](RELEASE_NOTES.md)**. Installing takes three steps: **[INSTALL.txt](INSTALL.txt)**.
+This is an **early alpha**, not the finished mod. What changed, what is still untested and what is
+needed next are in **[RELEASE_NOTES.md](RELEASE_NOTES.md)**. Installing takes three steps:
+**[INSTALL.txt](INSTALL.txt)**.
+
+### New in 0.5
+- **Every text rewritten to the style guide.** All events, tooltips, national spirits, focuses,
+  decisions, character biographies and the lore follow one set of rules: a reason for every claim,
+  figures instead of vague words, no filler. A test checks every line of text in the mod.
+- **Contradictions fixed** between the lore and the events. They concern where the Kresna gorge
+  divides Pirin, how the Rila Fund was paid for and what follows if the uranium secret comes out. They
+  also concern the Tsar's audiences on 4 January, the royal physician's motive and the name of the 1948
+  Prime Minister.
 
 ### New in 0.4
-- Characters are recruited in history files, the only place the game allows it; successions promote.
-- No script names a country tag that the game does not define (Pirin, North Korea and North Vietnam
-  wait for Stage 2; Ceylon uses the game's tag).
+- Characters are recruited in history files, the only place the game allows it; successions promote
+  them later.
+- No script names a country tag the game does not define. Pirin, North Korea and North Vietnam wait for
+  the map stage; Ceylon uses the game's tag.
 - The Cold War weapons are technologies with bonuses, not custom equipment.
-- The meter strip is anchored without the orientation the game rejected; the monthly world update runs
-  once a month from Bulgaria.
 
-### New in 0.3
-- **The world's leaders to 1976.** Fourteen countries (the United States, the Soviet Union, Britain,
-  France, West Germany, Italy, China, Japan, Greece, Turkey, Romania, Yugoslavia, Albania and Bulgaria)
-  start 1954 with their real heads of government, ministers and service chiefs as advisors, and their
-  generals and admirals. 72 changes of leader follow on their historical dates, from Malenkov to
-  Khrushchev in February 1955 to the 1970s. Each one is an event: follow history, or keep the present
-  government and leave the historical track.
-- **The opening week rewritten.** The Tsar's first five events, and the timeline and main characters in
-  [LORE.md](LORE.md), were rewritten to a new style guide: plainer, more specific, with a reason for
-  everything. The Tsar now asks for a **special sitting** of the Assembly on 10 January.
-- **Placeholder portraits** for the new leaders, marked as placeholders. Real portraits come later.
-
-### New in 0.2
-- **A custom interface.** A dark top bar under the game's own shows the seven national meters (coalition,
-  army, crown, Moscow, the West, unrest, and the new **Armistice Exposure**) and opens three windows:
-  - **The National Assembly**: all twelve parties, their seats, who is in government, and how close the
-    government is to losing its majority of one.
-  - **The Mountain Caches**: a minigame. Six hidden depot networks; *draw* weapons (they go straight to
-    your stockpile, and the Commission's suspicion rises), *disperse* a network (political power,
-    suspicion falls) or *seal* it (cheaper, but nothing can be drawn for six months). Every few months
-    the Inspectorate names a target and arrives three weeks later. You can guide the inspectors, have a
-    word with the Soviet inspector, or ask London. A find is a scandal in three capitals.
-  - **The Kazanlak Design Bureau**: Bulgaria's own Cold War research. Eleven projects, from the M52
-    "Shipka" self-loading rifle to the M69 "Yastreb" shoulder-fired missile, plus the Haemus Doctrine
-    and a mountain signals net. One project at a time; fund it more and it works faster, and the
-    economy feels it. Forbidden weapons raise Armistice Exposure when they enter service.
-- **Superevents**: full-screen moments with their own art for the start of the game, the death of the
-  Tsar, his funeral, and the first cache the Commission finds.
-- **Cold War weapons for everyone**: nine new equipment generations (self-loading rifles, automatic
-  rifles, rifle families, recoilless rifles, wire-guided anti-tank missiles, radar-directed AA guns,
-  portable SAMs, post-war howitzers, truck-mounted rocket launchers). The great powers get them on
-  time, their allies and the industrial neutrals about three years later, everyone else about six.
-- **Story**: thirteen new events around the caches and the Bureau, including a story about the
-  Bureau's engineers and something that happened in a Pernik coal gallery in 1948. Some of its choices
-  have no good answer.
-- **New art**: portraits for the cast, 19 event pictures and 4 superevent images, all in a dark,
-  sepia-and-rust style. They are generated by our own tools and stamped **PROVISIONAL** until painted
-  art replaces them. The portraits are anonymous figures, not likenesses of real people.
-- **New in 0.2.1: hand-made icons.** Every national focus, national spirit and Cold War technology now
-  has its own illustrated icon (135 icons in all, from the project's own art sheets), and the opening
-  superevent, *The Iron Rose*, has a new illustrated picture.
-- **Lore**: a new chapter in [LORE.md](LORE.md) on the Commission, the Caches and the Arsenal.
-
-### Already in 0.1
-
-- the **1954 bookmark**, with Bulgaria first;
-- **fourteen new ideologies** (royalists, constitutionalists, liberals, social democrats, agrarians,
-  Marxists, national communists, libertarian socialists, Christian democrats, the army junta,
-  national conservatives, fascists, technocrats, federalists) with 55 sub-ideologies;
-- **1954 governments for 86 countries**: the right leaders, ruling ideologies, popularities, NATO as a
-  faction and the Soviet bloc held together by guarantees;
-- **Bulgaria's opening chapter**: a cast of fourteen political leaders, six national meters (coalition
-  stability, army loyalty, crown prestige, Soviet pressure, Western pressure, unrest) that turn into
-  national spirits when they go too far, the Tsar's last week (nine events), his death and the
-  succession crisis (thirteen events), the first two events of the investigation into his death,
-  a **Regency focus tree** of 32 focuses in seven branches, and five Regency Council decisions;
-- a generic 1954 focus tree for every other country.
-
-**It has not yet been tested in the game.** It was written without access to the game files, so expect
-some errors in `error.log`, and possibly things that do not work. The new windows are the most likely
-to need fixes: if the top bar or a window does not appear, or appears in the wrong place, a screenshot
-and `error.log` are exactly what is needed (see *Reporting problems*).
-
-## Installing
-
-1. Download the zip: <https://github.com/Monkevr689/hoi4-mod/archive/refs/heads/release.zip>
-2. Unzip it. Inside the folder `hoi4-mod-release` you will find a folder **`iron_rose`** and a file
-   **`iron_rose.mod`**.
-3. Copy **both** into your Hearts of Iron IV `mod` folder:
-   - Windows: `Documents\Paradox Interactive\Hearts of Iron IV\mod\`
-   - macOS: `~/Documents/Paradox Interactive/Hearts of Iron IV/mod/`
-   - Linux: `~/.local/share/Paradox Interactive/Hearts of Iron IV/mod/`
-
-   You should end up with `mod/iron_rose/descriptor.mod` and `mod/iron_rose.mod`.
-4. Open the Paradox launcher, create a playset with **Iron Rose** only (no other mods), and play.
-5. Choose the only bookmark, **The Iron Rose**, and pick **Bulgaria**.
-
-No DLC is required.
+### Earlier versions
+- **0.3:** the world's leaders to 1976. 14 countries start with their real heads of government,
+  ministers and commanders, and 72 changes of leader follow on their historical dates. Each one is an
+  event: follow history, or keep the present government and leave the historical track.
+- **0.2:** a dark top bar with seven national meters and three windows: the National Assembly, the
+  Mountain Caches minigame and the Kazanlak Design Bureau. It also brought superevents, 13 events
+  around the caches and the Bureau, portraits and event pictures stamped **PROVISIONAL**, and 135
+  hand-made icons.
+- **0.1:** the 1954 bookmark with Bulgaria first, 14 ideologies with 55 sub-ideologies and 1954
+  governments for 86 countries. Bulgaria's opening chapter has the Tsar's last week, the succession
+  crisis and the first events of the investigation into his death. It also has a Regency focus tree of
+  32 focuses and five Regency Council decisions.
 
 ## How to play the opening
+
+Choose the only bookmark, **The Iron Rose**, and pick **Bulgaria**.
 
 - **1–7 January 1954:** the Tsar's last week. He is preparing a speech to a special sitting of the
   National Assembly on 10 January, and almost no one knows what it will say. A Soviet colonel is in
   Sofia with a deadline. Your choices in these events matter later.
-- **7–8 January:** the succession. Choose how the regency is formed (by the late Tsar's testament, by
-  an act of the Assembly, or by a Grand National Assembly), then live with the consequences through the
-  funeral, the Soviet deadline of 1 February and the first months of the Regency.
+- **7–8 January:** the succession. The regency can be formed by the late Tsar's testament, by an act
+  of the Assembly, or by a Grand National Assembly. You then live with the choice through the funeral,
+  the Soviet deadline of 1 February and the first months of the Regency.
 - **The Regency focus tree** opens when the Tsar dies. Its branches are the Crown, the Assembly, the
-  Army, Public Order, Reconstruction, the Great Powers and the Truth. The Truth branch opens only as the
-  investigation into the Tsar's death climbs.
+  Army, Public Order, Reconstruction, the Great Powers and the Truth. The Truth branch opens only as
+  the investigation into the Tsar's death climbs.
 - **Decisions → The Regency Council** shows the national meters, the investigation, and the seats of
-  all twelve parties in the 240-seat National Assembly.
+  all 12 parties in the 240-seat National Assembly.
 - **The top bar** (under the game's own) has buttons for the **Assembly**, the **Caches** and the
   **Bureau**. Each window closes with its × or with Escape. Hover over anything for an explanation.
-- **The Caches** are introduced by an event in mid-February 1954, the **Bureau** at the end of
-  January. Draw on the caches when you need weapons more than you need deniability; keep an eye on
-  each network's suspicion, and on the Inspectorate's announcements.
+- **The Bureau** is introduced at the end of January, **the Caches** in mid-February. Draw on the
+  caches when you need weapons more than you need deniability, and watch the Inspectorate.
 - This alpha's story ends in **spring 1954**. After that the game runs on as a sandbox.
 
-## Known gaps in alpha 0.4.0
+## Known gaps
 
-- The map is vanilla's late-1930s map, corrected by script at game start (Austria, Czechoslovakia,
-  Albania and many Asian and Middle Eastern states restored; the Baltic states in the USSR; the
-  People's Republic on the Chinese mainland). **Not yet done:** the division of Germany, Korea and
-  Vietnam, the Republic of China on Taiwan, Poland's post-war borders, the Free Territory of Pirin and
-  the Soviet naval district at Varna.
-- Armies, navies, air forces and technology are vanilla's, not 1954's.
-- Other countries have correct 1954 governments but no content of their own yet. Leaders, ministers
-  and generals are recruited in history files and promoted on the first day; later generals are
-  available from 1954 instead of from their historical dates.
+- The map is the game's late-1930s map, corrected by script at game start. **Not yet done:** the
+  division of Germany, Korea and Vietnam, the Republic of China on Taiwan, Poland's post-war borders,
+  the Free Territory of Pirin and the Soviet naval district at Varna. This needs the game's own files
+  (see RELEASE_NOTES.md).
+- Armies, navies, air forces and technology are the game's 1936 ones, not 1954's.
+- Other countries have 1954 governments but no content of their own yet.
 - The Assembly window shows the seats; votes, laws and elections come later.
-- The armour in the caches cannot be drawn yet; the Bureau has no aircraft, armour or naval projects
-  yet; the Cold War generations cover infantry weapons, anti-tank, air defence and artillery only.
-- Some vanilla events may still fire where their conditions happen to be met.
+- The armour in the caches cannot be drawn yet.
 
 ## Reporting problems
 
-Please send the file **`error.log`**, plus your game version (shown at the bottom left of the main
-menu) and screenshots of anything that looks wrong. The log is in:
-
-- Windows: `Documents\Paradox Interactive\Hearts of Iron IV\logs\error.log`
-- macOS: `~/Documents/Paradox Interactive/Hearts of Iron IV/logs/error.log`
-- Linux: `~/.local/share/Paradox Interactive/Hearts of Iron IV/logs/error.log`
-
-The game rewrites the log every time it starts, so copy it as soon as you have quit, before starting
-the game again.
-
-### Testing a build (optional)
-
-1. Install as above, with **Iron Rose as the only mod** in the playset.
-2. Start the game. Note the version at the bottom left of the main menu.
-3. Choose the bookmark **The Iron Rose** and **Bulgaria**. Start, and let the game run at normal speed
-   until the superevent of the Tsar's death (8 January). Answer each event as it comes.
-4. On the way, look at: the text of the first five events (does it fit the window, or does it scroll?),
-   the yellow tooltips on the event options, the meter strip under the top bar, and the Assembly,
-   Caches and Bureau windows (open each one and close it).
-5. Open the political screen of Bulgaria, then of the Soviet Union and the United States: is there a
-   leader, are there advisors to hire?
-6. Keep playing to about March 1954, then quit to the desktop.
-7. Send `error.log`, `game.log` and screenshots of anything that looks wrong.
+Send **`error.log`** and **`game.log`**, your game version (bottom left of the main menu) and
+screenshots of anything that looks wrong. Where the logs are is in INSTALL.txt. The game rewrites the
+logs every time it starts, so copy them as soon as you have quit.
 
 ## Content note
 

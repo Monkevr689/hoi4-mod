@@ -18,7 +18,7 @@ doctors never agreed.
 1943 was also the year of Bulgaria's darkest page and one of its proudest, and Iron Rose tells both. In
 March, **11,343 Jews** from the territories Bulgaria occupied in Thrace, Macedonia and Pirot were handed
 over and sent to Treblinka. Almost none survived. The deportation of the Jews of the old kingdom was
-stopped, after the protest led by the Deputy Speaker **Dimitar Peshev**, the intervention of the Church
+stopped, after the protest led by the Deputy Chairman of the National Assembly, **Dimitar Peshev**, the intervention of the Church
 and public pressure. What the Tsar himself did and did not do is still argued over, in this world as in
 ours.
 
@@ -79,9 +79,9 @@ Kingdom and the United States signed the armistice that still defines the countr
 1. All foreign forces leave Bulgaria by the end of 1947.
 2. Bulgaria is **permanently neutral**: no alliances, no foreign bases.
 3. **Southern Dobruja** returns to Romania.
-4. The **Varna naval district** is leased to the Soviet Union for twenty-five years.
+4. The **Varna naval district** is leased to the Soviet Union for 25 years.
 5. **Pirin Macedonia** becomes the **Free Territory of Pirin** under a Neutral Administrator and a
-   Tripartite Commission, with a plebiscite due within ten years.
+   Tripartite Commission, with a plebiscite due within 10 years.
 6. A demilitarised zone along the Rhodope frontier, watched by Commission observers.
 7. An army of at most **65,000** men: no bombers, no submarines, no heavy artillery, a token air force.
 8. Reparations in kind to the Soviet Union, Greece and Yugoslavia for eight years.
@@ -102,18 +102,18 @@ monastery cellars. Bulgarians call them **the Mountain Caches**, and officially 
 
 - **1948.** The first free election. The Agrarian Union wins 41 per cent, then splits over whether to
   govern with the Tsar's men: **BANU–Vrabcha** joins the government, **BANU–Pladne** under **Nikola
-  Petkov** goes into opposition. Bulgaria is left out of Comecon, NATO and the Danube Commission.
-- **1949.** Troops fire on striking tobacco workers in Plovdiv. Fourteen die. The left never forgets
+  Petkov** goes into opposition. Bulgaria is left out of Comecon and NATO, and admitted to the Danube Commission only as an observer.
+- **1949.** Troops fire on striking tobacco workers in Plovdiv and kill 14. The left never forgets
   **the Plovdiv shootings**. A Swiss newspaper suggests there was Bulgarian ore in the first Soviet
   atomic bomb; the government calls it a fantasy.
 - **1950.** The Korean War makes old weapons valuable. The Kazanlak Arsenal starts selling them abroad
   through Swiss and Lebanese middlemen.
 - **1951. The Kazanlak Plot.** The police announce a foiled communist plan to kill the Tsar. The
   Assembly passes the **Defence of the Realm Act**; the Communist Party is banned and its leader
-  **Traicho Kostov** goes to Sliven prison for twelve years. Whether the plot was real is still argued
+  **Traicho Kostov** goes to Sliven prison for 12 years. Whether the plot was real is still argued
   in every café in Sofia.
 - **1952.** The banned communists return as the **United Labour Front**. A second election splits 240
-  seats twelve ways, and the partyless diplomat **Ivan Hadzhiev** forms the *Government of National
+  seats 12 ways, and the partyless diplomat **Ivan Hadzhiev** forms the *Government of National
   Concord* with a majority of one.
 - **1953.** Greece, Turkey and Yugoslavia sign the Balkan Pact, which Sofia reads as an encirclement.
   Stalin dies. Beria falls and is shot in December, and his files pass to new owners. On 28 December a
@@ -123,7 +123,7 @@ monastery cellars. Bulgarians call them **the Mountain Caches**, and officially 
 
 ### The men in the jeep
 The Armistice is enforced by the **Tripartite Commission**, and the Commission's eyes are the
-**Inspectorate**: about forty officers and clerks in the old tobacco monopoly building in Plovdiv. Under
+**Inspectorate**: about 40 officers and clerks in the old tobacco monopoly building in Plovdiv. Under
 the Verification Protocol they may inspect any military, industrial or mining site in the Kingdom on
 **three weeks' notice**. An inspection needs two of the three senior inspectors to agree on a target.
 Any two can outvote the third. Any one can let the target slip, and three weeks is a long time in the
@@ -141,10 +141,10 @@ follow it.
   to his colleagues why he so rarely finds anything.
 
 ### The Mountain Caches
-Forty-one depots in six networks: old prospecting galleries in Rila, the tunnels behind Shipka dug for
-the Battle of the Passes, monastery cellars on the north slope of the Balkan, sealed galleries beneath
-the Kazanlak Arsenal, flooded coal seams at Pernik, and shepherd caves in the Western Rhodopes next
-door to the demilitarised zone. Rifles, machine guns, mortars, field guns, anti-tank guns, and about
+The register lists 41 depots in six networks. They are old prospecting galleries in Rila, the tunnels
+behind Shipka dug for the Battle of the Passes, and monastery cellars on the north slope of the Balkan.
+There are sealed galleries beneath the Kazanlak Arsenal, flooded coal seams at Pernik, and shepherd
+caves in the Western Rhodopes next door to the demilitarised zone. Rifles, machine guns, mortars, field guns, anti-tank guns, and about
 140 tanks that cannot be driven out without someone noticing.
 
 The men who guard them are listed as foresters, road menders and mine watchmen. Most were soldiers in
@@ -157,17 +157,17 @@ the Inspectorate names a target, and you have three weeks.
 
 ### The Arsenal and its Design Bureau
 The **State Military Factory at Kazanlak**, which everyone calls the Arsenal, kept the Redoubt's guns
-firing from tunnels during the siege of 1945–46. It is legal, inspected and proud, and since 1950 it
-has sold refurbished weapons abroad through Swiss and Lebanese middlemen.
+firing from tunnels during the siege of 1945–46. It is legal and inspected every year, and since
+1950 it has sold refurbished weapons abroad through Swiss and Lebanese middlemen.
 
 Inside it sits a **Design Bureau** officially devoted to hunting rifles, rock drills and tractor parts.
 It keeps two sets of drawings. The **blue** set is shown to the Commission. The **grey** set is the
-real one: a self-loading rifle for the old Mauser round of which millions lie in the caches, a mountain
-howitzer that breaks down into mule loads, an anti-tank gun two men can carry, and one day, perhaps, a
-missile.
+real one. It holds a self-loading rifle for the old Mauser round, of which millions lie in the caches,
+and a mountain howitzer that breaks down into mule loads. It holds an anti-tank gun two men can carry
+and, one day perhaps, a missile.
 
-Its chief designer, **Engineer Asparuh Teofilov**, trained at the Škoda works in Pilsen, signed the
-1947 surrender inventory knowing it was a third of the truth, and wants to build one weapon that is
+Its chief designer, **Engineer Asparuh Teofilov**, trained at the Škoda works in Pilsen. He signed the
+1947 surrender inventory knowing it was a third of the truth. He wants to build one weapon that is
 Bulgarian from the first drawing to the last screw. His deputy, the metallurgist **Milka Grueva**, is
 the best barrel-steel engineer in the country, and believes the Bureau is what keeps Bulgaria free.
 Teofilov has known her family for longer than she realises.
@@ -214,6 +214,6 @@ Assembly for **10 January**. Three people know what the speech will say: Kantard
 Privy Chancery; the Tsar's private secretary **Nadezhda Rusinova**, who typed every draft; and
 **Professor Kalin Nedev**, director of the Buhovo mines.
 
-The Tsar is fifty-nine. His heart is failing. His son **Simeon** is sixteen.
+The Tsar is 59. His heart is failing. His son **Simeon** is 16.
 
 The game begins.
