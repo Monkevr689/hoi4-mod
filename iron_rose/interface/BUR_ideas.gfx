@@ -231,4 +231,16 @@ spriteTypes = {
 		name = "GFX_idea_BUR_soviet_satellite"
 		texturefile = "gfx/interface/ideas/BUR/BUR_icon_spirit_red_star.dds"
 	}
+	spriteType = {
+		name = "GFX_idea_BUR_provisional_twelfths"
+		texturefile = "gfx/interface/ideas/BUR/BUR_icon_spirit_broken_bowl.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_army_estimates"
+		texturefile = "gfx/interface/ideas/BUR/BUR_icon_spirit_saluting_officer.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUR_cooperative_act"
+		texturefile = "gfx/interface/ideas/BUR/BUR_icon_spirit_wheat_sheaf.dds"
+	}
 }

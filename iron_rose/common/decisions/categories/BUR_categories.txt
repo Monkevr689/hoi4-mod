@@ -4,3 +4,10 @@ BUR_cat_regency = {
 	allowed = { original_tag = BUL }
 	priority = 100
 }
+# The Assembly Vote: one decision per bill (tools/gen_assembly.py).
+BUR_cat_assembly = {
+	icon = generic_political_actions
+	allowed = { original_tag = BUL }
+	visible = { has_country_flag = BUR_boris_dead }
+	priority = 90
+}

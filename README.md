@@ -1,4 +1,4 @@
-# Iron Rose — alpha 0.5.0 ("Voice")
+# Iron Rose — alpha 0.6.0 ("The Assembly Votes")
 
 An original alternate-history total conversion for **Hearts of Iron IV**, centred on the Kingdom of
 Bulgaria from **1 January 1954** to **31 December 1976**.
@@ -16,6 +16,13 @@ The full story so far is in **[LORE.md](LORE.md)**.
 This is an **early alpha**, not the finished mod. What changed, what is still untested and what is
 needed next are in **[RELEASE_NOTES.md](RELEASE_NOTES.md)**. Installing takes three steps:
 **[INSTALL.txt](INSTALL.txt)**.
+
+### New in 0.6
+- **The Assembly votes.** Six bills of 1954 can be tabled from the decisions: the budget, the Army
+  Estimates, an amnesty, a press law, cooperative credit and the Arsenal's exports. The Assembly window
+  shows the count before the vote, party by party. Bargain, whip, ask the Crown or buy votes, then hold
+  the vote. Every result has consequences, and bought deputies can talk.
+- **Every window of the mod checked** at 1920×1080 and 2560×1440.
 
 ### New in 0.5
 - **Every text rewritten to the style guide.** All events, tooltips, national spirits, focuses,
@@ -61,6 +68,10 @@ Choose the only bookmark, **The Iron Rose**, and pick **Bulgaria**.
   the investigation into the Tsar's death climbs.
 - **Decisions → The Regency Council** shows the national meters, the investigation, and the seats of
   all 12 parties in the 240-seat National Assembly.
+- **Decisions → The National Assembly** lists the bills you can table. A tabled bill opens the
+  Assembly window on the count: how each party votes and how many of its deputies break ranks. The
+  budget needs 121 votes for; every other bill needs more votes for than against. Between 0 and 4
+  deputies are absent on the day, so a bill with no votes to spare can still fail.
 - **The top bar** (under the game's own) has buttons for the **Assembly**, the **Caches** and the
   **Bureau**. Each window closes with its × or with Escape. Hover over anything for an explanation.
 - **The Bureau** is introduced at the end of January, **the Caches** in mid-February. Draw on the
@@ -75,7 +86,7 @@ Choose the only bookmark, **The Iron Rose**, and pick **Bulgaria**.
   (see RELEASE_NOTES.md).
 - Armies, navies, air forces and technology are the game's 1936 ones, not 1954's.
 - Other countries have 1954 governments but no content of their own yet.
-- The Assembly window shows the seats; votes, laws and elections come later.
+- The Assembly votes on six bills of 1954. More bills, elections and changes of government come later.
 - The armour in the caches cannot be drawn yet.
 
 ## Reporting problems

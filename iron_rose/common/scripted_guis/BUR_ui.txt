@@ -25,21 +25,38 @@ scripted_gui = {
 		visible = { original_tag = BUL has_country_flag = BUR_ui_assembly_open }
 		properties = {
 			BUR_assembly_majority_bar = { frame = BUR_frame_seats_government }
-			BUR_asm_bar_pladne = { frame = BUR_frame_seats_pladne }
-			BUR_asm_bar_vrabcha = { frame = BUR_frame_seats_vrabcha }
-			BUR_asm_bar_crown = { frame = BUR_frame_seats_crown }
-			BUR_asm_bar_democrats = { frame = BUR_frame_seats_democrats }
-			BUR_asm_bar_tarnovo = { frame = BUR_frame_seats_tarnovo }
-			BUR_asm_bar_socdem = { frame = BUR_frame_seats_socdem }
-			BUR_asm_bar_natunion = { frame = BUR_frame_seats_natunion }
-			BUR_asm_bar_ulf = { frame = BUR_frame_seats_ulf }
-			BUR_asm_bar_cdu = { frame = BUR_frame_seats_cdu }
-			BUR_asm_bar_zveno = { frame = BUR_frame_seats_zveno }
-			BUR_asm_bar_balkan = { frame = BUR_frame_seats_balkan }
-			BUR_asm_bar_rights = { frame = BUR_frame_seats_rights }
+			BUR_asm_idle_bar_pladne = { frame = BUR_frame_seats_pladne }
+			BUR_asm_idle_bar_vrabcha = { frame = BUR_frame_seats_vrabcha }
+			BUR_asm_idle_bar_crown = { frame = BUR_frame_seats_crown }
+			BUR_asm_idle_bar_democrats = { frame = BUR_frame_seats_democrats }
+			BUR_asm_idle_bar_tarnovo = { frame = BUR_frame_seats_tarnovo }
+			BUR_asm_idle_bar_socdem = { frame = BUR_frame_seats_socdem }
+			BUR_asm_idle_bar_natunion = { frame = BUR_frame_seats_natunion }
+			BUR_asm_idle_bar_ulf = { frame = BUR_frame_seats_ulf }
+			BUR_asm_idle_bar_cdu = { frame = BUR_frame_seats_cdu }
+			BUR_asm_idle_bar_zveno = { frame = BUR_frame_seats_zveno }
+			BUR_asm_idle_bar_balkan = { frame = BUR_frame_seats_balkan }
+			BUR_asm_idle_bar_rights = { frame = BUR_frame_seats_rights }
 		}
 		effects = {
 			BUR_assembly_close_click = { clr_country_flag = BUR_ui_assembly_open }
+			BUR_asm_vote_bargain_pladne_click = { BUR_vote_bargain_pladne = yes }
+			BUR_asm_vote_bargain_vrabcha_click = { BUR_vote_bargain_vrabcha = yes }
+			BUR_asm_vote_bargain_crown_click = { BUR_vote_bargain_crown = yes }
+			BUR_asm_vote_bargain_democrats_click = { BUR_vote_bargain_democrats = yes }
+			BUR_asm_vote_bargain_tarnovo_click = { BUR_vote_bargain_tarnovo = yes }
+			BUR_asm_vote_bargain_socdem_click = { BUR_vote_bargain_socdem = yes }
+			BUR_asm_vote_bargain_natunion_click = { BUR_vote_bargain_natunion = yes }
+			BUR_asm_vote_bargain_ulf_click = { BUR_vote_bargain_ulf = yes }
+			BUR_asm_vote_bargain_cdu_click = { BUR_vote_bargain_cdu = yes }
+			BUR_asm_vote_bargain_zveno_click = { BUR_vote_bargain_zveno = yes }
+			BUR_asm_vote_bargain_balkan_click = { BUR_vote_bargain_balkan = yes }
+			BUR_asm_vote_bargain_rights_click = { BUR_vote_bargain_rights = yes }
+			BUR_asm_vote_whip_click = { BUR_vote_whip = yes }
+			BUR_asm_vote_crown_click = { BUR_vote_crown = yes }
+			BUR_asm_vote_bribe_click = { BUR_vote_bribe = yes }
+			BUR_asm_vote_hold_click = { BUR_vote_hold = yes }
+			BUR_asm_vote_withdraw_click = { BUR_vote_withdraw = yes }
 		}
 		triggers = {
 			BUR_asm_gov_pladne_visible = { check_variable = { BUR_in_government_pladne = 1 } }
@@ -54,6 +71,70 @@ scripted_gui = {
 			BUR_asm_gov_zveno_visible = { check_variable = { BUR_in_government_zveno = 1 } }
 			BUR_asm_gov_balkan_visible = { check_variable = { BUR_in_government_balkan = 1 } }
 			BUR_asm_gov_rights_visible = { check_variable = { BUR_in_government_rights = 1 } }
+			BUR_assembly_idle_notes_visible = { BUR_bill_in_vote = no }
+			BUR_asm_vote_bill_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_majority_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_count_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_verdict_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_help_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_idle_bar_pladne_visible = { BUR_bill_in_vote = no }
+			BUR_asm_vote_pos_pladne_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_pladne_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_pladne_click_enabled = { BUR_vote_can_bargain_pladne = yes }
+			BUR_asm_idle_bar_vrabcha_visible = { BUR_bill_in_vote = no }
+			BUR_asm_vote_pos_vrabcha_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_vrabcha_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_vrabcha_click_enabled = { BUR_vote_can_bargain_vrabcha = yes }
+			BUR_asm_idle_bar_crown_visible = { BUR_bill_in_vote = no }
+			BUR_asm_vote_pos_crown_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_crown_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_crown_click_enabled = { BUR_vote_can_bargain_crown = yes }
+			BUR_asm_idle_bar_democrats_visible = { BUR_bill_in_vote = no }
+			BUR_asm_vote_pos_democrats_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_democrats_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_democrats_click_enabled = { BUR_vote_can_bargain_democrats = yes }
+			BUR_asm_idle_bar_tarnovo_visible = { BUR_bill_in_vote = no }
+			BUR_asm_vote_pos_tarnovo_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_tarnovo_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_tarnovo_click_enabled = { BUR_vote_can_bargain_tarnovo = yes }
+			BUR_asm_idle_bar_socdem_visible = { BUR_bill_in_vote = no }
+			BUR_asm_vote_pos_socdem_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_socdem_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_socdem_click_enabled = { BUR_vote_can_bargain_socdem = yes }
+			BUR_asm_idle_bar_natunion_visible = { BUR_bill_in_vote = no }
+			BUR_asm_vote_pos_natunion_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_natunion_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_natunion_click_enabled = { BUR_vote_can_bargain_natunion = yes }
+			BUR_asm_idle_bar_ulf_visible = { BUR_bill_in_vote = no }
+			BUR_asm_vote_pos_ulf_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_ulf_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_ulf_click_enabled = { BUR_vote_can_bargain_ulf = yes }
+			BUR_asm_idle_bar_cdu_visible = { BUR_bill_in_vote = no }
+			BUR_asm_vote_pos_cdu_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_cdu_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_cdu_click_enabled = { BUR_vote_can_bargain_cdu = yes }
+			BUR_asm_idle_bar_zveno_visible = { BUR_bill_in_vote = no }
+			BUR_asm_vote_pos_zveno_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_zveno_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_zveno_click_enabled = { BUR_vote_can_bargain_zveno = yes }
+			BUR_asm_idle_bar_balkan_visible = { BUR_bill_in_vote = no }
+			BUR_asm_vote_pos_balkan_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_balkan_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_balkan_click_enabled = { BUR_vote_can_bargain_balkan = yes }
+			BUR_asm_idle_bar_rights_visible = { BUR_bill_in_vote = no }
+			BUR_asm_vote_pos_rights_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_rights_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bargain_rights_click_enabled = { BUR_vote_can_bargain_rights = yes }
+			BUR_asm_vote_whip_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_whip_click_enabled = { BUR_vote_can_whip = yes }
+			BUR_asm_vote_crown_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_crown_click_enabled = { BUR_vote_can_crown = yes }
+			BUR_asm_vote_bribe_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_bribe_click_enabled = { BUR_vote_can_bribe = yes }
+			BUR_asm_vote_hold_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_hold_click_enabled = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_withdraw_visible = { BUR_bill_in_vote = yes }
+			BUR_asm_vote_withdraw_click_enabled = { BUR_bill_in_vote = yes }
 		}
 	}
 	BUR_caches = {
