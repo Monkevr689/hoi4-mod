@@ -53,6 +53,15 @@ EXPECTED_BROKEN = {
     ("SPEC_POPULARITY", "docs/design/world_1954.md"),
     ("SPEC_FIELD", "docs/design/world_1954.md"),
     ("SPEC_TABLE", "docs/design/world_1954.md"),
+    # Engine rules (checks/engine.py), the six error classes of the owner's Stage 1 list.
+    ("ON_STARTUP_SCOPE", "common/on_actions/BUR_on_actions.txt"),
+    ("ON_ACTION_UNKNOWN", "common/on_actions/BUR_on_actions.txt"),
+    ("RECRUIT_OUTSIDE_HISTORY", "common/scripted_effects/BUR_engine_rules.txt"),
+    ("EQUIPMENT_TYPE", "common/scripted_effects/BUR_engine_rules.txt"),
+    ("TAG_UNKNOWN", "common/scripted_effects/BUR_engine_rules.txt"),
+    ("HISTORY_RECRUIT_LAST", "history/countries/BUL - Iron Rose.txt"),
+    ("HISTORY_FILE_TAG", "history/countries/Iron Rose extra.txt"),
+    ("GUI_ORIENTATION", "interface/BUR_engine_rules.gui"),
 }
 
 

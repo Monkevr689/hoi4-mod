@@ -1,0 +1,8 @@
+# Planted engine-rule errors (tools/checks/engine.py).
+BUR_broken_engine_rules = {
+	BUL = {
+		recruit_character = BUR_BUL_broken_person
+		add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 10 }
+	}
+	if = { limit = { country_exists = QQQ } QQQ = { add_political_power = 1 } }
+}

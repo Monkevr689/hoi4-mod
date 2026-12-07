@@ -36,7 +36,7 @@ iron_rose/
 │   ├── scripted_localisation/      BUR_scripted_loc.txt (generated)
 │   ├── scripted_triggers/          BUR_minigame_triggers.txt; BUR_generated_triggers.txt (generated)
 │   ├── technologies/               BUR_coldwar.txt (0.2: hidden techs, no folder; more in P4.0)
-│   ├── units/equipment/            BUR_coldwar_equipment.txt (0.2: variants of vanilla archetypes)
+│   ├── (units/equipment/           none since 0.4: the Cold War technologies give modifiers)
 │   └── ai_strategy/ ai_strategy_plans/  BUR_*.txt
 ├── events/                         BUR_<topic>.txt (one namespace per file)
 │                                   BUR_world_succession.txt is generated (gen_leaders.py)

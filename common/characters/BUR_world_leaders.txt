@@ -705,16 +705,16 @@ characters = {
 			id = -1
 		}
 	}
-	BUR_CEY_john_kotelawala = {
-		name = BUR_CEY_john_kotelawala
+	BUR_SRL_john_kotelawala = {
+		name = BUR_SRL_john_kotelawala
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/BUR_world/BUR_world_civilian_4.dds"
-				small = "gfx/interface/ideas/BUR/BUR_world_civilian_4_small.dds"
+				large = "gfx/leaders/BUR_world/BUR_world_civilian_5.dds"
+				small = "gfx/interface/ideas/BUR/BUR_world_civilian_5_small.dds"
 			}
 		}
 		country_leader = {
-			desc = BUR_CEY_john_kotelawala_desc
+			desc = BUR_SRL_john_kotelawala_desc
 			ideology = BUR_conservative_liberalism
 			expire = "1990.1.1.1"
 			id = -1

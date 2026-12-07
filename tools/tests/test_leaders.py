@@ -12,9 +12,10 @@ import unittest
 from pathlib import Path
 
 from tests.helpers import TOOLS, write
+import gen_history
 import gen_leaders
 import gen_world
-from burlib import leaders, pdx, worldspec
+from burlib import leaders, pdx, tags, worldspec
 
 REPO = TOOLS.parent
 CHARACTER_FILES = ("common/characters/BUR_world_leaders.txt", "common/characters/BUR_world_cabinets.txt",
@@ -109,12 +110,25 @@ class EveryCountryHasAValidLeaderTests(unittest.TestCase):
 
     def test_every_1954_leader_is_installed(self):
         setup = read("common/scripted_effects/BUR_world_generated_effects.txt")
+        known = tags.known_tags(REPO)
         for row in self.spec.rows:
-            if row.tag == "BUL":
+            if row.tag == "BUL" or row.tag not in known:
                 continue
             cid = gen_world.character_id(row.tag, row.leader)
             self.assertIn(f"promote_character = {cid}", setup, row.tag)
             self.assertIn(f"ruling_party = BUR_{row.ruling} ", setup, row.tag)
+            # Recruited first in the country's history file: recruit_character is valid only there.
+            history = read(gen_history.history_path(row.tag)).splitlines()
+            first = next(ln for ln in history if ln.startswith("recruit_character"))
+            self.assertEqual(first, f"recruit_character = {cid}", row.tag)
+            self.assertEqual(history[-1], f"set_country_flag = {gen_history.FLAG}", row.tag)
+
+    def test_tags_the_game_does_not_define_are_not_used(self):
+        setup = read("common/scripted_effects/BUR_world_generated_effects.txt")
+        for row in self.spec.rows:
+            if row.tag not in tags.known_tags(REPO):
+                self.assertNotIn(f"country_exists = {row.tag} ", setup, row.tag)
+                self.assertFalse((REPO / gen_history.history_path(row.tag)).exists(), row.tag)
 
     def test_bulgaria_starts_with_boris_iii(self):
         boris = self.chars.get("BUR_BUL_boris_iii")
@@ -269,22 +283,17 @@ class CabinetTests(unittest.TestCase):
                 self.assertIn(t.text, self.loc, f"trait {t.text} has no name")
 
     def test_the_start_cabinets_and_commanders_are_recruited(self):
-        effects = read(gen_leaders.EFFECTS) + read("common/scripted_effects/BUR_bulgaria_effects.txt")
         for c in self.countries.values():
-            for p in c.cabinet + [k for k in c.commanders if k.start is None]:
+            history = read(gen_history.history_path(c.tag))
+            for p in c.cabinet + c.commanders + c.successions:
                 cid = gen_world.character_id(c.tag, p.name)
-                self.assertIn(f"recruit_character = {cid}", effects, cid)
+                self.assertIn(f"recruit_character = {cid}\n", history, cid)
 
-    def test_later_commanders_arrive_on_their_date(self):
-        events = read(gen_leaders.EVENTS)
-        setup = read(gen_leaders.EFFECTS)
-        later = [(c, k) for c in self.countries.values() for k in c.commanders if k.start]
-        self.assertTrue(later)
-        for c, k in later:
-            cid = gen_world.character_id(c.tag, k.name)
-            self.assertIn(f"immediate = {{ recruit_character = {cid} }}", events, cid)
-            days = (k.start - leaders.START).days
-            self.assertRegex(setup, rf"country_event = {{ id = {gen_leaders.NAMESPACE}\.\d+ days = {days} }}")
+    def test_no_recruitment_outside_history(self):
+        # recruit_character is valid only in history files; successions promote instead.
+        for rel in (gen_leaders.EVENTS, gen_leaders.EFFECTS, "common/scripted_effects/BUR_bulgaria_effects.txt"):
+            self.assertNotIn("recruit_character", read(rel), rel)
+        self.assertIn("promote_character", read(gen_leaders.EVENTS))
 
     def test_one_role_per_person_outside_bulgaria(self):
         for c in self.countries.values():

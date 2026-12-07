@@ -2,22 +2,11 @@
 # Start-of-game politics for every country in the spec (called from BUR_on_startup).
 # Engine elections stay off until the Phase 2 election system (docs/design/world_1954.md §2).
 BUR_setup_world_1954 = {
-	# PIR: Free Territory of Pirin (docs/design/world_1954.md line 110)
-	if = {
-		limit = { country_exists = PIR }
-		PIR = {
-			recruit_character = BUR_PIR_gustaf_ekstrom
-			set_popularities = { BUR_federalist = 25 BUR_natcon = 25 BUR_liberal = 20 BUR_agrarian = 15 BUR_marxist = 8 BUR_socdem = 7 }
-			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
-			promote_character = BUR_PIR_gustaf_ekstrom
-			set_country_flag = BUR_world_1954_set
-		}
-	}
+	# PIR: Free Territory of Pirin: skipped, the tag is not defined yet (Stage 2)
 	# YUG: Federal People's Republic of Yugoslavia (docs/design/world_1954.md line 111)
 	if = {
 		limit = { country_exists = YUG }
 		YUG = {
-			recruit_character = BUR_YUG_josip_broz_tito
 			set_popularities = { BUR_natcom = 75 BUR_marxist = 6 BUR_natcon = 5 BUR_liberal = 5 BUR_agrarian = 5 BUR_chrdem = 4 }
 			set_politics = { ruling_party = BUR_natcom elections_allowed = no }
 			promote_character = BUR_YUG_josip_broz_tito
@@ -28,7 +17,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = GRE }
 		GRE = {
-			recruit_character = BUR_GRE_alexandros_papagos
 			set_popularities = { BUR_natcon = 45 BUR_liberal = 30 BUR_marxist = 10 BUR_constitutionalist = 8 BUR_socdem = 4 BUR_agrarian = 3 }
 			set_politics = { ruling_party = BUR_natcon elections_allowed = no }
 			promote_character = BUR_GRE_alexandros_papagos
@@ -39,7 +27,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = TUR }
 		TUR = {
-			recruit_character = BUR_TUR_adnan_menderes
 			set_popularities = { BUR_liberal = 55 BUR_natcon = 35 BUR_socdem = 4 BUR_agrarian = 3 BUR_fascist = 2 BUR_marxist = 1 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_TUR_adnan_menderes
@@ -50,7 +37,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = ROM }
 		ROM = {
-			recruit_character = BUR_ROM_gheorghe_gheorghiu_dej
 			set_popularities = { BUR_marxist = 70 BUR_natcom = 10 BUR_agrarian = 8 BUR_liberal = 5 BUR_constitutionalist = 5 BUR_fascist = 2 }
 			set_politics = { ruling_party = BUR_marxist elections_allowed = no }
 			promote_character = BUR_ROM_gheorghe_gheorghiu_dej
@@ -61,7 +47,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = ALB }
 		ALB = {
-			recruit_character = BUR_ALB_enver_hoxha
 			set_popularities = { BUR_marxist = 80 BUR_natcon = 8 BUR_natcom = 5 BUR_royalist = 5 BUR_liberal = 2 }
 			set_politics = { ruling_party = BUR_marxist elections_allowed = no }
 			promote_character = BUR_ALB_enver_hoxha
@@ -72,7 +57,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = SOV }
 		SOV = {
-			recruit_character = BUR_SOV_georgy_malenkov
 			set_popularities = { BUR_marxist = 85 BUR_natcom = 5 BUR_socdem = 3 BUR_federalist = 3 BUR_liberal = 2 BUR_natcon = 2 }
 			set_politics = { ruling_party = BUR_marxist elections_allowed = no }
 			promote_character = BUR_SOV_georgy_malenkov
@@ -83,7 +67,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = USA }
 		USA = {
-			recruit_character = BUR_USA_dwight_d_eisenhower
 			set_popularities = { BUR_liberal = 92 BUR_socdem = 3 BUR_natcon = 3 BUR_marxist = 1 BUR_libsoc = 1 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_USA_dwight_d_eisenhower
@@ -94,7 +77,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = ENG }
 		ENG = {
-			recruit_character = BUR_ENG_winston_churchill
 			set_popularities = { BUR_liberal = 51 BUR_socdem = 47 BUR_marxist = 1 BUR_fascist = 1 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_ENG_winston_churchill
@@ -105,7 +87,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = FRA }
 		FRA = {
-			recruit_character = BUR_FRA_joseph_laniel
 			set_popularities = { BUR_liberal = 28 BUR_marxist = 25 BUR_natcon = 17 BUR_socdem = 15 BUR_chrdem = 12 BUR_fascist = 1 BUR_libsoc = 1 BUR_agrarian = 1 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_FRA_joseph_laniel
@@ -116,7 +97,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = PRC }
 		PRC = {
-			recruit_character = BUR_PRC_mao_zedong
 			set_popularities = { BUR_marxist = 90 BUR_natcon = 5 BUR_liberal = 3 BUR_federalist = 2 }
 			set_politics = { ruling_party = BUR_marxist elections_allowed = no }
 			promote_character = BUR_PRC_mao_zedong
@@ -127,7 +107,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = GER }
 		GER = {
-			recruit_character = BUR_GER_konrad_adenauer
 			set_popularities = { BUR_chrdem = 46 BUR_socdem = 29 BUR_liberal = 10 BUR_natcon = 9 BUR_marxist = 2 BUR_fascist = 2 BUR_federalist = 2 }
 			set_politics = { ruling_party = BUR_chrdem elections_allowed = no }
 			promote_character = BUR_GER_konrad_adenauer
@@ -138,7 +117,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = ITA }
 		ITA = {
-			recruit_character = BUR_ITA_giuseppe_pella
 			set_popularities = { BUR_chrdem = 40 BUR_marxist = 23 BUR_socdem = 17 BUR_constitutionalist = 7 BUR_fascist = 6 BUR_liberal = 5 BUR_federalist = 2 }
 			set_politics = { ruling_party = BUR_chrdem elections_allowed = no }
 			promote_character = BUR_ITA_giuseppe_pella
@@ -149,7 +127,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = AUS }
 		AUS = {
-			recruit_character = BUR_AUS_julius_raab
 			set_popularities = { BUR_socdem = 42 BUR_chrdem = 41 BUR_natcon = 11 BUR_marxist = 5 BUR_liberal = 1 }
 			set_politics = { ruling_party = BUR_chrdem elections_allowed = no }
 			promote_character = BUR_AUS_julius_raab
@@ -160,7 +137,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = SWI }
 		SWI = {
-			recruit_character = BUR_SWI_rodolphe_rubattel
 			set_popularities = { BUR_liberal = 35 BUR_socdem = 26 BUR_chrdem = 23 BUR_agrarian = 12 BUR_marxist = 3 BUR_natcon = 1 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_SWI_rodolphe_rubattel
@@ -171,7 +147,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = BEL }
 		BEL = {
-			recruit_character = BUR_BEL_jean_van_houtte
 			set_popularities = { BUR_chrdem = 47 BUR_socdem = 35 BUR_liberal = 12 BUR_marxist = 4 BUR_federalist = 2 }
 			set_politics = { ruling_party = BUR_chrdem elections_allowed = no }
 			promote_character = BUR_BEL_jean_van_houtte
@@ -182,7 +157,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = HOL }
 		HOL = {
-			recruit_character = BUR_HOL_willem_drees
 			set_popularities = { BUR_chrdem = 51 BUR_socdem = 29 BUR_liberal = 9 BUR_marxist = 6 BUR_natcon = 3 BUR_agrarian = 2 }
 			set_politics = { ruling_party = BUR_socdem elections_allowed = no }
 			promote_character = BUR_HOL_willem_drees
@@ -193,7 +167,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = LUX }
 		LUX = {
-			recruit_character = BUR_LUX_joseph_bech
 			set_popularities = { BUR_chrdem = 42 BUR_socdem = 35 BUR_liberal = 13 BUR_marxist = 10 }
 			set_politics = { ruling_party = BUR_chrdem elections_allowed = no }
 			promote_character = BUR_LUX_joseph_bech
@@ -204,7 +177,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = DEN }
 		DEN = {
-			recruit_character = BUR_DEN_hans_hedtoft
 			set_popularities = { BUR_socdem = 41 BUR_liberal = 25 BUR_agrarian = 23 BUR_marxist = 5 BUR_natcon = 3 BUR_federalist = 3 }
 			set_politics = { ruling_party = BUR_socdem elections_allowed = no }
 			promote_character = BUR_DEN_hans_hedtoft
@@ -215,7 +187,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = NOR }
 		NOR = {
-			recruit_character = BUR_NOR_oscar_torp
 			set_popularities = { BUR_socdem = 47 BUR_liberal = 30 BUR_chrdem = 10 BUR_agrarian = 9 BUR_marxist = 4 }
 			set_politics = { ruling_party = BUR_socdem elections_allowed = no }
 			promote_character = BUR_NOR_oscar_torp
@@ -226,7 +197,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = SWE }
 		SWE = {
-			recruit_character = BUR_SWE_tage_erlander
 			set_popularities = { BUR_socdem = 46 BUR_liberal = 38 BUR_agrarian = 11 BUR_marxist = 4 BUR_chrdem = 1 }
 			set_politics = { ruling_party = BUR_socdem elections_allowed = no }
 			promote_character = BUR_SWE_tage_erlander
@@ -237,7 +207,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = FIN }
 		FIN = {
-			recruit_character = BUR_FIN_j_k_paasikivi
 			set_popularities = { BUR_liberal = 28 BUR_socdem = 26 BUR_agrarian = 24 BUR_marxist = 22 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_FIN_j_k_paasikivi
@@ -248,7 +217,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = ICE }
 		ICE = {
-			recruit_character = BUR_ICE_olafur_thors
 			set_popularities = { BUR_liberal = 37 BUR_agrarian = 22 BUR_socdem = 16 BUR_marxist = 16 BUR_natcon = 9 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_ICE_olafur_thors
@@ -259,7 +227,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = IRE }
 		IRE = {
-			recruit_character = BUR_IRE_eamon_de_valera
 			set_popularities = { BUR_liberal = 46 BUR_chrdem = 32 BUR_socdem = 12 BUR_agrarian = 4 BUR_natcon = 4 BUR_marxist = 1 BUR_libsoc = 1 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_IRE_eamon_de_valera
@@ -270,7 +237,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = SPR }
 		SPR = {
-			recruit_character = BUR_SPR_francisco_franco
 			set_popularities = { BUR_natcon = 55 BUR_fascist = 12 BUR_constitutionalist = 10 BUR_socdem = 6 BUR_chrdem = 5 BUR_marxist = 5 BUR_libsoc = 4 BUR_liberal = 3 }
 			set_politics = { ruling_party = BUR_natcon elections_allowed = no }
 			promote_character = BUR_SPR_francisco_franco
@@ -281,7 +247,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = POR }
 		POR = {
-			recruit_character = BUR_POR_antonio_de_oliveira_salazar
 			set_popularities = { BUR_natcon = 65 BUR_liberal = 10 BUR_socdem = 8 BUR_marxist = 7 BUR_constitutionalist = 5 BUR_chrdem = 5 }
 			set_politics = { ruling_party = BUR_natcon elections_allowed = no }
 			promote_character = BUR_POR_antonio_de_oliveira_salazar
@@ -292,7 +257,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = DDR }
 		DDR = {
-			recruit_character = BUR_DDR_walter_ulbricht
 			set_popularities = { BUR_marxist = 80 BUR_socdem = 8 BUR_chrdem = 5 BUR_liberal = 5 BUR_natcon = 2 }
 			set_politics = { ruling_party = BUR_marxist elections_allowed = no }
 			promote_character = BUR_DDR_walter_ulbricht
@@ -303,7 +267,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = POL }
 		POL = {
-			recruit_character = BUR_POL_bolesaw_bierut
 			set_popularities = { BUR_marxist = 75 BUR_chrdem = 10 BUR_agrarian = 8 BUR_natcon = 5 BUR_socdem = 2 }
 			set_politics = { ruling_party = BUR_marxist elections_allowed = no }
 			promote_character = BUR_POL_bolesaw_bierut
@@ -314,7 +277,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = CZE }
 		CZE = {
-			recruit_character = BUR_CZE_antonin_novotny
 			set_popularities = { BUR_marxist = 80 BUR_socdem = 6 BUR_chrdem = 5 BUR_liberal = 5 BUR_agrarian = 4 }
 			set_politics = { ruling_party = BUR_marxist elections_allowed = no }
 			promote_character = BUR_CZE_antonin_novotny
@@ -325,7 +287,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = HUN }
 		HUN = {
-			recruit_character = BUR_HUN_matyas_rakosi
 			set_popularities = { BUR_marxist = 70 BUR_agrarian = 12 BUR_chrdem = 8 BUR_socdem = 6 BUR_natcon = 4 }
 			set_politics = { ruling_party = BUR_marxist elections_allowed = no }
 			promote_character = BUR_HUN_matyas_rakosi
@@ -336,7 +297,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = ISR }
 		ISR = {
-			recruit_character = BUR_ISR_moshe_sharett
 			set_popularities = { BUR_socdem = 52 BUR_liberal = 29 BUR_natcon = 15 BUR_marxist = 4 }
 			set_politics = { ruling_party = BUR_socdem elections_allowed = no }
 			promote_character = BUR_ISR_moshe_sharett
@@ -347,7 +307,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = EGY }
 		EGY = {
-			recruit_character = BUR_EGY_mohamed_naguib
 			set_popularities = { BUR_junta = 45 BUR_federalist = 15 BUR_liberal = 15 BUR_natcon = 15 BUR_marxist = 5 BUR_royalist = 5 }
 			set_politics = { ruling_party = BUR_junta elections_allowed = no }
 			promote_character = BUR_EGY_mohamed_naguib
@@ -358,7 +317,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = PER }
 		PER = {
-			recruit_character = BUR_PER_mohammad_reza_pahlavi
 			set_popularities = { BUR_royalist = 40 BUR_liberal = 20 BUR_natcon = 20 BUR_marxist = 15 BUR_junta = 5 }
 			set_politics = { ruling_party = BUR_royalist elections_allowed = no }
 			promote_character = BUR_PER_mohammad_reza_pahlavi
@@ -369,7 +327,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = IRQ }
 		IRQ = {
-			recruit_character = BUR_IRQ_faisal_ii
 			set_popularities = { BUR_constitutionalist = 45 BUR_federalist = 20 BUR_marxist = 10 BUR_liberal = 10 BUR_natcon = 10 BUR_junta = 5 }
 			set_politics = { ruling_party = BUR_constitutionalist elections_allowed = no }
 			promote_character = BUR_IRQ_faisal_ii
@@ -380,7 +337,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = SYR }
 		SYR = {
-			recruit_character = BUR_SYR_adib_shishakli
 			set_popularities = { BUR_junta = 35 BUR_federalist = 25 BUR_liberal = 20 BUR_marxist = 10 BUR_natcon = 10 }
 			set_politics = { ruling_party = BUR_junta elections_allowed = no }
 			promote_character = BUR_SYR_adib_shishakli
@@ -391,7 +347,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = LEB }
 		LEB = {
-			recruit_character = BUR_LEB_camille_chamoun
 			set_popularities = { BUR_liberal = 45 BUR_natcon = 25 BUR_federalist = 15 BUR_socdem = 10 BUR_marxist = 5 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_LEB_camille_chamoun
@@ -402,7 +357,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = JOR }
 		JOR = {
-			recruit_character = BUR_JOR_hussein
 			set_popularities = { BUR_royalist = 45 BUR_federalist = 25 BUR_liberal = 10 BUR_natcon = 10 BUR_marxist = 10 }
 			set_politics = { ruling_party = BUR_royalist elections_allowed = no }
 			promote_character = BUR_JOR_hussein
@@ -413,7 +367,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = SAU }
 		SAU = {
-			recruit_character = BUR_SAU_saud
 			set_popularities = { BUR_royalist = 85 BUR_natcon = 10 BUR_federalist = 5 }
 			set_politics = { ruling_party = BUR_royalist elections_allowed = no }
 			promote_character = BUR_SAU_saud
@@ -424,7 +377,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = YEM }
 		YEM = {
-			recruit_character = BUR_YEM_ahmad_bin_yahya
 			set_popularities = { BUR_royalist = 80 BUR_natcon = 10 BUR_federalist = 10 }
 			set_politics = { ruling_party = BUR_royalist elections_allowed = no }
 			promote_character = BUR_YEM_ahmad_bin_yahya
@@ -435,7 +387,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = OMA }
 		OMA = {
-			recruit_character = BUR_OMA_said_bin_taimur
 			set_popularities = { BUR_royalist = 85 BUR_natcon = 15 }
 			set_politics = { ruling_party = BUR_royalist elections_allowed = no }
 			promote_character = BUR_OMA_said_bin_taimur
@@ -446,7 +397,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = AFG }
 		AFG = {
-			recruit_character = BUR_AFG_mohammad_daoud_khan
 			set_popularities = { BUR_royalist = 70 BUR_natcon = 15 BUR_liberal = 10 BUR_marxist = 5 }
 			set_politics = { ruling_party = BUR_royalist elections_allowed = no }
 			promote_character = BUR_AFG_mohammad_daoud_khan
@@ -457,7 +407,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = LBA }
 		LBA = {
-			recruit_character = BUR_LBA_idris
 			set_popularities = { BUR_royalist = 65 BUR_federalist = 15 BUR_natcon = 15 BUR_liberal = 5 }
 			set_politics = { ruling_party = BUR_royalist elections_allowed = no }
 			promote_character = BUR_LBA_idris
@@ -468,7 +417,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = ETH }
 		ETH = {
-			recruit_character = BUR_ETH_haile_selassie
 			set_popularities = { BUR_royalist = 80 BUR_natcon = 10 BUR_liberal = 5 BUR_federalist = 5 }
 			set_politics = { ruling_party = BUR_royalist elections_allowed = no }
 			promote_character = BUR_ETH_haile_selassie
@@ -479,7 +427,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = LIB }
 		LIB = {
-			recruit_character = BUR_LIB_william_tubman
 			set_popularities = { BUR_natcon = 85 BUR_liberal = 15 }
 			set_politics = { ruling_party = BUR_natcon elections_allowed = no }
 			promote_character = BUR_LIB_william_tubman
@@ -490,7 +437,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = SAF }
 		SAF = {
-			recruit_character = BUR_SAF_d_f_malan
 			set_popularities = { BUR_natcon = 55 BUR_liberal = 40 BUR_socdem = 4 BUR_marxist = 1 }
 			set_politics = { ruling_party = BUR_natcon elections_allowed = no }
 			promote_character = BUR_SAF_d_f_malan
@@ -501,7 +447,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = RAJ }
 		RAJ = {
-			recruit_character = BUR_RAJ_jawaharlal_nehru
 			set_popularities = { BUR_socdem = 55 BUR_liberal = 15 BUR_natcon = 10 BUR_marxist = 8 BUR_federalist = 7 BUR_agrarian = 5 }
 			set_politics = { ruling_party = BUR_socdem elections_allowed = no }
 			promote_character = BUR_RAJ_jawaharlal_nehru
@@ -512,21 +457,19 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = PAK }
 		PAK = {
-			recruit_character = BUR_PAK_mohammad_ali_bogra
 			set_popularities = { BUR_liberal = 40 BUR_natcon = 25 BUR_socdem = 15 BUR_federalist = 15 BUR_marxist = 5 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_PAK_mohammad_ali_bogra
 			set_country_flag = BUR_world_1954_set
 		}
 	}
-	# CEY: Dominion of Ceylon (docs/design/world_1954.md line 187)
+	# SRL: Dominion of Ceylon (docs/design/world_1954.md line 187)
 	if = {
-		limit = { country_exists = CEY }
-		CEY = {
-			recruit_character = BUR_CEY_john_kotelawala
+		limit = { country_exists = SRL }
+		SRL = {
 			set_popularities = { BUR_liberal = 50 BUR_socdem = 20 BUR_marxist = 20 BUR_federalist = 10 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
-			promote_character = BUR_CEY_john_kotelawala
+			promote_character = BUR_SRL_john_kotelawala
 			set_country_flag = BUR_world_1954_set
 		}
 	}
@@ -534,7 +477,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = BRM }
 		BRM = {
-			recruit_character = BUR_BRM_u_nu
 			set_popularities = { BUR_socdem = 60 BUR_marxist = 20 BUR_federalist = 15 BUR_natcon = 5 }
 			set_politics = { ruling_party = BUR_socdem elections_allowed = no }
 			promote_character = BUR_BRM_u_nu
@@ -545,7 +487,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = NEP }
 		NEP = {
-			recruit_character = BUR_NEP_tribhuvan
 			set_popularities = { BUR_constitutionalist = 40 BUR_socdem = 30 BUR_royalist = 20 BUR_marxist = 10 }
 			set_politics = { ruling_party = BUR_constitutionalist elections_allowed = no }
 			promote_character = BUR_NEP_tribhuvan
@@ -556,7 +497,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = BHU }
 		BHU = {
-			recruit_character = BUR_BHU_jigme_dorji_wangchuck
 			set_popularities = { BUR_royalist = 95 BUR_constitutionalist = 5 }
 			set_politics = { ruling_party = BUR_royalist elections_allowed = no }
 			promote_character = BUR_BHU_jigme_dorji_wangchuck
@@ -567,7 +507,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = JAP }
 		JAP = {
-			recruit_character = BUR_JAP_shigeru_yoshida
 			set_popularities = { BUR_liberal = 60 BUR_socdem = 30 BUR_natcon = 5 BUR_marxist = 3 BUR_fascist = 1 BUR_libsoc = 1 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_JAP_shigeru_yoshida
@@ -578,7 +517,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = CHI }
 		CHI = {
-			recruit_character = BUR_CHI_chiang_kai_shek
 			set_popularities = { BUR_natcon = 80 BUR_liberal = 10 BUR_federalist = 5 BUR_socdem = 5 }
 			set_politics = { ruling_party = BUR_natcon elections_allowed = no }
 			promote_character = BUR_CHI_chiang_kai_shek
@@ -589,29 +527,17 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = KOR }
 		KOR = {
-			recruit_character = BUR_KOR_syngman_rhee
 			set_popularities = { BUR_natcon = 50 BUR_liberal = 35 BUR_socdem = 10 BUR_marxist = 5 }
 			set_politics = { ruling_party = BUR_natcon elections_allowed = no }
 			promote_character = BUR_KOR_syngman_rhee
 			set_country_flag = BUR_world_1954_set
 		}
 	}
-	# NKR: Democratic People's Republic of Korea (docs/design/world_1954.md line 199)
-	if = {
-		limit = { country_exists = NKR }
-		NKR = {
-			recruit_character = BUR_NKR_kim_il_sung
-			set_popularities = { BUR_marxist = 90 BUR_natcom = 5 BUR_agrarian = 5 }
-			set_politics = { ruling_party = BUR_marxist elections_allowed = no }
-			promote_character = BUR_NKR_kim_il_sung
-			set_country_flag = BUR_world_1954_set
-		}
-	}
+	# NKR: Democratic People's Republic of Korea: skipped, the tag is not defined yet (Stage 2)
 	# MON: Mongolian People's Republic (docs/design/world_1954.md line 200)
 	if = {
 		limit = { country_exists = MON }
 		MON = {
-			recruit_character = BUR_MON_yumjaagiin_tsedenbal
 			set_popularities = { BUR_marxist = 90 BUR_natcom = 5 BUR_royalist = 5 }
 			set_politics = { ruling_party = BUR_marxist elections_allowed = no }
 			promote_character = BUR_MON_yumjaagiin_tsedenbal
@@ -622,7 +548,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = SIA }
 		SIA = {
-			recruit_character = BUR_SIA_plaek_phibunsongkhram
 			set_popularities = { BUR_junta = 50 BUR_royalist = 20 BUR_liberal = 15 BUR_natcon = 10 BUR_marxist = 5 }
 			set_politics = { ruling_party = BUR_junta elections_allowed = no }
 			promote_character = BUR_SIA_plaek_phibunsongkhram
@@ -633,7 +558,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = INS }
 		INS = {
-			recruit_character = BUR_INS_ali_sastroamidjojo
 			set_popularities = { BUR_natcon = 39 BUR_liberal = 25 BUR_marxist = 16 BUR_federalist = 10 BUR_socdem = 5 BUR_junta = 5 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_INS_ali_sastroamidjojo
@@ -644,7 +568,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = PHI }
 		PHI = {
-			recruit_character = BUR_PHI_ramon_magsaysay
 			set_popularities = { BUR_liberal = 85 BUR_marxist = 5 BUR_socdem = 5 BUR_natcon = 5 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_PHI_ramon_magsaysay
@@ -655,7 +578,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = CAM }
 		CAM = {
-			recruit_character = BUR_CAM_norodom_sihanouk
 			set_popularities = { BUR_royalist = 55 BUR_liberal = 20 BUR_marxist = 15 BUR_natcon = 10 }
 			set_politics = { ruling_party = BUR_royalist elections_allowed = no }
 			promote_character = BUR_CAM_norodom_sihanouk
@@ -666,7 +588,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = LAO }
 		LAO = {
-			recruit_character = BUR_LAO_sisavang_vong
 			set_popularities = { BUR_constitutionalist = 55 BUR_marxist = 25 BUR_liberal = 10 BUR_natcon = 10 }
 			set_politics = { ruling_party = BUR_constitutionalist elections_allowed = no }
 			promote_character = BUR_LAO_sisavang_vong
@@ -677,29 +598,17 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = VIN }
 		VIN = {
-			recruit_character = BUR_VIN_bao_dai
 			set_popularities = { BUR_royalist = 30 BUR_natcon = 30 BUR_marxist = 25 BUR_liberal = 10 BUR_chrdem = 5 }
 			set_politics = { ruling_party = BUR_royalist elections_allowed = no }
 			promote_character = BUR_VIN_bao_dai
 			set_country_flag = BUR_world_1954_set
 		}
 	}
-	# DRV: Democratic Republic of Vietnam (docs/design/world_1954.md line 207)
-	if = {
-		limit = { country_exists = DRV }
-		DRV = {
-			recruit_character = BUR_DRV_ho_chi_minh
-			set_popularities = { BUR_marxist = 80 BUR_natcom = 15 BUR_socdem = 5 }
-			set_politics = { ruling_party = BUR_marxist elections_allowed = no }
-			promote_character = BUR_DRV_ho_chi_minh
-			set_country_flag = BUR_world_1954_set
-		}
-	}
+	# DRV: Democratic Republic of Vietnam: skipped, the tag is not defined yet (Stage 2)
 	# CAN: Canada (docs/design/world_1954.md line 213)
 	if = {
 		limit = { country_exists = CAN }
 		CAN = {
-			recruit_character = BUR_CAN_louis_st_laurent
 			set_popularities = { BUR_liberal = 80 BUR_socdem = 11 BUR_natcon = 5 BUR_federalist = 3 BUR_marxist = 1 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_CAN_louis_st_laurent
@@ -710,7 +619,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = MEX }
 		MEX = {
-			recruit_character = BUR_MEX_adolfo_ruiz_cortines
 			set_popularities = { BUR_liberal = 70 BUR_chrdem = 10 BUR_socdem = 10 BUR_marxist = 5 BUR_natcon = 5 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_MEX_adolfo_ruiz_cortines
@@ -721,7 +629,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = GUA }
 		GUA = {
-			recruit_character = BUR_GUA_jacobo_arbenz
 			set_popularities = { BUR_socdem = 45 BUR_natcon = 20 BUR_liberal = 15 BUR_marxist = 10 BUR_junta = 10 }
 			set_politics = { ruling_party = BUR_socdem elections_allowed = no }
 			promote_character = BUR_GUA_jacobo_arbenz
@@ -732,7 +639,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = HON }
 		HON = {
-			recruit_character = BUR_HON_juan_manuel_galvez
 			set_popularities = { BUR_natcon = 45 BUR_liberal = 45 BUR_junta = 10 }
 			set_politics = { ruling_party = BUR_natcon elections_allowed = no }
 			promote_character = BUR_HON_juan_manuel_galvez
@@ -743,7 +649,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = ELS }
 		ELS = {
-			recruit_character = BUR_ELS_oscar_osorio
 			set_popularities = { BUR_junta = 55 BUR_liberal = 20 BUR_natcon = 15 BUR_marxist = 5 BUR_socdem = 5 }
 			set_politics = { ruling_party = BUR_junta elections_allowed = no }
 			promote_character = BUR_ELS_oscar_osorio
@@ -754,7 +659,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = NIC }
 		NIC = {
-			recruit_character = BUR_NIC_anastasio_somoza_garcia
 			set_popularities = { BUR_junta = 60 BUR_natcon = 25 BUR_liberal = 10 BUR_marxist = 5 }
 			set_politics = { ruling_party = BUR_junta elections_allowed = no }
 			promote_character = BUR_NIC_anastasio_somoza_garcia
@@ -765,7 +669,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = COS }
 		COS = {
-			recruit_character = BUR_COS_jose_figueres_ferrer
 			set_popularities = { BUR_socdem = 60 BUR_liberal = 30 BUR_marxist = 5 BUR_natcon = 5 }
 			set_politics = { ruling_party = BUR_socdem elections_allowed = no }
 			promote_character = BUR_COS_jose_figueres_ferrer
@@ -776,7 +679,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = PAN }
 		PAN = {
-			recruit_character = BUR_PAN_jose_antonio_remon_cantera
 			set_popularities = { BUR_junta = 50 BUR_liberal = 35 BUR_natcon = 10 BUR_socdem = 5 }
 			set_politics = { ruling_party = BUR_junta elections_allowed = no }
 			promote_character = BUR_PAN_jose_antonio_remon_cantera
@@ -787,7 +689,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = CUB }
 		CUB = {
-			recruit_character = BUR_CUB_fulgencio_batista
 			set_popularities = { BUR_junta = 40 BUR_liberal = 35 BUR_marxist = 10 BUR_socdem = 10 BUR_natcon = 5 }
 			set_politics = { ruling_party = BUR_junta elections_allowed = no }
 			promote_character = BUR_CUB_fulgencio_batista
@@ -798,7 +699,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = HAI }
 		HAI = {
-			recruit_character = BUR_HAI_paul_magloire
 			set_popularities = { BUR_junta = 55 BUR_liberal = 20 BUR_natcon = 15 BUR_marxist = 5 BUR_socdem = 5 }
 			set_politics = { ruling_party = BUR_junta elections_allowed = no }
 			promote_character = BUR_HAI_paul_magloire
@@ -809,7 +709,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = DOM }
 		DOM = {
-			recruit_character = BUR_DOM_rafael_trujillo
 			set_popularities = { BUR_junta = 85 BUR_liberal = 10 BUR_marxist = 5 }
 			set_politics = { ruling_party = BUR_junta elections_allowed = no }
 			promote_character = BUR_DOM_rafael_trujillo
@@ -820,7 +719,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = COL }
 		COL = {
-			recruit_character = BUR_COL_gustavo_rojas_pinilla
 			set_popularities = { BUR_junta = 40 BUR_liberal = 30 BUR_natcon = 25 BUR_marxist = 5 }
 			set_politics = { ruling_party = BUR_junta elections_allowed = no }
 			promote_character = BUR_COL_gustavo_rojas_pinilla
@@ -831,7 +729,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = VEN }
 		VEN = {
-			recruit_character = BUR_VEN_marcos_perez_jimenez
 			set_popularities = { BUR_junta = 50 BUR_socdem = 25 BUR_chrdem = 10 BUR_marxist = 10 BUR_liberal = 5 }
 			set_politics = { ruling_party = BUR_junta elections_allowed = no }
 			promote_character = BUR_VEN_marcos_perez_jimenez
@@ -842,7 +739,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = ECU }
 		ECU = {
-			recruit_character = BUR_ECU_jose_maria_velasco_ibarra
 			set_popularities = { BUR_natcon = 40 BUR_liberal = 30 BUR_chrdem = 20 BUR_socdem = 5 BUR_marxist = 5 }
 			set_politics = { ruling_party = BUR_natcon elections_allowed = no }
 			promote_character = BUR_ECU_jose_maria_velasco_ibarra
@@ -853,7 +749,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = PRU }
 		PRU = {
-			recruit_character = BUR_PRU_manuel_odria
 			set_popularities = { BUR_junta = 50 BUR_socdem = 25 BUR_liberal = 15 BUR_marxist = 5 BUR_natcon = 5 }
 			set_politics = { ruling_party = BUR_junta elections_allowed = no }
 			promote_character = BUR_PRU_manuel_odria
@@ -864,7 +759,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = BOL }
 		BOL = {
-			recruit_character = BUR_BOL_victor_paz_estenssoro
 			set_popularities = { BUR_agrarian = 55 BUR_marxist = 15 BUR_fascist = 10 BUR_liberal = 10 BUR_junta = 10 }
 			set_politics = { ruling_party = BUR_agrarian elections_allowed = no }
 			promote_character = BUR_BOL_victor_paz_estenssoro
@@ -875,7 +769,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = CHL }
 		CHL = {
-			recruit_character = BUR_CHL_carlos_ibanez_del_campo
 			set_popularities = { BUR_natcon = 30 BUR_liberal = 30 BUR_socdem = 15 BUR_chrdem = 10 BUR_marxist = 10 BUR_agrarian = 5 }
 			set_politics = { ruling_party = BUR_natcon elections_allowed = no }
 			promote_character = BUR_CHL_carlos_ibanez_del_campo
@@ -886,7 +779,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = ARG }
 		ARG = {
-			recruit_character = BUR_ARG_juan_peron
 			set_popularities = { BUR_natcon = 60 BUR_liberal = 25 BUR_socdem = 5 BUR_chrdem = 5 BUR_marxist = 5 }
 			set_politics = { ruling_party = BUR_natcon elections_allowed = no }
 			promote_character = BUR_ARG_juan_peron
@@ -897,7 +789,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = URG }
 		URG = {
-			recruit_character = BUR_URG_andres_martinez_trueba
 			set_popularities = { BUR_liberal = 55 BUR_natcon = 30 BUR_socdem = 8 BUR_marxist = 4 BUR_chrdem = 3 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_URG_andres_martinez_trueba
@@ -908,7 +799,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = PAR }
 		PAR = {
-			recruit_character = BUR_PAR_federico_chaves
 			set_popularities = { BUR_natcon = 60 BUR_junta = 20 BUR_liberal = 15 BUR_marxist = 5 }
 			set_politics = { ruling_party = BUR_natcon elections_allowed = no }
 			promote_character = BUR_PAR_federico_chaves
@@ -919,7 +809,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = BRA }
 		BRA = {
-			recruit_character = BUR_BRA_getulio_vargas
 			set_popularities = { BUR_natcon = 35 BUR_liberal = 35 BUR_socdem = 20 BUR_marxist = 5 BUR_fascist = 5 }
 			set_politics = { ruling_party = BUR_natcon elections_allowed = no }
 			promote_character = BUR_BRA_getulio_vargas
@@ -930,7 +819,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = AST }
 		AST = {
-			recruit_character = BUR_AST_robert_menzies
 			set_popularities = { BUR_liberal = 47 BUR_socdem = 42 BUR_agrarian = 9 BUR_marxist = 2 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_AST_robert_menzies
@@ -941,7 +829,6 @@ BUR_setup_world_1954 = {
 	if = {
 		limit = { country_exists = NZL }
 		NZL = {
-			recruit_character = BUR_NZL_sidney_holland
 			set_popularities = { BUR_liberal = 54 BUR_socdem = 44 BUR_marxist = 1 BUR_natcon = 1 }
 			set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 			promote_character = BUR_NZL_sidney_holland

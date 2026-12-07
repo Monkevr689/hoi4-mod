@@ -1,0 +1,3 @@
+# Fixture: characters are recruited in history; a statement follows the last recruitment.
+recruit_character = BUR_BUL_test_person
+set_country_flag = BUR_history_loaded

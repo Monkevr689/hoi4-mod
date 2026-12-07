@@ -1,0 +1,1 @@
+recruit_character = BUR_BUL_broken_person

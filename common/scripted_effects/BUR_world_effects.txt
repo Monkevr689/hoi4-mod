@@ -18,6 +18,8 @@ BUR_on_startup = {
 		BUR_setup_blocs_1954 = yes
 		BUR_setup_bulgaria = yes
 		BUR_setup_world_fallback = yes
+		# One game.log line for every country whose Iron Rose history file did not load.
+		BUR_check_history = yes
 		# Cold War weapons already in service by 1954 (BUR_minigame_effects.txt).
 		every_country = { BUR_coldwar_tech_grants = yes }
 	}
@@ -72,10 +74,8 @@ BUR_setup_world_fixes = {
 		limit = { country_exists = ITA NOT = { country_exists = ALB } }
 		ITA = { release = ALB }
 	}
-	if = {
-		limit = { country_exists = POL country_exists = DNZ }
-		POL = { annex_country = { target = DNZ transfer_troops = no } }
-	}
+	# Danzig: the game has no Danzig tag (tools/data/vanilla_tags.txt); its state goes to Poland with
+	# the post-war border work of Stage 2.
 	# 5. The Soviet Union absorbs the Baltic states and Tuva.
 	if = {
 		limit = { country_exists = SOV }

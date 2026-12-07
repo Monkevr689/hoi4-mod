@@ -28,7 +28,7 @@ from pathlib import Path
 TOOLS = Path(__file__).resolve().parent
 sys.path.insert(0, str(TOOLS))
 
-from burlib import bible, portraits, worldspec  # noqa: E402
+from burlib import bible, portraits, tags, worldspec  # noqa: E402
 
 HAND_WRITTEN = {"BUL"}
 CHARACTERS = "common/characters/BUR_world_leaders.txt"
@@ -93,6 +93,7 @@ def build(mod_root: Path) -> dict[str, str]:
     if spec is None:
         raise SystemExit(f"{worldspec.SPEC_PATH} not found")
     rows = [r for r in spec.rows if r.tag not in HAND_WRITTEN]
+    known = tags.known_tags(mod_root)
     heads = bible.read_heads(mod_root)
 
     chars = [HEADER, "characters = {\n"]
@@ -117,9 +118,14 @@ def build(mod_root: Path) -> dict[str, str]:
         loc.append(f' {r.tag}_BUR_{r.ruling}:0 "{loc_escape(display(r.country))}"\n')
         loc.append(f' {r.tag}_BUR_{r.ruling}_DEF:0 "{loc_escape(display(definite(r.country)))}"\n')
         pops = " ".join(f"BUR_{k} = {v}" for k, v in sorted(r.popularity.items(), key=lambda kv: -kv[1]))
+        if r.tag not in known:
+            # The game does not define this tag yet (a new country of Stage 2): naming it in script
+            # is an error even behind country_exists. The character is defined, but not used.
+            eff.append(f"\t# {r.tag}: {r.country}: skipped, the tag is not defined yet (Stage 2)\n")
+            continue
+        # The leader is recruited in history/countries/{r.tag} - Iron Rose.txt (tools/gen_history.py).
         eff += [f"\t# {r.tag}: {r.country} ({worldspec.SPEC_PATH} line {r.line})\n",
                 "\tif = {\n", f"\t\tlimit = {{ country_exists = {r.tag} }}\n", f"\t\t{r.tag} = {{\n",
-                f"\t\t\trecruit_character = {cid}\n",
                 f"\t\t\tset_popularities = {{ {pops} }}\n",
                 f"\t\t\tset_politics = {{ ruling_party = BUR_{r.ruling} elections_allowed = no }}\n",
                 f"\t\t\tpromote_character = {cid}\n",
@@ -130,9 +136,9 @@ def build(mod_root: Path) -> dict[str, str]:
     # Blocs: NATO is the only faction at start; the Soviet bloc is held together by guarantees and the
     # satellite spirit until the Warsaw Pact event (docs/design/world_1954.md §2).
     nato_leader = next((r for r in spec.rows if r.bloc == "NATO leader"), None)
-    nato = [r for r in spec.rows if r.bloc == "NATO"]
+    nato = [r for r in spec.rows if r.bloc == "NATO" and r.tag in known]
     soviet_leader = next((r for r in spec.rows if r.bloc == "Soviet bloc leader"), None)
-    soviet = [r for r in spec.rows if r.bloc == "Soviet bloc"]
+    soviet = [r for r in spec.rows if r.bloc == "Soviet bloc" and r.tag in known]
     eff += ["# Factions and guarantees at game start (called after BUR_setup_world_fixes).\n",
             "BUR_setup_blocs_1954 = {\n"]
     if nato_leader:

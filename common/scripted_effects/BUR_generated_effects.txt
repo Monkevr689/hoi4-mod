@@ -190,8 +190,8 @@ BUR_cache_rila_draw = {
 		add_to_variable = { BUR_cache_rila_suspicion = 15 }
 		clamp_variable = { var = BUR_cache_rila_suspicion min = 0 max = 100 }
 	}
-	add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2500 }
-	add_equipment_to_stockpile = { type = support_equipment_1 amount = 150 }
+	add_equipment_to_stockpile = { type = infantry_equipment amount = 2500 }
+	add_equipment_to_stockpile = { type = support_equipment amount = 150 }
 	BUR_exposure_up_3 = yes
 	BUR_update_ui_frames = yes
 }
@@ -225,8 +225,8 @@ BUR_cache_shipka_draw = {
 		add_to_variable = { BUR_cache_shipka_suspicion = 15 }
 		clamp_variable = { var = BUR_cache_shipka_suspicion min = 0 max = 100 }
 	}
-	add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 120 }
-	add_equipment_to_stockpile = { type = anti_tank_equipment_1 amount = 80 }
+	add_equipment_to_stockpile = { type = artillery_equipment amount = 120 }
+	add_equipment_to_stockpile = { type = anti_tank_equipment amount = 80 }
 	BUR_exposure_up_3 = yes
 	BUR_update_ui_frames = yes
 }
@@ -260,7 +260,7 @@ BUR_cache_troyan_draw = {
 		add_to_variable = { BUR_cache_troyan_suspicion = 15 }
 		clamp_variable = { var = BUR_cache_troyan_suspicion min = 0 max = 100 }
 	}
-	add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3000 }
+	add_equipment_to_stockpile = { type = infantry_equipment amount = 3000 }
 	BUR_exposure_up_3 = yes
 	BUR_update_ui_frames = yes
 }
@@ -294,9 +294,9 @@ BUR_cache_kazanlak_draw = {
 		add_to_variable = { BUR_cache_kazanlak_suspicion = 15 }
 		clamp_variable = { var = BUR_cache_kazanlak_suspicion min = 0 max = 100 }
 	}
-	add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 100 }
-	add_equipment_to_stockpile = { type = anti_air_equipment_1 amount = 60 }
-	add_equipment_to_stockpile = { type = anti_tank_equipment_1 amount = 60 }
+	add_equipment_to_stockpile = { type = artillery_equipment amount = 100 }
+	add_equipment_to_stockpile = { type = anti_air_equipment amount = 60 }
+	add_equipment_to_stockpile = { type = anti_tank_equipment amount = 60 }
 	BUR_exposure_up_3 = yes
 	BUR_update_ui_frames = yes
 }
@@ -330,8 +330,8 @@ BUR_cache_pernik_draw = {
 		add_to_variable = { BUR_cache_pernik_suspicion = 15 }
 		clamp_variable = { var = BUR_cache_pernik_suspicion min = 0 max = 100 }
 	}
-	add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2000 }
-	add_equipment_to_stockpile = { type = support_equipment_1 amount = 100 }
+	add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 }
+	add_equipment_to_stockpile = { type = support_equipment amount = 100 }
 	BUR_exposure_up_3 = yes
 	BUR_update_ui_frames = yes
 }
@@ -365,8 +365,8 @@ BUR_cache_rhodope_draw = {
 		add_to_variable = { BUR_cache_rhodope_suspicion = 15 }
 		clamp_variable = { var = BUR_cache_rhodope_suspicion min = 0 max = 100 }
 	}
-	add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 }
-	add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 60 }
+	add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 }
+	add_equipment_to_stockpile = { type = artillery_equipment amount = 60 }
 	BUR_exposure_up_3 = yes
 	BUR_update_ui_frames = yes
 }

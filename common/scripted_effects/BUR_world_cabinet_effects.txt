@@ -7,16 +7,6 @@ BUR_setup_world_cabinets = {
 		limit = { country_exists = USA }
 		USA = {
 			set_country_flag = BUR_ldr_USA_dwight_d_eisenhower
-			recruit_character = BUR_USA_john_foster_dulles
-			recruit_character = BUR_USA_george_m_humphrey
-			recruit_character = BUR_USA_allen_dulles
-			recruit_character = BUR_USA_charles_e_wilson
-			recruit_character = BUR_USA_arthur_w_radford
-			recruit_character = BUR_USA_matthew_ridgway
-			recruit_character = BUR_USA_robert_carney
-			recruit_character = BUR_USA_nathan_f_twining
-			recruit_character = BUR_USA_alfred_gruenther
-			recruit_character = BUR_USA_maxwell_d_taylor
 			country_event = { id = BUR_wsuc.1 days = 2576 }
 			country_event = { id = BUR_wsuc.2 days = 3612 }
 			country_event = { id = BUR_wsuc.3 days = 5498 }
@@ -28,14 +18,6 @@ BUR_setup_world_cabinets = {
 		limit = { country_exists = SOV }
 		SOV = {
 			set_country_flag = BUR_ldr_SOV_georgy_malenkov
-			recruit_character = BUR_SOV_vyacheslav_molotov
-			recruit_character = BUR_SOV_nikolai_bulganin
-			recruit_character = BUR_SOV_anastas_mikoyan
-			recruit_character = BUR_SOV_vasily_sokolovsky
-			recruit_character = BUR_SOV_nikolay_kuznetsov
-			recruit_character = BUR_SOV_pavel_zhigarev
-			recruit_character = BUR_SOV_georgy_zhukov
-			recruit_character = BUR_SOV_ivan_konev
 			country_event = { id = BUR_wsuc.5 days = 403 }
 			country_event = { id = BUR_wsuc.6 days = 3939 }
 		}
@@ -45,15 +27,6 @@ BUR_setup_world_cabinets = {
 		limit = { country_exists = ENG }
 		ENG = {
 			set_country_flag = BUR_ldr_ENG_winston_churchill
-			recruit_character = BUR_ENG_r_a_butler
-			recruit_character = BUR_ENG_harold_alexander
-			recruit_character = BUR_ENG_david_maxwell_fyfe
-			recruit_character = BUR_ENG_john_harding
-			recruit_character = BUR_ENG_rhoderick_mcgrigor
-			recruit_character = BUR_ENG_william_dickson
-			recruit_character = BUR_ENG_gerald_templer
-			recruit_character = BUR_ENG_george_erskine
-			recruit_character = BUR_ENG_louis_mountbatten
 			country_event = { id = BUR_wsuc.7 days = 460 }
 			country_event = { id = BUR_wsuc.8 days = 1105 }
 			country_event = { id = BUR_wsuc.9 days = 3578 }
@@ -68,12 +41,6 @@ BUR_setup_world_cabinets = {
 		limit = { country_exists = FRA }
 		FRA = {
 			set_country_flag = BUR_ldr_FRA_joseph_laniel
-			recruit_character = BUR_FRA_georges_bidault
-			recruit_character = BUR_FRA_rene_pleven
-			recruit_character = BUR_FRA_leon_martinaud_deplat
-			recruit_character = BUR_FRA_paul_ely
-			recruit_character = BUR_FRA_alphonse_juin
-			recruit_character = BUR_FRA_henri_navarre
 			country_event = { id = BUR_wsuc.14 days = 168 }
 			country_event = { id = BUR_wsuc.15 days = 418 }
 			country_event = { id = BUR_wsuc.16 days = 761 }
@@ -90,15 +57,10 @@ BUR_setup_world_cabinets = {
 		limit = { country_exists = GER }
 		GER = {
 			set_country_flag = BUR_ldr_GER_konrad_adenauer
-			recruit_character = BUR_GER_fritz_schaffer
-			recruit_character = BUR_GER_franz_blucher
-			recruit_character = BUR_GER_theodor_blank
 			country_event = { id = BUR_wsuc.23 days = 3575 }
 			country_event = { id = BUR_wsuc.24 days = 4717 }
 			country_event = { id = BUR_wsuc.25 days = 5772 }
 			country_event = { id = BUR_wsuc.26 days = 7440 }
-			country_event = { id = BUR_wsuc.1001 days = 680 }
-			country_event = { id = BUR_wsuc.1002 days = 680 }
 		}
 	}
 	# ITA: Italian Republic (docs/LEADERS_1954_1976.md line 294)
@@ -106,9 +68,6 @@ BUR_setup_world_cabinets = {
 		limit = { country_exists = ITA }
 		ITA = {
 			set_country_flag = BUR_ldr_ITA_giuseppe_pella
-			recruit_character = BUR_ITA_paolo_emilio_taviani
-			recruit_character = BUR_ITA_ezio_vanoni
-			recruit_character = BUR_ITA_silvio_gava
 			country_event = { id = BUR_wsuc.27 days = 18 }
 			country_event = { id = BUR_wsuc.28 days = 40 }
 			country_event = { id = BUR_wsuc.29 days = 551 }
@@ -133,14 +92,6 @@ BUR_setup_world_cabinets = {
 		limit = { country_exists = PRC }
 		PRC = {
 			set_country_flag = BUR_ldr_PRC_mao_zedong
-			recruit_character = BUR_PRC_zhou_enlai
-			recruit_character = BUR_PRC_liu_shaoqi
-			recruit_character = BUR_PRC_chen_yun
-			recruit_character = BUR_PRC_peng_dehuai
-			recruit_character = BUR_PRC_su_yu
-			recruit_character = BUR_PRC_xiao_jinguang
-			recruit_character = BUR_PRC_liu_yalou
-			recruit_character = BUR_PRC_yang_dezhi
 			country_event = { id = BUR_wsuc.44 days = 8287 }
 		}
 	}
@@ -149,8 +100,6 @@ BUR_setup_world_cabinets = {
 		limit = { country_exists = JAP }
 		JAP = {
 			set_country_flag = BUR_ldr_JAP_shigeru_yoshida
-			recruit_character = BUR_JAP_katsuo_okazaki
-			recruit_character = BUR_JAP_taketora_ogata
 			country_event = { id = BUR_wsuc.45 days = 343 }
 			country_event = { id = BUR_wsuc.46 days = 1087 }
 			country_event = { id = BUR_wsuc.47 days = 1151 }
@@ -165,11 +114,6 @@ BUR_setup_world_cabinets = {
 	if = {
 		limit = { country_exists = YUG }
 		YUG = {
-			recruit_character = BUR_YUG_edvard_kardelj
-			recruit_character = BUR_YUG_aleksandar_rankovic
-			recruit_character = BUR_YUG_koca_popovic
-			recruit_character = BUR_YUG_ivan_gosnjak
-			recruit_character = BUR_YUG_peko_dapcevic
 		}
 	}
 	# GRE: Kingdom of Greece (docs/LEADERS_1954_1976.md line 465)
@@ -177,9 +121,6 @@ BUR_setup_world_cabinets = {
 		limit = { country_exists = GRE }
 		GRE = {
 			set_country_flag = BUR_ldr_GRE_alexandros_papagos
-			recruit_character = BUR_GRE_spyros_markezinis
-			recruit_character = BUR_GRE_panagiotis_kanellopoulos
-			recruit_character = BUR_GRE_stylianos_kitrilakis
 			country_event = { id = BUR_wsuc.53 days = 643 }
 			country_event = { id = BUR_wsuc.54 days = 3456 }
 			country_event = { id = BUR_wsuc.55 days = 3598 }
@@ -196,9 +137,6 @@ BUR_setup_world_cabinets = {
 		limit = { country_exists = TUR }
 		TUR = {
 			set_country_flag = BUR_ldr_TUR_adnan_menderes
-			recruit_character = BUR_TUR_fuat_koprulu
-			recruit_character = BUR_TUR_hasan_polatkan
-			recruit_character = BUR_TUR_nuri_yamut
 			country_event = { id = BUR_wsuc.62 days = 2338 }
 			country_event = { id = BUR_wsuc.63 days = 2880 }
 			country_event = { id = BUR_wsuc.64 days = 4068 }
@@ -216,8 +154,6 @@ BUR_setup_world_cabinets = {
 		limit = { country_exists = ROM }
 		ROM = {
 			set_country_flag = BUR_ldr_ROM_gheorghe_gheorghiu_dej
-			recruit_character = BUR_ROM_miron_constantinescu
-			recruit_character = BUR_ROM_emil_bodnaras
 			country_event = { id = BUR_wsuc.72 days = 4098 }
 		}
 	}
@@ -225,10 +161,6 @@ BUR_setup_world_cabinets = {
 	if = {
 		limit = { country_exists = ALB }
 		ALB = {
-			recruit_character = BUR_ALB_mehmet_shehu
-			recruit_character = BUR_ALB_hysni_kapo
-			recruit_character = BUR_ALB_spiro_koleka
-			recruit_character = BUR_ALB_beqir_balluku
 		}
 	}
 }

@@ -16,6 +16,8 @@ game install.
 | `errorlog.py` | Saves a dated copy of the game's `error.log` in `backups/logs/` and writes a report: lines from our files, by file; vanilla lines, by pattern; the rest |
 | `gen_world.py` | Writes the 1954 world leaders, start-of-game politics and blocs from `docs/design/world_1954.md` |
 | `gen_leaders.py` | Writes the successions 1954–1976, start cabinets and commanders of the major powers and Balkan states from `docs/LEADERS_1954_1976.md` |
+| `gen_history.py` | Writes `history/countries/<TAG> - Iron Rose.txt` for every country with Iron Rose characters (the only place the game allows `recruit_character`) and `BUR_check_history`, which logs to `game.log` any country whose file did not load |
+| `publish_release.py` | Packages the committed state and replaces the build on the `release` branch (mod folder, launcher file, INSTALL.txt, RELEASE_NOTES.md, README, LORE); `--push` pushes it |
 | `state_report.py` | Lists every state with owner, controller, cores and claims on 1 January 1954 (game files plus the mod's) and flags what does not fit the 1954 spec |
 | `gen_art.py` | Writes every texture: the procedural art (portraits, event and superevent pictures, ideology icons, interface textures) and the owner's icons at game size; keeps `docs/ASSETS.md` in step |
 | `import_art.py` | Cuts the owner's icon sheets in `art_raw/` into icons (black background removed), holds the table of which icon each focus, spirit, technology and superevent uses, and makes a contact sheet |
@@ -46,6 +48,7 @@ Exit code: 0 clean, 1 errors (or warnings with `--strict`), 2 bad usage.
 | Syntax | `UNBALANCED_BRACE` (with a hint where the `}` is probably missing), `PARSE_ERROR`, `ENCODING` |
 | Registers | `DESCRIPTOR`, `REPLACE_PATH_UNREGISTERED`, `REPLACE_PATH_EMPTY`, `OVERRIDE_UNREGISTERED`, `FILE_NAME_PREFIX` |
 | Duplicates | `DUPLICATE_ID` for focuses, trees, events, ideas, decisions, categories, characters, advisor tokens, ideologies, scripted effects/triggers/GUIs/localisation, modifiers, sprites, GUI windows, tags |
+| Engine rules | `TAG_UNKNOWN` (tag neither in the game's list, `tools/data/vanilla_tags.txt`, nor the mod's), `RECRUIT_OUTSIDE_HISTORY`, `HISTORY_RECRUIT_LAST`, `HISTORY_FILE_TAG`, `GUI_ORIENTATION`, `ON_ACTION_UNKNOWN`, `ON_STARTUP_SCOPE`, `EQUIPMENT_TYPE` (`checks/engine.py`; each one an error the game reported for 0.3.0) |
 | Prefix | `PREFIX`: every ID, flag, variable and event target we create starts with `BUR_` |
 | Localisation | `LOC_NO_BOM`, `LOC_BAD_HEADER`, `LOC_BAD_LINE`, `LOC_FILENAME`, `LOC_DUPLICATE`, `LOC_MISSING`, `LOC_MISSING_DESC`, `LOC_LITERAL`, `LOC_PLACEHOLDER`, `LOC_SCRIPTED_MISSING`, `LOC_LANG_PARITY`, `LOC_TAB`, `LOC_INDENT` |
 | Graphics | `GFX_MISSING`, `GFX_TEXTURE_MISSING`, `GFX_TEXTURE_CASE` |

@@ -21,7 +21,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.1.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_USA_john_f_kennedy } } recruit_character = BUR_USA_john_f_kennedy }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_USA_john_f_kennedy
 		clr_country_flag = BUR_ldr_USA_dwight_d_eisenhower
 		set_country_flag = BUR_ldr_USA_john_f_kennedy
@@ -54,7 +54,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.2.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_USA_lyndon_b_johnson } } recruit_character = BUR_USA_lyndon_b_johnson }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_USA_lyndon_b_johnson
 		clr_country_flag = BUR_ldr_USA_john_f_kennedy
 		set_country_flag = BUR_ldr_USA_lyndon_b_johnson
@@ -87,7 +87,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.3.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_USA_richard_nixon } } recruit_character = BUR_USA_richard_nixon }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_USA_richard_nixon
 		clr_country_flag = BUR_ldr_USA_lyndon_b_johnson
 		set_country_flag = BUR_ldr_USA_richard_nixon
@@ -120,7 +120,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.4.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_USA_gerald_ford } } recruit_character = BUR_USA_gerald_ford }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_USA_gerald_ford
 		clr_country_flag = BUR_ldr_USA_richard_nixon
 		set_country_flag = BUR_ldr_USA_gerald_ford
@@ -153,7 +153,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.5.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_SOV_nikita_khrushchev } } recruit_character = BUR_SOV_nikita_khrushchev }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_SOV_nikita_khrushchev
 		clr_country_flag = BUR_ldr_SOV_georgy_malenkov
 		set_country_flag = BUR_ldr_SOV_nikita_khrushchev
@@ -186,7 +186,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.6.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_SOV_leonid_brezhnev } } recruit_character = BUR_SOV_leonid_brezhnev }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_SOV_leonid_brezhnev
 		clr_country_flag = BUR_ldr_SOV_nikita_khrushchev
 		set_country_flag = BUR_ldr_SOV_leonid_brezhnev
@@ -219,7 +219,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.7.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ENG_anthony_eden } } recruit_character = BUR_ENG_anthony_eden }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ENG_anthony_eden
 		clr_country_flag = BUR_ldr_ENG_winston_churchill
 		set_country_flag = BUR_ldr_ENG_anthony_eden
@@ -252,7 +252,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.8.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ENG_harold_macmillan } } recruit_character = BUR_ENG_harold_macmillan }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ENG_harold_macmillan
 		clr_country_flag = BUR_ldr_ENG_anthony_eden
 		set_country_flag = BUR_ldr_ENG_harold_macmillan
@@ -285,7 +285,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.9.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ENG_alec_douglas_home } } recruit_character = BUR_ENG_alec_douglas_home }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ENG_alec_douglas_home
 		clr_country_flag = BUR_ldr_ENG_harold_macmillan
 		set_country_flag = BUR_ldr_ENG_alec_douglas_home
@@ -318,7 +318,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.10.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ENG_harold_wilson } } recruit_character = BUR_ENG_harold_wilson }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_socdem popularity = 0.06 }
 		set_politics = { ruling_party = BUR_socdem elections_allowed = no }
 		promote_character = BUR_ENG_harold_wilson
@@ -353,7 +353,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.11.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ENG_edward_heath } } recruit_character = BUR_ENG_edward_heath }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_liberal popularity = 0.08 }
 		set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 		promote_character = BUR_ENG_edward_heath
@@ -388,7 +388,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.12.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ENG_harold_wilson } } recruit_character = BUR_ENG_harold_wilson }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_socdem popularity = 0.06 }
 		set_politics = { ruling_party = BUR_socdem elections_allowed = no }
 		promote_character = BUR_ENG_harold_wilson
@@ -423,7 +423,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.13.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ENG_james_callaghan } } recruit_character = BUR_ENG_james_callaghan }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ENG_james_callaghan
 		clr_country_flag = BUR_ldr_ENG_harold_wilson
 		set_country_flag = BUR_ldr_ENG_james_callaghan
@@ -456,7 +456,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.14.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_FRA_pierre_mendes_france } } recruit_character = BUR_FRA_pierre_mendes_france }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_FRA_pierre_mendes_france
 		clr_country_flag = BUR_ldr_FRA_joseph_laniel
 		set_country_flag = BUR_ldr_FRA_pierre_mendes_france
@@ -489,7 +489,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.15.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_FRA_edgar_faure } } recruit_character = BUR_FRA_edgar_faure }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_FRA_edgar_faure
 		clr_country_flag = BUR_ldr_FRA_pierre_mendes_france
 		set_country_flag = BUR_ldr_FRA_edgar_faure
@@ -522,7 +522,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.16.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_FRA_guy_mollet } } recruit_character = BUR_FRA_guy_mollet }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_socdem popularity = 0.15 }
 		set_politics = { ruling_party = BUR_socdem elections_allowed = no }
 		promote_character = BUR_FRA_guy_mollet
@@ -557,7 +557,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.17.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_FRA_maurice_bourges_maunoury } } recruit_character = BUR_FRA_maurice_bourges_maunoury }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_liberal popularity = 0.10 }
 		set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 		promote_character = BUR_FRA_maurice_bourges_maunoury
@@ -592,7 +592,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.18.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_FRA_felix_gaillard } } recruit_character = BUR_FRA_felix_gaillard }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_FRA_felix_gaillard
 		clr_country_flag = BUR_ldr_FRA_maurice_bourges_maunoury
 		set_country_flag = BUR_ldr_FRA_felix_gaillard
@@ -625,7 +625,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.19.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_FRA_pierre_pflimlin } } recruit_character = BUR_FRA_pierre_pflimlin }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_chrdem popularity = 0.20 }
 		set_politics = { ruling_party = BUR_chrdem elections_allowed = no }
 		promote_character = BUR_FRA_pierre_pflimlin
@@ -660,7 +660,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.20.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_FRA_charles_de_gaulle } } recruit_character = BUR_FRA_charles_de_gaulle }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_natcon popularity = 0.30 }
 		set_politics = { ruling_party = BUR_natcon elections_allowed = no }
 		promote_character = BUR_FRA_charles_de_gaulle
@@ -695,7 +695,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.21.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_FRA_georges_pompidou } } recruit_character = BUR_FRA_georges_pompidou }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_FRA_georges_pompidou
 		clr_country_flag = BUR_ldr_FRA_charles_de_gaulle
 		set_country_flag = BUR_ldr_FRA_georges_pompidou
@@ -728,7 +728,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.22.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_FRA_valery_giscard_d_estaing } } recruit_character = BUR_FRA_valery_giscard_d_estaing }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_liberal popularity = 0.25 }
 		set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 		promote_character = BUR_FRA_valery_giscard_d_estaing
@@ -763,7 +763,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.23.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_GER_ludwig_erhard } } recruit_character = BUR_GER_ludwig_erhard }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_GER_ludwig_erhard
 		clr_country_flag = BUR_ldr_GER_konrad_adenauer
 		set_country_flag = BUR_ldr_GER_ludwig_erhard
@@ -796,7 +796,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.24.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_GER_kurt_georg_kiesinger } } recruit_character = BUR_GER_kurt_georg_kiesinger }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_GER_kurt_georg_kiesinger
 		clr_country_flag = BUR_ldr_GER_ludwig_erhard
 		set_country_flag = BUR_ldr_GER_kurt_georg_kiesinger
@@ -829,7 +829,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.25.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_GER_willy_brandt } } recruit_character = BUR_GER_willy_brandt }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_socdem popularity = 0.12 }
 		set_politics = { ruling_party = BUR_socdem elections_allowed = no }
 		promote_character = BUR_GER_willy_brandt
@@ -864,7 +864,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.26.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_GER_helmut_schmidt } } recruit_character = BUR_GER_helmut_schmidt }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_GER_helmut_schmidt
 		clr_country_flag = BUR_ldr_GER_willy_brandt
 		set_country_flag = BUR_ldr_GER_helmut_schmidt
@@ -876,26 +876,6 @@ country_event = {
 		ai_chance = { factor = 0 }
 		set_country_flag = BUR_history_diverged
 	}
-}
-
-# 1955-11-12: Adolf Heusinger becomes available (docs/LEADERS_1954_1976.md line 283)
-country_event = {
-	id = BUR_wsuc.1001
-	hidden = yes
-	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { NOT = { has_character = BUR_GER_adolf_heusinger } }
-	immediate = { recruit_character = BUR_GER_adolf_heusinger }
-}
-
-# 1955-11-12: Hans Speidel becomes available (docs/LEADERS_1954_1976.md line 284)
-country_event = {
-	id = BUR_wsuc.1002
-	hidden = yes
-	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { NOT = { has_character = BUR_GER_hans_speidel } }
-	immediate = { recruit_character = BUR_GER_hans_speidel }
 }
 
 # 1954-01-19: Amintore Fanfani (docs/LEADERS_1954_1976.md line 304)
@@ -917,7 +897,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.27.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_amintore_fanfani } } recruit_character = BUR_ITA_amintore_fanfani }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_amintore_fanfani
 		clr_country_flag = BUR_ldr_ITA_giuseppe_pella
 		set_country_flag = BUR_ldr_ITA_amintore_fanfani
@@ -950,7 +930,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.28.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_mario_scelba } } recruit_character = BUR_ITA_mario_scelba }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_mario_scelba
 		clr_country_flag = BUR_ldr_ITA_amintore_fanfani
 		set_country_flag = BUR_ldr_ITA_mario_scelba
@@ -983,7 +963,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.29.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_antonio_segni } } recruit_character = BUR_ITA_antonio_segni }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_antonio_segni
 		clr_country_flag = BUR_ldr_ITA_mario_scelba
 		set_country_flag = BUR_ldr_ITA_antonio_segni
@@ -1016,7 +996,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.30.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_adone_zoli } } recruit_character = BUR_ITA_adone_zoli }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_adone_zoli
 		clr_country_flag = BUR_ldr_ITA_antonio_segni
 		set_country_flag = BUR_ldr_ITA_adone_zoli
@@ -1049,7 +1029,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.31.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_amintore_fanfani } } recruit_character = BUR_ITA_amintore_fanfani }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_amintore_fanfani
 		clr_country_flag = BUR_ldr_ITA_adone_zoli
 		set_country_flag = BUR_ldr_ITA_amintore_fanfani
@@ -1082,7 +1062,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.32.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_antonio_segni } } recruit_character = BUR_ITA_antonio_segni }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_antonio_segni
 		clr_country_flag = BUR_ldr_ITA_amintore_fanfani
 		set_country_flag = BUR_ldr_ITA_antonio_segni
@@ -1115,7 +1095,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.33.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_fernando_tambroni } } recruit_character = BUR_ITA_fernando_tambroni }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_fernando_tambroni
 		clr_country_flag = BUR_ldr_ITA_antonio_segni
 		set_country_flag = BUR_ldr_ITA_fernando_tambroni
@@ -1148,7 +1128,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.34.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_amintore_fanfani } } recruit_character = BUR_ITA_amintore_fanfani }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_amintore_fanfani
 		clr_country_flag = BUR_ldr_ITA_fernando_tambroni
 		set_country_flag = BUR_ldr_ITA_amintore_fanfani
@@ -1181,7 +1161,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.35.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_giovanni_leone } } recruit_character = BUR_ITA_giovanni_leone }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_giovanni_leone
 		clr_country_flag = BUR_ldr_ITA_amintore_fanfani
 		set_country_flag = BUR_ldr_ITA_giovanni_leone
@@ -1214,7 +1194,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.36.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_aldo_moro } } recruit_character = BUR_ITA_aldo_moro }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_aldo_moro
 		clr_country_flag = BUR_ldr_ITA_giovanni_leone
 		set_country_flag = BUR_ldr_ITA_aldo_moro
@@ -1247,7 +1227,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.37.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_giovanni_leone } } recruit_character = BUR_ITA_giovanni_leone }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_giovanni_leone
 		clr_country_flag = BUR_ldr_ITA_aldo_moro
 		set_country_flag = BUR_ldr_ITA_giovanni_leone
@@ -1280,7 +1260,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.38.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_mariano_rumor } } recruit_character = BUR_ITA_mariano_rumor }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_mariano_rumor
 		clr_country_flag = BUR_ldr_ITA_giovanni_leone
 		set_country_flag = BUR_ldr_ITA_mariano_rumor
@@ -1313,7 +1293,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.39.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_emilio_colombo } } recruit_character = BUR_ITA_emilio_colombo }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_emilio_colombo
 		clr_country_flag = BUR_ldr_ITA_mariano_rumor
 		set_country_flag = BUR_ldr_ITA_emilio_colombo
@@ -1346,7 +1326,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.40.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_giulio_andreotti } } recruit_character = BUR_ITA_giulio_andreotti }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_giulio_andreotti
 		clr_country_flag = BUR_ldr_ITA_emilio_colombo
 		set_country_flag = BUR_ldr_ITA_giulio_andreotti
@@ -1379,7 +1359,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.41.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_mariano_rumor } } recruit_character = BUR_ITA_mariano_rumor }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_mariano_rumor
 		clr_country_flag = BUR_ldr_ITA_giulio_andreotti
 		set_country_flag = BUR_ldr_ITA_mariano_rumor
@@ -1412,7 +1392,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.42.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_aldo_moro } } recruit_character = BUR_ITA_aldo_moro }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_aldo_moro
 		clr_country_flag = BUR_ldr_ITA_mariano_rumor
 		set_country_flag = BUR_ldr_ITA_aldo_moro
@@ -1445,7 +1425,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.43.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ITA_giulio_andreotti } } recruit_character = BUR_ITA_giulio_andreotti }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_ITA_giulio_andreotti
 		clr_country_flag = BUR_ldr_ITA_aldo_moro
 		set_country_flag = BUR_ldr_ITA_giulio_andreotti
@@ -1478,7 +1458,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.44.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_PRC_hua_guofeng } } recruit_character = BUR_PRC_hua_guofeng }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_PRC_hua_guofeng
 		clr_country_flag = BUR_ldr_PRC_mao_zedong
 		set_country_flag = BUR_ldr_PRC_hua_guofeng
@@ -1511,7 +1491,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.45.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_JAP_ichiro_hatoyama } } recruit_character = BUR_JAP_ichiro_hatoyama }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_JAP_ichiro_hatoyama
 		clr_country_flag = BUR_ldr_JAP_shigeru_yoshida
 		set_country_flag = BUR_ldr_JAP_ichiro_hatoyama
@@ -1544,7 +1524,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.46.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_JAP_tanzan_ishibashi } } recruit_character = BUR_JAP_tanzan_ishibashi }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_JAP_tanzan_ishibashi
 		clr_country_flag = BUR_ldr_JAP_ichiro_hatoyama
 		set_country_flag = BUR_ldr_JAP_tanzan_ishibashi
@@ -1577,7 +1557,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.47.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_JAP_nobusuke_kishi } } recruit_character = BUR_JAP_nobusuke_kishi }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_JAP_nobusuke_kishi
 		clr_country_flag = BUR_ldr_JAP_tanzan_ishibashi
 		set_country_flag = BUR_ldr_JAP_nobusuke_kishi
@@ -1610,7 +1590,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.48.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_JAP_hayato_ikeda } } recruit_character = BUR_JAP_hayato_ikeda }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_JAP_hayato_ikeda
 		clr_country_flag = BUR_ldr_JAP_nobusuke_kishi
 		set_country_flag = BUR_ldr_JAP_hayato_ikeda
@@ -1643,7 +1623,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.49.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_JAP_eisaku_sato } } recruit_character = BUR_JAP_eisaku_sato }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_JAP_eisaku_sato
 		clr_country_flag = BUR_ldr_JAP_hayato_ikeda
 		set_country_flag = BUR_ldr_JAP_eisaku_sato
@@ -1676,7 +1656,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.50.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_JAP_kakuei_tanaka } } recruit_character = BUR_JAP_kakuei_tanaka }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_JAP_kakuei_tanaka
 		clr_country_flag = BUR_ldr_JAP_eisaku_sato
 		set_country_flag = BUR_ldr_JAP_kakuei_tanaka
@@ -1709,7 +1689,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.51.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_JAP_takeo_miki } } recruit_character = BUR_JAP_takeo_miki }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_JAP_takeo_miki
 		clr_country_flag = BUR_ldr_JAP_kakuei_tanaka
 		set_country_flag = BUR_ldr_JAP_takeo_miki
@@ -1742,7 +1722,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.52.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_JAP_takeo_fukuda } } recruit_character = BUR_JAP_takeo_fukuda }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_JAP_takeo_fukuda
 		clr_country_flag = BUR_ldr_JAP_takeo_miki
 		set_country_flag = BUR_ldr_JAP_takeo_fukuda
@@ -1775,7 +1755,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.53.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_GRE_konstantinos_karamanlis } } recruit_character = BUR_GRE_konstantinos_karamanlis }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_GRE_konstantinos_karamanlis
 		clr_country_flag = BUR_ldr_GRE_alexandros_papagos
 		set_country_flag = BUR_ldr_GRE_konstantinos_karamanlis
@@ -1808,7 +1788,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.54.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_GRE_panagiotis_pipinelis } } recruit_character = BUR_GRE_panagiotis_pipinelis }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_GRE_panagiotis_pipinelis
 		clr_country_flag = BUR_ldr_GRE_konstantinos_karamanlis
 		set_country_flag = BUR_ldr_GRE_panagiotis_pipinelis
@@ -1841,7 +1821,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.55.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_GRE_georgios_papandreou } } recruit_character = BUR_GRE_georgios_papandreou }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_liberal popularity = 0.12 }
 		set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 		promote_character = BUR_GRE_georgios_papandreou
@@ -1876,7 +1856,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.56.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_GRE_georgios_athanasiadis_novas } } recruit_character = BUR_GRE_georgios_athanasiadis_novas }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_GRE_georgios_athanasiadis_novas
 		clr_country_flag = BUR_ldr_GRE_georgios_papandreou
 		set_country_flag = BUR_ldr_GRE_georgios_athanasiadis_novas
@@ -1909,7 +1889,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.57.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_GRE_ilias_tsirimokos } } recruit_character = BUR_GRE_ilias_tsirimokos }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_GRE_ilias_tsirimokos
 		clr_country_flag = BUR_ldr_GRE_georgios_athanasiadis_novas
 		set_country_flag = BUR_ldr_GRE_ilias_tsirimokos
@@ -1942,7 +1922,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.58.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_GRE_stefanos_stefanopoulos } } recruit_character = BUR_GRE_stefanos_stefanopoulos }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_GRE_stefanos_stefanopoulos
 		clr_country_flag = BUR_ldr_GRE_ilias_tsirimokos
 		set_country_flag = BUR_ldr_GRE_stefanos_stefanopoulos
@@ -1975,7 +1955,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.59.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_GRE_georgios_papadopoulos } } recruit_character = BUR_GRE_georgios_papadopoulos }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_junta popularity = 0.45 }
 		set_politics = { ruling_party = BUR_junta elections_allowed = no }
 		promote_character = BUR_GRE_georgios_papadopoulos
@@ -2010,7 +1990,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.60.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_GRE_dimitrios_ioannidis } } recruit_character = BUR_GRE_dimitrios_ioannidis }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_GRE_dimitrios_ioannidis
 		clr_country_flag = BUR_ldr_GRE_georgios_papadopoulos
 		set_country_flag = BUR_ldr_GRE_dimitrios_ioannidis
@@ -2043,7 +2023,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.61.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_GRE_konstantinos_karamanlis } } recruit_character = BUR_GRE_konstantinos_karamanlis }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_natcon popularity = 0.40 }
 		set_politics = { ruling_party = BUR_natcon elections_allowed = no }
 		promote_character = BUR_GRE_konstantinos_karamanlis
@@ -2078,7 +2058,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.62.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_TUR_cemal_gursel } } recruit_character = BUR_TUR_cemal_gursel }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_junta popularity = 0.40 }
 		set_politics = { ruling_party = BUR_junta elections_allowed = no }
 		promote_character = BUR_TUR_cemal_gursel
@@ -2113,7 +2093,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.63.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_TUR_ismet_inonu } } recruit_character = BUR_TUR_ismet_inonu }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_liberal popularity = 0.30 }
 		set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 		promote_character = BUR_TUR_ismet_inonu
@@ -2148,7 +2128,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.64.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_TUR_suat_hayri_urguplu } } recruit_character = BUR_TUR_suat_hayri_urguplu }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_TUR_suat_hayri_urguplu
 		clr_country_flag = BUR_ldr_TUR_ismet_inonu
 		set_country_flag = BUR_ldr_TUR_suat_hayri_urguplu
@@ -2181,7 +2161,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.65.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_TUR_suleyman_demirel } } recruit_character = BUR_TUR_suleyman_demirel }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_TUR_suleyman_demirel
 		clr_country_flag = BUR_ldr_TUR_suat_hayri_urguplu
 		set_country_flag = BUR_ldr_TUR_suleyman_demirel
@@ -2214,7 +2194,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.66.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_TUR_nihat_erim } } recruit_character = BUR_TUR_nihat_erim }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_technocrat popularity = 0.40 }
 		set_politics = { ruling_party = BUR_technocrat elections_allowed = no }
 		promote_character = BUR_TUR_nihat_erim
@@ -2249,7 +2229,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.67.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_TUR_ferit_melen } } recruit_character = BUR_TUR_ferit_melen }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_TUR_ferit_melen
 		clr_country_flag = BUR_ldr_TUR_nihat_erim
 		set_country_flag = BUR_ldr_TUR_ferit_melen
@@ -2282,7 +2262,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.68.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_TUR_naim_talu } } recruit_character = BUR_TUR_naim_talu }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		promote_character = BUR_TUR_naim_talu
 		clr_country_flag = BUR_ldr_TUR_ferit_melen
 		set_country_flag = BUR_ldr_TUR_naim_talu
@@ -2315,7 +2295,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.69.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_TUR_bulent_ecevit } } recruit_character = BUR_TUR_bulent_ecevit }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_socdem popularity = 0.35 }
 		set_politics = { ruling_party = BUR_socdem elections_allowed = no }
 		promote_character = BUR_TUR_bulent_ecevit
@@ -2350,7 +2330,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.70.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_TUR_sadi_irmak } } recruit_character = BUR_TUR_sadi_irmak }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_technocrat popularity = 0.30 }
 		set_politics = { ruling_party = BUR_technocrat elections_allowed = no }
 		promote_character = BUR_TUR_sadi_irmak
@@ -2385,7 +2365,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.71.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_TUR_suleyman_demirel } } recruit_character = BUR_TUR_suleyman_demirel }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_liberal popularity = 0.30 }
 		set_politics = { ruling_party = BUR_liberal elections_allowed = no }
 		promote_character = BUR_TUR_suleyman_demirel
@@ -2420,7 +2400,7 @@ country_event = {
 	option = {
 		name = BUR_wsuc.72.a
 		ai_chance = { factor = 1 }
-		if = { limit = { NOT = { has_character = BUR_ROM_nicolae_ceausescu } } recruit_character = BUR_ROM_nicolae_ceausescu }
+		# Recruited at game start in history/countries (tools/gen_history.py); promoted here.
 		add_popularity = { ideology = BUR_natcom popularity = 0.50 }
 		set_politics = { ruling_party = BUR_natcom elections_allowed = no }
 		promote_character = BUR_ROM_nicolae_ceausescu

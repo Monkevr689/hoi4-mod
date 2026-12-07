@@ -1,4 +1,4 @@
-# Iron Rose — alpha 0.3.0 ("The Special Sitting"), Stage 1 test build
+# Iron Rose — alpha 0.4.0 ("Stable"), Stage 1 build
 
 An original alternate-history total conversion for **Hearts of Iron IV**, centred on the Kingdom of
 Bulgaria from **1 January 1954** to **31 December 1976**.
@@ -13,9 +13,17 @@ The full story so far is in **[LORE.md](LORE.md)**.
 
 ## What this version is (please read)
 
-This is an **early alpha**, not the finished mod. **0.3.0 is a test build:** its purpose is to find
-every error the mod causes in Hearts of Iron IV 1.20.1, so that the next build loads cleanly. Please
-play it as far as the checklist below and send `error.log` (see *Reporting problems*).
+This is an **early alpha**, not the finished mod. **0.4.0** fixes the six kinds of error that the game
+reported for 0.3.0. What changed, what is still untested and what is needed next are in
+**[RELEASE_NOTES.md](RELEASE_NOTES.md)**. Installing takes three steps: **[INSTALL.txt](INSTALL.txt)**.
+
+### New in 0.4
+- Characters are recruited in history files, the only place the game allows it; successions promote.
+- No script names a country tag that the game does not define (Pirin, North Korea and North Vietnam
+  wait for Stage 2; Ceylon uses the game's tag).
+- The Cold War weapons are technologies with bonuses, not custom equipment.
+- The meter strip is anchored without the orientation the game rejected; the monthly world update runs
+  once a month from Bulgaria.
 
 ### New in 0.3
 - **The world's leaders to 1976.** Fourteen countries (the United States, the Soviet Union, Britain,
@@ -116,7 +124,7 @@ No DLC is required.
   each network's suspicion, and on the Inspectorate's announcements.
 - This alpha's story ends in **spring 1954**. After that the game runs on as a sandbox.
 
-## Known gaps in alpha 0.3.0
+## Known gaps in alpha 0.4.0
 
 - The map is vanilla's late-1930s map, corrected by script at game start (Austria, Czechoslovakia,
   Albania and many Asian and Middle Eastern states restored; the Baltic states in the USSR; the
@@ -125,12 +133,11 @@ No DLC is required.
   the Soviet naval district at Varna.
 - Armies, navies, air forces and technology are vanilla's, not 1954's.
 - Other countries have correct 1954 governments but no content of their own yet. Leaders, ministers
-  and generals are set by script on the first day, not by history files, so for a moment at the start
-  the game may show 1930s figures.
+  and generals are recruited in history files and promoted on the first day; later generals are
+  available from 1954 instead of from their historical dates.
 - The Assembly window shows the seats; votes, laws and elections come later.
 - The armour in the caches cannot be drawn yet; the Bureau has no aircraft, armour or naval projects
   yet; the Cold War generations cover infantry weapons, anti-tank, air defence and artillery only.
-- The new equipment uses vanilla icons for now.
 - Some vanilla events may still fire where their conditions happen to be met.
 
 ## Reporting problems
@@ -145,7 +152,7 @@ menu) and screenshots of anything that looks wrong. The log is in:
 The game rewrites the log every time it starts, so copy it as soon as you have quit, before starting
 the game again.
 
-### Testing the 0.3.0 build
+### Testing a build (optional)
 
 1. Install as above, with **Iron Rose as the only mod** in the playset.
 2. Start the game. Note the version at the bottom left of the main menu.
@@ -157,7 +164,7 @@ the game again.
 5. Open the political screen of Bulgaria, then of the Soviet Union and the United States: is there a
    leader, are there advisors to hire?
 6. Keep playing to about March 1954, then quit to the desktop.
-7. Send `error.log` and screenshots of anything that looks wrong.
+7. Send `error.log`, `game.log` and screenshots of anything that looks wrong.
 
 ## Content note
 

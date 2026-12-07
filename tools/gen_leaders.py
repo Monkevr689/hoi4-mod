@@ -304,7 +304,7 @@ def _succession_event(n: int, s, cid: str, prev_cid: str, prev_ruling: str) -> l
            f"\t\thas_government = BUR_{prev_ruling}\n", f"\t\tNOT = {{ has_country_flag = {DIVERGED} }}\n",
            "\t}\n\n",
            "\toption = {\n", f"\t\tname = {eid}.a\n", "\t\tai_chance = { factor = 1 }\n",
-           f"\t\tif = {{ limit = {{ NOT = {{ has_character = {cid} }} }} recruit_character = {cid} }}\n"]
+           "\t\t# Recruited at game start in history/countries (tools/gen_history.py); promoted here.\n"]
     if s.shift:
         out.append(f"\t\tadd_popularity = {{ ideology = BUR_{s.ruling} popularity = {s.shift / 100:.2f} }}\n")
     if s.ruling != prev_ruling:
@@ -316,14 +316,6 @@ def _succession_event(n: int, s, cid: str, prev_cid: str, prev_ruling: str) -> l
             "\toption = {\n", f"\t\tname = {eid}.b\n", "\t\ttrigger = { is_ai = no }\n",
             "\t\tai_chance = { factor = 0 }\n", f"\t\tset_country_flag = {DIVERGED}\n", "\t}\n", "}\n\n"]
     return out
-
-
-def _commander_event(n: int, k, cid: str) -> list[str]:
-    eid = f"{NAMESPACE}.{n}"
-    return [f"# {k.start.isoformat()}: {display(k.name)} becomes available ({leaders.LEADERS_PATH} line {k.line})\n",
-            "country_event = {\n", f"\tid = {eid}\n", "\thidden = yes\n", "\tis_triggered_only = yes\n",
-            "\tfire_only_once = yes\n", f"\ttrigger = {{ NOT = {{ has_character = {cid} }} }}\n",
-            f"\timmediate = {{ recruit_character = {cid} }}\n", "}\n\n"]
 
 
 def build(mod_root: Path, the_plan: Plan | None = None) -> dict[str, str]:
@@ -361,9 +353,7 @@ def build(mod_root: Path, the_plan: Plan | None = None) -> dict[str, str]:
                 "\tif = {\n", f"\t\tlimit = {{ country_exists = {c.tag} }}\n", f"\t\t{c.tag} = {{\n"]
         if c.successions:
             eff.append(f"\t\t\tset_country_flag = {leader_flag(start_cid)}\n")
-        for p in found.values():
-            if p.advisor or (p.commander and p.commander.start is None):
-                eff.append(f"\t\t\trecruit_character = {p.cid}\n")
+        # Advisors, commanders and later leaders are recruited in history/countries (gen_history.py).
 
         prev_cid, prev_ruling = start_cid, row.ruling
         for i, s in enumerate(c.successions):
@@ -379,12 +369,6 @@ def build(mod_root: Path, the_plan: Plan | None = None) -> dict[str, str]:
                     loc_line(f"{eid}.a", "Follow the historical course."),
                     loc_line(f"{eid}.b", "Keep the present government. This country leaves the historical track.")]
             prev_cid, prev_ruling = cid, s.ruling
-        for k in c.commanders:
-            if k.start is None:
-                continue
-            n = pl.commander_ids[(c.tag, k.name)]
-            events += _commander_event(n, k, found[k.name].cid)
-            eff.append(f"\t\t\tcountry_event = {{ id = {NAMESPACE}.{n} days = {(k.start - game_start).days} }}\n")
         eff += ["\t\t}\n", "\t}\n"]
 
     chars.append("}\n")

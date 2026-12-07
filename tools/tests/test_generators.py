@@ -96,3 +96,21 @@ class GenArtTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GenHistoryTests(unittest.TestCase):
+    def test_history_files_are_up_to_date(self):
+        import gen_history
+        self.assertEqual(gen_history.main(["--check"]), 0)
+
+    def test_every_history_file_names_a_known_tag_and_ends_with_its_flag(self):
+        import gen_history
+        from burlib import tags
+        known = tags.known_tags(REPO)
+        files = sorted((REPO / "history" / "countries").glob("* - Iron Rose.txt"))
+        self.assertGreater(len(files), 50)
+        for f in files:
+            self.assertIn(f.name[:3], known, f.name)
+            lines = f.read_text(encoding="utf-8").splitlines()
+            self.assertEqual(lines[-1], f"set_country_flag = {gen_history.FLAG}", f.name)
+            self.assertTrue(any(ln.startswith("recruit_character") for ln in lines), f.name)

@@ -17,6 +17,6 @@ shared_focus = {
 	y = 1
 	cost = 5
 	completion_reward = {
-		recruit_character = BUR_BUL_test_person
+		promote_character = BUR_BUL_test_person
 	}
 }

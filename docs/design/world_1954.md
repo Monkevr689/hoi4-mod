@@ -184,7 +184,7 @@ without Okinawa (US-administered).
 |---|---|---|---|---|---|---|---|---|---|
 | RAJ | verify | Republic of India | Jawaharlal Nehru (Prime Minister) | socdem | democratic_socialism | socdem 55, liberal 15, natcon 10, marxist 8, federalist 7, agrarian 5 | yes | none | Confirm whether vanilla's India is `RAJ` with a cosmetic name or a separate tag. Non-aligned; Bandung 1955 |
 | PAK | verify | Dominion of Pakistan | Mohammad Ali Bogra (Prime Minister) | liberal | conservative_liberalism | liberal 40, natcon 25, socdem 15, federalist 15, marxist 5 | yes | none | Governor-General Ghulam Muhammad holds real power. East Bengal autonomists counted under Federalism. SEATO 1954, Baghdad Pact 1955 |
-| CEY | verify | Dominion of Ceylon | John Kotelawala (Prime Minister) | liberal | conservative_liberalism | liberal 50, socdem 20, marxist 20, federalist 10 | yes | none | Confirm the vanilla tag for Ceylon |
+| SRL | verify | Dominion of Ceylon | John Kotelawala (Prime Minister) | liberal | conservative_liberalism | liberal 50, socdem 20, marxist 20, federalist 10 | yes | none | Vanilla tag SRL ("Sri Lanka") per the public tag lists in tools/data/vanilla_tags.txt |
 | BRM | verify | Union of Burma | U Nu (Prime Minister) | socdem | democratic_socialism | socdem 60, marxist 20, federalist 15, natcon 5 | yes | none | Communist and ethnic insurgencies as spirits |
 | NEP | vanilla | Kingdom of Nepal | Tribhuvan (King) | constitutionalist | conservative_monarchism | constitutionalist 40, socdem 30, royalist 20, marxist 10 | no | none | Matrika Prasad Koirala is Prime Minister |
 | BHU | vanilla | Kingdom of Bhutan | Jigme Dorji Wangchuck (King) | royalist | paternal_monarchy | royalist 95, constitutionalist 5 | no | none | |
@@ -281,7 +281,7 @@ These are historical changes inside the first year. Each is a news or country ev
 
 ## 6. Open items for 1.1
 
-- Every tag marked `verify` or `new` (SPR, DDR, ICE, ISR, SYR, LEB, JOR, LBA, RAJ, PAK, CEY, BRM, KOR,
+- Every tag marked `verify` or `new` (SPR, DDR, ICE, ISR, SYR, LEB, JOR, LBA, RAJ, PAK, SRL, BRM, KOR,
   INS, CAM, LAO, VIN, and the new PIR, NKR, DRV) is checked against `common/country_tags`; new tags
   are checked for collisions and registered in `docs/design/map.md` §2.
 - Countries that exist in vanilla 1936 but not in 1954 (Manchukuo, Mengkukuo, the Chinese warlord

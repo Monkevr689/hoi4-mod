@@ -32,7 +32,7 @@ the condominium until 1956; Morocco and Tunisia as protectorates until 1956.
 | `BUL` | Bulgaria | Vanilla |
 | `YUG`, `GRE`, `TUR`, `ROM`, `ALB`, `SOV`, `USA`, `ENG`, `FRA`, `ITA` | Neighbours and powers | Vanilla |
 | `PIR` (provisional) | Free Territory of Pirin | **New**; collision check in Phase 1 |
-| `DDR`, `SPR`, `ICE`, `ISR`, `SYR`, `LEB`, `JOR`, `LBA`, `RAJ`, `PAK`, `CEY`, `BRM`, `KOR`, `INS`, `CAM`, `LAO`, `VIN` | 1954 states believed to exist in vanilla | **Verify** in 1.1 |
+| `DDR`, `SPR`, `ICE`, `ISR`, `SYR`, `LEB`, `JOR`, `LBA`, `RAJ`, `PAK`, `SRL` (Ceylon), `BRM`, `KOR`, `INS`, `CAM`, `LAO`, `VIN` | 1954 states believed to exist in vanilla | **Verify** in 1.1 |
 | `NKR` (provisional) | Democratic People's Republic of Korea | **New** unless 1.1 finds a vanilla tag |
 | `DRV` (provisional) | Democratic Republic of Vietnam | **New** unless 1.1 finds a vanilla tag |
 

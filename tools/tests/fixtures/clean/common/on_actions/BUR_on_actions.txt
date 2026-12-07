@@ -1,7 +1,7 @@
 on_actions = {
 	on_startup = {
 		effect = {
-			country_event = { id = BUR_test.2 }
+			BUL = { country_event = { id = BUR_test.2 } }
 		}
 	}
 	on_monthly_BUL = {

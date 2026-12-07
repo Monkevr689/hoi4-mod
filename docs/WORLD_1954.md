@@ -905,7 +905,7 @@ microstates and territories without a game tag.
 - **Sources:** [Mohammad Ali Bogra](https://en.wikipedia.org/wiki/Mohammad_Ali_Bogra),
   [1954 in Pakistan](https://en.wikipedia.org/wiki/1954_in_Pakistan).
 
-### CEY · Dominion of Ceylon · REAL
+### SRL · Dominion of Ceylon · REAL
 - **Borders:** as in our history.
 - **Head of state:** Queen Elizabeth II, represented by the Governor-General, Lord Soulbury (since 6
   July 1949; succeeded by Sir Oliver Goonetilleke on 17 July 1954).

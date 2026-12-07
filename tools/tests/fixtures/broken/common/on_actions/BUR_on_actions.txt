@@ -1,0 +1,11 @@
+on_actions = {
+	# Planted: an unscoped country effect from on_startup, and an on-action that does not exist.
+	on_startup = {
+		effect = {
+			add_political_power = 10
+		}
+	}
+	on_bogus_TAG_thing = {
+		effect = { BUL = { add_political_power = 1 } }
+	}
+}

@@ -28,6 +28,8 @@ ROOT_FILES = ("descriptor.mod", "thumbnail.png")
 GAME_DIRS = {"common", "events", "history", "interface", "gfx", "localisation", "map", "music",
              "sound", "portraits", "tutorial", "script", "gui", "dlc_metadata"}
 SKIP_SUFFIXES = (".md", ".py", ".pyc", ".orig", ".rej", ".bak", ".tmp")
+# Copied from docs/release/ next to the mod folder in dist/ and the zip (and on the release branch).
+RELEASE_DOCS = ("INSTALL.txt", "RELEASE_NOTES.md", "README.md", "LORE.md")
 
 
 def collect(mod_root: Path, out=print) -> list[tuple[Path, str]]:
@@ -88,11 +90,24 @@ def build(mod_root, dist=None, name="iron_rose", force=False, out=print) -> int:
     for ln in desc_lines:
         if ln.strip().startswith("version"):
             version = ln.split("=", 1)[1].strip().strip('"')
+    # Player documents beside the mod folder: INSTALL.txt (Windows line endings, for Notepad) and the
+    # release notes. They live in docs/release/ and are not part of the mod itself.
+    extras = []
+    for doc in RELEASE_DOCS:
+        src = mod_root / "docs" / "release" / doc
+        if src.is_file():
+            text = src.read_text(encoding="utf-8")
+            if doc.endswith(".txt"):
+                text = text.replace("\r\n", "\n").replace("\n", "\r\n")
+            (dist / doc).write_bytes(text.encode("utf-8"))
+            extras.append(doc)
     zpath = dist / f"{name}-{version}.zip"
     with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
         for src, rel in files:
             z.write(src, f"{name}/{rel}")
         z.write(dist / f"{name}.mod", f"{name}.mod")
+        for doc in extras:
+            z.write(dist / doc, doc)
     size = sum(src.stat().st_size for src, _ in files)
     out(f"package: {len(files)} file(s), {size / 1024:.0f} KiB -> {target} and {zpath.name}")
     return 0

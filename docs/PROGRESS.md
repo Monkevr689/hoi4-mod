@@ -5,11 +5,12 @@ Update this file at the end of every session. A new session must be able to cont
 ## Current state
 
 - **Phase:** 1 — The mod loads. **Status:** in progress. Phase 0 approved by the owner on 2026-12-05.
-- **Release:** **alpha 0.3.0** ("The Special Sitting"), the Stage 1 test build: 0.2.1 plus leaders for
-  14 countries with 72 successions, the rewritten opening (timeline, five characters, events 1–5) and
-  placeholder portraits. Published on the `release` branch on 2026-12-06.
+- **Release:** **alpha 0.4.0** ("Stable", Stage 1 of the continuous build): characters recruited in
+  history files, no unknown tags, Cold War technologies as modifiers, no custom equipment, top bar
+  without `CENTER_UP`, monthly world update from Bulgaria. Published on the `release` branch on
+  2026-12-07 with INSTALL.txt and RELEASE_NOTES.md.
   Download: <https://github.com/Monkevr689/hoi4-mod/archive/refs/heads/release.zip>.
-  **Not yet tested in game** (no build so far: 0.1, 0.2, 0.2.1, 0.3.0). Player guide and lore primer:
+  **Not yet tested in game** by any check of ours; the owner's log of 0.3.0 named the six error classes fixed in 0.4.0. Player guide and lore primer:
   `docs/release/README.md`, `docs/release/LORE.md`.
 - **Milestones:** 1.2 Tooling **done**. 1.3 Skeleton **done for the alpha** (descriptor, defines,
   bookmark). 1.4 Ideologies **done for the alpha** (14 ideologies, 55 sub-ideologies, loc).
@@ -23,25 +24,33 @@ Update this file at the end of every session. A new session must be able to cont
 - **Git:** branch `main`, pushed to `origin` = GitHub `Monkevr689/hoi4-mod` (a **public** repository,
   the owner's choice on 2026-12-05). Push after every working session.
 
-## Five stages (owner's brief of 2026-12-06)
+## Continuous build (owner's brief of 2026-12-07; replaces the five-stage brief of 2026-12-06)
 
-Work one stage at a time. After each: validators, commit, install the build into the owner's user data
-mod folder, a short test checklist, **stop**. After the owner tests, read `logs/error.log` and fix it
-before moving on. Never edit the game folder or the owner's other mods; never commit Paradox files,
-logs or unlicensed images; copy nothing from other mods; never call something working until it is
-checked.
+The owner no longer tests between steps: work through the stages in order, **ship a downloadable build
+after each** (tests, validators, commit, push, `tools/publish_release.py`, RELEASE_NOTES.md, INSTALL.txt),
+and stop only for what only the owner can provide (art to generate, game files). The writing voice of
+`docs/STYLE_GUIDE.md` is **approved**: rewrite the rest of the lore and events to it and fix the deferred
+contradictions. Never claim something works unless a check or the game's log confirms it.
 
 | Stage | Done when | Status |
 |---|---|---|
-| Access | The session can read the game folder (1.20.1, read-only) and the user data folder | **Worked around** (2026-12-06): the owner installs and tests the build locally and sends `error.log`. Still **blocked** for reading vanilla files. The brief was written for a session on the owner's laptop; this one runs in the cloud. The laptop lists two "Hearts of Iron IV" folders and Desktop for Remote Control, but does not offer them to cloud sessions |
-| Tools for Stage 1 | `tools/install.py` and `tools/errorlog.py` work and are tested | **Done** (2026-12-06): install writes only `mod/iron_rose/` and `mod/iron_rose.mod`, refuses the game folder and other mods; errorlog keeps a dated copy of `error.log` in `backups/logs/` (gitignored) and groups its lines into ours, vanilla and other. Tested here on a temporary folder, not yet on Windows |
-| 1. Stable | The game loads to 1954 with no errors from our files | **In progress:** test build 0.3.0 published on `release` (checklist in `docs/release/README.md`, *Testing the 0.3.0 build*); waiting for the owner's `error.log`. Then fix every line our files cause, rebuild, repeat |
-| 2. Map | No 1936 history loads, every state has one owner, previews of the world, Europe and the Balkans | Not started: needs the game's `history/` and `map/` files (was Step 3 of the previous pass) |
-| 3. UI | No overlaps or clipped text at 1920×1080 in the owner's screenshots; politics mock-up approved first | Not started |
-| 4. Art | The contact sheet shows no placeholders; `docs/ART_PROMPTS.md` in batches of ten | Not started |
-| 5. Revise the game | Ranked list chosen by the owner; Assembly Vote minigame first | Not started |
+| 1. Stable | Every known error class fixed: equipment tokens, UI orientations, unknown tags, `recruit_character` outside history, on-action scope, vanilla history leaks | **Shipped as 0.4.0** (2026-12-07). Five classes fixed and guarded by `tools/checks/engine.py`; the history leaks are only partly fixed (characters now come from history files; the 1936/1939 armies, technologies, spirits and borders still load: Stage 2). Untested in game |
+| 2. Map | 1 January 1954 world replaces 1936 (WORLD_1954.md), leaders, Bulgaria and the Balkans in detail, preview PNGs | Needs the game files (state and province IDs, history file names, capitals) |
+| 3. UI | Dark style on every screen the player sees, 1920×1080 and 2560×1440 | Not started; vanilla screens need the game's `.gui` files |
+| 4. Art | Every placeholder listed, prompts in `docs/ART_PROMPTS.md`, `art_raw/` import | Not started |
+| 5. Gameplay | Cold War research tree, parliament and factions, AI, superevents, endings, Assembly Vote | Not started |
 
-Still open from the previous pass: **approval of the voice** (Step 5, `docs/review/opening_side_by_side.html`).
+Facts used for Stage 1 (sources, since the game folder is unreachable):
+- `recruit_character` is "Only usable in history files"; a recruitment on the last line of a block
+  fails (modding wiki, Effect and Character pages, read through the context7 text mirror).
+- `on_startup` "has a default scope of 'none'"; `on_monthly` "triggers each month for every country
+  separately"; `on_monthly_TAG` runs for that country only (wiki, On actions page).
+- Country tags: `tools/data/vanilla_tags.txt`, from two public tag lists (Wargamer, March 2024;
+  NeonLightsMedia). By them `CEY` and `DNZ` do not exist; Ceylon is `SRL`; `WGR` (West Germany) and
+  `DDR` exist, which matters for Stage 2.
+- **Assumption, untested:** the game loads a second history file for a tag when its name differs from
+  the game's own (`<TAG> - Iron Rose.txt`). `BUR_check_history` logs `[Iron Rose] ... did not load` to
+  `game.log` for every country where that is false.
 
 ## Next pass: a proper 1954 world and professional lore (owner's brief of 2026-12-05)
 
@@ -396,5 +405,6 @@ The tools encode these assumptions; each must be checked against the installed v
 | 2026-12-05 | 1 | Overhaul pass: vanilla audit (`docs/AUDIT.md`); `state_report.py` for Stage 1 (blocked on game files); owner's icon sheets cut and installed (`import_art.py`): every focus, spirit and technology has an icon; 74 tests |
 | 2026-12-05 | 1 | Next pass Step 4b: `gen_leaders.py` (successions 1954–1976, start cabinets, commanders, advisor traits), Bulgarian start cabinet, shared placeholder portraits, display fix for en dashes; 129 tests |
 | 2026-12-06 | 2 | Owner's five-stage brief recorded; `install.py` and `errorlog.py` for Stage 1; blocked on access to the laptop |
+| 2026-12-07 | 1 | Continuous-build brief. Stage 1 shipped as 0.4.0: `gen_history.py` (84 history files), `checks/engine.py` (8 codes), tag list, technologies as modifiers, top bar anchor, on-actions; INSTALL.txt, RELEASE_NOTES.md, `publish_release.py`; 164 tests |
 | 2026-12-06 | 1 | Stage 1 test build: alpha 0.3.0 published on `release` with a test checklist; owner tests locally; 159 tests |
 | 2026-12-05 | 1 | Next pass Step 5: `docs/STYLE_GUIDE.md`; timeline 1943–1954, five main characters and `BUR_prologue.1`–`.5` rewritten; `test_style.py`; side-by-side review page; reviewer's 14 contradictions and writing faults fixed; 145 tests. Stopped for approval of the voice |

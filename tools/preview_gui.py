@@ -254,9 +254,12 @@ def windows(only: str | None):
     gt = res.root.block("guiTypes")
     for pair in gt.pairs():
         if pair.key == "containerWindowType" and isinstance(pair.value, pdx.Block):
-            if only and only not in pair.value.value("name"):
-                continue
-            yield pair.value
+            # A full-width anchor window (the top bar) is previewed through the windows inside it.
+            inner = [p.value for p in pair.value.pairs() if p.key == "containerWindowType"]
+            for block in inner or [pair.value]:
+                if only and only not in block.value("name") and only not in pair.value.value("name"):
+                    continue
+                yield block
 
 
 def main(argv=None) -> int:
