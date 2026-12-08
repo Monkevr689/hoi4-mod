@@ -57,8 +57,3 @@ BUR_ending_soviet_occupation = {
 	}
 	BUR_superevent_varna_ships = yes
 }
-
-BUR_superevent_varna_ships = {
-	set_variable = { global.BUR_superevent_id = 5 }
-	BUR_superevent_show = yes
-}
