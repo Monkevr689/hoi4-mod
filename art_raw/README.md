@@ -28,3 +28,11 @@ photograph of a real person needs its source and licence added to this file.
 The names of the icons, in reading order, are in `tools/import_art.py` (`FOCUS`, `SPIRIT`, `TECH`,
 `BANNERS`). To add a sheet with the same grid: put it here, add its file name and its names there, and
 run `gen_art.py` and `gen_gui.py`.
+
+**Icon sheets (3 × 3).** Icons are prompted nine at a time (`docs/ART_PROMPTS.md`, "Icon sheets"). Save
+the sheet under its name (for example `BUR_sheet_ideology_icons_1.png`): each cell becomes one icon, in
+reading order. A single picture named after one icon still wins over the sheet.
+
+**After each upload** run `python3 tools/art_batch.py`: it imports everything here, rewrites
+`docs/ASSET_REGISTER.md` and `CREDITS.md`, and draws a contact sheet in `docs/art/CONTACT_SHEET.jpg`. A
+file whose name matches nothing is listed and left alone.

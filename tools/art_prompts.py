@@ -188,6 +188,7 @@ PROMPTS = {
 
 sys.path.insert(0, str(TOOLS))
 import gen_superevents  # noqa: E402
+import import_art  # noqa: E402
 
 for _s in gen_superevents.SUPEREVENTS:
     PROMPTS.setdefault(f"BUR_super_{_s.key}", _s.art)
@@ -211,6 +212,16 @@ def placeholders(root: Path = ROOT) -> list[Row]:
         if cells[0].endswith(" small"):
             continue
         rows.append(Row(cells[0], cells[1], cells[2], cells[3].strip("`")))
+    return rows
+
+
+def register_rows(root: Path = ROOT) -> list[Row]:
+    """Every row of the register, whatever its status."""
+    rows = []
+    for line in (root / REGISTER).read_text(encoding="utf-8").splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) == 7 and cells[4] in ("needed", "placeholder", "final"):
+            rows.append(Row(cells[0], cells[1], cells[2], cells[3].strip("`")))
     return rows
 
 
@@ -242,6 +253,37 @@ def entry(row: Row) -> list[str]:
     return lines
 
 
+def sheet_entry(stem: str, rows: list[Row]) -> list[str]:
+    """One prompt for a 3 × 3 sheet of icons (import_art.DROP_SHEETS); `rows` are its placeholders."""
+    names = import_art.DROP_SHEETS[stem]
+    by_name = {r.name: r for r in rows}
+    first = rows[0]
+    lines = [f"### Sheet: {stem}", "",
+             f"- **FICTIONAL** · 3 × 3 sheet of {first.kind.lower()}s · in game {first.size} each",
+             f"- **Save as:** `art_raw/{stem}.png`",
+             "- **Generate at:** 1024 × 1024 (square); cut into nine cells, the black background removed from "
+             "each (dark detail inside an icon is kept) and each fitted to the game's size.",
+             "- **Cells**, left to right, top to bottom:"]
+    for i in range(9):
+        if i < len(names):
+            name = names[i]
+            label, subject = PROMPTS[name]
+            done = "" if name in by_name else " (already final; draw it anyway to keep the grid)"
+            row = by_name.get(name)
+            where = f"in game {row.size}, `{row.path}`" if row else "already final"
+            lines.append(f"  {i + 1}. **{name}** · **{label}** · {where}{done}: {subject}")
+        else:
+            lines.append(f"  {i + 1}. empty: leave this cell plain black")
+    cells = "; ".join(f"{i + 1}. {PROMPTS[n][1].removeprefix('Emblem: ').rstrip('.')}"
+                      for i, n in enumerate(names))
+    empty = (f" Cells {len(names) + 1} to 9 are left empty, plain black." if len(names) < 9 else "")
+    prompt = (f"{HEAD} Fictional political emblems: a 3 × 3 grid of nine separate icons on one plain pure black "
+              f"background, read left to right, top to bottom: {cells}.{empty} Each icon is a flat, bold symbol "
+              "centred in its cell, with wide black space between the cells; no grid lines, no borders, no text, "
+              "readable when very small.")
+    return lines + ["", "```text", prompt, "```", ""]
+
+
 def build(root: Path = ROOT) -> str:
     rows = placeholders(root)
     counts = {}
@@ -259,10 +301,24 @@ def build(root: Path = ROOT) -> str:
            "generated (the mod's rule on real people): use a licensed photograph instead.", "",
            f"{len(rows)} images: " + ", ".join(f"{n} {k}" for k, n in sorted(counts.items())) + ". "
            f"They are grouped in batches of {BATCH}.", ""]
-    for i in range(0, len(rows), BATCH):
+    singles = [r for r in rows if import_art.sheet_of(r.name) is None]
+    for i in range(0, len(singles), BATCH):
         out += [f"## Batch {i // BATCH + 1}", ""]
-        for row in rows[i:i + BATCH]:
+        for row in singles[i:i + BATCH]:
             out += entry(row)
+    sheets = {}
+    for r in rows:
+        found = import_art.sheet_of(r.name)
+        if found:
+            sheets.setdefault(found[0], []).append(r)
+    if sheets:
+        out += ["## Icon sheets (one prompt, nine icons)", "",
+                "Each prompt makes a 3 × 3 sheet of icons. A single picture saved under one icon's own name "
+                f"(for example `art_raw/{import_art.drop_stem(next(iter(sheets.values()))[0].name)}.png`) still "
+                "replaces that icon alone, and wins over the sheet.", ""]
+        for stem in import_art.DROP_SHEETS:
+            if stem in sheets:
+                out += sheet_entry(stem, sheets[stem])
     return "\n".join(out).rstrip("\n") + "\n"
 
 

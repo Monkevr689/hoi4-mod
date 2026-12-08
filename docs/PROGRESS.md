@@ -5,7 +5,7 @@ Update this file at the end of every session. A new session must be able to cont
 ## Current state
 
 - **Phase:** 1 — The mod loads. **Status:** in progress. Phase 0 approved by the owner on 2026-12-05.
-- **Release:** **alpha 0.8.0** ("Superevents", 2026-12-08, Stage 4 of "MAKE IT REAL"): 34
+- **Release:** **alpha 0.9.0** ("Art Pipeline", 2026-12-08, Stage 5 of "MAKE IT REAL"): `docs/ASSET_REGISTER.md`, the player's CREDITS.md, ideology icons prompted as 3 × 3 sheets, `tools/art_batch.py` (one command per upload, with a contact sheet). Before it, **0.8.0** ("Superevents", 2026-12-08, Stage 4): 34
   superevents as one table of data (`tools/gen_superevents.py`), a context paragraph in the window,
   debug previews (game started with `-debug`), placeholder pictures and prompts for all, and an
   original sting that is not yet played (format unverified). Before it, **0.7.0** ("No Confidence",
@@ -50,9 +50,12 @@ by fixing them at game start. Nothing is "done" until its stage's check passes. 
 | 2. Research tree | **Blocked on the game files**: the replacement must supply every technology, equipment and unit ID the remaining game files still name |
 | 3. Interface | **Blocked on the game files** for overriding the game's `.gui` and `.gfx` by the same names. The generated `ui_style` textures and fonts could start without them |
 | 4. Superevents | **Done, shipped as 0.8.0 (2026-12-08); untested in game.** `tools/gen_superevents.py` holds 34 superevents as data (the five already called by content keep their ids and texts; 29 more for the coming of age, the end of the monarchy, the civil war and its end, each of the 14 ideologies taking power, each Balkan war and the Soviet intervention starting and ending, and every ending). It writes the effects, the localisation and a debug decision per superevent (category visible only with `-debug`). The window has a context paragraph (1000 × 760); `preview_gui.py` finds no overflow at 1920×1080 and 2560×1440 with the longest texts. Pictures: 33 stamped placeholders labelled with their key, prompts in `docs/ART_PROMPTS.md`. Sound: `tools/gen_sound.py` makes an original 3.4 s sting, shipped as a WAV but **not played**: the sound definition format must be matched to a game file first (`SOUND_VERIFIED`). Proof: `python3 tools/gen_superevents.py --report` and `tests/test_superevents.py` (16 tests). The 29 new superevents are reachable only from the debug previews until the content that calls them exists |
-| 5. Art pipeline | Mostly in place from earlier stages (`docs/ASSETS.md`, `docs/ART_PROMPTS.md`, `tools/import_art.py`); `ASSET_REGISTER.md`, `CREDITS.md` and the contact sheet still to do |
+| 5. Art pipeline | **Done, shipped as 0.9.0 (2026-12-08).** `tools/asset_register.py` writes `docs/ASSET_REGISTER.md`: 114 temporary, 141 owner's art, 22 original, 4 game sprites our content names (with where), the areas where the game's art still shows, and 4 missing images (Bulgarian ideology flags: no designs in the lore yet; the Pirin flag: no tag yet; the 1954 bookmark picture and loading screens: sizes need the game files). Each with file, size and format read from the file, status and licence; `--check` fails on an unregistered image, a missing file, a wrong size or an unknown licence. CREDITS.md is generated and shipped in the zip. Prompts: every picture has one, and the 14 ideology icons are now two 3 × 3 sheet prompts; every prompt says it is for a HOI4 mod and is marked REAL PLACE or FICTIONAL. Import: `tools/art_batch.py` classifies every file in `art_raw/`, slices 3 × 3 sheets, removes black by edge flood fill (dark detail inside icons kept, tested), writes DDS, registers sprites, rewrites prompts, register and credits, and draws `docs/art/CONTACT_SHEET.jpg`. No new art in `art_raw/` since 5 December, so nothing new was imported; the four photos without a known licence stay out. 13 tests (`tests/test_art_pipeline.py`) |
 
-**Where to continue.** In a Claude Code session on the laptop (or in this one once the laptop offers
+**Where to continue.** Stages 4 and 5 are done (0.8.0, 0.9.0). Stages 1–3 remain, and all three need the game
+files. With them: turn the superevent sound on (`SOUND_VERIFIED`, `docs/design/systems.md` §6.4) and run
+`asset_register.py --vanilla` for the game images' sizes. On each art upload: `tools/art_batch.py`.
+In a Claude Code session on the laptop (or in this one once the laptop offers
 the game folder to cloud sessions), from the repository:
 
 ```
@@ -447,6 +450,7 @@ The tools encode these assumptions; each must be checked against the installed v
 | 2026-12-06 | 2 | Owner's five-stage brief recorded; `install.py` and `errorlog.py` for Stage 1; blocked on access to the laptop |
 | 2026-12-07 | 1 | "MAKE IT REAL" brief: Stage 0 tool `leakage_report.py` and `docs/LEAKAGE.md` (mod side only), Stage 1 check `world_check.py` with map previews, `docs/REPLACED_PATHS.md` as the `replace_path` register; Stages 1–3 blocked on the game files; 220 tests |
 | 2026-12-08 | 1 | Stage 4: `gen_superevents.py` (34 superevents as data, context text, debug previews), `gen_sound.py` (sting, hook off until the format is checked), placeholders labelled by key; released as 0.8.0; 236 tests |
+| 2026-12-08 | 1 | Stage 5: `asset_register.py` (ASSET_REGISTER.md, CREDITS.md), 3 × 3 sheet prompts and import, `art_batch.py` with contact sheet; released as 0.9.0; 249 tests |
 | 2026-12-07 | 1 | Motion of no confidence, three successor cabinets, the Soviet crisis and the Soviet-occupation ending with superevent 5, shipped as 0.7.0; motion wording in the window; `gen_art.py --only` register fix; 209 tests |
 | 2026-12-07 | 1 | Stage 3 (windows at both resolutions), Stage 4 (`art_prompts.py`, drop-in import) and the Assembly Vote (`gen_assembly.py`, `test_assembly.py` with a script interpreter) shipped as 0.6.0; 197 tests |
 | 2026-12-07 | 1 | Voice shipped as 0.5.0: about 150 style fixes in localisation and lore, deferred contradictions fixed, succession descriptions restructured, `test_style.py` covers every text |

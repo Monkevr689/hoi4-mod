@@ -164,8 +164,14 @@ class ArtPromptTests(unittest.TestCase):
     def test_each_prompt_says_hoi4_mod_label_file_and_size(self):
         text = read(art_prompts.OUT)
         for row in art_prompts.placeholders():
-            block = text.split(f"### {row.name}\n", 1)[1].split("\n### ", 1)[0]
-            self.assertIn(f"`art_raw/{art_prompts.file_name(row)}`", block, row.name)
+            sheet = import_art.sheet_of(row.name)
+            if sheet:  # icons prompted nine at a time (Stage 5): the sheet's block names the icon
+                block = text.split(f"### Sheet: {sheet[0]}\n", 1)[1].split("\n### ", 1)[0]
+                self.assertIn(f"`art_raw/{sheet[0]}.png`", block, row.name)
+                self.assertIn(f"**{row.name}**", block)
+            else:
+                block = text.split(f"### {row.name}\n", 1)[1].split("\n### ", 1)[0]
+                self.assertIn(f"`art_raw/{art_prompts.file_name(row)}`", block, row.name)
             self.assertIn(f"in game {row.size}", block, row.name)
             self.assertRegex(block, r"\*\*(REAL PLACE|FICTIONAL|REAL PERSON)\*\*", row.name)
             if row.name not in self.REAL_PEOPLE:
@@ -200,7 +206,7 @@ class ArtPromptTests(unittest.TestCase):
             emblem = import_art.from_drop(raw / "BUR_royalist_icon.png", (32, 32), "Ideology icon")
             self.assertEqual(emblem.size, (32, 32))
             self.assertEqual(emblem.getpixel((0, 0))[3], 0, "the black background should be transparent")
-            def fake_drop_in(name):
+            def fake_drop_in(name, folder=None):
                 return raw / "BUR_BUL_kalin_nedev.png" if name == "BUR_BUL_kalin_nedev" else None
             with mock.patch.object(import_art, "drop_in", fake_drop_in):
                 rows = {e[0]: e for e in gen_art.entries()}

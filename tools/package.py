@@ -29,7 +29,7 @@ GAME_DIRS = {"common", "events", "history", "interface", "gfx", "localisation", 
              "sound", "portraits", "tutorial", "script", "gui", "dlc_metadata"}
 SKIP_SUFFIXES = (".md", ".py", ".pyc", ".orig", ".rej", ".bak", ".tmp")
 # Copied from docs/release/ next to the mod folder in dist/ and the zip (and on the release branch).
-RELEASE_DOCS = ("INSTALL.txt", "RELEASE_NOTES.md", "README.md", "LORE.md")
+RELEASE_DOCS = ("INSTALL.txt", "RELEASE_NOTES.md", "README.md", "LORE.md", "CREDITS.md")
 
 
 def collect(mod_root: Path, out=print) -> list[tuple[Path, str]]:

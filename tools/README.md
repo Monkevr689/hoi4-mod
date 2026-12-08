@@ -27,6 +27,8 @@ game install.
 | `gen_assembly.py` | Writes the Assembly Vote: six bills, the count, the parliamentarian's tools, the result events and their texts; `--balance` prints each bill's chance to pass |
 | `gen_superevents.py` | Every superevent as one table of data; writes their effects, localisation and debug preview decisions; `--report` lists them with picture and caller; `--check` |
 | `gen_sound.py` | Synthesises the superevent sting (`sound/BUR_superevent_sting.wav`); original, deterministic; `--check` |
+| `art_batch.py` | Stage 5: the one command after each upload to `art_raw/`: says what each file is, imports it (sheets sliced, black removed by edge flood fill, DDS written, sprites registered), rewrites the prompts, the register and the credits, and draws `docs/art/CONTACT_SHEET.jpg`; exits 1 if a file matches nothing |
+| `asset_register.py` | Writes `docs/ASSET_REGISTER.md` (every temporary, final, vanilla and missing image with file, size, format, status and licence) and the player's `CREDITS.md`; `--check` also fails on an unregistered image, a missing file, a wrong size or an unknown licence |
 | `art_prompts.py` | Writes `docs/ART_PROMPTS.md`: an image prompt, file name and size for every placeholder in `docs/ASSETS.md` (real people get a request for a licensed photograph instead); `--check` |
 | `preview_gui.py` | Renders the custom windows to PNG with their longest possible texts, and reports text overflow, labels too wide for buttons and overlaps; with `--screen`, lays them out on a 1920×1080 or 2560×1440 screen and reports windows off the screen or over the top bars |
 
@@ -105,6 +107,7 @@ tools/
 ├── validate.py, gen_placeholders.py, map_backup.py, package.py, gen_world.py, gen_leaders.py
 ├── gen_art.py, import_art.py, gen_gui.py, gen_assembly.py, preview_gui.py, state_report.py
 ├── leakage_report.py, world_check.py, gen_superevents.py, gen_sound.py
+├── asset_register.py, art_batch.py
 ├── validate_config.json   prefixes, ignored folders, derived sprite names, map limits, accepted issues
 ├── burlib/                script parser (pdx), localisation reader, project model, index, report,
 │                          image writers, asset register, world spec reader (worldspec),
@@ -225,6 +228,22 @@ and their stances, and the price of every tool are tables at the top of the file
 run `gen_gui.py` after changing those. The count is also written in Python (`count`): `--balance` prints
 every bill's votes and chance to pass, and `tests/test_assembly.py` runs the generated script through a
 small interpreter and checks it counts the same votes.
+
+## art_batch.py and asset_register.py (art, Stage 5)
+
+```bash
+python3 tools/art_batch.py [--sheet docs/art/CONTACT_SHEET.jpg]
+python3 tools/asset_register.py [--check] [--vanilla PATH]
+```
+
+Run `art_batch.py` after every upload to `art_raw/`. A file is recognised by its name: one of the owner's
+sheets (`import_art.SHEETS`, `BANNER_FILE`), a 3 × 3 icon sheet (`import_art.DROP_SHEETS`, one prompt in
+`docs/ART_PROMPTS.md` per sheet), a single picture named after a placeholder (its **Save as** name), or a
+photo listed in `import_art.PHOTOS` whose licence is in `art_raw/README.md`. Anything else is listed as
+matching nothing and left alone. Icons lose their black background by a flood fill from the edge of each
+cell, so black inside an icon (a hole, an outline, a shadow) stays opaque (`tests/test_art_pipeline.py`
+plants such icons). `asset_register.py` reads sizes and formats from the files; with `--vanilla` it also
+measures the game's images that our content names.
 
 ## gen_superevents.py
 

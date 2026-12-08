@@ -332,6 +332,50 @@ def from_drop(path: Path, size: tuple[int, int], kind: str) -> Image.Image:
     return _cover(img.convert("RGB"), size)
 
 
+# --- drop-in icon sheets: nine icons from one prompt ----------------------------------------------------
+# A 3 × 3 grid of icons on black (docs/ART_PROMPTS.md has one prompt per sheet). Cells are read left to
+# right, top to bottom. Each cell is found at the emptiest line between icons, its black background is
+# removed by the same edge flood fill as the owner's sheets (dark detail inside an icon stays), and it is
+# fitted to the game's size. A single drop-in named after one icon wins over its sheet.
+IDEOLOGY_ORDER = ("royalist", "constitutionalist", "liberal", "socdem", "agrarian", "marxist", "natcom",
+                  "libsoc", "chrdem", "junta", "natcon", "fascist", "technocrat", "federalist")
+DROP_SHEETS = {
+    "BUR_sheet_ideology_icons_1": tuple(f"BUR_{k} icon" for k in IDEOLOGY_ORDER[:9]),
+    "BUR_sheet_ideology_icons_2": tuple(f"BUR_{k} icon" for k in IDEOLOGY_ORDER[9:]),
+}
+
+
+def sheet_of(asset: str) -> tuple[str, int] | None:
+    """(sheet stem, cell index) of an icon that has a sheet prompt, else None."""
+    for stem, names in DROP_SHEETS.items():
+        if asset in names:
+            return stem, names.index(asset)
+    return None
+
+
+def sheet_source(asset: str, raw: Path = RAW) -> tuple[Path, int] | None:
+    """The sheet file in art_raw/ that holds this icon, and its cell, if the owner has uploaded it."""
+    found = sheet_of(asset)
+    if found is None:
+        return None
+    path = drop_in(found[0], raw)
+    return (path, found[1]) if path else None
+
+
+def sheet_cells(rgb: np.ndarray) -> list[tuple[int, int, int, int]]:
+    """The nine cells (x0, y0, x1, y1) of a 3 × 3 icon sheet, in reading order."""
+    content = rgb.max(axis=2) > 30
+    rows = _split(content.sum(axis=1), 3)
+    cols = _split(content.sum(axis=0), 3)
+    return [(c0, r0, c1, r1) for r0, r1 in rows for c0, c1 in cols]
+
+
+def from_sheet(path: Path, index: int, size: tuple[int, int]) -> Image.Image:
+    rgb = np.asarray(Image.open(path).convert("RGB"))
+    x0, y0, x1, y1 = sheet_cells(rgb)[index]
+    return fit(cut_out(rgb[y0:y1, x0:x1]), size)
+
+
 def small_from_large(big: Image.Image, size: tuple[int, int]) -> Image.Image:
     """The advisor portrait: the head and shoulders of the large portrait (gen_art.make_small_portrait)."""
     h = round(big.width * size[1] / size[0])
@@ -457,6 +501,33 @@ def slug(key: str) -> str:
     return key.replace(":", "_")
 
 
+def classify_raw(rows, raw: Path = RAW) -> dict[str, str]:
+    """What each file in art_raw/ is: a known sheet, a 3 × 3 drop-in sheet, a drop-in for a register row,
+    a licensed photo, or a file that matches nothing (to be renamed). `rows` are the register rows
+    (art_prompts.register_rows)."""
+    by_stem = {drop_stem(r.name): r for r in rows}
+    known = {s.file: f"icon sheet ({len(s.names)} icons)" for s in SHEETS.values()}
+    known[BANNER_FILE] = f"collage sheet ({len(BANNERS)} collages)"
+    for name, (f, _box) in PHOTOS.items():
+        known[f] = f"licensed photo ({name}; art_raw/README.md)"
+    out = {}
+    for f in sorted(raw.iterdir()) if raw.is_dir() else []:
+        if f.name in known:
+            out[f.name] = known[f.name]
+        elif f.suffix.lower() not in DROP_EXTS:
+            if f.name != "README.md":
+                out[f.name] = "not an image this pipeline reads (PNG, JPG or WEBP)"
+        elif f.stem in DROP_SHEETS:
+            names = DROP_SHEETS[f.stem]
+            out[f.name] = f"3 × 3 sheet: {len(names)} icons ({', '.join(names)})"
+        elif f.stem in by_stem:
+            r = by_stem[f.stem]
+            out[f.name] = f"drop-in for {r.name} ({r.kind}, {r.size})"
+        else:
+            out[f.name] = "MATCHES NOTHING: rename it to a 'Save as' name of docs/ART_PROMPTS.md"
+    return out
+
+
 # --- checks and the contact sheet ---------------------------------------------------------------------
 def missing() -> dict[str, list[str]]:
     """Focuses, spirits and BUR technologies in the mod without imported art."""
@@ -576,12 +647,8 @@ def main(argv=None) -> int:
                 print(f"  {item}")
     if args.drops:
         import art_prompts
-        names = {drop_stem(r.name): r for r in art_prompts.placeholders()}
-        sheets = {s.file for s in SHEETS.values()} | {BANNER_FILE} | {f for f, _box in PHOTOS.values()}
-        for f in sorted(RAW.iterdir()):
-            if f.suffix.lower() in DROP_EXTS and f.name not in sheets:
-                row = names.get(f.stem)
-                print(f"  {f.name}: " + (f"replaces {row.name} ({row.kind})" if row else "matches no placeholder"))
+        for f, what in classify_raw(art_prompts.register_rows()).items():
+            print(f"  {f}: {what}")
     return 0
 
 

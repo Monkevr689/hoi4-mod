@@ -14,148 +14,6 @@ Labels: **REAL PLACE** shows a place that exists; **FICTIONAL** is invented; **R
 
 ## Batch 1
 
-### BUR_royalist icon
-
-- **FICTIONAL** · Ideology icon · in game 32 × 32 · `gfx/interface/ideologies/BUR_royalist.dds`
-- **Save as:** `art_raw/BUR_royalist_icon.png`
-- **Generate at:** 1024 × 1024 (square); the black background becomes transparent; one bold shape that reads at the size of a fingernail.
-
-```text
-Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblem. Emblem: a simple royal crown, gold on black. A flat, bold symbol centred on a plain pure black background, no text, no border, readable when very small.
-```
-
-### BUR_constitutionalist icon
-
-- **FICTIONAL** · Ideology icon · in game 32 × 32 · `gfx/interface/ideologies/BUR_constitutionalist.dds`
-- **Save as:** `art_raw/BUR_constitutionalist_icon.png`
-- **Generate at:** 1024 × 1024 (square); the black background becomes transparent; one bold shape that reads at the size of a fingernail.
-
-```text
-Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblem. Emblem: balanced scales over an open book, gold on black. A flat, bold symbol centred on a plain pure black background, no text, no border, readable when very small.
-```
-
-### BUR_liberal icon
-
-- **FICTIONAL** · Ideology icon · in game 32 × 32 · `gfx/interface/ideologies/BUR_liberal.dds`
-- **Save as:** `art_raw/BUR_liberal_icon.png`
-- **Generate at:** 1024 × 1024 (square); the black background becomes transparent; one bold shape that reads at the size of a fingernail.
-
-```text
-Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblem. Emblem: a burning torch, gold flame, on black. A flat, bold symbol centred on a plain pure black background, no text, no border, readable when very small.
-```
-
-### BUR_socdem icon
-
-- **FICTIONAL** · Ideology icon · in game 32 × 32 · `gfx/interface/ideologies/BUR_socdem.dds`
-- **Save as:** `art_raw/BUR_socdem_icon.png`
-- **Generate at:** 1024 × 1024 (square); the black background becomes transparent; one bold shape that reads at the size of a fingernail.
-
-```text
-Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblem. Emblem: a single red rose, on black. A flat, bold symbol centred on a plain pure black background, no text, no border, readable when very small.
-```
-
-### BUR_agrarian icon
-
-- **FICTIONAL** · Ideology icon · in game 32 × 32 · `gfx/interface/ideologies/BUR_agrarian.dds`
-- **Save as:** `art_raw/BUR_agrarian_icon.png`
-- **Generate at:** 1024 × 1024 (square); the black background becomes transparent; one bold shape that reads at the size of a fingernail.
-
-```text
-Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblem. Emblem: a sheaf of wheat, orange and gold, on black. A flat, bold symbol centred on a plain pure black background, no text, no border, readable when very small.
-```
-
-### BUR_marxist icon
-
-- **FICTIONAL** · Ideology icon · in game 32 × 32 · `gfx/interface/ideologies/BUR_marxist.dds`
-- **Save as:** `art_raw/BUR_marxist_icon.png`
-- **Generate at:** 1024 × 1024 (square); the black background becomes transparent; one bold shape that reads at the size of a fingernail.
-
-```text
-Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblem. Emblem: a plain five-pointed red star, on black. A flat, bold symbol centred on a plain pure black background, no text, no border, readable when very small.
-```
-
-### BUR_natcom icon
-
-- **FICTIONAL** · Ideology icon · in game 32 × 32 · `gfx/interface/ideologies/BUR_natcom.dds`
-- **Save as:** `art_raw/BUR_natcom_icon.png`
-- **Generate at:** 1024 × 1024 (square); the black background becomes transparent; one bold shape that reads at the size of a fingernail.
-
-```text
-Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblem. Emblem: a five-pointed red star inside a wreath of oak leaves, on black. A flat, bold symbol centred on a plain pure black background, no text, no border, readable when very small.
-```
-
-### BUR_libsoc icon
-
-- **FICTIONAL** · Ideology icon · in game 32 × 32 · `gfx/interface/ideologies/BUR_libsoc.dds`
-- **Save as:** `art_raw/BUR_libsoc_icon.png`
-- **Generate at:** 1024 × 1024 (square); the black background becomes transparent; one bold shape that reads at the size of a fingernail.
-
-```text
-Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblem. Emblem: a broken chain, black and red, on black. A flat, bold symbol centred on a plain pure black background, no text, no border, readable when very small.
-```
-
-### BUR_chrdem icon
-
-- **FICTIONAL** · Ideology icon · in game 32 × 32 · `gfx/interface/ideologies/BUR_chrdem.dds`
-- **Save as:** `art_raw/BUR_chrdem_icon.png`
-- **Generate at:** 1024 × 1024 (square); the black background becomes transparent; one bold shape that reads at the size of a fingernail.
-
-```text
-Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblem. Emblem: a plain Orthodox cross, blue and white, on black. A flat, bold symbol centred on a plain pure black background, no text, no border, readable when very small.
-```
-
-### BUR_junta icon
-
-- **FICTIONAL** · Ideology icon · in game 32 × 32 · `gfx/interface/ideologies/BUR_junta.dds`
-- **Save as:** `art_raw/BUR_junta_icon.png`
-- **Generate at:** 1024 × 1024 (square); the black background becomes transparent; one bold shape that reads at the size of a fingernail.
-
-```text
-Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblem. Emblem: a plain steel army helmet, olive green, on black. A flat, bold symbol centred on a plain pure black background, no text, no border, readable when very small.
-```
-
-## Batch 2
-
-### BUR_natcon icon
-
-- **FICTIONAL** · Ideology icon · in game 32 × 32 · `gfx/interface/ideologies/BUR_natcon.dds`
-- **Save as:** `art_raw/BUR_natcon_icon.png`
-- **Generate at:** 1024 × 1024 (square); the black background becomes transparent; one bold shape that reads at the size of a fingernail.
-
-```text
-Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblem. Emblem: a heater shield, dark blue with a gold rim, on black. A flat, bold symbol centred on a plain pure black background, no text, no border, readable when very small.
-```
-
-### BUR_fascist icon
-
-- **FICTIONAL** · Ideology icon · in game 32 × 32 · `gfx/interface/ideologies/BUR_fascist.dds`
-- **Save as:** `art_raw/BUR_fascist_icon.png`
-- **Generate at:** 1024 × 1024 (square); the black background becomes transparent; one bold shape that reads at the size of a fingernail.
-
-```text
-Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblem. Emblem: a plain dagger pointing down, grey steel, on black. Not the symbol of any real movement. A flat, bold symbol centred on a plain pure black background, no text, no border, readable when very small.
-```
-
-### BUR_technocrat icon
-
-- **FICTIONAL** · Ideology icon · in game 32 × 32 · `gfx/interface/ideologies/BUR_technocrat.dds`
-- **Save as:** `art_raw/BUR_technocrat_icon.png`
-- **Generate at:** 1024 × 1024 (square); the black background becomes transparent; one bold shape that reads at the size of a fingernail.
-
-```text
-Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblem. Emblem: a cog wheel, steel blue, on black. A flat, bold symbol centred on a plain pure black background, no text, no border, readable when very small.
-```
-
-### BUR_federalist icon
-
-- **FICTIONAL** · Ideology icon · in game 32 × 32 · `gfx/interface/ideologies/BUR_federalist.dds`
-- **Save as:** `art_raw/BUR_federalist_icon.png`
-- **Generate at:** 1024 × 1024 (square); the black background becomes transparent; one bold shape that reads at the size of a fingernail.
-
-```text
-Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblem. Emblem: three interlocking rings, green and gold, on black. A flat, bold symbol centred on a plain pure black background, no text, no border, readable when very small.
-```
-
 ### Mod thumbnail
 
 - **FICTIONAL** · Launcher thumbnail · in game 512 × 512 · `thumbnail.png`
@@ -204,8 +62,6 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Ficti
 - **Save as:** `art_raw/BUR_BUL_kosta_lulchev.png`
 - **Do not generate.** Find a photograph of kosta Lulchev, Bulgarian social democrat (1882–1965). that is in the public domain or under a free licence (Wikimedia Commons lists the licence on each file's page). Save it under the name above and add its source and licence to `art_raw/README.md`.
 
-## Batch 3
-
 ### BUR_BUL_nikola_petkov
 
 - **REAL PERSON** · Leader portrait · in game 156 × 210 · `gfx/leaders/BUL/BUR_BUL_nikola_petkov.dds`
@@ -237,6 +93,8 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Ficti
 ```text
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional: Head-and-shoulders portrait of a Bulgarian tobacco workers' organiser, a woman of 38: hair in a bun, a plain dark dress and cardigan, a direct gaze. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern. The person is invented and must not resemble any real person.
 ```
+
+## Batch 2
 
 ### BUR_BUL_teodor_zahariev
 
@@ -298,8 +156,6 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Ficti
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Real place: Vrana Palace on the eastern edge of Sofia on a winter night in 1954: a two-storey royal residence among bare trees, snow on the ground, one lit window upstairs, a grey 1950s saloon car at the iron gate. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern.
 ```
 
-## Batch 4
-
 ### BUR_evt_chancery_papers
 
 - **FICTIONAL** · Event picture · in game 210 × 176 · `gfx/event_pictures/BUR/BUR_evt_chancery_papers.dds`
@@ -339,6 +195,8 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Ficti
 ```text
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional: A Soviet colonel in a greatcoat and peaked cap standing beside a black 1950s Soviet saloon car in a snowy Sofia street, his face in shadow. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern.
 ```
+
+## Batch 3
 
 ### BUR_evt_general_staff
 
@@ -400,8 +258,6 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Real 
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Real place: The Shipka Pass in the Balkan Mountains in winter: a winding road over a snowy ridge, the stone memorial tower on the summit, a column of soldiers in 1940s greatcoats climbing. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern.
 ```
 
-## Batch 5
-
 ### BUR_evt_press
 
 - **FICTIONAL** · Event picture · in game 210 × 176 · `gfx/event_pictures/BUR/BUR_evt_press.dds`
@@ -441,6 +297,8 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Real 
 ```text
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional: A palace guard booth at night: a paraffin lamp, an open logbook with handwritten columns, one line underlined in red pencil, snow outside the window. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern.
 ```
+
+## Batch 4
 
 ### BUR_evt_spring
 
@@ -502,8 +360,6 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Ficti
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Real place: A wide view of a royal funeral procession crossing Sofia in falling snow, January 1954: a gun carriage with a flag-draped coffin, lines of soldiers, thousands of mourners in black, the Alexander Nevsky Cathedral behind; no recognisable faces. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern.
 ```
 
-## Batch 6
-
 ### BUR_super_first_cache
 
 - **FICTIONAL** · Superevent image · in game 900 × 420 · `gfx/interface/superevents/BUR_super_first_cache.dds`
@@ -539,6 +395,8 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Ficti
 ```text
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional: Head-and-shoulders portrait of a Bulgarian weapons engineer of 49: receding hair, glasses, an old pre-war suit, ink on his fingers. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern. The person is invented and must not resemble any real person.
 ```
+
+## Batch 5
 
 ### BUR_BUL_rusi_chakalov
 
@@ -600,8 +458,6 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Ficti
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional: Head-and-shoulders portrait of a grey-haired official of about 65 with a receding hairline and round glasses, dark suit. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern. The person is invented and must not resemble any real person.
 ```
 
-## Batch 7
-
 ### BUR_world_civilian_3
 
 - **FICTIONAL** · Leader portrait (shared) · in game 156 × 210 · `gfx/leaders/BUR_world/BUR_world_civilian_3.dds`
@@ -641,6 +497,8 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Ficti
 ```text
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional: Head-and-shoulders portrait of a party official of about 60 with a receding hairline and a moustache, plain dark suit. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern. The person is invented and must not resemble any real person.
 ```
+
+## Batch 6
 
 ### BUR_world_military_1
 
@@ -702,8 +560,6 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Real 
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Real place: The National Assembly building in Sofia on a summer morning in 1955: an honour guard on the steps, flags of Bulgaria, a crowd held back by police lines, seen from across the square; no recognisable faces. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern.
 ```
 
-## Batch 8
-
 ### BUR_super_monarchy_ends
 
 - **REAL PLACE** · Superevent image · in game 900 × 420 · `gfx/interface/superevents/BUR_super_monarchy_ends.dds`
@@ -743,6 +599,8 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Ficti
 ```text
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional: An empty government office in Sofia after a civil war: papers on the floor, a portrait frame taken down from the wall leaving a pale mark, a telephone off its hook; no people. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern.
 ```
+
+## Batch 7
 
 ### BUR_super_ending_nuclear
 
@@ -804,8 +662,6 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Ficti
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional: Peasants in 1950s Bulgarian village clothes gathered under orange banners in a market square, carts and oxen, a speaker's platform made of planks. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern.
 ```
 
-## Batch 9
-
 ### BUR_super_regime_marxist
 
 - **FICTIONAL** · Superevent image · in game 900 × 420 · `gfx/interface/superevents/BUR_super_regime_marxist.dds`
@@ -845,6 +701,8 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Ficti
 ```text
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional: Party leaders in dark suits seated around a long table in a monastery refectory, an Orthodox cleric at the head, candles and icons; no recognisable faces. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern.
 ```
+
+## Batch 8
 
 ### BUR_super_regime_junta
 
@@ -906,8 +764,6 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Ficti
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Real place: The Kresna Gorge on the Struma river in Bulgaria: a narrow road and railway between steep rocky slopes, 1950s army trucks and artillery on the road, smoke rising further up the valley. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern.
 ```
 
-## Batch 10
-
 ### BUR_super_peace_macedonia
 
 - **REAL PLACE** · Superevent image · in game 900 × 420 · `gfx/interface/superevents/BUR_super_peace_macedonia.dds`
@@ -948,6 +804,8 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Real 
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Real place: The flat wheat fields of the Dobruja plateau near Silistra in summer, 1950s: tanks and trucks crossing the fields, a village with a well sweep, dust rising. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern.
 ```
 
+## Batch 9
+
 ### BUR_super_peace_dobruja
 
 - **REAL PLACE** · Superevent image · in game 900 × 420 · `gfx/interface/superevents/BUR_super_peace_dobruja.dds`
@@ -986,4 +844,48 @@ Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Real 
 
 ```text
 Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional: Archive boxes tied with string and sealed with red wax on a long table, a key on a ring, a lamp being switched off in a vaulted room; no people. Style: like a 1950s press photograph or a dark oil painting; charcoal, sepia and bone tones with one accent of rust red; grainy and worn; serious, not heroic. No text, no letters, no logos, no watermark, no frame, nothing modern.
+```
+
+## Icon sheets (one prompt, nine icons)
+
+Each prompt makes a 3 × 3 sheet of icons. A single picture saved under one icon's own name (for example `art_raw/BUR_royalist_icon.png`) still replaces that icon alone, and wins over the sheet.
+
+### Sheet: BUR_sheet_ideology_icons_1
+
+- **FICTIONAL** · 3 × 3 sheet of ideology icons · in game 32 × 32 each
+- **Save as:** `art_raw/BUR_sheet_ideology_icons_1.png`
+- **Generate at:** 1024 × 1024 (square); cut into nine cells, the black background removed from each (dark detail inside an icon is kept) and each fitted to the game's size.
+- **Cells**, left to right, top to bottom:
+  1. **BUR_royalist icon** · **FICTIONAL** · in game 32 × 32, `gfx/interface/ideologies/BUR_royalist.dds`: Emblem: a simple royal crown, gold on black.
+  2. **BUR_constitutionalist icon** · **FICTIONAL** · in game 32 × 32, `gfx/interface/ideologies/BUR_constitutionalist.dds`: Emblem: balanced scales over an open book, gold on black.
+  3. **BUR_liberal icon** · **FICTIONAL** · in game 32 × 32, `gfx/interface/ideologies/BUR_liberal.dds`: Emblem: a burning torch, gold flame, on black.
+  4. **BUR_socdem icon** · **FICTIONAL** · in game 32 × 32, `gfx/interface/ideologies/BUR_socdem.dds`: Emblem: a single red rose, on black.
+  5. **BUR_agrarian icon** · **FICTIONAL** · in game 32 × 32, `gfx/interface/ideologies/BUR_agrarian.dds`: Emblem: a sheaf of wheat, orange and gold, on black.
+  6. **BUR_marxist icon** · **FICTIONAL** · in game 32 × 32, `gfx/interface/ideologies/BUR_marxist.dds`: Emblem: a plain five-pointed red star, on black.
+  7. **BUR_natcom icon** · **FICTIONAL** · in game 32 × 32, `gfx/interface/ideologies/BUR_natcom.dds`: Emblem: a five-pointed red star inside a wreath of oak leaves, on black.
+  8. **BUR_libsoc icon** · **FICTIONAL** · in game 32 × 32, `gfx/interface/ideologies/BUR_libsoc.dds`: Emblem: a broken chain, black and red, on black.
+  9. **BUR_chrdem icon** · **FICTIONAL** · in game 32 × 32, `gfx/interface/ideologies/BUR_chrdem.dds`: Emblem: a plain Orthodox cross, blue and white, on black.
+
+```text
+Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblems: a 3 × 3 grid of nine separate icons on one plain pure black background, read left to right, top to bottom: 1. a simple royal crown, gold on black; 2. balanced scales over an open book, gold on black; 3. a burning torch, gold flame, on black; 4. a single red rose, on black; 5. a sheaf of wheat, orange and gold, on black; 6. a plain five-pointed red star, on black; 7. a five-pointed red star inside a wreath of oak leaves, on black; 8. a broken chain, black and red, on black; 9. a plain Orthodox cross, blue and white, on black. Each icon is a flat, bold symbol centred in its cell, with wide black space between the cells; no grid lines, no borders, no text, readable when very small.
+```
+
+### Sheet: BUR_sheet_ideology_icons_2
+
+- **FICTIONAL** · 3 × 3 sheet of ideology icons · in game 32 × 32 each
+- **Save as:** `art_raw/BUR_sheet_ideology_icons_2.png`
+- **Generate at:** 1024 × 1024 (square); cut into nine cells, the black background removed from each (dark detail inside an icon is kept) and each fitted to the game's size.
+- **Cells**, left to right, top to bottom:
+  1. **BUR_junta icon** · **FICTIONAL** · in game 32 × 32, `gfx/interface/ideologies/BUR_junta.dds`: Emblem: a plain steel army helmet, olive green, on black.
+  2. **BUR_natcon icon** · **FICTIONAL** · in game 32 × 32, `gfx/interface/ideologies/BUR_natcon.dds`: Emblem: a heater shield, dark blue with a gold rim, on black.
+  3. **BUR_fascist icon** · **FICTIONAL** · in game 32 × 32, `gfx/interface/ideologies/BUR_fascist.dds`: Emblem: a plain dagger pointing down, grey steel, on black. Not the symbol of any real movement.
+  4. **BUR_technocrat icon** · **FICTIONAL** · in game 32 × 32, `gfx/interface/ideologies/BUR_technocrat.dds`: Emblem: a cog wheel, steel blue, on black.
+  5. **BUR_federalist icon** · **FICTIONAL** · in game 32 × 32, `gfx/interface/ideologies/BUR_federalist.dds`: Emblem: three interlocking rings, green and gold, on black.
+  6. empty: leave this cell plain black
+  7. empty: leave this cell plain black
+  8. empty: leave this cell plain black
+  9. empty: leave this cell plain black
+
+```text
+Image for a Hearts of Iron IV mod (a strategy game set in Bulgaria, 1954). Fictional political emblems: a 3 × 3 grid of nine separate icons on one plain pure black background, read left to right, top to bottom: 1. a plain steel army helmet, olive green, on black; 2. a heater shield, dark blue with a gold rim, on black; 3. a plain dagger pointing down, grey steel, on black. Not the symbol of any real movement; 4. a cog wheel, steel blue, on black; 5. three interlocking rings, green and gold, on black. Cells 6 to 9 are left empty, plain black. Each icon is a flat, bold symbol centred in its cell, with wide black space between the cells; no grid lines, no borders, no text, readable when very small.
 ```

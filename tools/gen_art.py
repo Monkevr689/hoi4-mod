@@ -1225,7 +1225,14 @@ def with_drop_in(entry):
     large = name[:-len(" small")] if name.endswith(" small") else None
     src = import_art.drop_in(large or name)
     if src is None:
-        return entry
+        cell = import_art.sheet_source(name)
+        if cell is None:
+            return entry
+        sheet, index = cell
+
+        def build(p=sheet, i=index, s=tuple(size)):
+            return import_art.from_sheet(p, i, s)
+        return (name, kind, size, rel, "final", f"Owner's art: art_raw/{sheet.name}, cell {index + 1}", build)
     note = f"Owner's art: art_raw/{src.name}"
     if large:
         def build(p=src, s=tuple(size)):
