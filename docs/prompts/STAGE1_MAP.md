@@ -92,6 +92,5 @@ Every province in exactly one state and one strategic region, unique colours, de
    (it only touches `mod/iron_rose/` and `mod/iron_rose.mod`).
 5. Final message: what changed, what is still vanilla, the release link
    (https://github.com/Monkevr689/hoi4-mod/archive/refs/heads/release.zip), and three things to look at in
-   game. Say plainly that nothing is verified in the game until the owner runs it and sends
-   `Documents\Paradox Interactive\Hearts of Iron IV\logs\error.log`; then read it and fix every error from
-   our files.
+   game. The owner tests in the game and reports what is wrong; do not ask for error logs. Say plainly
+   which parts are only checked by tools and not yet run in the game.
