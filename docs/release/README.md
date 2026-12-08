@@ -1,4 +1,4 @@
-# Iron Rose — alpha 0.7.0 ("No Confidence")
+# Iron Rose — alpha 0.8.0 ("Superevents")
 
 An original alternate-history total conversion for **Hearts of Iron IV**, centred on the Kingdom of
 Bulgaria from **1 January 1954** to **31 December 1976**.
@@ -16,6 +16,10 @@ The full story so far is in **[LORE.md](LORE.md)**.
 This is an **early alpha**, not the finished mod. What changed, what is still untested and what is
 needed next are in **[RELEASE_NOTES.md](RELEASE_NOTES.md)**. Installing takes three steps:
 **[INSTALL.txt](INSTALL.txt)**.
+
+### New in 0.8
+- **Superevents with context.** Every superevent now explains what happened and what it starts. There
+  are 34 written; five appear in play so far, and all can be previewed in a game started with `-debug`.
 
 ### New in 0.7
 - **Governments can fall.** When Coalition Stability drops below 31, the opposition tables a motion of

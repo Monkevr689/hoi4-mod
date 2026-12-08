@@ -200,11 +200,26 @@ For the USSR and for the West, a posture value (0–100) is recomputed monthly:
 
 ## 6. Presentation
 
-### 6.1 Superevents (Phase 3 onward)
-Full-screen with image and music: The Tsar Is Dead; The Oath (or The Oath Denied); The Republic;
-Civil War; The Ides of March 1957; The Varna Crisis; War in the Balkans; The Federation; The Bomb
-(extreme paths only); Soviet Tanks in Sofia; Helsinki; each path's final ending. Implementation: vanilla superevent
-support if the installed version offers it, otherwise a custom scripted GUI (checked in Phase 1).
+### 6.1 Superevents
+One reusable window (`BUR_superevent_window`, a scripted GUI) shows every superevent: a 900 × 420
+picture, the headline, the place and date, a short quote with its attribution, a context paragraph of
+up to five lines and one button. A superevent is **one entry of data** in `tools/gen_superevents.py`
+and one picture: the generator writes its effect (`BUR_superevent_<key>`), its localisation, its
+picture in the window and a debug preview decision. Since 0.8 there are 34 (`gen_superevents.py
+--report` lists them): the five of the Regency already called by content (the opening, the Tsar's
+death, the funeral, the first cache, the ships at Varna), and 29 written ahead of the content that will
+call them: the coming of age, the end of the monarchy, the civil war and its end, one per ideology
+taking power, the start and end of each Balkan war and of a Soviet intervention, and every ending.
+
+Rules: quotes come from fictional characters and documents, or from Boris III (D-014); no other real
+person is quoted. Each context paragraph says what happened and what it starts, as every event does.
+The fascist superevent is told by a victim of the Legion. Simeon II's exile is told with dignity.
+Pictures stay placeholders (stamped "PROVISIONAL" and labelled with the key) until the owner's art
+arrives; each has a prompt in `docs/ART_PROMPTS.md`.
+
+**Debug previews:** start the game with `-debug`; the decision category "Debug: Superevents" (visible
+only then) holds one decision per superevent that shows its window to that player and changes nothing
+else.
 
 ### 6.2 News events
 What the world's press says, often different from what the player knows. Each major Bulgarian event
@@ -216,6 +231,13 @@ the timeline). Custom loading screen art (placeholder until supplied).
 
 ### 6.4 Music and sound
 Optional; listed as assets. No copyrighted music.
+
+**Superevent sting (0.8):** a 3.4-second cue synthesised by `tools/gen_sound.py` (a low drum stroke, a
+struck bell and a slow A-minor swell; original, no samples), shipped as
+`sound/BUR_superevent_sting.wav`. It is **not yet played**: a sound must be defined in a file under
+`sound/` before `scoped_sound_effect` can play it, and that file's format has not been matched to a game
+file. When it is, set `SOUND_VERIFIED = True` in `tools/gen_superevents.py`, add the definition and
+re-run the generator: every superevent then plays it for each human player.
 
 ## 7. AI
 

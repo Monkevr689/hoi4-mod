@@ -25,6 +25,8 @@ game install.
 | `import_art.py` | Cuts the owner's icon sheets in `art_raw/` into icons (black background removed), holds the table of which icon each focus, spirit, technology and superevent uses, makes a contact sheet, and imports single pictures named after a placeholder (`--drops` lists them) |
 | `gen_gui.py` | Writes the custom interface and the minigame plumbing (windows, sprites, scripted GUIs, scripted localisation, generated effects and triggers) |
 | `gen_assembly.py` | Writes the Assembly Vote: six bills, the count, the parliamentarian's tools, the result events and their texts; `--balance` prints each bill's chance to pass |
+| `gen_superevents.py` | Every superevent as one table of data; writes their effects, localisation and debug preview decisions; `--report` lists them with picture and caller; `--check` |
+| `gen_sound.py` | Synthesises the superevent sting (`sound/BUR_superevent_sting.wav`); original, deterministic; `--check` |
 | `art_prompts.py` | Writes `docs/ART_PROMPTS.md`: an image prompt, file name and size for every placeholder in `docs/ASSETS.md` (real people get a request for a licensed photograph instead); `--check` |
 | `preview_gui.py` | Renders the custom windows to PNG with their longest possible texts, and reports text overflow, labels too wide for buttons and overlaps; with `--screen`, lays them out on a 1920×1080 or 2560×1440 screen and reports windows off the screen or over the top bars |
 
@@ -102,7 +104,7 @@ rewritten, add it to §10 and to the test's list.
 tools/
 ├── validate.py, gen_placeholders.py, map_backup.py, package.py, gen_world.py, gen_leaders.py
 ├── gen_art.py, import_art.py, gen_gui.py, gen_assembly.py, preview_gui.py, state_report.py
-├── leakage_report.py, world_check.py
+├── leakage_report.py, world_check.py, gen_superevents.py, gen_sound.py
 ├── validate_config.json   prefixes, ignored folders, derived sprite names, map limits, accepted issues
 ├── burlib/                script parser (pdx), localisation reader, project model, index, report,
 │                          image writers, asset register, world spec reader (worldspec),
@@ -223,6 +225,32 @@ and their stances, and the price of every tool are tables at the top of the file
 run `gen_gui.py` after changing those. The count is also written in Python (`count`): `--balance` prints
 every bill's votes and chance to pass, and `tests/test_assembly.py` runs the generated script through a
 small interpreter and checks it counts the same votes.
+
+## gen_superevents.py
+
+```bash
+python3 tools/gen_superevents.py [--check] [--report]
+```
+
+Writes, and owns, `common/scripted_effects/BUR_superevent_effects.txt`,
+`common/decisions/categories/BUR_debug_categories.txt`, `common/decisions/BUR_debug_decisions.txt` and
+`localisation/english/BUR_superevents_l_english.yml`. A superevent is one `Superevent(...)` entry: id,
+key, group, headline, place, quote, attribution, context, placeholder scene, art prompt (REAL PLACE or
+FICTIONAL), what calls it, and optionally a global flag that limits it to one showing. Ids never change
+once shipped (saves store them). After adding one, run `gen_art.py` (placeholder picture and
+`docs/ASSETS.md`), `gen_gui.py` (window, sprite, scripted localisation) and `art_prompts.py`.
+`tests/test_superevents.py` checks the table covers the brief, that no real person but Boris III is
+quoted, and every generated piece. The debug decisions are visible only in a game started with `-debug`.
+
+## gen_sound.py
+
+```bash
+python3 tools/gen_sound.py [--check]
+```
+
+Writes `sound/BUR_superevent_sting.wav` (3.4 s, mono, 44.1 kHz, 16-bit) from numpy alone. The game does
+not play it until `gen_superevents.SOUND_VERIFIED` is set, after the sound definition format has been
+matched to a game file (`docs/design/systems.md` §6.4).
 
 ## preview_gui.py
 

@@ -5,7 +5,11 @@ Update this file at the end of every session. A new session must be able to cont
 ## Current state
 
 - **Phase:** 1 — The mod loads. **Status:** in progress. Phase 0 approved by the owner on 2026-12-05.
-- **Release:** **alpha 0.7.0** ("No Confidence", 2026-12-07): the motion of no confidence and three
+- **Release:** **alpha 0.8.0** ("Superevents", 2026-12-08, Stage 4 of "MAKE IT REAL"): 34
+  superevents as one table of data (`tools/gen_superevents.py`), a context paragraph in the window,
+  debug previews (game started with `-debug`), placeholder pictures and prompts for all, and an
+  original sting that is not yet played (format unverified). Before it, **0.7.0** ("No Confidence",
+  2026-12-07): the motion of no confidence and three
   successor cabinets (`parliament.md` §6.2), the Soviet crisis and the first early ending of D-016,
   Soviet occupation, with superevent 5 (`systems.md` §8.1). Before it, **0.6.0** ("The Assembly
   Votes"): the Assembly Vote (`tools/gen_assembly.py`, six bills, five tools, results, the bribery
@@ -45,7 +49,7 @@ by fixing them at game start. Nothing is "done" until its stage's check passes. 
 | 1. World and map data | **Blocked on the game files.** Every item needs real state IDs, province IDs, tags and file names. The check is ready: `tools/world_check.py` (5 tests; problems listed in `tools/README.md`) and map previews (world, Europe, Balkans). On the mod today it fails as it should: no history folder replaced, NATO not in history. Factions follow the bible (`docs/design/world_1954.md` §2), as the brief says: NATO from the start, no Soviet faction until the Warsaw Pact event of May 1955, the Balkan Pact scripted and not a faction |
 | 2. Research tree | **Blocked on the game files**: the replacement must supply every technology, equipment and unit ID the remaining game files still name |
 | 3. Interface | **Blocked on the game files** for overriding the game's `.gui` and `.gfx` by the same names. The generated `ui_style` textures and fonts could start without them |
-| 4. Superevents | Not started. Possible without the game files (the window exists; 5 superevents so far), except the sound cue's file format, which needs a game file to match |
+| 4. Superevents | **Done, shipped as 0.8.0 (2026-12-08); untested in game.** `tools/gen_superevents.py` holds 34 superevents as data (the five already called by content keep their ids and texts; 29 more for the coming of age, the end of the monarchy, the civil war and its end, each of the 14 ideologies taking power, each Balkan war and the Soviet intervention starting and ending, and every ending). It writes the effects, the localisation and a debug decision per superevent (category visible only with `-debug`). The window has a context paragraph (1000 × 760); `preview_gui.py` finds no overflow at 1920×1080 and 2560×1440 with the longest texts. Pictures: 33 stamped placeholders labelled with their key, prompts in `docs/ART_PROMPTS.md`. Sound: `tools/gen_sound.py` makes an original 3.4 s sting, shipped as a WAV but **not played**: the sound definition format must be matched to a game file first (`SOUND_VERIFIED`). Proof: `python3 tools/gen_superevents.py --report` and `tests/test_superevents.py` (16 tests). The 29 new superevents are reachable only from the debug previews until the content that calls them exists |
 | 5. Art pipeline | Mostly in place from earlier stages (`docs/ASSETS.md`, `docs/ART_PROMPTS.md`, `tools/import_art.py`); `ASSET_REGISTER.md`, `CREDITS.md` and the contact sheet still to do |
 
 **Where to continue.** In a Claude Code session on the laptop (or in this one once the laptop offers
@@ -442,6 +446,7 @@ The tools encode these assumptions; each must be checked against the installed v
 | 2026-12-05 | 1 | Next pass Step 4b: `gen_leaders.py` (successions 1954–1976, start cabinets, commanders, advisor traits), Bulgarian start cabinet, shared placeholder portraits, display fix for en dashes; 129 tests |
 | 2026-12-06 | 2 | Owner's five-stage brief recorded; `install.py` and `errorlog.py` for Stage 1; blocked on access to the laptop |
 | 2026-12-07 | 1 | "MAKE IT REAL" brief: Stage 0 tool `leakage_report.py` and `docs/LEAKAGE.md` (mod side only), Stage 1 check `world_check.py` with map previews, `docs/REPLACED_PATHS.md` as the `replace_path` register; Stages 1–3 blocked on the game files; 220 tests |
+| 2026-12-08 | 1 | Stage 4: `gen_superevents.py` (34 superevents as data, context text, debug previews), `gen_sound.py` (sting, hook off until the format is checked), placeholders labelled by key; released as 0.8.0; 236 tests |
 | 2026-12-07 | 1 | Motion of no confidence, three successor cabinets, the Soviet crisis and the Soviet-occupation ending with superevent 5, shipped as 0.7.0; motion wording in the window; `gen_art.py --only` register fix; 209 tests |
 | 2026-12-07 | 1 | Stage 3 (windows at both resolutions), Stage 4 (`art_prompts.py`, drop-in import) and the Assembly Vote (`gen_assembly.py`, `test_assembly.py` with a script interpreter) shipped as 0.6.0; 197 tests |
 | 2026-12-07 | 1 | Voice shipped as 0.5.0: about 150 style fixes in localisation and lore, deferred contradictions fixed, succession descriptions restructured, `test_style.py` covers every text |

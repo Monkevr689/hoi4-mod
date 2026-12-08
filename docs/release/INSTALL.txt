@@ -10,3 +10,7 @@ IRON ROSE - INSTALLING ON WINDOWS (no tools needed)
 
 If the game shows problems: quit, then send "Documents\Paradox Interactive\Hearts of Iron IV\logs\error.log"
 and "game.log" from the same folder. Copy them before you start the game again; it overwrites them.
+
+TO PREVIEW THE SUPEREVENTS (optional, for testing): in Steam, right-click Hearts of Iron IV, choose
+Properties, and type -debug under Launch Options. Start a game; the Decisions screen then has a
+category "Debug: Superevents" with one decision per superevent. Remove -debug afterwards.
