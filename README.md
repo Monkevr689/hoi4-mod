@@ -1,4 +1,4 @@
-# Iron Rose — alpha 0.8.0 ("Superevents")
+# Iron Rose — alpha 0.9.0 ("Art Pipeline")
 
 An original alternate-history total conversion for **Hearts of Iron IV**, centred on the Kingdom of
 Bulgaria from **1 January 1954** to **31 December 1976**.
@@ -16,6 +16,10 @@ The full story so far is in **[LORE.md](LORE.md)**.
 This is an **early alpha**, not the finished mod. What changed, what is still untested and what is
 needed next are in **[RELEASE_NOTES.md](RELEASE_NOTES.md)**. Installing takes three steps:
 **[INSTALL.txt](INSTALL.txt)**.
+
+### New in 0.9
+- **Credits and an asset register.** `CREDITS.md` in the download says who made every picture. No
+  picture in the game changed in this version.
 
 ### New in 0.8
 - **Superevents with context.** Every superevent now explains what happened and what it starts. There
