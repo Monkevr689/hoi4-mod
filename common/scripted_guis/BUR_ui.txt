@@ -266,6 +266,35 @@ scripted_gui = {
 			BUR_super_pic_funeral_visible = { check_variable = { global.BUR_superevent_id = 3 } }
 			BUR_super_pic_first_cache_visible = { check_variable = { global.BUR_superevent_id = 4 } }
 			BUR_super_pic_varna_ships_visible = { check_variable = { global.BUR_superevent_id = 5 } }
+			BUR_super_pic_coming_of_age_visible = { check_variable = { global.BUR_superevent_id = 6 } }
+			BUR_super_pic_monarchy_ends_visible = { check_variable = { global.BUR_superevent_id = 7 } }
+			BUR_super_pic_civil_war_visible = { check_variable = { global.BUR_superevent_id = 8 } }
+			BUR_super_pic_civil_war_end_visible = { check_variable = { global.BUR_superevent_id = 9 } }
+			BUR_super_pic_ending_civil_war_visible = { check_variable = { global.BUR_superevent_id = 10 } }
+			BUR_super_pic_ending_nuclear_visible = { check_variable = { global.BUR_superevent_id = 11 } }
+			BUR_super_pic_regime_royalist_visible = { check_variable = { global.BUR_superevent_id = 12 } }
+			BUR_super_pic_regime_constitutionalist_visible = { check_variable = { global.BUR_superevent_id = 13 } }
+			BUR_super_pic_regime_liberal_visible = { check_variable = { global.BUR_superevent_id = 14 } }
+			BUR_super_pic_regime_socdem_visible = { check_variable = { global.BUR_superevent_id = 15 } }
+			BUR_super_pic_regime_agrarian_visible = { check_variable = { global.BUR_superevent_id = 16 } }
+			BUR_super_pic_regime_marxist_visible = { check_variable = { global.BUR_superevent_id = 17 } }
+			BUR_super_pic_regime_natcom_visible = { check_variable = { global.BUR_superevent_id = 18 } }
+			BUR_super_pic_regime_libsoc_visible = { check_variable = { global.BUR_superevent_id = 19 } }
+			BUR_super_pic_regime_chrdem_visible = { check_variable = { global.BUR_superevent_id = 20 } }
+			BUR_super_pic_regime_junta_visible = { check_variable = { global.BUR_superevent_id = 21 } }
+			BUR_super_pic_regime_natcon_visible = { check_variable = { global.BUR_superevent_id = 22 } }
+			BUR_super_pic_regime_fascist_visible = { check_variable = { global.BUR_superevent_id = 23 } }
+			BUR_super_pic_regime_technocrat_visible = { check_variable = { global.BUR_superevent_id = 24 } }
+			BUR_super_pic_regime_federalist_visible = { check_variable = { global.BUR_superevent_id = 25 } }
+			BUR_super_pic_war_macedonia_visible = { check_variable = { global.BUR_superevent_id = 26 } }
+			BUR_super_pic_peace_macedonia_visible = { check_variable = { global.BUR_superevent_id = 27 } }
+			BUR_super_pic_war_thrace_visible = { check_variable = { global.BUR_superevent_id = 28 } }
+			BUR_super_pic_peace_thrace_visible = { check_variable = { global.BUR_superevent_id = 29 } }
+			BUR_super_pic_war_dobruja_visible = { check_variable = { global.BUR_superevent_id = 30 } }
+			BUR_super_pic_peace_dobruja_visible = { check_variable = { global.BUR_superevent_id = 31 } }
+			BUR_super_pic_soviet_intervention_visible = { check_variable = { global.BUR_superevent_id = 32 } }
+			BUR_super_pic_soviet_withdrawal_visible = { check_variable = { global.BUR_superevent_id = 33 } }
+			BUR_super_pic_archive_sealed_visible = { check_variable = { global.BUR_superevent_id = 34 } }
 		}
 	}
 }

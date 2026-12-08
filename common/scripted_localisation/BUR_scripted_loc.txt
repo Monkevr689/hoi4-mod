@@ -22,6 +22,122 @@ defined_text = {
 		localization_key = BUR_super_varna_ships_title
 	}
 	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 6 } }
+		localization_key = BUR_super_coming_of_age_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 7 } }
+		localization_key = BUR_super_monarchy_ends_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 8 } }
+		localization_key = BUR_super_civil_war_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 9 } }
+		localization_key = BUR_super_civil_war_end_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 10 } }
+		localization_key = BUR_super_ending_civil_war_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 11 } }
+		localization_key = BUR_super_ending_nuclear_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 12 } }
+		localization_key = BUR_super_regime_royalist_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 13 } }
+		localization_key = BUR_super_regime_constitutionalist_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 14 } }
+		localization_key = BUR_super_regime_liberal_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 15 } }
+		localization_key = BUR_super_regime_socdem_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 16 } }
+		localization_key = BUR_super_regime_agrarian_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 17 } }
+		localization_key = BUR_super_regime_marxist_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 18 } }
+		localization_key = BUR_super_regime_natcom_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 19 } }
+		localization_key = BUR_super_regime_libsoc_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 20 } }
+		localization_key = BUR_super_regime_chrdem_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 21 } }
+		localization_key = BUR_super_regime_junta_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 22 } }
+		localization_key = BUR_super_regime_natcon_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 23 } }
+		localization_key = BUR_super_regime_fascist_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 24 } }
+		localization_key = BUR_super_regime_technocrat_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 25 } }
+		localization_key = BUR_super_regime_federalist_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 26 } }
+		localization_key = BUR_super_war_macedonia_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 27 } }
+		localization_key = BUR_super_peace_macedonia_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 28 } }
+		localization_key = BUR_super_war_thrace_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 29 } }
+		localization_key = BUR_super_peace_thrace_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 30 } }
+		localization_key = BUR_super_war_dobruja_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 31 } }
+		localization_key = BUR_super_peace_dobruja_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 32 } }
+		localization_key = BUR_super_soviet_intervention_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 33 } }
+		localization_key = BUR_super_soviet_withdrawal_title
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 34 } }
+		localization_key = BUR_super_archive_sealed_title
+	}
+	text = {
 		localization_key = BUR_super_none
 	}
 }
@@ -46,6 +162,122 @@ defined_text = {
 	text = {
 		trigger = { check_variable = { global.BUR_superevent_id = 5 } }
 		localization_key = BUR_super_varna_ships_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 6 } }
+		localization_key = BUR_super_coming_of_age_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 7 } }
+		localization_key = BUR_super_monarchy_ends_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 8 } }
+		localization_key = BUR_super_civil_war_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 9 } }
+		localization_key = BUR_super_civil_war_end_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 10 } }
+		localization_key = BUR_super_ending_civil_war_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 11 } }
+		localization_key = BUR_super_ending_nuclear_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 12 } }
+		localization_key = BUR_super_regime_royalist_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 13 } }
+		localization_key = BUR_super_regime_constitutionalist_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 14 } }
+		localization_key = BUR_super_regime_liberal_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 15 } }
+		localization_key = BUR_super_regime_socdem_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 16 } }
+		localization_key = BUR_super_regime_agrarian_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 17 } }
+		localization_key = BUR_super_regime_marxist_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 18 } }
+		localization_key = BUR_super_regime_natcom_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 19 } }
+		localization_key = BUR_super_regime_libsoc_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 20 } }
+		localization_key = BUR_super_regime_chrdem_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 21 } }
+		localization_key = BUR_super_regime_junta_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 22 } }
+		localization_key = BUR_super_regime_natcon_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 23 } }
+		localization_key = BUR_super_regime_fascist_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 24 } }
+		localization_key = BUR_super_regime_technocrat_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 25 } }
+		localization_key = BUR_super_regime_federalist_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 26 } }
+		localization_key = BUR_super_war_macedonia_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 27 } }
+		localization_key = BUR_super_peace_macedonia_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 28 } }
+		localization_key = BUR_super_war_thrace_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 29 } }
+		localization_key = BUR_super_peace_thrace_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 30 } }
+		localization_key = BUR_super_war_dobruja_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 31 } }
+		localization_key = BUR_super_peace_dobruja_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 32 } }
+		localization_key = BUR_super_soviet_intervention_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 33 } }
+		localization_key = BUR_super_soviet_withdrawal_date
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 34 } }
+		localization_key = BUR_super_archive_sealed_date
 	}
 	text = {
 		localization_key = BUR_super_none
@@ -74,6 +306,122 @@ defined_text = {
 		localization_key = BUR_super_varna_ships_quote
 	}
 	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 6 } }
+		localization_key = BUR_super_coming_of_age_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 7 } }
+		localization_key = BUR_super_monarchy_ends_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 8 } }
+		localization_key = BUR_super_civil_war_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 9 } }
+		localization_key = BUR_super_civil_war_end_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 10 } }
+		localization_key = BUR_super_ending_civil_war_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 11 } }
+		localization_key = BUR_super_ending_nuclear_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 12 } }
+		localization_key = BUR_super_regime_royalist_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 13 } }
+		localization_key = BUR_super_regime_constitutionalist_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 14 } }
+		localization_key = BUR_super_regime_liberal_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 15 } }
+		localization_key = BUR_super_regime_socdem_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 16 } }
+		localization_key = BUR_super_regime_agrarian_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 17 } }
+		localization_key = BUR_super_regime_marxist_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 18 } }
+		localization_key = BUR_super_regime_natcom_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 19 } }
+		localization_key = BUR_super_regime_libsoc_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 20 } }
+		localization_key = BUR_super_regime_chrdem_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 21 } }
+		localization_key = BUR_super_regime_junta_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 22 } }
+		localization_key = BUR_super_regime_natcon_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 23 } }
+		localization_key = BUR_super_regime_fascist_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 24 } }
+		localization_key = BUR_super_regime_technocrat_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 25 } }
+		localization_key = BUR_super_regime_federalist_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 26 } }
+		localization_key = BUR_super_war_macedonia_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 27 } }
+		localization_key = BUR_super_peace_macedonia_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 28 } }
+		localization_key = BUR_super_war_thrace_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 29 } }
+		localization_key = BUR_super_peace_thrace_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 30 } }
+		localization_key = BUR_super_war_dobruja_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 31 } }
+		localization_key = BUR_super_peace_dobruja_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 32 } }
+		localization_key = BUR_super_soviet_intervention_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 33 } }
+		localization_key = BUR_super_soviet_withdrawal_quote
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 34 } }
+		localization_key = BUR_super_archive_sealed_quote
+	}
+	text = {
 		localization_key = BUR_super_none
 	}
 }
@@ -98,6 +446,264 @@ defined_text = {
 	text = {
 		trigger = { check_variable = { global.BUR_superevent_id = 5 } }
 		localization_key = BUR_super_varna_ships_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 6 } }
+		localization_key = BUR_super_coming_of_age_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 7 } }
+		localization_key = BUR_super_monarchy_ends_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 8 } }
+		localization_key = BUR_super_civil_war_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 9 } }
+		localization_key = BUR_super_civil_war_end_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 10 } }
+		localization_key = BUR_super_ending_civil_war_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 11 } }
+		localization_key = BUR_super_ending_nuclear_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 12 } }
+		localization_key = BUR_super_regime_royalist_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 13 } }
+		localization_key = BUR_super_regime_constitutionalist_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 14 } }
+		localization_key = BUR_super_regime_liberal_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 15 } }
+		localization_key = BUR_super_regime_socdem_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 16 } }
+		localization_key = BUR_super_regime_agrarian_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 17 } }
+		localization_key = BUR_super_regime_marxist_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 18 } }
+		localization_key = BUR_super_regime_natcom_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 19 } }
+		localization_key = BUR_super_regime_libsoc_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 20 } }
+		localization_key = BUR_super_regime_chrdem_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 21 } }
+		localization_key = BUR_super_regime_junta_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 22 } }
+		localization_key = BUR_super_regime_natcon_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 23 } }
+		localization_key = BUR_super_regime_fascist_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 24 } }
+		localization_key = BUR_super_regime_technocrat_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 25 } }
+		localization_key = BUR_super_regime_federalist_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 26 } }
+		localization_key = BUR_super_war_macedonia_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 27 } }
+		localization_key = BUR_super_peace_macedonia_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 28 } }
+		localization_key = BUR_super_war_thrace_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 29 } }
+		localization_key = BUR_super_peace_thrace_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 30 } }
+		localization_key = BUR_super_war_dobruja_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 31 } }
+		localization_key = BUR_super_peace_dobruja_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 32 } }
+		localization_key = BUR_super_soviet_intervention_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 33 } }
+		localization_key = BUR_super_soviet_withdrawal_attribution
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 34 } }
+		localization_key = BUR_super_archive_sealed_attribution
+	}
+	text = {
+		localization_key = BUR_super_none
+	}
+}
+defined_text = {
+	name = BUR_GetSuperevent_context
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 1 } }
+		localization_key = BUR_super_iron_rose_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 2 } }
+		localization_key = BUR_super_tsar_is_dead_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 3 } }
+		localization_key = BUR_super_funeral_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 4 } }
+		localization_key = BUR_super_first_cache_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 5 } }
+		localization_key = BUR_super_varna_ships_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 6 } }
+		localization_key = BUR_super_coming_of_age_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 7 } }
+		localization_key = BUR_super_monarchy_ends_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 8 } }
+		localization_key = BUR_super_civil_war_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 9 } }
+		localization_key = BUR_super_civil_war_end_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 10 } }
+		localization_key = BUR_super_ending_civil_war_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 11 } }
+		localization_key = BUR_super_ending_nuclear_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 12 } }
+		localization_key = BUR_super_regime_royalist_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 13 } }
+		localization_key = BUR_super_regime_constitutionalist_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 14 } }
+		localization_key = BUR_super_regime_liberal_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 15 } }
+		localization_key = BUR_super_regime_socdem_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 16 } }
+		localization_key = BUR_super_regime_agrarian_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 17 } }
+		localization_key = BUR_super_regime_marxist_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 18 } }
+		localization_key = BUR_super_regime_natcom_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 19 } }
+		localization_key = BUR_super_regime_libsoc_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 20 } }
+		localization_key = BUR_super_regime_chrdem_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 21 } }
+		localization_key = BUR_super_regime_junta_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 22 } }
+		localization_key = BUR_super_regime_natcon_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 23 } }
+		localization_key = BUR_super_regime_fascist_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 24 } }
+		localization_key = BUR_super_regime_technocrat_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 25 } }
+		localization_key = BUR_super_regime_federalist_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 26 } }
+		localization_key = BUR_super_war_macedonia_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 27 } }
+		localization_key = BUR_super_peace_macedonia_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 28 } }
+		localization_key = BUR_super_war_thrace_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 29 } }
+		localization_key = BUR_super_peace_thrace_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 30 } }
+		localization_key = BUR_super_war_dobruja_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 31 } }
+		localization_key = BUR_super_peace_dobruja_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 32 } }
+		localization_key = BUR_super_soviet_intervention_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 33 } }
+		localization_key = BUR_super_soviet_withdrawal_context
+	}
+	text = {
+		trigger = { check_variable = { global.BUR_superevent_id = 34 } }
+		localization_key = BUR_super_archive_sealed_context
 	}
 	text = {
 		localization_key = BUR_super_none

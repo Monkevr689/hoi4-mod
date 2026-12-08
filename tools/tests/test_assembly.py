@@ -448,7 +448,8 @@ class CrisisTests(unittest.TestCase):
     def land(self, east=80.0, unrest=75.0, army=50.0, **kw):
         bul = bulgaria(effects=(UI_EFFECTS, "common/scripted_effects/BUR_crisis_effects.txt",
                                 "common/scripted_effects/BUR_meter_effects.txt",
-                                "common/scripted_effects/BUR_minigame_effects.txt"),
+                                "common/scripted_effects/BUR_minigame_effects.txt",
+                                "common/scripted_effects/BUR_superevent_effects.txt"),
                        triggers=("common/scripted_triggers/BUR_crisis_triggers.txt",), **kw)
         bul.vars.update(BUR_meter_east=east, BUR_meter_unrest=unrest, BUR_meter_army=army)
         return bul

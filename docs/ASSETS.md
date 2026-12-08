@@ -83,7 +83,7 @@ as `W × H`, put the path in backticks, and use only the three status values.
 | BUR_window_assembly | Interface panel | 780 × 620 | `gfx/interface/BUR/BUR_window_assembly.dds` | final | 1 | Interface art (gen_art.py) |
 | BUR_window_caches | Interface panel | 940 × 640 | `gfx/interface/BUR/BUR_window_caches.dds` | final | 1 | Interface art (gen_art.py) |
 | BUR_window_bureau | Interface panel | 940 × 660 | `gfx/interface/BUR/BUR_window_bureau.dds` | final | 1 | Interface art (gen_art.py) |
-| BUR_window_superevent | Interface panel | 1000 × 740 | `gfx/interface/BUR/BUR_window_superevent.dds` | final | 1 | Interface art (gen_art.py) |
+| BUR_window_superevent | Interface panel | 1000 × 760 | `gfx/interface/BUR/BUR_window_superevent.dds` | final | 1 | Interface art (gen_art.py) |
 | BUR_card_cache | Interface panel | 290 × 236 | `gfx/interface/BUR/BUR_card_cache.dds` | final | 1 | Interface art (gen_art.py) |
 | BUR_card_row | Interface panel | 500 × 34 | `gfx/interface/BUR/BUR_card_row.dds` | final | 1 | Interface art (gen_art.py) |
 | BUR_button | Interface button | 150 × 30 | `gfx/interface/BUR/BUR_button.dds` | final | 1 | Interface art (gen_art.py) |
@@ -298,3 +298,32 @@ as `W × H`, put the path in backticks, and use only the three status values.
 | BUR_world_military_4 | Leader portrait (shared) | 156 × 210 | `gfx/leaders/BUR_world/BUR_world_military_4.dds` | placeholder | 1 | Shared stand-in for characters outside Bulgaria (gen_art.py), anonymous bust, stamped |
 | BUR_world_military_4 small | Advisor portrait (shared) | 65 × 67 | `gfx/interface/ideas/BUR/BUR_world_military_4_small.dds` | placeholder | 1 | Shared stand-in (gen_art.py), anonymous bust, corner notch |
 | BUR_super_varna_ships | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_varna_ships.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_coming_of_age | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_coming_of_age.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_monarchy_ends | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_monarchy_ends.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_civil_war | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_civil_war.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_civil_war_end | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_civil_war_end.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_ending_civil_war | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_ending_civil_war.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_ending_nuclear | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_ending_nuclear.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_regime_royalist | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_regime_royalist.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_regime_constitutionalist | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_regime_constitutionalist.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_regime_liberal | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_regime_liberal.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_regime_socdem | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_regime_socdem.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_regime_agrarian | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_regime_agrarian.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_regime_marxist | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_regime_marxist.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_regime_natcom | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_regime_natcom.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_regime_libsoc | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_regime_libsoc.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_regime_chrdem | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_regime_chrdem.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_regime_junta | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_regime_junta.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_regime_natcon | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_regime_natcon.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_regime_fascist | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_regime_fascist.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_regime_technocrat | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_regime_technocrat.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_regime_federalist | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_regime_federalist.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_war_macedonia | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_war_macedonia.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_peace_macedonia | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_peace_macedonia.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_war_thrace | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_war_thrace.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_peace_thrace | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_peace_thrace.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_war_dobruja | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_war_dobruja.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_peace_dobruja | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_peace_dobruja.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_soviet_intervention | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_soviet_intervention.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_soviet_withdrawal | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_soviet_withdrawal.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |
+| BUR_super_archive_sealed | Superevent image | 900 × 420 | `gfx/interface/superevents/BUR_super_archive_sealed.dds` | placeholder | 1 | Provisional procedural art (gen_art.py), stamped |

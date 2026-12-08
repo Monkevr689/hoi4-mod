@@ -193,4 +193,120 @@ spriteTypes = {
 		name = "GFX_BUR_super_varna_ships"
 		texturefile = "gfx/interface/superevents/BUR_super_varna_ships.dds"
 	}
+	spriteType = {
+		name = "GFX_BUR_super_coming_of_age"
+		texturefile = "gfx/interface/superevents/BUR_super_coming_of_age.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_monarchy_ends"
+		texturefile = "gfx/interface/superevents/BUR_super_monarchy_ends.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_civil_war"
+		texturefile = "gfx/interface/superevents/BUR_super_civil_war.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_civil_war_end"
+		texturefile = "gfx/interface/superevents/BUR_super_civil_war_end.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_ending_civil_war"
+		texturefile = "gfx/interface/superevents/BUR_super_ending_civil_war.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_ending_nuclear"
+		texturefile = "gfx/interface/superevents/BUR_super_ending_nuclear.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_regime_royalist"
+		texturefile = "gfx/interface/superevents/BUR_super_regime_royalist.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_regime_constitutionalist"
+		texturefile = "gfx/interface/superevents/BUR_super_regime_constitutionalist.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_regime_liberal"
+		texturefile = "gfx/interface/superevents/BUR_super_regime_liberal.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_regime_socdem"
+		texturefile = "gfx/interface/superevents/BUR_super_regime_socdem.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_regime_agrarian"
+		texturefile = "gfx/interface/superevents/BUR_super_regime_agrarian.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_regime_marxist"
+		texturefile = "gfx/interface/superevents/BUR_super_regime_marxist.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_regime_natcom"
+		texturefile = "gfx/interface/superevents/BUR_super_regime_natcom.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_regime_libsoc"
+		texturefile = "gfx/interface/superevents/BUR_super_regime_libsoc.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_regime_chrdem"
+		texturefile = "gfx/interface/superevents/BUR_super_regime_chrdem.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_regime_junta"
+		texturefile = "gfx/interface/superevents/BUR_super_regime_junta.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_regime_natcon"
+		texturefile = "gfx/interface/superevents/BUR_super_regime_natcon.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_regime_fascist"
+		texturefile = "gfx/interface/superevents/BUR_super_regime_fascist.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_regime_technocrat"
+		texturefile = "gfx/interface/superevents/BUR_super_regime_technocrat.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_regime_federalist"
+		texturefile = "gfx/interface/superevents/BUR_super_regime_federalist.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_war_macedonia"
+		texturefile = "gfx/interface/superevents/BUR_super_war_macedonia.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_peace_macedonia"
+		texturefile = "gfx/interface/superevents/BUR_super_peace_macedonia.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_war_thrace"
+		texturefile = "gfx/interface/superevents/BUR_super_war_thrace.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_peace_thrace"
+		texturefile = "gfx/interface/superevents/BUR_super_peace_thrace.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_war_dobruja"
+		texturefile = "gfx/interface/superevents/BUR_super_war_dobruja.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_peace_dobruja"
+		texturefile = "gfx/interface/superevents/BUR_super_peace_dobruja.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_soviet_intervention"
+		texturefile = "gfx/interface/superevents/BUR_super_soviet_intervention.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_soviet_withdrawal"
+		texturefile = "gfx/interface/superevents/BUR_super_soviet_withdrawal.dds"
+	}
+	spriteType = {
+		name = "GFX_BUR_super_archive_sealed"
+		texturefile = "gfx/interface/superevents/BUR_super_archive_sealed.dds"
+	}
 }

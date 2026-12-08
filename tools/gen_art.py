@@ -33,6 +33,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gen_superevents  # noqa: E402
 import import_art  # noqa: E402
 from burlib import portraits  # noqa: E402
 
@@ -668,8 +669,13 @@ SCENES = {
     "mine_strike": sc_mine_strike, "gate_log": sc_gate_log, "spring": sc_spring, "mine_tunnel": sc_mine_tunnel,
     "inspectors": sc_inspectors, "arms_test": sc_arms_test,
 }
-SUPEREVENTS = {"iron_rose": sc_iron_rose, "tsar_is_dead": sc_tsar_is_dead, "funeral": sc_funeral,
-               "first_cache": sc_first_cache, "varna_ships": sc_varna_ships}
+# Scenes drawn for a superevent; the others reuse an event scene, stretched to the wide frame.
+SUPEREVENT_SCENES = {"iron_rose": sc_iron_rose, "tsar_is_dead": sc_tsar_is_dead, "funeral": sc_funeral,
+                     "first_cache": sc_first_cache, "varna_ships": sc_varna_ships}
+# Every superevent of tools/gen_superevents.py -> (scene, seed). The seed follows the id, so adding a
+# superevent never changes another one's picture.
+SUPEREVENTS = {s.key: (SUPEREVENT_SCENES.get(s.scene) or SCENES[s.scene], 299 + s.sid)
+               for s in sorted(gen_superevents.SUPEREVENTS, key=lambda x: x.sid)}
 
 EVENT_SIZE = (210, 176)
 SUPER_SIZE = (900, 420)
@@ -682,11 +688,17 @@ def make_event_picture(key: str, seed: int) -> Image.Image:
     return stamp(img, size=9, angle=10)
 
 
-def make_superevent(key: str, seed: int) -> Image.Image:
-    s = Scene(*SUPER_SIZE, seed=seed, scale=2)
-    SUPEREVENTS[key](s)
-    img = s.render(grain_amt=8)
-    return stamp(img, size=16, angle=8)
+def make_superevent(key: str, seed: int | None = None) -> Image.Image:
+    scene, default_seed = SUPEREVENTS[key]
+    sid = default_seed - 299
+    s = Scene(*SUPER_SIZE, seed=default_seed if seed is None else seed, scale=2)
+    scene(s)
+    img = stamp(s.render(grain_amt=8), size=16, angle=8)
+    # Superevents that share a scene would look alike: the id and key say which one is showing.
+    d = ImageDraw.Draw(img)
+    d.text((14, img.height - 26), f"{key.upper().replace('_', ' ')}  ·  no. {sid}", font=font(MONO_B, 13),
+           fill=(206, 194, 168))
+    return img
 
 
 # --- portraits ----------------------------------------------------------------------------------------
@@ -1132,7 +1144,7 @@ UI = {  # name -> (builder, size, kind, notes)
     "BUR_window_assembly": (lambda: make_panel(780, 620, 12), (780, 620), "Interface panel"),
     "BUR_window_caches": (lambda: make_panel(940, 640, 13), (940, 640), "Interface panel"),
     "BUR_window_bureau": (lambda: make_panel(940, 660, 14), (940, 660), "Interface panel"),
-    "BUR_window_superevent": (lambda: make_panel(1000, 740, 15, header=0), (1000, 740), "Interface panel"),
+    "BUR_window_superevent": (lambda: make_panel(1000, 760, 15, header=0), (1000, 760), "Interface panel"),
     "BUR_card_cache": (lambda: make_card(290, 236, 16), (290, 236), "Interface panel"),
     "BUR_card_project": (lambda: make_card(520, 44, 21), (520, 44), "Interface panel"),
     "BUR_card_row": (lambda: make_card(500, 34, 17), (500, 34), "Interface panel"),
@@ -1166,7 +1178,7 @@ def entries():
         out.append((f"BUR_evt_{key}", "Event picture", EVENT_SIZE, f"gfx/event_pictures/BUR/BUR_evt_{key}.dds",
                     "placeholder", "Provisional procedural art (gen_art.py), stamped",
                     (lambda k=key, s=100 + i: make_event_picture(k, s))))
-    for i, key in enumerate(SUPEREVENTS):
+    for key in SUPEREVENTS:
         rel = f"gfx/interface/superevents/BUR_super_{key}.dds"
         if key in import_art.SUPEREVENT_ART:
             collage = import_art.SUPEREVENT_ART[key]
@@ -1176,7 +1188,7 @@ def entries():
         else:
             out.append((f"BUR_super_{key}", "Superevent image", SUPER_SIZE, rel, "placeholder",
                         "Provisional procedural art (gen_art.py), stamped",
-                        (lambda k=key, s=300 + i: make_superevent(k, s))))
+                        (lambda k=key: make_superevent(k))))
     for i, (cid, spec) in enumerate(CAST.items()):
         out.append((f"BUR_BUL_{cid}", "Leader portrait", PORTRAIT_SIZE, f"gfx/leaders/BUL/BUR_BUL_{cid}.dds",
                     "placeholder", "Provisional dossier portrait (gen_art.py), anonymous bust, stamped",

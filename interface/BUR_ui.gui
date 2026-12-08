@@ -2162,8 +2162,8 @@ guiTypes = {
 	}
 	containerWindowType = {
 		name = "BUR_superevent_window"
-		position = { x = -500 y = -370 }
-		size = { width = 1000 height = 740 }
+		position = { x = -500 y = -380 }
+		size = { width = 1000 height = 760 }
 		orientation = "CENTER"
 		moveable = no
 		clipping = no
@@ -2215,27 +2215,181 @@ guiTypes = {
 			spriteType = "GFX_BUR_super_varna_ships"
 			position = { x = 50 y = 96 }
 		}
+		iconType = {
+			name = "BUR_super_pic_coming_of_age"
+			spriteType = "GFX_BUR_super_coming_of_age"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_monarchy_ends"
+			spriteType = "GFX_BUR_super_monarchy_ends"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_civil_war"
+			spriteType = "GFX_BUR_super_civil_war"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_civil_war_end"
+			spriteType = "GFX_BUR_super_civil_war_end"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_ending_civil_war"
+			spriteType = "GFX_BUR_super_ending_civil_war"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_ending_nuclear"
+			spriteType = "GFX_BUR_super_ending_nuclear"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_regime_royalist"
+			spriteType = "GFX_BUR_super_regime_royalist"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_regime_constitutionalist"
+			spriteType = "GFX_BUR_super_regime_constitutionalist"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_regime_liberal"
+			spriteType = "GFX_BUR_super_regime_liberal"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_regime_socdem"
+			spriteType = "GFX_BUR_super_regime_socdem"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_regime_agrarian"
+			spriteType = "GFX_BUR_super_regime_agrarian"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_regime_marxist"
+			spriteType = "GFX_BUR_super_regime_marxist"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_regime_natcom"
+			spriteType = "GFX_BUR_super_regime_natcom"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_regime_libsoc"
+			spriteType = "GFX_BUR_super_regime_libsoc"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_regime_chrdem"
+			spriteType = "GFX_BUR_super_regime_chrdem"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_regime_junta"
+			spriteType = "GFX_BUR_super_regime_junta"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_regime_natcon"
+			spriteType = "GFX_BUR_super_regime_natcon"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_regime_fascist"
+			spriteType = "GFX_BUR_super_regime_fascist"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_regime_technocrat"
+			spriteType = "GFX_BUR_super_regime_technocrat"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_regime_federalist"
+			spriteType = "GFX_BUR_super_regime_federalist"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_war_macedonia"
+			spriteType = "GFX_BUR_super_war_macedonia"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_peace_macedonia"
+			spriteType = "GFX_BUR_super_peace_macedonia"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_war_thrace"
+			spriteType = "GFX_BUR_super_war_thrace"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_peace_thrace"
+			spriteType = "GFX_BUR_super_peace_thrace"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_war_dobruja"
+			spriteType = "GFX_BUR_super_war_dobruja"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_peace_dobruja"
+			spriteType = "GFX_BUR_super_peace_dobruja"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_soviet_intervention"
+			spriteType = "GFX_BUR_super_soviet_intervention"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_soviet_withdrawal"
+			spriteType = "GFX_BUR_super_soviet_withdrawal"
+			position = { x = 50 y = 96 }
+		}
+		iconType = {
+			name = "BUR_super_pic_archive_sealed"
+			spriteType = "GFX_BUR_super_archive_sealed"
+			position = { x = 50 y = 96 }
+		}
 		instantTextBoxType = {
 			name = "BUR_superevent_quote"
-			position = { x = 90 y = 534 }
+			position = { x = 90 y = 528 }
 			font = "hoi_18mbs"
 			text = "BUR_superevent_quote"
 			maxWidth = 820
-			maxHeight = 110
+			maxHeight = 54
 			format = centre
 		}
 		instantTextBoxType = {
 			name = "BUR_superevent_attribution"
-			position = { x = 90 y = 646 }
+			position = { x = 90 y = 584 }
 			font = "hoi_16mbs"
 			text = "BUR_superevent_attribution"
 			maxWidth = 820
 			maxHeight = 20
 			format = right
 		}
+		instantTextBoxType = {
+			name = "BUR_superevent_context"
+			position = { x = 70 y = 614 }
+			font = "hoi_16mbs"
+			text = "BUR_superevent_context"
+			maxWidth = 860
+			maxHeight = 80
+			format = left
+		}
 		buttonType = {
 			name = "BUR_superevent_close"
-			position = { x = 425 y = 690 }
+			position = { x = 425 y = 712 }
 			spriteType = "GFX_BUR_button"
 			buttonText = "BUR_superevent_close"
 			buttonFont = "hoi_16mbs"

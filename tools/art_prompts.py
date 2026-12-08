@@ -99,20 +99,7 @@ PROMPTS = {
     "BUR_evt_arms_test": ("FICTIONAL", "A weapons test range in a Bulgarian valley, 1950s: two soldiers firing a "
                           "recoilless rifle on a tripod, a cloud of back-blast smoke, engineers with notebooks "
                           "behind a sandbag wall."),
-    # Superevents
-    "BUR_super_tsar_is_dead": ("FICTIONAL", "A palace desk at dawn: a black-bordered official bulletin, a royal "
-                               "crown on dark velvet partly covered with black mourning crepe, a stopped clock; "
-                               "no people."),
-    "BUR_super_funeral": ("REAL PLACE", "A wide view of a royal funeral procession crossing Sofia in falling snow, "
-                          "January 1954: a gun carriage with a flag-draped coffin, lines of soldiers, thousands "
-                          "of mourners in black, the Alexander Nevsky Cathedral behind; no recognisable faces."),
-    "BUR_super_first_cache": ("FICTIONAL", "Inside a mountain adit: torch beams from the entrance light stacks of "
-                              "wooden crates, rifles in racks and machine guns under oiled tarpaulins; three "
-                              "inspectors stand silhouetted in the entrance."),
-    "BUR_super_varna_ships": ("REAL PLACE", "Varna harbour on the Black Sea at dusk, 1950s: two grey Soviet "
-                              "warships at the quay with smoke from their funnels, Soviet sailors coming down a "
-                              "gangway, a small silent crowd of townspeople in winter coats watching from the "
-                              "quay; no recognisable faces."),
+    # Superevents: from tools/gen_superevents.py (added below the dict)
     # Ideology icons
     "BUR_royalist icon": ("FICTIONAL", "Emblem: a simple royal crown, gold on black."),
     "BUR_constitutionalist icon": ("FICTIONAL", "Emblem: balanced scales over an open book, gold on black."),
@@ -198,6 +185,12 @@ PROMPTS = {
     "BUR_BUL_traicho_kostov": ("REAL PERSON", "Traicho Kostov, Bulgarian communist (1897–1949 in our history)."),
     "BUR_BUL_dimitar_gichev": ("REAL PERSON", "Dimitar Gichev, Bulgarian agrarian leader (1893–1964)."),
 }
+
+sys.path.insert(0, str(TOOLS))
+import gen_superevents  # noqa: E402
+
+for _s in gen_superevents.SUPEREVENTS:
+    PROMPTS.setdefault(f"BUR_super_{_s.key}", _s.art)
 
 
 @dataclass(frozen=True)

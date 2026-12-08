@@ -439,7 +439,7 @@ TECHNOLOGIES = {
     "BUR_tech_artillery_1": "tech:towed_howitzer",
     "BUR_tech_rocket_artillery_1": "tech:rocket_truck",
 }
-# Superevent key (gen_gui.SUPEREVENTS) -> collage. The others keep their procedural picture.
+# Superevent key (tools/gen_superevents.py) -> collage. The others keep their procedural picture.
 SUPEREVENT_ART = {
     "iron_rose": "crown",
 }
